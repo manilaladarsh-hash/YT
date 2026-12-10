@@ -1,0 +1,57 @@
+{
+  "id": "osaka",
+  "institution": "The University of Osaka",
+  "country": "Japan",
+  "region": "Osaka",
+  "grad_page": "https://www.osaka-u.ac.jp/en/admissions/graduate",
+  "checked": "2026-12-10",
+  "fields": {
+    "app_fee": {
+      "code": "30000 JPY",
+      "value": "Standard graduate entrance examination fee at The University of Osaka is JPY 30,000 (plus online payment system fee where applicable); Graduate School of Science's English-taught International Physics Course (IPC) and Special Integrated Science Course (SISC) charge no application fee and override this centrally.",
+      "quote": "Entrance Examination Fee | Graduate Student ¥535,800 ¥267,900 ¥282,000 ¥30,000",
+      "url": "https://www.osaka-u.ac.jp/en/campus/tuition/tuition.html"
+    },
+    "fee_waiver": {
+      "code": "Limited",
+      "value": "Japanese Government (MEXT) Scholarship recipients, applicants affected by eligible natural disasters under Japan's Disaster Relief Act, and continuing UOsaka Master's graduates advancing directly to a doctoral course are exempt from the JPY 30,000 examination fee; no general need-based examination fee waiver exists for self-financed international applicants (IPC and SISC charge no application fee and override this as No fee).",
+      "quote": "Exemption of entrance examination fees | Disasters to which the Disaster Relief Act (Law 118; 1947) applies and which occurred up to three years before the end of the examination application period",
+      "url": "https://www.osaka-u.ac.jp/en/admissions/information",
+      "also": [
+        {
+          "quote": "Those who have been officially recognized by the Japanese Government as Japanese Government Scholarship students are exempt from examination fee payment.",
+          "url": "https://www.ist.osaka-u.ac.jp/files/examinees/admission/2027/26_a_EN2027.pdf"
+        },
+        {
+          "quote": "Fee for the application/entrance examination, enrollment and tuition at the University of Osaka will be exempted.",
+          "url": "https://www.es.osaka-u.ac.jp/en/admission-aid/mext-granted/images/20260821_Bioengineering_2027.pdf"
+        }
+      ]
+    },
+    "gre_general": {
+      "code": "Not stated",
+      "value": "The University of Osaka sets no university-wide GRE General policy; graduate admissions are administered independently by each Graduate School (typically via oral/written subject exams, document review, and English proficiency tests), and none of the 2027 STEM doctoral guidelines state a GRE General requirement.",
+      "quote": "",
+      "url": "https://www.osaka-u.ac.jp/en/admissions/intl-students"
+    },
+    "toefl_min": {
+      "code": "Not stated",
+      "value": "The University of Osaka sets no university-wide minimum TOEFL iBT score; each Graduate School sets its own rule (Engineering Science 21st Century requires TOEFL iBT above 79 on the 0-120 scale; Frontier Biosciences requires 3.5 on the new Jan 2026 1-6 scale [62 on the prior 0-120 scale]; Medicine optionally exempts its written English exam at 80 [0-120] or 4 [1-6]; IST Pure & Applied Mathematics requires no TOEFL/TOEIC; and Engineering, IST ITSCE, and Science IPC/SISC set no doctoral numerical floor).",
+      "quote": "",
+      "url": "https://www.osaka-u.ac.jp/en/admissions/intl-students"
+    },
+    "ielts_min": {
+      "code": "Not stated",
+      "value": "The University of Osaka sets no university-wide minimum IELTS Academic score; each Graduate School sets its own threshold (Engineering Science 21st Century and Frontier Biosciences require IELTS Academic 6.0 overall; Medicine optionally exempts its written English exam at 6.5; and Engineering, IST ITSCE, and Science IPC/SISC specify no doctoral numerical cutoff).",
+      "quote": "",
+      "url": "https://www.osaka-u.ac.jp/en/admissions/intl-students"
+    },
+    "english_waiver": {
+      "code": "Not stated",
+      "value": "English-test waiver rules are set separately by each Graduate School rather than centrally: Engineering, Engineering Science, and IST ITSCE offer conditional waivers for prior degrees taught and examined in English (requiring an institutional MOI certificate or supervisor verification), whereas Frontier Biosciences limits exemptions to nationals or university graduates of native-English-speaking countries (so an Indian English-medium degree does not waive its test).",
+      "quote": "",
+      "url": "https://www.osaka-u.ac.jp/en/admissions/intl-students"
+    }
+  },
+  "notes": "QS WUR 2027 #95. Officially adopted the English name 'The University of Osaka' in April 2025 (formerly Osaka University; Suita, Toyonaka, and Minoh campuses in Osaka Prefecture). Covers all 18 STEM PhD fields across 16 staged program records spanning the Graduate Schools of Science, Engineering, Engineering Science, Information Science and Technology (reorganized April 1, 2027), Frontier Biosciences, and Medicine (with companion Pharmaceutical Sciences & Health Sciences PhDs noted). Standard graduate enrollment fee is JPY 282,000 and annual tuition is JPY 535,800 (JPY 267,900/semester). Overseas graduates applying to several schools (including FBS, IPC, Engineering Science) must use the Admissions Assistance Desk (AAD) (~3 weeks processing; check school-specific sequence). Important AY2027 funding changes: MEXT University Recommendation (General Category) is expected to be abolished from AY2027, and MEXT's JST SPRING revision restricts the JPY 180,000/month living-expense grant to Japanese nationals from AY2027 (international fellows remain eligible for the JPY 480,000/year research expenses grant alongside full-tuition International Honors waivers, MEXT Embassy/Special Programs, JSPS, and RA/TA stipends)."
+}
