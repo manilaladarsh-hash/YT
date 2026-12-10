@@ -4,7 +4,7 @@
   "country": "United Kingdom",
   "region": "England",
   "grad_page": "https://www.nottingham.ac.uk/pgstudy/course/research/physics-phd",
-  "checked": "2026-10-30",
+  "checked": "2026-12-10",
   "fields": {
     "app_fee": {
       "code": "Not stated",
@@ -25,10 +25,20 @@
       "url": "https://www.nottingham.ac.uk/pgstudy/course/research/physics-phd"
     },
     "toefl_min": {
-      "code": "Not stated",
-      "value": "Nottingham accepts TOEFL iBT as an alternative qualification alongside course-specific IELTS requirements.",
-      "quote": "This includes TOEFL iBT, Pearson PTE, GCSE, IB and O level English.",
-      "url": "https://www.nottingham.ac.uk/pgstudy/course/research/physics-phd"
+      "code": "4.5 (new scale)",
+      "value": "Mapped via Nottingham's English language equivalencies table (updated Nov 2025): for standard IELTS 6.5 (6.0 each) STEM PhD courses, TOEFL iBT / Home Edition requires 4.5 overall with no less than 4.5 in each element (after January 2026), or 90 overall (min 19 Writing/Listening, 20 Reading, 22 Speaking) for tests taken up until January 2026. Engineering and Chemistry IELTS 6.0 courses require 4.5 overall (min 4.0 each; 80 pre-Jan 2026), and Medicine and Health (biomed) IELTS 7.0 requires 5.0 (min 4.5 each; 100 pre-Jan 2026) — overridden per programme.",
+      "quote": "TOEFL (IBT)\nTOEFL iBT Home Edition\nFor tests taken after January 2026.\nTaken within the last two years. We do not accept 'best scores' i.e. the best scores in each element across multiple tests.\n4.5 overall with no less than 4.0 in each element\n4.5 with no less than 4.5 in each element\n5.0 with no less than 4.5 in each element",
+      "url": "https://www.nottingham.ac.uk/studywithus/international-applicants/english-language/english-language-equivalencies.aspx",
+      "also": [
+        {
+          "quote": "TOEFL (IBT)\nTOEFL iBT Home Edition\nFor tests taken up until January 2026.\nTaken within the last two years. We do not accept 'best scores' i.e. the best scores in each element across multiple tests.\n80 (minimum 17 in Writing and Listening, 18 in Reading and 20 in speaking)\n90 (minimum 19 in Writing and Listening, 20 in Reading and 22 in Speaking)\n100 (minimum 19 in Writing and Listening, 20 in Reading and 22 in Speaking)",
+          "url": "https://www.nottingham.ac.uk/studywithus/international-applicants/english-language/english-language-equivalencies.aspx"
+        },
+        {
+          "quote": "IELTS (Academic version)\nMust have been taken within the last two years.\nIELTs One Skill Retake is accepted.\nIELTs Online is accepted.\n6.0 with no less than 5.5 in each element\n6.5 with no less than 6.0 in each element\n7.0 with no less than 6.0 in each element",
+          "url": "https://www.nottingham.ac.uk/studywithus/international-applicants/english-language/english-language-equivalencies.aspx"
+        }
+      ]
     },
     "ielts_min": {
       "code": "6.5",
@@ -43,5 +53,5 @@
       "url": "https://www.nottingham.ac.uk/studywithus/international-applicants/english-language.aspx"
     }
   },
-  "notes": "Postgraduate research degrees at the University of Nottingham include PhD and MRes programmes across faculties."
+  "notes": "Postgraduate research degrees at the University of Nottingham include PhD and MRes programmes across faculties. Gap-fill (2026-12-10): verified TOEFL iBT equivalencies across all 16 STEM PhD programmes (IELTS 6.5 -> TOEFL 4.5 [min 4.5 each] / 90; IELTS 6.0 on 7 Engineering/Chemistry PhDs -> TOEFL 4.5 [min 4.0 each] / 80; IELTS 7.0 on Medicine & Health [biomed] -> TOEFL 5.0 [min 4.5 each] / 100; Neuroscience notes Virology programmes require IELTS 7.0). PGR apply page (pgstudy/postgraduate-research/apply/index.aspx) states 'if an application fee is required, you will not be able to submit your application until this fee has been paid' without confirming £0 or a fixed PGR fee, so app_fee/fee_waiver remain Not stated; GRE not mentioned."
 }

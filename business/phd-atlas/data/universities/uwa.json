@@ -4,7 +4,7 @@
   "country": "Australia",
   "region": "Western Australia",
   "grad_page": "https://www.uwa.edu.au/study/How-to-apply/Higher-Degree-by-Research",
-  "checked": "2026-10-29",
+  "checked": "2026-12-10",
   "fields": {
     "app_fee": {
       "code": "0 (no fee)",
@@ -25,23 +25,45 @@
       "url": "https://www.uwa.edu.au/study/How-to-apply/Higher-Degree-by-Research"
     },
     "toefl_min": {
-      "code": "Not stated",
-      "value": "The Graduate Research School sets the English standard for research students, and the score is not published on the pages fetched.",
-      "quote": "All applicants for a Higher Degree by Research course, including Australian applicants, must satisfy the requirements for English language competence set by the Graduate Research School.",
-      "url": "https://www.uwa.edu.au/study/how-to-apply/pathways-and-eligibility/english-language-requirements"
+      "code": "4.5 (new scale)",
+      "value": "Graduate Research School HDR minimum (applying to all 14 STEM PhD programmes): TOEFL iBT 4.5 overall (Writing 4.5; Speaking, Listening, Reading 4) on the 1-6 scale, or 82 overall (Writing 22, Speaking 20, Listening 20, Reading 18) on the 0-120 scale (obtained within the past 2 years; Home Edition not accepted). Higher scores apply only to Law, Education, Business, and clinically based Dental School research.",
+      "quote": "*TOEFL Internet-Based Test (iBT) (1-6 Scale) Overall score of 4.5 with a minimum score of 4.5 for Writing, and 4 for Speaking, Listening, and Reading (“Home Edition” is not accepted). | *TOEFL Internet-Based Test (iBT) (0-120 Scale) Overall score of 82 with a minimum of: Writing 22, Speaking 20, Listening 20, Reading 18\n(“Home Edition” is not accepted).",
+      "url": "https://www.uwa.edu.au/study/how-to-apply/pathways-and-eligibility/english-language-requirements",
+      "also": [
+        {
+          "quote": "*IBT TOEFL (Internet-based An overall score of 82 with a minimum score of 22 for Writing, 20 for Speaking, 20 for\ntest score) Listening, and 18 for Reading. (’Home Edition’ is not accepted)",
+          "url": "https://www.uwa.edu.au/policy/-/media/project/uwa/uwa/policy-library/policy/teaching-and-research-training/research-training/admission-to-hdr-courses-managed-by-grs/hdr-admissions-policy-and-procedure.pdf"
+        }
+      ]
     },
     "ielts_min": {
-      "code": "Not stated",
-      "value": "The Graduate Research School sets the English standard for research students, and the score is not published on the pages fetched.",
-      "quote": "All applicants for a Higher Degree by Research course, including Australian applicants, must satisfy the requirements for English language competence set by the Graduate Research School.",
-      "url": "https://www.uwa.edu.au/study/how-to-apply/pathways-and-eligibility/english-language-requirements"
+      "code": "6.5",
+      "value": "Graduate Research School HDR minimum (applying to all 14 STEM PhD programmes): IELTS (Academic) 6.5 overall with a minimum of 6.0 in each section (obtained within the past 2 years; IELTS One Skill Retake not accepted). Higher scores apply only to Law, Education, Business, and clinically based Dental School research.",
+      "quote": "All applicants for a Higher Degree by Research course, including Australian applicants, must satisfy the requirements for English language competence set by the Graduate Research School. | *IELTS (Academic)\n(IELTS One Skill Retake not accepted) Overall score of 6.5 with a minimum of 6.0 in each section.",
+      "url": "https://www.uwa.edu.au/study/how-to-apply/pathways-and-eligibility/english-language-requirements",
+      "also": [
+        {
+          "quote": "*IELTS (Academic) An overall score of 6.5 with a minimum score of 6.0 in each section.",
+          "url": "https://www.uwa.edu.au/policy/-/media/project/uwa/uwa/policy-library/policy/teaching-and-research-training/research-training/admission-to-hdr-courses-managed-by-grs/hdr-admissions-policy-and-procedure.pdf"
+        }
+      ]
     },
     "english_waiver": {
-      "code": "Not stated",
-      "value": "The Graduate Research School sets English rules for research students, and the pages fetched do not say whether a degree taught in English in India is accepted. The exempt-country list on the English page is for coursework degrees and does not name India.",
-      "quote": "All applicants for a Higher Degree by Research course, including Australian applicants, must satisfy the requirements for English language competence set by the Graduate Research School.",
-      "url": "https://www.uwa.edu.au/study/how-to-apply/pathways-and-eligibility/english-language-requirements"
+      "code": "No",
+      "value": "UWA HDR degree-based English exemption covers only qualifying degree studies completed within the past two years in Australia, Canada (excluding Quebec), Ireland, New Zealand, the UK, or the US (not India); CBSE/CISCE applies only to Undergraduate/Coursework, not HDR. UWA states international graduates are not automatically assumed to meet English competency despite studying in English and in most cases need a formal English test (GRS may grant individual exceptions only with compelling evidence).",
+      "quote": "Degree studies taught and examined in English At least one year (full-time or equivalent) of qualifying degree studies completed within the past two years in Australia, Canada (excluding Quebec), Ireland, New Zealand, the United Kingdom, or the United States.",
+      "url": "https://www.uwa.edu.au/study/how-to-apply/pathways-and-eligibility/english-language-requirements",
+      "also": [
+        {
+          "quote": "Graduates from Australian or international universities are not automatically assumed to have demonstrated English language proficiency despite that they may have studied some or all of the courses in English.\nEach application is considered individually. In most cases a formal English qualification is required.",
+          "url": "https://www.uwa.edu.au/study/courses/doctor-of-philosophy"
+        },
+        {
+          "quote": "8.4 GRS may deem an applicant to meet the English language competency requirement if there is\ncompelling evidence.",
+          "url": "https://www.uwa.edu.au/policy/-/media/project/uwa/uwa/policy-library/policy/teaching-and-research-training/research-training/admission-to-hdr-courses-managed-by-grs/hdr-admissions-policy-and-procedure.pdf"
+        }
+      ]
     }
   },
-  "notes": "Research degrees use one PhD (Doctor of Philosophy) for all disciplines. The English page says higher HDR English scores apply in some schools only (Law, Graduate School of Education, Dental clinical projects, Business), none of them STEM. Scholarship rounds are in the scholarships section and are not fee rules. The 2027 international round closed 15 September 2026."
+  "notes": "Research degrees use one PhD (Doctor of Philosophy) for all disciplines. The English page says higher HDR English scores apply in some schools only (Law, Graduate School of Education, Dental clinical projects, Business), none of them STEM. Scholarship rounds are in the scholarships section and are not fee rules. The 2027 international round closed 15 September 2026. Gap-fill (2026-12-10): verified Graduate Research School HDR English requirements from rendered english-language-requirements page and Policy UP23/13 (Version 04, approved 11 Nov 2026) — IELTS 6.5 (6.0 each), TOEFL iBT 4.5 (1-6 scale; Writing 4.5, others 4) / 82 (0-120 scale; 22W/20S/20L/18R), english_waiver=No (6-country HDR exemption list excludes India; higher scores apply only to Law, Education, Business, and clinical Dental research, none in our 14 STEM fields). Policy UP23/13 Section 3.1(f) also re-confirms no HDR application fee. GRE not mentioned."
 }

@@ -4,19 +4,19 @@
   "country": "United Kingdom",
   "region": "England",
   "grad_page": "https://www.liverpool.ac.uk/study/postgraduate-research/",
-  "checked": "2026-10-30",
+  "checked": "2026-12-10",
   "fields": {
     "app_fee": {
-      "code": "Not stated",
-      "value": "Central research guidance outlines tuition fees and postgraduate funding without stating a general application fee for research degree programmes.",
-      "quote": "",
-      "url": "https://www.liverpool.ac.uk/study/postgraduate-research/how-to-apply/"
+      "code": "0 (no fee)",
+      "value": "No application fee is charged for postgraduate research study applications at the University of Liverpool (2026/27 PGR Code of Practice Appendix 1, Section 7.4).",
+      "quote": "There is currently no charge for making an application for postgraduate research study to the University of Liverpool.",
+      "url": "https://www.liverpool.ac.uk/media/livacuk/tqsd/code-of-practice-on-assessment/appendix-1-PGR-CoP.pdf"
     },
     "fee_waiver": {
-      "code": "Not stated",
-      "value": "Central guidance does not publish fee waiver procedures as no general PGR application fee is stated.",
-      "quote": "",
-      "url": "https://www.liverpool.ac.uk/study/postgraduate-research/how-to-apply/"
+      "code": "No fee",
+      "value": "No application fee waiver is needed because there is no charge for submitting a postgraduate research application.",
+      "quote": "There is currently no charge for making an application for postgraduate research study to the University of Liverpool.",
+      "url": "https://www.liverpool.ac.uk/media/livacuk/tqsd/code-of-practice-on-assessment/appendix-1-PGR-CoP.pdf"
     },
     "gre_general": {
       "code": "Not stated",
@@ -26,8 +26,8 @@
     },
     "toefl_min": {
       "code": "Not stated",
-      "value": "Liverpool accepts TOEFL iBT (excluding Home Edition) as an approved alternative test alongside course-specific requirements.",
-      "quote": "TOEFL iBT (excluding TOEFL Home Edition which is not accepted)",
+      "value": "Liverpool publishes PGR TOEFL iBT minimums per course page rather than in a single central PGR table: 12 confirmed STEM PhDs require TOEFL iBT 4.5 (min 4 each; 88 pre-21 Jan 2026), Biostatistics (statistics) requires 5.0 (min 4.5 each; 100 pre-21 Jan 2026), and Civil/Mechanical Engineering lack standalone PhD course pages with English tables (left Not stated to prevent invalid inheritance).",
+      "quote": "",
       "url": "https://www.liverpool.ac.uk/international/applying/entry-requirements/english-language-requirements/international-english-language-tests/"
     },
     "ielts_min": {
@@ -43,5 +43,5 @@
       "url": "https://www.liverpool.ac.uk/study/international/apply/english-language/"
     }
   },
-  "notes": "Postgraduate research degrees at the University of Liverpool include PhD, MPhil, and MD programmes across faculties."
+  "notes": "Postgraduate research degrees at the University of Liverpool include PhD, MPhil, and MD programmes across faculties. Gap-fill (2026-12-10): verified no PGR application fee from 2026/27 PGR Code of Practice Appendix 1 (updated 16/09/2026, Section 7.4); verified TOEFL iBT on 13 STEM PhD course pages (11 at 4.5 new scale / 88 [17/17/17/19]; CS at 4.5 new scale / 88 [20/20/20/22]; Biostatistics [statistics] overridden to IELTS 7.0 [min 6.0] & TOEFL 5.0 new scale / 100 [21/21/21/23]); civil and mech lack standalone PhD course pages with English tables and remain toefl_min=Not stated via central Not stated."
 }

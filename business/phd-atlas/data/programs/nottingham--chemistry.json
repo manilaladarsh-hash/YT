@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "School of Chemistry",
   "program_page": "https://www.nottingham.ac.uk/pgstudy/course/research/chemistry-phd",
-  "checked": "2026-10-30",
+  "checked": "2026-12-10",
   "fields": {
     "deadline": {
       "code": "Rolling",
@@ -36,6 +36,28 @@
       "value": "No GRE Subject Test exists for this field; ETS offers Subject Tests only in Mathematics, Physics and Psychology.",
       "quote": "The GRE Subject Tests in Mathematics, Physics and Psychology measure undergraduate achievement in a particular field of study",
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
+    },
+    "ielts_min": {
+      "code": "6.0",
+      "value": "Programme course page requires IELTS 6.0 overall with no less than 5.5 in each element (lower than Nottingham's 6.5 band used in Physics/Maths/CS/Biosciences).",
+      "quote": "IELTS\n6.0 (5.5 in each element)",
+      "url": "https://www.nottingham.ac.uk/pgstudy/course/research/chemistry-phd"
+    },
+    "toefl_min": {
+      "code": "4.5 (new scale)",
+      "value": "Equivalent to this programme's IELTS 6.0 (min 5.5) requirement: TOEFL iBT / Home Edition 4.5 overall with no less than 4.0 in each element (after January 2026), or 80 overall (min 17 Writing/Listening, 18 Reading, 20 Speaking) up until January 2026.",
+      "quote": "TOEFL (IBT)\nTOEFL iBT Home Edition\nFor tests taken after January 2026.\nTaken within the last two years. We do not accept 'best scores' i.e. the best scores in each element across multiple tests.\n4.5 overall with no less than 4.0 in each element\n4.5 with no less than 4.5 in each element\n5.0 with no less than 4.5 in each element",
+      "url": "https://www.nottingham.ac.uk/studywithus/international-applicants/english-language/english-language-equivalencies.aspx",
+      "also": [
+        {
+          "quote": "TOEFL (IBT)\nTOEFL iBT Home Edition\nFor tests taken up until January 2026.\nTaken within the last two years. We do not accept 'best scores' i.e. the best scores in each element across multiple tests.\n80 (minimum 17 in Writing and Listening, 18 in Reading and 20 in speaking)\n90 (minimum 19 in Writing and Listening, 20 in Reading and 22 in Speaking)\n100 (minimum 19 in Writing and Listening, 20 in Reading and 22 in Speaking)",
+          "url": "https://www.nottingham.ac.uk/studywithus/international-applicants/english-language/english-language-equivalencies.aspx"
+        },
+        {
+          "quote": "IELTS\n6.0 (5.5 in each element)",
+          "url": "https://www.nottingham.ac.uk/pgstudy/course/research/chemistry-phd"
+        }
+      ]
     }
   },
   "notes": "Postgraduate research programme (Chemistry PhD) in the School of Chemistry at the University of Nottingham."
