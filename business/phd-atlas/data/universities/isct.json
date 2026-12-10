@@ -1,0 +1,59 @@
+{
+  "id": "isct",
+  "institution": "Institute of Science Tokyo",
+  "country": "Japan",
+  "region": "Tokyo",
+  "grad_page": "https://admissions.isct.ac.jp/en/013/graduate",
+  "checked": "2026-12-10",
+  "fields": {
+    "app_fee": {
+      "code": "30000 JPY",
+      "value": "Standard Science and Engineering doctoral application (entrance examination) fee is JPY 30,000 (plus E-Shiharai Net system usage fee), paid online by credit/debit card during the application window; Graduate School of Medical and Dental Sciences doctoral tracks charge JPY 36,000 and override this per program.",
+      "quote": "Payment Verification of Application Fee (Entrance Examination Fee): JPY 30,000",
+      "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=6209&contentsId=&contentsDataId=&prevId=&key=dc9a7fe9209122106ae26a29bf81b85e.pdf&fileName=Application%20Guide_IGP(A)_2027%20fall",
+      "also": [
+        {
+          "quote": "Doctoral degree | August 2019 or before | JPY 30,000 | JPY 282,000",
+          "url": "https://www.titech.ac.jp/english/student/students/tuition/tuition"
+        }
+      ]
+    },
+    "fee_waiver": {
+      "code": "Limited",
+      "value": "Japanese Government (MEXT) Scholarship recipients are exempt upfront (with scholarship certificate, or waived in Medical and Dental Sciences MEXT Embassy Recommendation tracks), and newly selected MEXT (IGP-A) or CSC (IGP-B) recipients are refunded after enrollment; no general need-based application fee waiver exists for privately funded international applicants.",
+      "quote": "Applicant who is a Japanese Government (MEXT) Scholarship student is not required to pay this fee. | Applicants will receive the MEXT Scholarship and enroll at Science Tokyo",
+      "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=6209&contentsId=&contentsDataId=&prevId=&key=dc9a7fe9209122106ae26a29bf81b85e.pdf&fileName=Application%20Guide_IGP(A)_2027%20fall",
+      "also": [
+        {
+          "quote": "Application fee will be waived.",
+          "url": "https://admissions.isct.ac.jp/plugins/cms/component_download_file.php?type=1&pageId=6092&contentsId=&contentsDataId=&prevId=&key=e832ceaf5adb2563231c009f7e4d4d29.pdf&fileName=%E3%80%90%E8%8B%B1%E8%AA%9E%E7%89%88%E3%80%912027%E5%B9%B4%E5%BA%A6%E5%8D%9A%E5%A3%AB%E8%AA%B2%E7%A8%8B%E5%8C%BB%E6%AD%AF%E5%AD%A6%E5%B0%82%E6%94%BB%E5%9B%BD%E8%B2%BB%E5%A4%96%E5%9B%BD%E4%BA%BA%E7%95%99%E5%AD%A6%E7%94%9F%EF%BC%88%E5%A4%A7%E4%BD%BF%E9%A4%A8%E6%8E%A8%E8%96%A6%E5%AF%BE%E8%B1%A1%EF%BC%89%E5%85%A5%E5%AD%A6%E8%A9%A6%E9%A8%93%E5%AD%A6%E7%94%9F%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85_final"
+        }
+      ]
+    },
+    "gre_general": {
+      "code": "Not stated",
+      "value": "Institute of Science Tokyo sets no university-wide GRE General requirement; neither the Science and Engineering International Graduate Program (IGP) guides nor the Graduate School of Medical and Dental Sciences 2027 doctoral guides state any GRE General requirement (screening uses faculty consent, documents, interviews, and written exams in Medical and Dental Sciences).",
+      "quote": "",
+      "url": "https://admissions.isct.ac.jp/en/013/graduate"
+    },
+    "toefl_min": {
+      "code": "Not stated",
+      "value": "English test rules split by campus/school: Science and Engineering International Graduate Programs (IGP-A/B/C) removed external English score report requirements starting Spring 2025 (coded Not required on each S&E program), whereas Graduate School of Medical and Dental Sciences doctoral exams require an on-site written TOEFL-ITP (115 minutes) for April 2027 entry (or TOEFL iBT DI code 8195 / IELTS / TOEIC for the September Global Leader Program) with no published minimum score.",
+      "quote": "",
+      "url": "https://admissions.isct.ac.jp/en/013/graduate"
+    },
+    "ielts_min": {
+      "code": "Not stated",
+      "value": "IELTS rules split by campus/school: Science and Engineering IGP programs require no external English score report starting Spring 2025 (coded Not required on each S&E program), whereas Graduate School of Medical and Dental Sciences April 2027 doctoral exams require an on-site written TOEFL-ITP (IELTS Academic original TRF is accepted without a stated cutoff for the September Global Leader Program in Biomedical Sciences and Engineering).",
+      "quote": "",
+      "url": "https://admissions.isct.ac.jp/en/013/graduate"
+    },
+    "english_waiver": {
+      "code": "Not stated",
+      "value": "English-test waiver rules split by campus/school: Science and Engineering IGP programs require no English score report for admission and accept an English-medium institution degree for MEXT scholarship eligibility (coded Yes on each S&E program), whereas Graduate School of Medical and Dental Sciences doctoral guidelines mandate an on-site written TOEFL-ITP (April 2027) or submitted TOEFL/IELTS/TOEIC score (September Global Leader Program) with no stated English-medium degree waiver.",
+      "quote": "",
+      "url": "https://admissions.isct.ac.jp/en/013/graduate"
+    }
+  },
+  "notes": "QS WUR 2027 #=97. Formed October 1, 2024 by the merger of Tokyo Institute of Technology (Tokyo Tech; six Science and Engineering Schools at Ookayama and Suzukakedai campuses) and Tokyo Medical and Dental University (TMDU; Graduate Schools of Medical and Dental Sciences and Health Care Sciences at Yushima campus). Covers all 18 STEM PhD fields across 17 staged records (astronomy/astrophysics covered via also_fields on physics, with observational astronomy/exoplanets also in earth). Enrollment fee is JPY 282,000 university-wide; annual doctoral tuition is JPY 635,400 in Science and Engineering vs JPY 535,800 in Medical and Dental Sciences. Designated a University for International Research Excellence in February 2026: JST SPRING transitioned from FY2026 into the Science Tokyo Support Program for Doctoral Students (Post-SPRING), planned at the same scale for FY2027 (JPY 2,160,000/yr stipend + JPY 300,000/yr S&E or JPY 400,000/yr MD research funds), alongside Science Tokyo BOOST for AI (JPY 3,600,000/yr + JPY 300,000/yr), MEXT Priority/Embassy scholarships (General scheme suspended from 2026), and Tsubame Doctoral Scholarships."
+}
