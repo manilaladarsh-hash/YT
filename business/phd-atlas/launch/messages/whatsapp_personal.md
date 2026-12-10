@@ -3,12 +3,12 @@
 
 Hi {name}! Are you (or anyone in your batch) applying for PhDs abroad this cycle?
 
-I've spent the last few weeks checking the official pages of 3,992 STEM PhD programs (393 universities in the US, UK, Europe, Canada and Australia) for the things that trip up Indian applicants. Some findings:
+I've spent the last few weeks checking the official pages of 4,170 STEM PhD programs (404 universities in the US, UK, Europe, Canada and Australia) for the things that trip up Indian applicants. Some findings:
 
-• 448 programs charge no application fee at all, including ANU, Aarhus, Adelaide, Baylor College of Medicine, Bristol, Cardiff, Carnegie Mellon, Case Western and 46 more
-• 43 universities accept an English-medium Indian degree instead of IELTS/TOEFL; 143 need a test regardless
-• A GRE Subject test is still required at 30 programs, including Berkeley, Brown, Calgary, Caltech, Central Michigan University, Cornell and 18 more
-• 1126 programs need a supervisor's agreement before you apply
+• 484 programs charge no application fee at all, including ANU, Aarhus, Adelaide, Baylor College of Medicine, Bristol, Cardiff, Carnegie Mellon, Case Western and 49 more
+• 44 universities accept an English-medium Indian degree instead of IELTS/TOEFL; 145 need a test regardless
+• A GRE Subject test is still required at 32 programs, including Berkeley, Brown, Calgary, Caltech, Central Michigan University, Cornell and 20 more
+• 1203 programs need a supervisor's agreement before you apply
 • Dec 1, 2026 is the most common US deadline (511 programs)
 
 Free 12-program sample: {SAMPLE_URL}?utm_source=whatsapp&utm_medium=personal&utm_campaign=launch2026
