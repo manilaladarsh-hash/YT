@@ -1,6 +1,6 @@
 name: Atlas source watch
 
-# Re-reads every official page cited by the Physics PhD Atlas and opens (or
+# Re-reads every official page cited by the STEM PhD Atlas and opens (or
 # comments on) an issue when a quoted sentence disappears, which usually means
 # a deadline, fee or rule changed. Scheduled runs need this file on the
 # repository's default branch.
@@ -16,6 +16,7 @@ permissions:
 jobs:
   watch:
     runs-on: ubuntu-latest
+    timeout-minutes: 45
     defaults:
       run:
         working-directory: business/phd-atlas
@@ -24,6 +25,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends poppler-utils
       - run: pip install requests==2.32.3 beautifulsoup4==4.12.3 lxml==5.3.0
       - run: python scripts/check_sources.py --out report.md
       - name: Open or update the review issue when quotes changed

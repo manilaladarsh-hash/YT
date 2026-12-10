@@ -44,6 +44,119 @@ def test_source_report_format():
     assert "All reachable" in check_sources.report([], {})
 
 
+def test_source_report_escapes_table_pipes_and_newlines():
+    text = check_sources.report([("x", "app_fee", "https://example.edu", "Fee | USD 85\nnon-refundable")], {})
+    assert r"| x | app_fee | Fee \| USD 85 non-refundable | https://example.edu |" in text
+
+
+def test_source_http_text_extracts_pdf(monkeypatch):
+    import requests
+    import research
+
+    class FakeResp:
+        status_code = 200
+        headers = {"Content-Type": "application/pdf"}
+        content = b"%PDF-1.4 dummy"
+        text = "%PDF-1.4 dummy"
+        encoding = "utf-8"
+        apparent_encoding = "utf-8"
+
+    monkeypatch.setattr(requests, "get", lambda *a, **kw: FakeResp())
+    monkeypatch.setattr(research, "pdf_to_text", lambda data: "Minimum TOEFL iBT score is 80.")
+    assert check_sources.http_text("https://example.edu/bulletin.pdf") == "Minimum TOEFL iBT score is 80."
+
+
+def test_source_http_text_flags_empty_pdf_extraction(monkeypatch):
+    import requests
+    import research
+
+    class FakeResp:
+        status_code = 200
+        headers = {"Content-Type": "application/pdf"}
+        content = b"%PDF-1.4 empty"
+        text = "%PDF-1.4 empty"
+        encoding = "utf-8"
+        apparent_encoding = "utf-8"
+
+    monkeypatch.setattr(requests, "get", lambda *a, **kw: FakeResp())
+    monkeypatch.setattr(research, "pdf_to_text", lambda data: "")
+    with pytest.raises(RuntimeError, match="PDF text extraction"):
+        check_sources.http_text("https://example.edu/empty.pdf")
+
+
+def test_source_http_text_fixes_missing_charset_encoding(monkeypatch):
+    import requests
+
+    class FakeResp:
+        status_code = 200
+        headers = {"Content-Type": "text/html"}
+        content = "<p>ETH Zürich — ₹190</p>".encode("utf-8")
+        encoding = "ISO-8859-1"
+        apparent_encoding = "utf-8"
+
+        @property
+        def text(self):
+            return self.content.decode(self.encoding)
+
+    monkeypatch.setattr(requests, "get", lambda *a, **kw: FakeResp())
+    assert check_sources.http_text("https://example.edu/page") == "ETH Zürich — ₹190"
+
+
+def test_source_http_text_detects_bot_check_200(monkeypatch):
+    import requests
+
+    class FakeResp:
+        status_code = 200
+        headers = {"Content-Type": "text/html; charset=utf-8"}
+        content = b"<html><body>Performing security verification</body></html>"
+        text = "<html><body>Performing security verification</body></html>"
+        encoding = "utf-8"
+        apparent_encoding = "utf-8"
+
+    monkeypatch.setattr(requests, "get", lambda *a, **kw: FakeResp())
+    with pytest.raises(RuntimeError, match="bot check"):
+        check_sources.http_text("https://example.edu/blocked")
+
+
+def test_live_check_classifies_chromium_and_manual_save_misses_as_unreachable(monkeypatch):
+    claims = [
+        ("ethz", "toefl_min", "https://ethz.ch/faq", "ETH Zürich does not require an official language certificate"),
+        ("oxford", "app_fee", "https://ox.ac.uk/apply", "The application fee is £75 for graduate courses"),
+        ("mit", "deadline", "https://mit.edu/apply", "Applications are due December 15 for Fall entry"),
+    ]
+    monkeypatch.setattr(check_sources, "cited_sources", lambda: iter(claims))
+    monkeypatch.setattr(check_sources, "http_text", lambda url, session=None: "Unrelated shell page content")
+    methods = {
+        "https://ethz.ch/faq": "chromium",
+        "https://ox.ac.uk/apply": "manual-save",
+        "https://mit.edu/apply": "http",
+    }
+    monkeypatch.setattr(check_sources, "cached_method", lambda url: methods[url])
+
+    missing, unreachable = check_sources.live_check(workers=1)
+    assert missing == [("mit", "deadline", "https://mit.edu/apply", "Applications are due December 15 for Fall entry")]
+    assert "https://ethz.ch/faq" in unreachable and "chromium" in unreachable["https://ethz.ch/faq"]
+    assert "https://ox.ac.uk/apply" in unreachable and "manual-save" in unreachable["https://ox.ac.uk/apply"]
+
+
+def test_live_check_concurrent_matches_serial_and_verifies_matching_chromium(monkeypatch):
+    claims = [
+        ("ethz", "toefl_min", "https://ethz.ch/faq", "ETH Zürich does not require an official language certificate"),
+        ("mit", "deadline", "https://mit.edu/apply", "Applications are due December 15 for Fall entry"),
+    ]
+    monkeypatch.setattr(check_sources, "cited_sources", lambda: iter(claims))
+    pages = {
+        "https://ethz.ch/faq": "ETH Zürich does not require an official language certificate for doctoral registration.",
+        "https://mit.edu/apply": "New page without old deadline wording.",
+    }
+    monkeypatch.setattr(check_sources, "http_text", lambda url, session=None: pages[url])
+    monkeypatch.setattr(check_sources, "cached_method", lambda url: "chromium" if "ethz" in url else "http")
+
+    missing, unreachable = check_sources.live_check(workers=2)
+    assert missing == [("mit", "deadline", "https://mit.edu/apply", "Applications are due December 15 for Fall entry")]
+    assert unreachable == {}
+
+
 @pytest.mark.skipif(shutil.which("soffice") is None, reason="LibreOffice not installed")
 def test_dashboard_gates_and_hours_calculate():
     wb = load_workbook(DASH)
