@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Mathematics",
   "program_page": "https://catalog.ndsu.edu/curriculum/graduate/mathematics-doctorate/mathematics-doctorate.pdf",
-  "checked": "2026-10-22",
+  "checked": "2026-12-10",
   "fields": {
     "deadline": {
       "code": "2027-01-31",
@@ -39,16 +39,22 @@
       "url": "https://catalog.ndsu.edu/curriculum/graduate/mathematics-doctorate/mathematics-doctorate.pdf"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Not stated on the pages checked.",
-      "quote": "",
-      "url": "https://catalog.ndsu.edu/curriculum/graduate/mathematics-doctorate/mathematics-doctorate.pdf"
+      "code": "Typical",
+      "value": "Completed admission applications are automatically considered for teaching assistantships (no separate application), and most mathematics graduate students hold teaching assistantships.",
+      "quote": "Completed applications for admission will automatically be considered for teaching assistantships. | Additionally, most math graduate students are teaching assistant's",
+      "url": "https://www.ndsu.edu/math/graduate/applying-for-graduate-school"
     },
     "entry_route": {
       "code": "Either",
       "value": "Students with a master's from another institution need 60 credits; those without one need 90.",
       "quote": "A student entering the doctoral program with a master's degree from another institution need only complete 60 credit hours to complete the Ph.D.",
       "url": "https://catalog.ndsu.edu/curriculum/graduate/mathematics-doctorate/mathematics-doctorate.pdf"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "The NDSU Mathematics department does not require the GRE for graduate applications.",
+      "quote": "We do not require the GRE (Graduate Records Exam) for applications.",
+      "url": "https://www.ndsu.edu/math/graduate/applying-for-graduate-school"
     }
   },
   "notes": "",

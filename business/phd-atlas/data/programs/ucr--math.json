@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Mathematics",
   "program_page": "https://mathdept.ucr.edu/",
-  "checked": "2026-10-30",
+  "checked": "2026-12-10",
   "notes": "PhD in Mathematics offered by the Department of Mathematics at UC Riverside.",
   "fields": {
     "deadline": {
@@ -15,10 +15,10 @@
       "url": "https://graduate.ucr.edu/deadlines"
     },
     "gre_subject": {
-      "code": "Not stated",
-      "value": "Subject GRE requirement is not stated on central Graduate Division admissions pages.",
-      "quote": "Many graduate programs no longer require the GRE. However, if the graduate program you are applying to requires the GRE, this will be confirmed in the online application.",
-      "url": "https://graduate.ucr.edu/admission-requirements"
+      "code": "Not considered",
+      "value": "The Mathematics department does not require or consider Math Subject GRE scores.",
+      "quote": "We do not require or consider the General GRE or Math Subject GRE test.",
+      "url": "https://mathdept.ucr.edu/admission-requirements"
     },
     "supervisor": {
       "code": "Not stated",
@@ -37,6 +37,12 @@
       "value": "Direct admission from a bachelor's degree or recognized international equivalent.",
       "quote": "A bachelor's degree from a regionally accredited institution, or a recognized international equivalent. The degree must represent the completion of a program equivalent in subject matter and scholarship to that offered by the University of California.",
       "url": "https://graduate.ucr.edu/admission-requirements"
+    },
+    "gre_general": {
+      "code": "Not considered",
+      "value": "The Mathematics department does not require or consider General GRE scores.",
+      "quote": "We do not require or consider the General GRE or Math Subject GRE test.",
+      "url": "https://mathdept.ucr.edu/admission-requirements"
     }
   }
 }

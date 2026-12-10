@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Department of Mathematics",
   "program_page": "https://www.sgs.utoronto.ca/programs/mathematics/",
-  "checked": "2026-10-22",
+  "checked": "2026-12-10",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The deadline is on the department's admissions page, which blocks automated access. Check mathematics.utoronto.ca; it has been in December in recent cycles.",
-      "quote": "",
-      "url": "https://www.sgs.utoronto.ca/programs/mathematics/"
+      "code": "2026-12-04",
+      "inferred": "year",
+      "value": "December 4 (all application materials and reference letters due; Fall 2027 cycle inferred from the recurring December 4 deadline and September 21 opening).",
+      "quote": "THE APPLICATION DEADLINE IS DECEMBER 4th. The December 4th deadline is the date by which all application materials must be submitted to the online application portal; this includes all supporting documents and reference letters.",
+      "url": "https://www.mathematics.utoronto.ca/graduate/prospective-students/program-information"
     },
     "gre_subject": {
       "code": "Not stated",
@@ -26,10 +27,10 @@
       "url": "https://www.sgs.utoronto.ca/programs/mathematics/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The department's funding page could not be opened (blocked to automated access).",
-      "quote": "",
-      "url": "https://www.sgs.utoronto.ca/programs/mathematics/"
+      "code": "Guaranteed",
+      "value": "Full-time doctoral students are guaranteed base financial support (mix of fellowships, teaching assistantships, and other departmental funding) for 4 years (PhD) or 5 years (Direct-Entry PhD), subject to satisfactory progress.",
+      "quote": "Students admitted to the full-time doctoral program will be guaranteed financial support. The base funding is made up of a mix of fellowships (including external awards such as NSERC, OGS), teaching assistantships, and other sources of funding | PhD (4 year program) 4 Years | PhD Direct-Entry (5 year program) 5 Years",
+      "url": "https://www.mathematics.utoronto.ca/graduate/current-phd-students/tuition-funding"
     },
     "entry_route": {
       "code": "Either",

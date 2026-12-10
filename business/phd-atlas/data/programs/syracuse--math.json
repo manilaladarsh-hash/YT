@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Mathematics",
   "program_page": "https://artsandsciences.syracuse.edu/mathematics/graduate-studies/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-10",
   "fields": {
     "deadline": {
       "code": "2027-01-31",
@@ -26,22 +26,28 @@
       "url": "https://artsandsciences.syracuse.edu/mathematics/graduate-studies/"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "",
-      "quote": "",
-      "url": "https://artsandsciences.syracuse.edu/mathematics/graduate-studies/"
+      "code": "Not required",
+      "value": "Admission is evaluated by the Department's Graduate Committee in consultation with the Associate Chair for Graduate Studies rather than through prior supervisor commitment.",
+      "quote": "Applications are evaluated by the Department’s Graduate Committee in consultation with the Associate Chair for Graduate Studies.",
+      "url": "https://artsandsciences.syracuse.edu/mathematics/graduate-studies/faq/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Assistantships are awarded at the department's discretion; the page does not say all admitted students are funded.",
-      "quote": "",
-      "url": "https://artsandsciences.syracuse.edu/mathematics/graduate-studies/"
+      "code": "Competitive",
+      "value": "Every applicant is automatically considered for competitively awarded teaching assistantships ($29,500 stipend in 2026–2027 plus up to 24 credits/year tuition scholarship), fellowships, and RAs; funding offers carry a six-year guarantee subject to acceptable progress.",
+      "quote": "Every applicant for graduate study is automatically considered for financial support (teaching assistantships, fellowships, and research assistantships). | we admit new students and award financial support on a competitive basis. | Assistantship or Fellowship offers come with a guarantee of six years of support, subject to acceptable academic progress.",
+      "url": "https://artsandsciences.syracuse.edu/mathematics/graduate-studies/faq/",
+      "also": [
+        {
+          "quote": "Graduate teaching assistantships in the Mathematics Department (for PhD students who, on the basis of their spoken English, have been cleared to teach) carry a stipend (2026-2027) of $29,500. Teaching Assistantships are accompanied by a tuition scholarship covering courses towards the degree for up to 24 credit hours per academic year.",
+          "url": "https://artsandsciences.syracuse.edu/mathematics/graduate-studies/"
+        }
+      ]
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "",
-      "quote": "",
-      "url": "https://artsandsciences.syracuse.edu/mathematics/graduate-studies/"
+      "code": "Direct from bachelor's",
+      "value": "A master's degree is not required to enter the PhD program; students enter with undergraduate preparation comparable to a BS in Math and earn an MS along the way.",
+      "quote": "You do not need to have a Master’s degree to enter the PhD program; as part of the PhD program you will earn a MS degree along the way.",
+      "url": "https://artsandsciences.syracuse.edu/mathematics/graduate-studies/faq/"
     }
   },
   "notes": "Mathematics, Ph.D. The math page also lists a PhD in Mathematics Education, which is not recorded as a STEM field here.",

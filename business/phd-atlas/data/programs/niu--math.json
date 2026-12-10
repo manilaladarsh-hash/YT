@@ -7,7 +7,7 @@
   ],
   "department": "School of Mathematical and Statistical Sciences",
   "program_page": "https://www.niu.edu/clas/math/academics/graduate/doctorate.shtml",
-  "checked": "2026-10-22",
+  "checked": "2026-12-10",
   "fields": {
     "deadline": {
       "code": "2027-03-01",
@@ -17,10 +17,10 @@
       "inferred": "year"
     },
     "gre_general": {
-      "code": "Not stated",
-      "value": "The doctoral pages do not mention the GRE.",
-      "quote": "",
-      "url": "https://www.niu.edu/clas/math/academics/graduate/doctorate.shtml"
+      "code": "Recommended",
+      "value": "All applicants to the PhD in Mathematical Sciences are highly recommended to submit official GRE General Test scores (institution code 1559).",
+      "quote": "Test Scores (GRE): All applicants are highly recommended to provide official scores on all sections of the GRE General Test taken in the past five years.",
+      "url": "https://catalog.niu.edu/preview_program.php?catoid=66&poid=19201&returnto=3542"
     },
     "gre_subject": {
       "code": "Not stated",
@@ -29,10 +29,10 @@
       "url": "https://www.niu.edu/clas/math/academics/graduate/doctorate.shtml"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The page says a dissertation advisor is chosen after the qualifying exam, but does not say whether admission needs one.",
-      "quote": "",
-      "url": "https://www.niu.edu/clas/math/academics/graduate/doctorate.shtml"
+      "code": "Not required",
+      "value": "Not required before admission; the department's Graduate Studies Committee approves coursework and exams, and the dissertation advisor and committee are nominated by the department chair later in the program.",
+      "quote": "The dissertation committee for each student will be nominated by the chair of the department and appointed by the dean of the Graduate School. This committee will consist of three to five graduate faculty members and be chaired by the dissertation advisor who has been appointed by the chair of the department.",
+      "url": "https://catalog.niu.edu/preview_program.php?catoid=66&poid=19201&returnto=3542"
     },
     "funding": {
       "code": "Competitive",
@@ -41,10 +41,10 @@
       "url": "https://www.niu.edu/clas/math/academics/graduate/assistantships.shtml"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The doctoral pages do not say which degrees PhD applicants need.",
-      "quote": "",
-      "url": "https://www.niu.edu/clas/math/academics/graduate/doctorate.shtml"
+      "code": "Direct from bachelor's",
+      "value": "A BA/BS in Mathematics (or substantial math coursework in a related field) is required for admission; both bachelor's and master's entrants take the written qualifying exam.",
+      "quote": "Baccalaureate Field: A B.A./B.S. in Mathematics is required to be considered for admission. Outstanding candidates from other related fields with substantial course work in Mathematics will also be considered.",
+      "url": "https://catalog.niu.edu/preview_program.php?catoid=66&poid=19201&returnto=3542"
     }
   },
   "notes": "The PhD in Mathematical Sciences has a statistics and probability focus area, so statistics is listed in also_fields. No separate statistics PhD exists."

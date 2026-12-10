@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Mathematical Sciences",
   "program_page": "https://catalog.utdallas.edu/2026/graduate/programs/nsm/mathematics",
-  "checked": "2026-10-30",
+  "checked": "2026-12-10",
   "notes": "Mathematics PhD.",
   "fields": {
     "deadline": {
@@ -15,10 +15,16 @@
       "url": "https://catalog.utdallas.edu/2026/graduate/programs/nsm/mathematics"
     },
     "gre_general": {
-      "code": "Not stated",
-      "value": "Standardized tests used in conjunction with other measures, no rigid minimum cutoff.",
-      "quote": "",
-      "url": "https://catalog.utdallas.edu/2026/graduate/programs/nsm/mathematics"
+      "code": "Optional",
+      "value": "GRE scores are optional and not required for admission to Mathematical Sciences graduate programs.",
+      "quote": "GRE Score: GRE scores are optional for our programs.",
+      "url": "https://math.utdallas.edu/graduate/how-to-apply/",
+      "also": [
+        {
+          "quote": "GRE test score is not required for admission.",
+          "url": "https://math.utdallas.edu/graduate/doctor-of-philosophy-in-mathematics/"
+        }
+      ]
     },
     "gre_subject": {
       "code": "Not stated",
@@ -27,10 +33,10 @@
       "url": "https://catalog.utdallas.edu/2026/graduate/programs/nsm/mathematics"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Prior supervisor contact not specified.",
-      "quote": "",
-      "url": "https://catalog.utdallas.edu/2026/graduate/programs/nsm/mathematics"
+      "code": "Not required",
+      "value": "Applicants do not need to contact faculty before applying and are explicitly discouraged from doing so for admission or financial support.",
+      "quote": "Do I need to contact a faculty member before applying for admission or financial support? | No, the applicants are discouraged from contacting faculty members for this purpose.",
+      "url": "https://math.utdallas.edu/graduate/graduate-admissions-faq/"
     },
     "funding": {
       "code": "Typical",

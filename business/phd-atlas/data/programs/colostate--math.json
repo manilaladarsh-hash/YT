@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Mathematics",
   "program_page": "https://mathematics.colostate.edu/graduate-program-application-instructions/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-10",
   "fields": {
     "deadline": {
       "code": "2027-02-01",
@@ -39,16 +39,28 @@
       "url": "https://mathematics.colostate.edu/graduate-program-application-instructions/"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The department page does not say whether a supervisor must agree before admission.",
-      "quote": "",
-      "url": "https://mathematics.colostate.edu/graduate-program-application-instructions/"
+      "code": "Not required",
+      "value": "Applications are reviewed by the Graduate Committee; the Graduate Director serves as temporary advisor for incoming students, and PhD students select a permanent advisor and committee by the end of their third semester.",
+      "quote": "Your application will be reviewed by the Graduate Committee once all the required documents are received.",
+      "url": "https://mathematics.colostate.edu/graduate-program-application-instructions/",
+      "also": [
+        {
+          "quote": "Initially this advice will come from the Graduate Director who serves as temporary advisor for incoming students. | Students must select a permanent advisor, including their committee, by the end of the third semester",
+          "url": "https://mathematics.colostate.edu/wp-content/uploads/sites/15/2026/09/september-2026-edition-graduate-program-handbook-mathematics.pdf"
+        }
+      ]
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Teaching assistantships include a stipend and tuition waivers, but no share of admitted students who are funded is stated.",
-      "quote": "",
-      "url": "https://mathematics.colostate.edu/graduate-program-application-instructions/"
+      "code": "Competitive",
+      "value": "The Graduate Committee reviews all complete applications to competitively award Graduate Teaching Assistantships (renewal contingent on progress and available funding; not guaranteed after year 5).",
+      "quote": "All components of the application are considered by the Graduate Committee in order to competitively award Graduate Teaching Assistantships.",
+      "url": "https://mathematics.colostate.edu/graduate-program-application-instructions/",
+      "also": [
+        {
+          "quote": "Assistantship renewal is contingent on available funding, departmental instructional or research needs, satisfactory academic progress, satisfactory performance, and approval of a new appointment for the next term. | Defense: Recommended year 5-6; financial support is not guaranteed after year 5",
+          "url": "https://mathematics.colostate.edu/wp-content/uploads/sites/15/2026/09/september-2026-edition-graduate-program-handbook-mathematics.pdf"
+        }
+      ]
     },
     "entry_route": {
       "code": "Direct from bachelor's",

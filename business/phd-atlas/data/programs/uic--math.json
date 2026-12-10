@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Mathematics, Statistics, and Computer Science",
   "program_page": "https://mscs.uic.edu/graduate/admissions/",
-  "checked": "2026-10-30",
+  "checked": "2026-12-10",
   "notes": "Mathematics Ph.D.",
   "fields": {
     "deadline": {
@@ -15,10 +15,10 @@
       "url": "https://mscs.uic.edu/graduate/admissions/"
     },
     "gre_subject": {
-      "code": "Not stated",
-      "value": "GRE Subject score requirement not specified on MSCS admissions page.",
-      "quote": "",
-      "url": "https://mscs.uic.edu/graduate/admissions/"
+      "code": "Optional",
+      "value": "The GRE Subject Exam is not required; applicants may submit scores optionally without penalty for omitting them.",
+      "quote": "Tests: Neither the GRE General Exam nor the GRE Subject Exam are required. You may still submit GRE scores; however, an absence of GRE scores will not negatively impact your application.",
+      "url": "https://mscs.uic.edu/graduate/admissions-and-financial-aid/how-to-apply/"
     },
     "supervisor": {
       "code": "Not stated",
@@ -37,6 +37,12 @@
       "value": "Students may apply with or without a master's degree (typically 5 years with a prior MS, 6 years without).",
       "quote": "Students may apply with or without a Master's degree. For those with a previous Master's degree in mathematics (or related field) the PhD is typically 5 years in duration, whereas for those without a previous Master's degree it is typically 6 years.",
       "url": "https://mscs.uic.edu/graduate/degree-programs/phd/"
+    },
+    "gre_general": {
+      "code": "Optional",
+      "value": "Neither the GRE General Exam nor the GRE Subject Exam is required; applicants may still submit scores, and not submitting scores will not negatively impact the application.",
+      "quote": "Tests: Neither the GRE General Exam nor the GRE Subject Exam are required. You may still submit GRE scores; however, an absence of GRE scores will not negatively impact your application.",
+      "url": "https://mscs.uic.edu/graduate/admissions-and-financial-aid/how-to-apply/"
     }
   }
 }

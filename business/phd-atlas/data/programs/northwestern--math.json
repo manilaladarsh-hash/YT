@@ -5,12 +5,13 @@
   "also_fields": [],
   "department": "Engineering Sciences and Applied Mathematics",
   "program_page": "https://www.mccormick.northwestern.edu/applied-math/academics/graduate/phd/admissions.html",
-  "checked": "2026-10-26",
+  "checked": "2026-12-10",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The page gives a December 31 deadline with no year, tied only to 'the following Fall', so no Fall 2027 date is taken.",
-      "quote": "",
+      "code": "2026-12-31",
+      "inferred": "year",
+      "value": "December 31 for Fall quarter entry only (all materials due by 11:59 p.m.; Fall 2027 cycle year inferred from the recurring December 31 deadline).",
+      "quote": "Please note: Students are admitted to begin in Fall quarter only. Applications are due by December 31 for admission for the following Fall quarter.",
       "url": "https://www.mccormick.northwestern.edu/applied-math/academics/graduate/phd/admissions.html"
     },
     "gre_general": {
@@ -51,9 +52,9 @@
       "url": "https://www.mccormick.northwestern.edu/applied-math/academics/graduate/phd/admissions.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The page does not state a supervisor rule.",
-      "quote": "",
+      "code": "Not required",
+      "value": "Applicants are advised not to contact individual faculty before acceptance; admission and funding decisions are made by a committee.",
+      "quote": "Should I contact individual faculty members? | Not before you have been accepted. All decisions on admission and financial support are made by a committee, and a faculty member does not influence this process unless he or she writes a letter of recommendation.",
       "url": "https://www.mccormick.northwestern.edu/applied-math/academics/graduate/phd/admissions.html"
     },
     "funding": {

@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Department of Mathematics",
   "program_page": "https://catalog.okstate.edu/arts-sciences/mathematics/",
-  "checked": "2026-10-22",
+  "checked": "2026-12-10",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "No deadline on the catalog page; cas.okstate.edu/mathematics pages returned 403.",
-      "quote": "",
-      "url": "https://catalog.okstate.edu/arts-sciences/mathematics/"
+      "code": "2027-02-01",
+      "inferred": "year",
+      "value": "February 1 for full Fall consideration (applications are accepted on a rolling basis; Fall 2027 year inferred from the recurring February 1 date).",
+      "quote": "Application Deadlines: | February 1 (fall admission) | Applications are accepted on a rolling basis. Deadlines are for full consideration.",
+      "url": "https://go.okstate.edu/graduate-academics/programs/doctoral/mathematics-phd"
     },
     "gre_subject": {
       "code": "Not stated",
@@ -26,16 +27,22 @@
       "url": "https://catalog.okstate.edu/arts-sciences/mathematics/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "No funding rule appears on any official page we could read.",
-      "quote": "",
-      "url": "https://catalog.okstate.edu/arts-sciences/mathematics/"
+      "code": "Competitive",
+      "value": "Financial assistance is available primarily via teaching assistantships ($18,261–$21,222 for 9 months plus resident/non-resident tuition waiver and health insurance) and faculty grants for advanced students.",
+      "quote": "Financial assistance is available for teaching and research. This primarily comes in the form of teaching assistantships, but some advanced students receive support from faculty grants. A teaching assistantship includes a waiver of both resident and non-resident tuition for eligible credit hours during the academic year.",
+      "url": "https://go.okstate.edu/graduate-academics/programs/doctoral/mathematics-phd"
     },
     "entry_route": {
       "code": "Either",
       "value": "The PhD needs 90 graduate hours beyond a bachelor's degree, or 60 hours beyond a master's degree.",
       "quote": "A minimum of 90 semester credit hours of graduate credit beyond the bachelor's degree or 60 hours of beyond the master's degree is required for the PhD degree.",
       "url": "https://catalog.okstate.edu/arts-sciences/mathematics/"
+    },
+    "gre_general": {
+      "code": "Recommended",
+      "value": "GRE scores are preferred but not required for the Mathematics PhD.",
+      "quote": "GRE preferred, but not required",
+      "url": "https://go.okstate.edu/graduate-academics/programs/doctoral/mathematics-phd"
     }
   },
   "notes": "Department admissions and deadline pages on the OSU domain returned 403 or 502, so only the university catalog was read."

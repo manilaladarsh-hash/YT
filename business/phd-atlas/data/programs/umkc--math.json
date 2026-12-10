@@ -7,7 +7,7 @@
   ],
   "department": "Natural Sciences Ph.D. Program (School of Graduate Studies): Mathematics",
   "program_page": "https://sgs.umkc.edu/academics/natural-sciences-phd/mathematics-phd.php",
-  "checked": "2026-10-28",
+  "checked": "2026-12-10",
   "fields": {
     "deadline": {
       "code": "2026-12-15",
@@ -23,9 +23,9 @@
       "url": "https://sgs.umkc.edu/academics/natural-sciences-phd/mathematics-phd.php"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated on the page checked (program page only recommends contacting the discipline coordinator).",
-      "quote": "",
+      "code": "Not required",
+      "value": "Admission is recommended by the faculty review group and approved by the graduate dean rather than requiring a pre-arranged supervisor.",
+      "quote": "Applicants must meet both the general and the discipline-specific criteria for admission and be recommended for admission by the faculty review group.",
       "url": "https://catalog.umkc.edu/colleges-schools/graduate-studies/mathematics/phd/"
     },
     "funding": {
@@ -35,10 +35,16 @@
       "url": "https://sgs.umkc.edu/academics/natural-sciences-phd/mathematics-phd.php"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The page does not say whether applicants come directly from a bachelor's degree.",
-      "quote": "",
-      "url": "https://sgs.umkc.edu/academics/natural-sciences-phd/mathematics-phd.php"
+      "code": "Either",
+      "value": "Applicants may apply with either a bachelor's or a master's degree in mathematics/statistics (or equivalent); bachelor's-only applicants must show strong academic and research capability.",
+      "quote": "For full admission, an applicant should have a bachelor's degree or a master's degree in mathematics/statistics (or equivalent) from an accredited college or university. Applicants who do not have a master's degree are expected to provide strong evidence of academic ability and research capability.",
+      "url": "https://catalog.umkc.edu/colleges-schools/graduate-studies/mathematics/phd/"
+    },
+    "gre_general": {
+      "code": "Recommended",
+      "value": "GRE General score submission is not required, but is recommended for the Mathematics primary discipline.",
+      "quote": "GRE General score submission is not required, but is recommended.",
+      "url": "https://catalog.umkc.edu/colleges-schools/graduate-studies/mathematics/phd/"
     }
   },
   "notes": "The program offers two coursework tracks, mathematics and statistics, so the statistics field is listed in also_fields. Quote: 'The Ph.D. in Natural Sciences: Mathematics program offers two coursework tracks: mathematics and statistics.' Not on the India English exemption list, so the university rule applies.",

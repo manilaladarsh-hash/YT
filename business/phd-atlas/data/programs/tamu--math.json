@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Mathematics",
   "program_page": "https://artsci.tamu.edu/mathematics/academics/graduate/index.html",
-  "checked": "2026-10-23",
+  "checked": "2026-12-10",
   "fields": {
     "deadline": {
       "code": "2026-12-15",
@@ -15,10 +15,10 @@
       "inferred": "year"
     },
     "gre_subject": {
-      "code": "Not stated",
-      "value": "The pages checked do not mention the Mathematics GRE.",
-      "quote": "",
-      "url": "https://artsci.tamu.edu/mathematics/academics/graduate/index.html"
+      "code": "Required",
+      "value": "The Math Subject GRE (taken within 5 years) is required for PhD applications, though applicants with a suitable reason may email the graduate director to request a waiver.",
+      "quote": "No; the Mathematics Department requires the General GRE for MS applications and the Math Subject GRE for PhD applications. | For the PhD program, the Math Subject GRE can be waived if an applicant has a suitable reason for not being able to complete the exam before the related application deadline.",
+      "url": "https://artsci.tamu.edu/mathematics/academics/graduate/phd/application-faq.html"
     },
     "supervisor": {
       "code": "Not required",

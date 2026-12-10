@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Mathematics",
   "program_page": "https://math.hawaii.edu/wordpress/graduate-application/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-10",
   "fields": {
     "deadline": {
       "code": "2027-02-01",
@@ -27,10 +27,10 @@
       "url": "https://math.hawaii.edu/wordpress/graduate-application/"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The page does not say whether a faculty supervisor must agree before admission.",
-      "quote": "",
-      "url": "https://math.hawaii.edu/wordpress/graduate-application/"
+      "code": "Not required",
+      "value": "Not required before admission; students choose a research advisor after enrolling by taking classes and reading courses with faculty.",
+      "quote": "How to learn about potential advisors: | 2) Take a class with potential advisors. | 4) Ask to do a reading course with a potential advisor to learn more about the subject they work in and their style of working with a student.",
+      "url": "https://math.hawaii.edu/wordpress/how-to-find-a-research-advisor/"
     },
     "funding": {
       "code": "Typical",
@@ -39,10 +39,10 @@
       "url": "https://math.hawaii.edu/wordpress/graduate-application/"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The page sets an undergraduate mathematics background but does not say whether a master's is needed for the PhD.",
-      "quote": "",
-      "url": "https://math.hawaii.edu/wordpress/graduate-application/"
+      "code": "Direct from bachelor's",
+      "value": "Typical entry requirement is a standard undergraduate degree in mathematics (or another field with linear algebra, abstract algebra, and real analysis).",
+      "quote": "The typical requirement for admission to the graduate program is the completion of a standard undergraduate program in mathematics.",
+      "url": "https://math.hawaii.edu/wordpress/prospective-grad-students/"
     }
   },
   "notes": "Teaching-assistant applicants face a higher TOEFL threshold (600/250/100 per the page), so the TOEFL general minimum is not overridden here."

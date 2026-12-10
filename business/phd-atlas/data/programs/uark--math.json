@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Mathematical Sciences",
   "program_page": "https://catalog.uark.edu/graduatecatalog/programsofstudy/mathematicalsciencesdepartmentofmasc/",
-  "checked": "2026-10-22",
+  "checked": "2026-12-10",
   "fields": {
     "deadline": {
       "code": "2027-02-01",
@@ -21,10 +21,10 @@
       "url": "https://catalog.uark.edu/graduatecatalog/programsofstudy/mathematicalsciencesdepartmentofmasc/"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated on the catalog page.",
-      "quote": "",
-      "url": "https://catalog.uark.edu/graduatecatalog/programsofstudy/mathematicalsciencesdepartmentofmasc/"
+      "code": "Not required",
+      "value": "Not required before admission; the Graduate Coordinator handles initial advising, and PhD students form their candidacy committee with their intended dissertation adviser after completing qualifying exams.",
+      "quote": "After completing the qualifying exams, students pursuing a PhD degree will need to take the candidacy exam, an oral candidacy exam, covering the intended area of specialization. | consist of the student’s intended PhD dissertation adviser and two other graduate faculty members chosen in consultation with the adviser.",
+      "url": "https://math.uark.edu/_resources/pdf/information/graduate-handbook-2025.pdf"
     },
     "funding": {
       "code": "Competitive",
@@ -37,6 +37,12 @@
       "value": "Candidates earn not less than 60 semester hours of course credit beyond the bachelor's degree.",
       "quote": "Candidates for the degree of Doctor of Philosophy with a major in mathematics will be required to earn not less than 60 semester hours of course credit beyond the bachelor's degree in mathematics and closely related fields.",
       "url": "https://catalog.uark.edu/graduatecatalog/programsofstudy/mathematicalsciencesdepartmentofmasc/"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "The Department of Mathematical Sciences does not require the GRE General Test for admission, though GRE Analytical Writing scores (4.5/5.0) are required for university DAF/DDF fellowships.",
+      "quote": "Department of Mathematical Sciences does not require the GRE general test, but the requirements for a DDF and DAF include a minimum score on the analytical writing component of the GRE.",
+      "url": "https://math.uark.edu/_resources/pdf/information/graduate-handbook-2025.pdf"
     }
   },
   "notes": ""

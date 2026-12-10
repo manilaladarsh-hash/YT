@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Mathematics",
   "program_page": "https://www.sas.rochester.edu/mth/graduate/apply.html",
-  "checked": "2026-10-24",
+  "checked": "2026-12-10",
   "fields": {
     "deadline": {
       "code": "2027-01-05",
@@ -39,10 +39,10 @@
       "url": "https://www.sas.rochester.edu/mth/graduate/apply.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The admissions page does not say whether a supervisor is needed before admission.",
-      "quote": "",
-      "url": "https://www.sas.rochester.edu/mth/graduate/apply.html"
+      "code": "Not required",
+      "value": "Not required before admission; PhD students find a thesis adviser after passing their preliminary exams.",
+      "quote": "Students will need to find a thesis adviser after they pass the prelims.",
+      "url": "https://www.sas.rochester.edu/mth/graduate/phd.html"
     },
     "funding": {
       "code": "Typical",
@@ -51,10 +51,10 @@
       "url": "https://www.sas.rochester.edu/mth/graduate/apply.html"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The page does not say whether a master's is needed.",
-      "quote": "",
-      "url": "https://www.sas.rochester.edu/mth/graduate/apply.html"
+      "code": "Direct from bachelor's",
+      "value": "Students enter the PhD directly without a prior master's and earn an MA in mathematics along the way after completing 30 graduate credits (those entering with a master's may transfer up to 30 credits).",
+      "quote": "Earning a Masters degree along the way to a PhD | PhD students should apply for a master’s degree when 30 credit hours of graduate courses in the math department are accumulated.",
+      "url": "https://www.sas.rochester.edu/mth/graduate/phd.html"
     }
   },
   "notes": "The page still contains an old line 'The deadline for fall 2026 admission is January 5, 2026', so the January 5 date for 2027 is inferred from the undated line. Incoming foreign students may first be graders until their spoken English is evaluated."

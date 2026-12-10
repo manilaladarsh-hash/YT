@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Mathematics",
   "program_page": "https://math.ua.edu/graduate-program/how-to-apply/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-10",
   "fields": {
     "deadline": {
       "code": "2027-01-15",
@@ -15,9 +15,9 @@
       "inferred": "year"
     },
     "gre_subject": {
-      "code": "Not stated",
-      "value": "The department page does not state a subject test rule.",
-      "quote": "",
+      "code": "Not required",
+      "value": "GRE Subject Exam scores are not required for the University of Alabama Mathematics graduate program.",
+      "quote": "GRE Subject Exam scores are not required.",
       "url": "https://math.ua.edu/graduate-program/how-to-apply/"
     },
     "gre_general": {
@@ -33,10 +33,16 @@
       "url": "https://math.ua.edu/graduate-program/how-to-apply/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "All applicants are considered automatically for financial support, but the page does not say what share of PhD students is funded.",
-      "quote": "All applicants are automatically considered for financial supports",
-      "url": "https://math.ua.edu/graduate-program/how-to-apply/"
+      "code": "Competitive",
+      "value": "All applicants are automatically considered for financial support; PhD Graduate Teaching Assistantships provide a $27,810 nine-month stipend (effective August 2026), full tuition up to 15 hours/semester, health insurance, and college/departmental fees.",
+      "quote": "All applicants are automatically considered for financial supports. There is no additional application process.",
+      "url": "https://math.ua.edu/graduate-program/how-to-apply/",
+      "also": [
+        {
+          "quote": "A stipend of $26,550 for master’s students and $27,810 for PhD students (effective August 16, 2026) for a 9-month teaching assistantship. | Full tuition for up to 15 hours in each of the fall and spring semesters.",
+          "url": "https://math.ua.edu/graduate-program/assistantships/"
+        }
+      ]
     },
     "entry_route": {
       "code": "Direct from bachelor's",

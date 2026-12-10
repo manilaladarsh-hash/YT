@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Mathematics",
   "program_page": "https://grad.uwo.ca/admissions/program.cfm?p=85",
-  "checked": "2026-10-24",
+  "checked": "2026-12-10",
   "fields": {
     "deadline": {
       "code": "2027-02-01",
@@ -15,16 +15,16 @@
       "inferred": "year"
     },
     "gre_subject": {
-      "code": "Not stated",
-      "value": "Not stated on the official pages checked",
-      "quote": "",
-      "url": "https://grad.uwo.ca/admissions/program.cfm?p=85"
+      "code": "Optional",
+      "value": "GRE Mathematics Subject Test scores are optional; applicants who take the exam may send scores to the department.",
+      "quote": "GRE Test Scores (optional): Applicants who write the Graduate Record Examination (GRE) in Mathematics (administered by the Educational Testing Service) should have the scores sent to this department.",
+      "url": "https://www.math.uwo.ca/graduate/application.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated on the official pages checked",
-      "quote": "",
-      "url": "https://grad.uwo.ca/admissions/program.cfm?p=85"
+      "code": "Recommended",
+      "value": "Applicants are encouraged to contact individual faculty members about research interests and may list potential supervisors in their statement, though the program makes admission decisions and faculty do not directly admit students.",
+      "quote": "Completed applications will be evaluated by the program, which makes the admission decision. Applicants are encouraged to contact individual faculty members to discuss their research interests and possible research projects where applicable. However, individual faculty members do not directly admit students.",
+      "url": "https://www.math.uwo.ca/graduate/application.html"
     },
     "funding": {
       "code": "Typical",

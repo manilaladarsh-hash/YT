@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Mathematics",
   "program_page": "https://mathematics.miami.edu/grad/application/index.html",
-  "checked": "2026-10-26",
+  "checked": "2026-12-10",
   "fields": {
     "app_fee": {
       "code": "85 USD",
@@ -33,10 +33,16 @@
       "url": "https://mathematics.miami.edu/grad/program-requirements/index.html"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The department lists a 2025-2026 teaching assistant stipend of $35,200 and an 18-credit tuition waiver, but does not say most or all admitted students get one.",
-      "quote": "with a current (2025-2026) stipend of $35,200",
-      "url": "https://mathematics.miami.edu/grad/funding/index.html"
+      "code": "Competitive",
+      "value": "The department awards teaching assistantships ($35,200 stipend in 2025–2026 plus an 18-credit tuition waiver) alongside University fellowships; applicants submit a TA/fellowship form and apply by January 15 (US) / February 15 (international) for full consideration.",
+      "quote": "The Department of Mathematics provides a number of teaching assistantships, with a current (2025-2026) stipend of $35,200. In addition to the stipend, TA's receive an 18 credit tuition waiver.",
+      "url": "https://mathematics.miami.edu/grad/funding/index.html",
+      "also": [
+        {
+          "quote": "Application for teaching assistantship and fellowship: download form | For full consideration for a teaching assistantship we encourage applicants to have all application materials submitted by January 15 (if from the US) and February 15 (if from outside of the US).",
+          "url": "https://mathematics.miami.edu/grad/application/index.html"
+        }
+      ]
     },
     "entry_route": {
       "code": "Not stated",
