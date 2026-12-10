@@ -4,7 +4,7 @@
   "country": "Australia",
   "region": "Queensland",
   "grad_page": "https://www.qut.edu.au/study/applying/international-applying",
-  "checked": "2026-10-30",
+  "checked": "2026-12-10",
   "fields": {
     "app_fee": {
       "code": "Not stated",
@@ -35,23 +35,39 @@
       "url": "https://www.qut.edu.au/study/applying/international-applying"
     },
     "toefl_min": {
-      "code": "Not stated",
-      "value": "The guide says minimum test scores are shown in each course's information, which could not be fetched.",
-      "quote": "You can see the minimum test scores required via your course information.",
-      "url": "https://www.qut.edu.au/study/applying/international-applying"
+      "code": "79",
+      "value": "Higher Degree Research (PhD) admission requires TOEFL iBT 79 overall (Listening 16, Reading 16, Writing 21, Speaking 18; TOEFL institution code 9778), met prior to submitting an Expression of Interest.",
+      "quote": "English test Overall Listening Reading Writing Speaking | TOEFL iBT / Paper 79 16 16 21 18",
+      "url": "https://www.qut.edu.au/research/study-with-us/how-to-apply",
+      "also": [
+        {
+          "quote": "If you are registering for a TOEFL test, you can organise to send your results directly to us. Our TOEFL institution code is 9778.",
+          "url": "https://www.qut.edu.au/research/study-with-us/how-to-apply"
+        }
+      ]
     },
     "ielts_min": {
-      "code": "Not stated",
-      "value": "The guide says minimum test scores are shown in each course's information, which could not be fetched.",
-      "quote": "You can see the minimum test scores required via your course information.",
-      "url": "https://www.qut.edu.au/study/applying/international-applying"
+      "code": "6.5",
+      "value": "Higher Degree Research (PhD) admission requires IELTS Academic (or IELTS One Skill Retake) 6.5 overall with at least 6.0 in Listening, Reading, Writing, and Speaking, met prior to submitting an Expression of Interest.",
+      "quote": "English test Overall Listening Reading Writing Speaking | IELTS Academic / IELTS One Skills Retake 6.5 6 6 6 6",
+      "url": "https://www.qut.edu.au/research/study-with-us/how-to-apply"
     },
     "english_waiver": {
-      "code": "Not stated",
-      "value": "English requirements are set per course, and no India rule could be checked on the pages reachable.",
-      "quote": "You will need to meet the English language level required for your course.",
-      "url": "https://www.qut.edu.au/study/applying/international-applying"
+      "code": "Check tool",
+      "value": "QUT's Admission of Students Policy accepts prior studies outside Australia where the medium of instruction is English and recognised by QUT, and the HDR applying guide directs applicants to check the course entry requirements' country and qualification guide (and submit an Expression of Interest for formal assessment). Because India is not explicitly listed on the cached pages, check QUT's course-page country guide.",
+      "quote": "Students should check the course entry requirements, where you'll find a specialised guide to countries and qualifications which meet the requirements. The guide will help you decide if you need to take an English language proficiency test.",
+      "url": "https://www.qut.edu.au/research/study-with-us/how-to-apply",
+      "also": [
+        {
+          "quote": "Unless otherwise specified, English proficiency may be demonstrated by an applicant through one or more of the following: | successful completion of studies equivalent to secondary school or higher outside Australia where the medium of instruction is English and recognised by QUT.",
+          "url": "https://mopp.qut.edu.au/document/view.php?id=158"
+        },
+        {
+          "quote": "For an assessment of your eligibility for a research course, including your English proficiency, submit your EOI.",
+          "url": "https://www.qut.edu.au/research/study-with-us/how-to-apply"
+        }
+      ]
     }
   },
-  "notes": "QUT Doctor of Philosophy (CRICOS 006367J) is governed under the Higher Degree Research Candidates Policy (MOPP id=128). Research admissions are accepted year-round ('Start any time') across faculties including Engineering and Science."
+  "notes": "Higher Degree Research (PhD) English test minimums verified from QUT's research how-to-apply guide (updated 2 Dec 2026: IELTS 6.5 [6/6/6/6]; TOEFL iBT / Paper 79 [16/16/21/18], code 9778). english_waiver is coded Check tool because QUT directs applicants to its interactive course-page country/qualification guide and India is not confirmed on cached pages. QUT's research route uses an Expression of Interest (EOI) and does not state an application fee or exemption on official HDR pages, so app_fee and fee_waiver remain Not stated."
 }

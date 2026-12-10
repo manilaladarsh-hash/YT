@@ -4,19 +4,19 @@
   "country": "United Kingdom",
   "region": "England",
   "grad_page": "https://www.sheffield.ac.uk/postgraduate/phd/apply",
-  "checked": "2026-10-30",
+  "checked": "2026-12-10",
   "fields": {
     "app_fee": {
-      "code": "Not stated",
-      "value": "Central research guidance lists tuition fee lookup and scholarship funding with no general application fee stated for postgraduate research degrees.",
-      "quote": "",
-      "url": "https://www.sheffield.ac.uk/postgraduate/phd/apply"
+      "code": "0 (no fee)",
+      "value": "There is no application fee for postgraduate research degree programmes (MPhil, PhD, or PhD with Integrated Masters).",
+      "quote": "There is no application fee to apply for a postgraduate research degree programme including MPhil, PhD or PhD with Integrated Masters programmes.",
+      "url": "https://sheffield.ac.uk/international/applying/postgraduate-research"
     },
     "fee_waiver": {
-      "code": "Not stated",
-      "value": "Central research guidance does not publish fee waiver procedures as no general PGR application fee is stated.",
-      "quote": "",
-      "url": "https://www.sheffield.ac.uk/postgraduate/phd/apply"
+      "code": "No fee",
+      "value": "No application fee is charged for postgraduate research programmes, so no fee waiver is needed.",
+      "quote": "There is no application fee to apply for a postgraduate research degree programme including MPhil, PhD or PhD with Integrated Masters programmes.",
+      "url": "https://sheffield.ac.uk/international/applying/postgraduate-research"
     },
     "gre_general": {
       "code": "Not stated",
@@ -25,16 +25,36 @@
       "url": "https://www.sheffield.ac.uk/postgraduate/phd/apply"
     },
     "toefl_min": {
-      "code": "Not stated",
-      "value": "English language requirements vary depending on what you study; requirements for research degrees are published on specific PhD course webpages.",
-      "quote": "The IELTS requirements for research degrees are published on our PhD webpages.",
-      "url": "https://www.sheffield.ac.uk/postgraduate/english-language"
+      "code": "4.5 (new scale)",
+      "value": "For Sheffield's Standard postgraduate level (IELTS 6.5 equivalent, covering 15 of 17 STEM PhDs): TOEFL iBT 4.5 overall (minimum 4.5 in Listening and Speaking, 4.0 in Reading and Writing) for tests taken from January 2026, or 88 overall (19 Listening, 20 Reading, 22 Speaking, 19 Writing) for tests taken before January 2026. Schools requiring IELTS 7.0 (Good level, e.g. Geography and Planning) require TOEFL iBT 5.0 (new scale) or 95 (pre-January 2026).",
+      "quote": "Test of English as a Foreign Language (TOEFL) internet-based test (iBT), internet-based test (iBT) Home Edition (from January 2026)***** | Overall score of 4.5 with a minimum of 4.5 in Listening and Speaking and 4.0 in Reading and Writing",
+      "url": "https://www.sheffield.ac.uk/postgraduate/english-language",
+      "also": [
+        {
+          "quote": "Test of English as a Foreign Language (TOEFL) internet-based test (iBT), internet-based test (iBT) Home Edition, or internet-based test (iBT) Paper Edition (to January 2026)***** | Overall score of 88 with a minimum of 19 in Listening, 20 in Reading, 22 in Speaking and 19 in Writing",
+          "url": "https://www.sheffield.ac.uk/postgraduate/english-language"
+        },
+        {
+          "quote": "The minimum score that is accepted for entry is IELTS 6.0 with 5.5 in each component or equivalent for undergraduate courses and IELTS 6.5 with 6.0 in each component for postgraduate courses.",
+          "url": "https://sheffield.ac.uk/international/entry-requirements"
+        }
+      ]
     },
     "ielts_min": {
-      "code": "Not stated",
-      "value": "English language requirements vary depending on what you study; requirements for research degrees are published on specific PhD course webpages.",
-      "quote": "The IELTS requirements for research degrees are published on our PhD webpages.",
-      "url": "https://www.sheffield.ac.uk/postgraduate/english-language"
+      "code": "6.5",
+      "value": "University postgraduate minimum (Standard level, covering 15 of 17 STEM PhDs): IELTS Academic 6.5 overall with at least 6.0 in each component. School of Geography and Planning PhDs (earth, environment) and the Mechanical Engineering IDC EngD/PhD in Machining Science require 7.0 overall with 6.5 in each component.",
+      "quote": "The minimum score that is accepted for entry is IELTS 6.0 with 5.5 in each component or equivalent for undergraduate courses and IELTS 6.5 with 6.0 in each component for postgraduate courses. Please note that some departments may require a higher score.",
+      "url": "https://sheffield.ac.uk/international/entry-requirements",
+      "also": [
+        {
+          "quote": "Overall score of 6.5 with a minimum of 6.0 in each component",
+          "url": "https://www.sheffield.ac.uk/postgraduate/english-language"
+        },
+        {
+          "quote": "IELTS requirements for our research degrees, arranged by subject area.",
+          "url": "https://sheffield.ac.uk/postgraduate/phd/apply/english-language"
+        }
+      ]
     },
     "english_waiver": {
       "code": "No",
@@ -43,5 +63,5 @@
       "url": "https://www.sheffield.ac.uk/postgraduate/english-language"
     }
   },
-  "notes": "Postgraduate research degrees at the University of Sheffield include PhD, MPhil, and PhD with Integrated Masters programmes across faculties."
+  "notes": "Postgraduate research degrees at the University of Sheffield include PhD, MPhil, and PhD with Integrated Masters programmes across faculties. Standard PGR English minimum is IELTS 6.5 (6.0 each) / TOEFL iBT 4.5 (new scale; 88 pre-Jan 2026); School of Geography and Planning PhDs require IELTS 7.0 (6.5 each) / TOEFL 5.0 (new scale; 95 pre-Jan 2026) (overridden on earth and environment), and the specialist Mechanical Engineering IDC (Machining Science) also requires IELTS 7.0."
 }

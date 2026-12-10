@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "School of Geography and Planning",
   "program_page": "https://sheffield.ac.uk/geography-planning/phd",
-  "checked": "2026-10-31",
+  "checked": "2026-12-10",
   "fields": {
     "deadline": {
       "code": "Rolling",
@@ -36,6 +36,28 @@
       "value": "No GRE Subject Test exists for this field; ETS offers Subject Tests only in Mathematics, Physics and Psychology.",
       "quote": "The GRE Subject Tests in Mathematics, Physics and Psychology measure undergraduate achievement in a particular field of study",
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
+    },
+    "ielts_min": {
+      "code": "7.0",
+      "value": "School of Geography and Planning PhD programmes require IELTS Academic 7.0 overall with at least 6.5 in each component (Sheffield Good level).",
+      "quote": "Geography | Geography and Planning | Overall IELTS grade of 7.0 with a minimum of 6.5 in each component, or equivalent",
+      "url": "https://sheffield.ac.uk/postgraduate/phd/apply/english-language"
+    },
+    "toefl_min": {
+      "code": "5.0 (new scale)",
+      "value": "For Sheffield's Good level (IELTS 7.0 equivalent, required by the School of Geography and Planning): TOEFL iBT 5.0 overall (minimum 5.0 in Listening and 4.5 in all other components) for tests taken from January 2026, or 95 overall (21 Listening, 22 Reading, 23 Speaking, 22 Writing) before January 2026.",
+      "quote": "Test of English as a Foreign Language (TOEFL) internet-based test (iBT), internet-based test (iBT) Home Edition (from January 2026)***** | Overall score of 5.0 with a minimum of 5.0 in Listening and 4.5 in all other components",
+      "url": "https://www.sheffield.ac.uk/postgraduate/english-language",
+      "also": [
+        {
+          "quote": "Overall score of 95 with a minimum of 21 in Listening, 22 in Reading, 23 in Speaking and 22 in Writing",
+          "url": "https://www.sheffield.ac.uk/postgraduate/english-language"
+        },
+        {
+          "quote": "Geography | Geography and Planning | Overall IELTS grade of 7.0 with a minimum of 6.5 in each component, or equivalent",
+          "url": "https://sheffield.ac.uk/postgraduate/phd/apply/english-language"
+        }
+      ]
     }
   },
   "notes": "Postgraduate research programme (Environmental Science PhD) in the School of Geography and Planning at the University of Sheffield."

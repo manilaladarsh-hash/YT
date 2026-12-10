@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "College of Medicine and Health",
   "program_page": "https://www.birmingham.ac.uk/study/postgraduate/subjects/medicine-courses/biomedical-sciences-phd",
-  "checked": "2026-10-31",
+  "checked": "2026-12-10",
   "fields": {
     "deadline": {
       "code": "Rolling",
@@ -37,6 +37,18 @@
       "value": "No GRE Subject Test exists for this field; ETS offers Subject Tests only in Mathematics, Physics and Psychology.",
       "quote": "The GRE Subject Tests in Mathematics, Physics and Psychology measure undergraduate achievement in a particular field of study",
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
+    },
+    "ielts_min": {
+      "code": "6.5",
+      "value": "Biomedical Sciences PhD requires IELTS Academic 6.5 overall with no less than 6.0 in any band (Birmingham Group B).",
+      "quote": "For this course we require IELTS 6.5 with no less than 6.0 in any band, which is equivalent to:",
+      "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/medicine-courses/biomedical-sciences-phd"
+    },
+    "toefl_min": {
+      "code": "4.5 (new scale)",
+      "value": "Biomedical Sciences PhD (Group B) requires TOEFL iBT 4.5 overall with no less than 4.5 in any 2 skills and 4 in the other two skills for tests taken from January 2026, or 88 overall (no less than 21 Reading, 20 Listening, 22 Speaking, 21 Writing) for tests taken before January 2026.",
+      "quote": "TOEFL iBT taken before January 2026: 88 overall with no less than 21 in Reading, 20 Listening, 22 Speaking and 21 in Writing | TOEFL iBT taken from January 2026: 4.5 Overall with no less than 4.5 in any 2 skills and 4 in the other two skills",
+      "url": "https://www.birmingham.ac.uk/study/postgraduate/subjects/medicine-courses/biomedical-sciences-phd"
     }
   },
   "notes": "Postgraduate research programme (Biomedical Sciences PhD / MSc by Research) in the College of Medicine and Health at the University of Birmingham."

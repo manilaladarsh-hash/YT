@@ -4,7 +4,7 @@
   "country": "United Kingdom",
   "region": "England",
   "grad_page": "https://www.birmingham.ac.uk/study/postgraduate/research/how-to-apply",
-  "checked": "2026-10-30",
+  "checked": "2026-12-10",
   "fields": {
     "app_fee": {
       "code": "Not stated",
@@ -26,15 +26,15 @@
     },
     "toefl_min": {
       "code": "Not stated",
-      "value": "English language requirements vary by academic subject band; applicants must consult individual course profiles for specific minimum scores.",
-      "quote": "For the full list of suitable documents which you can use as your proof of English proficiency, you can visit our English language requirements page.",
-      "url": "https://www.birmingham.ac.uk/study/postgraduate/research/how-to-apply/advertised-phd"
+      "value": "TOEFL iBT minimums vary by programme band: Group A requires 4.5 overall (min 4 in each skill) from January 2026 (80 overall before January 2026); Group B requires 4.5 overall (min 4.5 in any 2 skills and 4 in the other two) from January 2026 (88 before January 2026); Group C requires 5.0 (95 before January 2026). See individual program records for the 12 STEM PhDs that publish scores on their course pages.",
+      "quote": "TOEFL iBT taken before January 2026 | TOEFL iBT taken from January 2026 | 80 overall with no less than 19 in Reading, 19 in Listening, 21 in Speaking and 19 in Writing | 4.5 Overall with no less than 4 in each skill",
+      "url": "https://www.birmingham.ac.uk/study/postgraduate/taught/apply/international-entry-requirements"
     },
     "ielts_min": {
       "code": "Not stated",
-      "value": "English language requirements vary by academic subject band; applicants must consult individual course profiles for specific minimum scores.",
-      "quote": "For the full list of suitable documents which you can use as your proof of English proficiency, you can visit our English language requirements page.",
-      "url": "https://www.birmingham.ac.uk/study/postgraduate/research/how-to-apply/advertised-phd"
+      "value": "English scores vary by programme band (Group A / Science: IELTS 6.0 with min 5.5; Group B / Medicine & some other areas: IELTS 6.5 with min 6.0; Group C: IELTS 7.0 with min 6.5). Twelve STEM PhD course pages publish exact course scores (staged per program); four STEM PhD pages (biology, earth, environment, neuro) omit an English block and remain Not stated.",
+      "quote": "Postgraduate degree programmes | 6.0 with no less than 5.5 in any band | 6.5 with no less than 6.0 in any band",
+      "url": "https://www.birmingham.ac.uk/study/postgraduate/taught/apply/international-entry-requirements"
     },
     "english_waiver": {
       "code": "No",
@@ -43,5 +43,5 @@
       "url": "https://www.birmingham.ac.uk/study/postgraduate/research/how-to-apply/propose-research"
     }
   },
-  "notes": "Postgraduate research degrees at the University of Birmingham include PhD, MPhil, and Masters by Research programmes across all colleges and schools."
+  "notes": "Postgraduate research degrees at the University of Birmingham include PhD, MPhil, and Masters by Research programmes across all colleges and schools. English scores are set per course band (Group A: IELTS 6.0 / TOEFL 4.5 new scale [80 pre-Jan 2026]; Group B: IELTS 6.5 / TOEFL 4.5 with two 4.5 subscores [88 pre-Jan 2026]). Verified per-program on 12 STEM PhD course pages (11 Group A + biomed Group B); kept Not stated centrally so the 4 PhD pages without an English block (biology, earth, environment, neuro) do not silently inherit a potentially wrong band. UK PGR application fee remains Not stated (only Birmingham Dubai explicitly states no application fee; UK page notes some taught courses charge GBP 50)."
 }

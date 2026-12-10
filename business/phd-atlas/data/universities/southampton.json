@@ -4,7 +4,7 @@
   "country": "United Kingdom",
   "region": "England",
   "grad_page": "https://www.southampton.ac.uk/study/postgraduate-research/apply",
-  "checked": "2026-10-30",
+  "checked": "2026-12-10",
   "fields": {
     "app_fee": {
       "code": "Not stated",
@@ -25,16 +25,40 @@
       "url": "https://www.southampton.ac.uk/study/postgraduate-research/apply"
     },
     "toefl_min": {
-      "code": "Not stated",
-      "value": "English language requirements vary by programme band (Bands A to I); specific requirements are detailed on individual course and project pages.",
-      "quote": "Each course has its own English language proficiency requirement, expressed as an English language band (A to I) and its International English Language Testing System (IELTS) equivalent. Your offer letter will tell you which band you need to meet.",
-      "url": "https://www.southampton.ac.uk/international/english-language-requirements"
+      "code": "4.5 (new scale)",
+      "value": "For Band C (IELTS 6.5 with 6.0 in each skill, used across 13 of 15 STEM PhD programmes): TOEFL iBT 4.5 overall with 4.0 in each skill for tests taken on or after 21 January 2026, or 92 overall (Listening 21, Reading 22, Writing 21, Speaking 23) for tests taken before 21 January 2026. Physics and Astronomy (Band A) requires 4.0 overall (3.5 in each skill) from 21 January 2026.",
+      "quote": "Test of English as a Foreign Language - TOEFL iBT | Tests taken on or after 21 January 2026 | Band A B C D E F G H I Overall 4.0 4.5 4.5 4.5 4.5 5.0 5.0 5.0 5.0 | Listening 3.5 3.5 4.0 4.0 4.5 4.0 4.5 5.0 5.0",
+      "url": "https://www.southampton.ac.uk/international/english-language-requirements/test-band-scores",
+      "also": [
+        {
+          "quote": "Tests taken before 21 January 2026 | Band A B C D E F G H I Overall N/A N/A 92 92 92 N/A 100 100 100",
+          "url": "https://www.southampton.ac.uk/international/english-language-requirements/test-band-scores"
+        },
+        {
+          "quote": "If English is not your first language, you'll need an IELTS minimum level of 6.5 with a 6.0 in writing, reading, speaking and listening.",
+          "url": "https://www.southampton.ac.uk/study/postgraduate-research/engineering"
+        }
+      ]
     },
     "ielts_min": {
-      "code": "Not stated",
-      "value": "English language requirements vary by programme band (Bands A to I); specific requirements are detailed on individual course and project pages.",
-      "quote": "Each course has its own English language proficiency requirement, expressed as an English language band (A to I) and its International English Language Testing System (IELTS) equivalent. Your offer letter will tell you which band you need to meet.",
-      "url": "https://www.southampton.ac.uk/international/english-language-requirements"
+      "code": "6.5",
+      "value": "Standard STEM postgraduate research minimum (Band C, covering Engineering, Electronics & Computer Science, Mathematical Sciences, Chemistry & Chemical Engineering, Biological Sciences, Medicine, Ocean & Earth Science, and Geography & Environmental Science): IELTS Academic 6.5 overall with 6.0 in each component. Physics and Astronomy uses Band A (6.0 overall, 5.5 each); HCPC/clinical psychology and some non-STEM courses require higher bands.",
+      "quote": "If English is not your first language, you'll need an IELTS minimum level of 6.5 with a 6.0 in writing, reading, speaking and listening.",
+      "url": "https://www.southampton.ac.uk/study/postgraduate-research/engineering",
+      "also": [
+        {
+          "quote": "Each course has its own English language proficiency requirement, expressed as an English language band (A to I) and its International English Language Testing System (IELTS) equivalent.",
+          "url": "https://www.southampton.ac.uk/international/english-language-requirements"
+        },
+        {
+          "quote": "If English is not your first language, you'll need an IELTS minimum level of 6.5 with a 6.0 in writing, reading, speaking and listening.",
+          "url": "https://www.southampton.ac.uk/study/postgraduate-research/electronics-computer-science"
+        },
+        {
+          "quote": "If English is not your first language, you'll need an IELTS minimum level of 6.5 with a 6.0 in writing, reading, speaking and listening.",
+          "url": "https://www.southampton.ac.uk/study/postgraduate-research/mathematical-sciences"
+        }
+      ]
     },
     "english_waiver": {
       "code": "No",
@@ -43,5 +67,5 @@
       "url": "https://www.southampton.ac.uk/international/english-language-requirements"
     }
   },
-  "notes": "Postgraduate research degrees at the University of Southampton include PhD and Integrated PhD programmes across faculties."
+  "notes": "Postgraduate research degrees at the University of Southampton include PhD and Integrated PhD programmes across faculties. Standard STEM PGR English level is Band C (IELTS 6.5 / 6.0 each; TOEFL iBT 4.5 new scale / 92 pre-21 Jan 2026); School of Physics and Astronomy uses Band A (IELTS 6.0 / 5.5 each; TOEFL iBT 4.0 new scale, overridden on physics and astronomy). PGR application fee remains Not stated because current central PGR apply pages do not state an application fee or exemption."
 }

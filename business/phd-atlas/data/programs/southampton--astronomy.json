@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "School of Physics and Astronomy",
   "program_page": "https://www.southampton.ac.uk/about/faculties-schools-departments/school-of-physics-and-astronomy",
-  "checked": "2026-10-30",
+  "checked": "2026-12-10",
   "fields": {
     "deadline": {
       "code": "Rolling",
@@ -36,6 +36,24 @@
       "value": "GRE Subject Test is not stated or required for Astronomy PhD at Southampton.",
       "quote": "",
       "url": "https://www.southampton.ac.uk/study/postgraduate-research/apply"
+    },
+    "ielts_min": {
+      "code": "6.0",
+      "value": "School of Physics and Astronomy PhD programmes require Band A: IELTS Academic 6.0 overall with at least 5.5 in writing, reading, speaking, and listening.",
+      "quote": "If English is not your first language, you'll need an IELTS minimum level of 6.0 with a 5.5 in writing, reading, speaking and listening.",
+      "url": "https://www.southampton.ac.uk/study/postgraduate-research/physics-astronomy"
+    },
+    "toefl_min": {
+      "code": "4.0 (new scale)",
+      "value": "For Band A (IELTS 6.0 with 5.5 in each skill, required by the School of Physics and Astronomy): TOEFL iBT 4.0 overall with 3.5 in each skill for tests taken on or after 21 January 2026 (pre-21 January 2026 TOEFL iBT is listed as N/A for Band A on Southampton's band table).",
+      "quote": "Test of English as a Foreign Language - TOEFL iBT | Tests taken on or after 21 January 2026 | Band A B C D E F G H I Overall 4.0 4.5 4.5 4.5 4.5 5.0 5.0 5.0 5.0 | Listening 3.5 3.5 4.0 4.0 4.5 4.0 4.5 5.0 5.0",
+      "url": "https://www.southampton.ac.uk/international/english-language-requirements/test-band-scores",
+      "also": [
+        {
+          "quote": "If English is not your first language, you'll need an IELTS minimum level of 6.0 with a 5.5 in writing, reading, speaking and listening.",
+          "url": "https://www.southampton.ac.uk/study/postgraduate-research/physics-astronomy"
+        }
+      ]
     }
   },
   "notes": "Postgraduate research programme (Astronomy PhD) in the School of Physics and Astronomy at the University of Southampton."

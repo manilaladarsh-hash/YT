@@ -4,19 +4,19 @@
   "country": "Australia",
   "region": "Victoria",
   "grad_page": "https://www.monash.edu/graduate-research/study/apply",
-  "checked": "2026-10-30",
+  "checked": "2026-12-10",
   "fields": {
     "app_fee": {
       "code": "Not stated",
-      "value": "Monash University does not charge an application fee for Graduate Research applications.",
+      "value": "No application fee or fee exemption is stated on Monash's Graduate Research application pages or Graduate Research Admissions Procedure (the AUD 125 fee in Graduate Study FAQs is stated specifically for graduate coursework).",
       "quote": "",
-      "url": "https://publicpolicydms.monash.edu/Monash/documents/2723244"
+      "url": "https://www.monash.edu/graduate-research/study/apply"
     },
     "fee_waiver": {
       "code": "Not stated",
-      "value": "No application fee is charged, so no waiver is stated.",
+      "value": "No Graduate Research application fee or fee waiver policy is stated on Monash's official Graduate Research pages.",
       "quote": "",
-      "url": "https://publicpolicydms.monash.edu/Monash/documents/2723244"
+      "url": "https://www.monash.edu/graduate-research/study/apply"
     },
     "gre_general": {
       "code": "Not stated",
@@ -25,16 +25,16 @@
       "url": "https://publicpolicydms.monash.edu/Monash/documents/2723244"
     },
     "toefl_min": {
-      "code": "Not stated",
-      "value": "Recognised English test score thresholds are set by course and specified on the university website.",
-      "quote": "1.12.2 achievement of minimum scores on a recognised English test as specified on the University website.",
-      "url": "https://publicpolicydms.monash.edu/Monash/documents/2723244"
+      "code": "4.0 (new scale)",
+      "value": "For Engineering, IT, Science, Medicine, Pharmacy, and Art, Design & Architecture graduate research: TOEFL iBT 4.0 (listed as 4) overall (Reading 3.5, Listening 3, Speaking 3.5, Writing 4.5; test centre only, home-based tests not accepted) for tests taken from 21 January 2026, or 79 overall (Reading 13, Listening 12, Speaking 18, Writing 21) for tests taken prior to 21 January 2026. Applicants intending to study in Australia must also ensure their test meets Department of Home Affairs visa requirements.",
+      "quote": "Minimum requirements (Art, Design & Architecture; Engineering, Information Technology; Medicine, Nursing & Health Sciences; Pharmacy & Pharmaceutical Sciences; Science) | TOEFL (internet-based) - from 21 January 2026 4 3.5 3 3.5 4.5 Test Centre <2 Years | TOEFL (internet-based) - prior to 21 January 2026 79 13 12 18 21 Test Centre <2 Years",
+      "url": "https://www.monash.edu/graduate-research/study/apply/english-language-proficiency-requirements-for-admission"
     },
     "ielts_min": {
-      "code": "Not stated",
-      "value": "Recognised English test score thresholds are set by course and specified on the university website.",
-      "quote": "1.12.2 achievement of minimum scores on a recognised English test as specified on the University website.",
-      "url": "https://publicpolicydms.monash.edu/Monash/documents/2723244"
+      "code": "6.5",
+      "value": "For Engineering, Information Technology, Science, Medicine/Nursing/Health Sciences, Pharmacy, and Art, Design & Architecture graduate research: IELTS Academic (or IELTS One Skill Retake, test centre only, valid <2 years at commencement) 6.5 overall with at least 6.0 in each band. Arts, Business & Economics, Education, and Law require 7.0 overall (6.5 in each band).",
+      "quote": "Minimum requirements (Art, Design & Architecture; Engineering, Information Technology; Medicine, Nursing & Health Sciences; Pharmacy & Pharmaceutical Sciences; Science) | IELTS/IELTS One Skill Retake 6.5 6 6 6 6 Academic Test Centre <2 Years",
+      "url": "https://www.monash.edu/graduate-research/study/apply/english-language-proficiency-requirements-for-admission"
     },
     "english_waiver": {
       "code": "Conditional",
@@ -43,5 +43,5 @@
       "url": "https://publicpolicydms.monash.edu/Monash/documents/2723244"
     }
   },
-  "notes": "Monash University doctoral programs are governed centrally by the Graduate Research Admissions Procedure (DMS 2723244) and the Graduate Research Committee."
+  "notes": "Monash University doctoral programs are governed centrally by the Graduate Research Admissions Procedure (DMS 2723244) and the Graduate Research Committee. STEM graduate research English minimums (Science, Engineering, IT) verified from Monash's Nov 2026 Graduate Research ELP table (IELTS 6.5 / 6.0 each; TOEFL iBT 4 from 21 Jan 2026 or 79 prior). Graduate Research application fee remains Not stated because official GR pages neither list a fee nor explicitly confirm $0."
 }
