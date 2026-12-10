@@ -1,0 +1,73 @@
+{
+  "id": "kaist--math",
+  "university": "kaist",
+  "field": "math",
+  "also_fields": [
+    "statistics"
+  ],
+  "department": "College of Natural Sciences — Department of Mathematical Sciences",
+  "program_page": "https://mathsci.kaist.ac.kr/home/en/education/enter/",
+  "checked": "2026-12-10",
+  "fields": {
+    "deadline": {
+      "code": "2027-02-05",
+      "value": "February 5, 2027 (5:00 PM KST; online application window January 7, 10:00 AM – February 5, 5:00 PM KST, 2027; single Fall 2027 International Graduate Admissions cycle). Recommendation letters are due February 12, 2027; decisions are announced May 28, 2027; Fall semester begins August 30, 2027 (Spring 2027 entry closed September 1, 2026; GKS University Track opens in February 2027).",
+      "quote": "2027 Fall International Graduate Admission Application Guide | Online Application January 7 – February 5, 2027 | Decision Announcement May 28, 2027 | January 7, 10 AM – February 5, 5 PM",
+      "url": "https://admission.kaist.ac.kr/wz/api/board/44/2279/download/0",
+      "also": [
+        {
+          "quote": "Application Dates for the 2027 Entries | Spring 2027 Entry: August 18 – September 1, 2026 | Fall 2027 Entry: January 7 - February 5, 2027",
+          "url": "https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines"
+        }
+      ]
+    },
+    "gre_subject": {
+      "code": "Not stated",
+      "value": "Neither KAIST's Fall 2027 International Graduate Admissions Guide nor the Department of Mathematical Sciences admissions page states a GRE Mathematics Subject Test requirement.",
+      "quote": "",
+      "url": "https://mathsci.kaist.ac.kr/home/en/education/enter/"
+    },
+    "supervisor": {
+      "code": "Recommended",
+      "value": "Entering a prospective advisor's name is not mandatory on KAIST's international graduate application form, but for Master's-Ph.D. Integrated and Doctoral applicants KAIST strongly recommends contacting a prospective faculty advisor beforehand and listing their name in the application.",
+      "quote": "Although it is not mandatory to enter a prospective advisor’s name in the application form, many departments require Master’s applicants to contact faculty members in advance. For Master’s-Ph.D. integrated and Doctoral program applicants, it is strongly recommended to contact a faculty advisor beforehand and indicate their name in the application.",
+      "url": "https://admission.kaist.ac.kr/wz/api/board/44/2279/download/0",
+      "also": [
+        {
+          "quote": "For Master’s-Ph.D. integrated and Doctoral applicants, it is strongly recommended to contact a faculty advisor beforehand and include their name in the application.",
+          "url": "https://admission.kaist.ac.kr/wz/api/board/44/2278/download/0"
+        }
+      ]
+    },
+    "funding": {
+      "code": "Typical",
+      "value": "94% of KAIST international students receive the KAIST Scholarship (selected in Step 1 of the online application; admission and scholarship decisions are independent). It covers full tuition (8 semesters Ph.D., 10 semesters Master's-Ph.D. Integrated), National Health Insurance, and a monthly research stipend varying by department and advisor. KAIST Scholarship applicants are automatically considered for competitive KGPS (KRW 1,000,000/month for 4 semesters, Master's/Integrated) and KPS (KRW 300,000/month for 8 Ph.D. semesters); GKS is also available.",
+      "quote": "The KAIST Scholarship covers full tuition fees and provides stipends, benefiting 94% of our international student body. | Benefits: Full tuition coverage, national health insurance, and a monthly stipend (dependent on research involvement) | KAIST Global Presidential Scholarship (KGPS) | Benefits: Full tuition coverage and a monthly stipend of 1,000,000 KRW for 4 regular semesters | KAIST Prestige Scholarship for International Ph.D. Students(KPS) | Benefits: Full tuition coverage and a monthly stipend of 300,000 KRW for 8 regular semesters",
+      "url": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship",
+      "also": [
+        {
+          "quote": "KAIST offers a comprehensive scholarship package, comprising full tuition coverage for four semesters (Master’s), ten semesters (Master’s-Ph.D. Integrated), and eight semesters (Ph.D.). | Decisions on admission and scholarships are made independently. You may be offered admission to KAIST with or without a scholarship",
+          "url": "https://admission.kaist.ac.kr/wz/api/board/44/2279/download/0"
+        }
+      ]
+    },
+    "entry_route": {
+      "code": "Direct from bachelor's",
+      "value": "For Fall 2027 international admissions, the Department of Mathematical Sciences offers Master's and Master's-Ph.D. Integrated degrees (open to applicants holding a bachelor's or higher degree), without a standalone Ph.D. intake listed in Fall 2027 (note: standalone Ph.D. exists in the College of Natural Sciences curriculum and was offered in Spring 2027).",
+      "quote": "- Master’s or Master’s-Ph.D. Integrated programs: a bachelor’s or higher degree | Mathematical Sciences",
+      "url": "https://admission.kaist.ac.kr/wz/api/board/44/2279/download/0",
+      "also": [
+        {
+          "quote": "Bachelor’s degree or equivalent standard by the start of your course for the Master’s or Master’s-Ph.D. degree program application",
+          "url": "https://admission.kaist.ac.kr/intl-graduate/Admission/Eligibility"
+        },
+        {
+          "quote": "Mathematical Sciences | PhD | 66 | Integrated | 66",
+          "url": "https://natsci.kaist.ac.kr/eng/sub030203"
+        }
+      ]
+    }
+  },
+  "notes": "Official Fall 2027 Guide research areas explicitly cover Algebra & Algebraic Geometry, Analysis & PDEs, Computational Mathematics, Discrete Mathematics, Geometry & Topology, Biomathematics, Mathematics for AI, Number Theory, Probability, and Statistics (KAIST has no standalone Department of Statistics; Statistical & Data Science also runs in Industrial & Systems Engineering). Note: Fall 2027 International Guide lists Master's and Master's-Ph.D. Integrated only (no standalone Ph.D. column mark, unlike Spring 2027). College of Natural Sciences also houses the Graduate School of AI for Math (https://ai4math.kaist.ac.kr/en/, not separately listed in the Fall 2027 international guide).",
+  "name": "Mathematical Sciences, Master's-Ph.D. Integrated"
+}

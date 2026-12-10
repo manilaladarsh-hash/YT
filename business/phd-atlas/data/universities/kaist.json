@@ -1,0 +1,77 @@
+{
+  "id": "kaist",
+  "institution": "Korea Advanced Institute of Science and Technology (KAIST)",
+  "country": "South Korea",
+  "region": "Daejeon",
+  "grad_page": "https://admission.kaist.ac.kr/intl-graduate",
+  "checked": "2026-12-10",
+  "fields": {
+    "app_fee": {
+      "code": "80 USD",
+      "value": "International graduate application fee is USD 80 (non-refundable), payable online by credit card or international bank transfer. Note: KAIST's College of Engineering states that the application fee is compensated upon registration for admitted Ph.D. and integrated M.S./Ph.D. students in CoE.",
+      "quote": "To finalize your online application, please pay the application fee of 80 USD. | The application fee is non-refundable.",
+      "url": "https://admission.kaist.ac.kr/wz/api/board/44/2279/download/0",
+      "also": [
+        {
+          "quote": "Note that the application fee will be compensated for all admitted PhD (and integrated MS/PhD) students upon registration.",
+          "url": "https://engineering.kaist.ac.kr/content?menu=142"
+        }
+      ]
+    },
+    "fee_waiver": {
+      "code": "Limited",
+      "value": "KAIST's Fall 2027 Application Fee Waiver Program is restricted to nationals of the 44 UN Least Developed Countries (2024 list — India is not eligible) who rank in the top 5% of their bachelor's or master's graduating class and obtain a department head recommendation during the December 1–6, 2026 request window (letter due December 10, 2026). Separately, admitted Ph.D. and integrated M.S./Ph.D. students in the College of Engineering have their application fee compensated upon registration.",
+      "quote": "Least Developed Countries (according to the UN list of LDCs in 2024) to pursue their academic dreams at KAIST. | Who is eligible to request an application fee waiver? | Applicants should be a national of the country(see the list below) | ranking in the top 5% or higher of their BS or MS class | You may submit the Application Fee Waiver Request Form during the designated period, from December 1 to December 6.",
+      "url": "https://admission.kaist.ac.kr/wz/api/board/44/2279/download/0",
+      "also": [
+        {
+          "quote": "Note that the application fee will be compensated for all admitted PhD (and integrated MS/PhD) students upon registration.",
+          "url": "https://engineering.kaist.ac.kr/content?menu=142"
+        }
+      ]
+    },
+    "gre_general": {
+      "code": "Optional",
+      "value": "GRE General is not required; KAIST lists Graduate Record Examination scores (ETS institution code 4558, reported through ETS) under optional 'Proof of Excellence' supporting documents.",
+      "quote": "8 Certificate of Employment | - Optional | 9 Proof of Excellence | Graduate Record Examination (GRE/ Code: 4558. Please report through the ETS website to be recognized)",
+      "url": "https://admission.kaist.ac.kr/wz/api/board/44/2279/download/0"
+    },
+    "toefl_min": {
+      "code": "4.5 (new scale)",
+      "value": "Minimum TOEFL iBT 4.5 on the post-January 21, 2026 1–6 scale (or 83 on the prior 0–120 scale for tests taken before January 21, 2026). Scores must be taken on or after February 5, 2025 (valid as of the online application deadline) and reported via ETS (Institutional Code: 0195 / Dept. Code: 99). TOEFL iBT Home Edition is accepted; iBT MyBest Scores and Institutional Testing Program (ITP) are not accepted. Alternatively, IELTS Academic 6.5, TOEIC Listening & Reading 720, or TEPS 326 is accepted.",
+      "quote": "TOEFL iBT | 83 (Taken before Jan 21, 2026) | 4.5(Taken on or after Jan 21, 2026) | - To report online, Institutional Code: 0195/ Dept. Code: 99 | - Home Edition is accepted. | - iBT MyBest Scores are NOT accepted.",
+      "url": "https://admission.kaist.ac.kr/intl-graduate/Admission/Eligibility",
+      "also": [
+        {
+          "quote": "Recognized English language proficiency tests taken on or after February 5, 2025. | Test scores from the Institutional Testing Program (ITP) are NOT accepted.",
+          "url": "https://admission.kaist.ac.kr/wz/api/board/44/2279/download/0"
+        }
+      ]
+    },
+    "ielts_min": {
+      "code": "6.5",
+      "value": "Minimum IELTS Academic overall band score of 6.5 (taken on or after February 5, 2025 and valid as of the online application deadline). IELTS Online is accepted; IELTS One Skill Retake is not accepted. Alternatively, TOEFL iBT 4.5/83, TOEIC 720, or TEPS 326 is accepted.",
+      "quote": "IELTS Academic | 6.5 band | - IELTS Online is accepted. | - IELTS One Skill Retake is NOT accepted.",
+      "url": "https://admission.kaist.ac.kr/intl-graduate/Admission/Eligibility",
+      "also": [
+        {
+          "quote": "Academic Type Only | Overall Band Score | IELTS 6.5 band | - IELTS Online is accepted. | - IELTS One Skill Retake is NOT accepted.",
+          "url": "https://admission.kaist.ac.kr/wz/api/board/44/2279/download/0"
+        }
+      ]
+    },
+    "english_waiver": {
+      "code": "Conditional",
+      "value": "Effective from the 2027 Fall admission cycle, applicants who physically studied and completed a Bachelor's degree or higher in English as the medium of instruction at an institution physically located in India (explicitly listed among KAIST's eligible English-MOI countries) may request an English Proficiency Test waiver by submitting a Certificate of English Medium of Instruction. Citizens or physical degree holders from 19 native-English countries and expected KAIST regular-degree graduates (Feb/Aug 2027) are also exempt.",
+      "quote": "Effective from the 2027 Fall admission cycle, you may request a waiver of the EPT score requirement if you meet one of the following conditions: | You do not need to provide an EPT score if you have physically studied and completed a qualification equivalent to a Bachelor’s degree or higher in English as the medium of instruction from an institution located in the following countries: | A certificate proving the medium of instruction must be submitted (i.e., Certificate of English Medium of Instruction) | Micronesia, Fiji, Gambia, Ghana, India, Kenya",
+      "url": "https://admission.kaist.ac.kr/intl-graduate/Admission/Eligibility",
+      "also": [
+        {
+          "quote": "You do not need to provide an EPT score if you have physically studied and completed a qualification equivalent to a Bachelor’s degree or higher in English as the medium of instruction from an institution located in one of the following countries: | A certificate proving the medium of instruction must be submitted. | Botswana, Burundi, Cameroon, Cook Islands, Eswatini, Ethiopia, Fiji, Gambia, Ghana, India",
+          "url": "https://admission.kaist.ac.kr/wz/api/board/44/2279/download/0"
+        }
+      ]
+    }
+  },
+  "notes": "QS WUR 2027 #65. Main campus in Daejeon (with Kim Jaechul Graduate School of AI and College of Business also operating facilities in Seoul). Covers 15 STEM PhD/Integrated program records spanning 17 of 18 Atlas fields (astronomy via Department of Physics; statistics via Department of Mathematical Sciences; no Earth/Planetary Sciences PhD at KAIST). Fall 2027 International Graduate Admissions consolidated into a single cycle: online application January 7 (10:00 AM) – February 5 (5:00 PM KST), 2027; recommendation letters due February 12, 2027; decisions May 28, 2027; semester starts August 30, 2027. Spring 2027 entry closed September 1, 2026. Multiple applications within a single term are strictly prohibited. AY 2027 tuition is KRW 9,559,000/semester for all STEM departments; 94% of international students receive the KAIST Scholarship (full tuition for 8 Ph.D. / 10 Integrated semesters + National Health Insurance + monthly research stipend). Indian 3-year bachelor's holders may apply if they submit an official university or Ministry of Education certificate confirming direct eligibility for a master's program in India without additional study (per KAIST FAQ)."
+}

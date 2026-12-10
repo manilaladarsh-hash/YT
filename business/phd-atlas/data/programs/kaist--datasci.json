@@ -1,0 +1,71 @@
+{
+  "id": "kaist--datasci",
+  "university": "kaist",
+  "field": "datasci",
+  "also_fields": [],
+  "department": "College of Engineering — Graduate School of Data Science (GSDS)",
+  "program_page": "https://gsds.kaist.ac.kr/eng/admission",
+  "checked": "2026-12-10",
+  "fields": {
+    "deadline": {
+      "code": "2027-02-05",
+      "value": "February 5, 2027 (5:00 PM KST; online application window January 7, 10:00 AM – February 5, 5:00 PM KST, 2027; single Fall 2027 International Graduate Admissions cycle). Recommendation letters are due February 12, 2027; decisions are announced May 28, 2027; Fall semester begins August 30, 2027 (Spring 2027 entry closed September 1, 2026; GKS University Track opens in February 2027).",
+      "quote": "2027 Fall International Graduate Admission Application Guide | Online Application January 7 – February 5, 2027 | Decision Announcement May 28, 2027 | January 7, 10 AM – February 5, 5 PM",
+      "url": "https://admission.kaist.ac.kr/wz/api/board/44/2279/download/0",
+      "also": [
+        {
+          "quote": "Application Dates for the 2027 Entries | Spring 2027 Entry: August 18 – September 1, 2026 | Fall 2027 Entry: January 7 - February 5, 2027",
+          "url": "https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines"
+        }
+      ]
+    },
+    "gre_subject": {
+      "code": "No subject test",
+      "value": "No ETS GRE Subject Test exists for this field (ETS offers Subject Tests only in Mathematics, Physics, and Psychology).",
+      "quote": "The GRE Subject Tests in Mathematics, Physics and Psychology measure undergraduate achievement in a particular field of study",
+      "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
+    },
+    "supervisor": {
+      "code": "Recommended",
+      "value": "Entering a prospective advisor's name is not mandatory on KAIST's international graduate application form, but for Master's-Ph.D. Integrated and Doctoral applicants KAIST strongly recommends contacting a prospective faculty advisor beforehand and listing their name in the application.",
+      "quote": "Although it is not mandatory to enter a prospective advisor’s name in the application form, many departments require Master’s applicants to contact faculty members in advance. For Master’s-Ph.D. integrated and Doctoral program applicants, it is strongly recommended to contact a faculty advisor beforehand and indicate their name in the application.",
+      "url": "https://admission.kaist.ac.kr/wz/api/board/44/2279/download/0",
+      "also": [
+        {
+          "quote": "For Master’s-Ph.D. integrated and Doctoral applicants, it is strongly recommended to contact a faculty advisor beforehand and include their name in the application.",
+          "url": "https://admission.kaist.ac.kr/wz/api/board/44/2278/download/0"
+        }
+      ]
+    },
+    "funding": {
+      "code": "Typical",
+      "value": "94% of KAIST international students receive the KAIST Scholarship (selected in Step 1 of the online application; admission and scholarship decisions are independent). It covers full tuition (8 semesters Ph.D., 10 semesters Master's-Ph.D. Integrated), National Health Insurance, and a monthly research stipend varying by department and advisor. KAIST Scholarship applicants are automatically considered for competitive KGPS (KRW 1,000,000/month for 4 semesters, Master's/Integrated) and KPS (KRW 300,000/month for 8 Ph.D. semesters); GKS is also available. College of Engineering financial support: In ISE and GSDS, the guaranteed minimum monthly income from all sources is KRW 1.1 million for Ph.D. students (actual minimum was KRW 1.5 million in Spring 2023), and GSDS's admission page notes all students are supported by KAIST Scholarship. CoE-wide Ph.D. stipends average over KRW 1,700,000/month (mainly via advisor RAs), and CoE reimburses the application fee upon registration for admitted Ph.D. and integrated M.S./Ph.D. students.",
+      "quote": "The KAIST Scholarship covers full tuition fees and provides stipends, benefiting 94% of our international student body. | Benefits: Full tuition coverage, national health insurance, and a monthly stipend (dependent on research involvement) | KAIST Global Presidential Scholarship (KGPS) | Benefits: Full tuition coverage and a monthly stipend of 1,000,000 KRW for 4 regular semesters | KAIST Prestige Scholarship for International Ph.D. Students(KPS) | Benefits: Full tuition coverage and a monthly stipend of 300,000 KRW for 8 regular semesters",
+      "url": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship",
+      "also": [
+        {
+          "quote": "KAIST offers a comprehensive scholarship package, comprising full tuition coverage for four semesters (Master’s), ten semesters (Master’s-Ph.D. Integrated), and eight semesters (Ph.D.). | Decisions on admission and scholarships are made independently. You may be offered admission to KAIST with or without a scholarship",
+          "url": "https://admission.kaist.ac.kr/wz/api/board/44/2279/download/0"
+        },
+        {
+          "quote": "Tuition exemption for 4 semesters (MS) / 10 semesters (MS-PhD Integrated) / 8 semesters (PhD) | Note that the application fee will be compensated for all admitted PhD (and integrated MS/PhD) students upon registration. | In the Department of Industrial & Systems Engineering (ISE) and the Graduate School of Data Science (GSDS), the guaranteed minimum monthly income (including stipends and scholarships from all sources) is 1.1 million KRW for a Ph.D. student",
+          "url": "https://engineering.kaist.ac.kr/content?menu=142"
+        }
+      ]
+    },
+    "entry_route": {
+      "code": "Either",
+      "value": "For Fall 2027 international admissions, the Graduate School of Data Science offers Master's, Master's-Ph.D. Integrated (from bachelor's or higher), and Ph.D. (from master's or higher) tracks.",
+      "quote": "- Master’s or Master’s-Ph.D. Integrated programs: a bachelor’s or higher degree | - Doctoral programs: a master’s or higher degree | Graduate School of Data Science",
+      "url": "https://admission.kaist.ac.kr/wz/api/board/44/2279/download/0",
+      "also": [
+        {
+          "quote": "Master's : 00 students | Ph.D. : 00 students",
+          "url": "https://gsds.kaist.ac.kr/eng/admission"
+        }
+      ]
+    }
+  },
+  "notes": "GSDS (Daejeon campus, affiliated with Industrial & Systems Engineering) covers Data Science, Artificial Intelligence, Machine Learning, Big Data, Data Mining, Knowledge Modeling, HCI/HDI, and Intelligent Decision Support. Major companion KAIST AI/ML PhD schools open in Fall 2027 (all offering M.S., Integrated, and Ph.D. on the same Feb 5, 2027 deadline): Kim Jaechul Graduate School of Artificial Intelligence (https://gsai.kaist.ac.kr/academics/ — CoE avg Ph.D. salary KRW 2.3M/month; also hosts KAIST-KIST AI Robotics Ph.D.), and KAIST's College of AI departments: AI Computing (https://aicollege.kaist.ac.kr/aic), AI Systems (https://aicollege.kaist.ac.kr/ais), AX / AI Transformation (https://aicollege.kaist.ac.kr/ax), and AI & Futures Studies (https://aicollege.kaist.ac.kr/fx).",
+  "name": "Data Science, Ph.D. / Master's-Ph.D. Integrated"
+}
