@@ -1,0 +1,47 @@
+{
+  "id": "kyoto",
+  "institution": "Kyoto University",
+  "country": "Japan",
+  "region": "Kyoto",
+  "grad_page": "https://www.kyoto-u.ac.jp/en/education-campus/education-and-admissions/graduate-degree-programs/graduate-schools2",
+  "checked": "2026-12-10",
+  "fields": {
+    "app_fee": {
+      "code": "30000 JPY",
+      "value": "Standard Kyoto University graduate entrance examination fee is JPY 30,000 (plus online payment processing charge), paid at application; the Graduate School of Biostudies Global Frontier in Life Science international doctoral track charges JPY 10,000 and overrides this centrally.",
+      "quote": "Graduate students 535,800 267,900 282,000 30,000 | The Entrance examination fee should be paid at the time an application for admission is submitted.",
+      "url": "https://www.kyoto-u.ac.jp/en/current/how-to/tuition/tuition-and-fees"
+    },
+    "fee_waiver": {
+      "code": "Limited",
+      "value": "Japanese Government (MEXT) Scholarship recipients are exempt from examination, admission, and tuition fees (typically reimbursed after enrollment, or waived upfront for MEXT Embassy-recommended second-screening passers at Science); Disaster Relief Act exemptions and continuing Kyoto University Master's exemptions also apply, but no general need-based examination fee waiver exists for self-financed international applicants.",
+      "quote": "Examination, admission, and tuition fees are exempted",
+      "url": "https://www.kyoto-u.ac.jp/en/education-campus/procedures/scholarships/mext"
+    },
+    "gre_general": {
+      "code": "Not stated",
+      "value": "Kyoto University sets no university-wide GRE General policy; screening is run independently by each Graduate School (typically via oral/written subject exams, document review, and English test scores), and none of the 2027 STEM doctoral guidelines state a GRE General requirement.",
+      "quote": "",
+      "url": "https://www.kyoto-u.ac.jp/en/education-campus/education-and-admissions/graduate-degree-programs/how-to-apply"
+    },
+    "toefl_min": {
+      "code": "Not stated",
+      "value": "Kyoto University sets no university-wide minimum TOEFL score; each Graduate School sets its own rule (for example, Medicine 4-year and Public Health list a baseline standard of TOEFL iBT Band Score 3.5 / former 60 without precluding lower scores, Science Chemistry/Biophysics exempt the written English test at 4.5 / former 80, Informatics Data Science conducts no English test, and other schools specify no numerical cutoff).",
+      "quote": "",
+      "url": "https://www.kyoto-u.ac.jp/en/education-campus/education-and-admissions/graduate-degree-programs/how-to-apply"
+    },
+    "ielts_min": {
+      "code": "Not stated",
+      "value": "Kyoto University sets no university-wide minimum IELTS score; IELTS Academic acceptance varies by Graduate School (accepted in Biostudies, GSGES, Informatics IST, Engineering Civil and Materials, and for written-exam exemption at 6.0 in Science Chemistry/Biophysics; explicitly not accepted in Medicine and Engineering Mechanical, Micro, and Chemical Science & Engineering).",
+      "quote": "",
+      "url": "https://www.kyoto-u.ac.jp/en/education-campus/education-and-admissions/graduate-degree-programs/how-to-apply"
+    },
+    "english_waiver": {
+      "code": "Not stated",
+      "value": "English-test waiver rules are set separately by each Graduate School rather than centrally; schools requiring TOEFL/IELTS/TOEIC either require scores from all applicants including native speakers (Medicine, GSGES, Informatics IST) or exempt native English speakers only (Biostudies and Engineering Civil, Mechanical, Micro, Materials, and Chemical Science & Engineering), so an English-medium Indian degree does not waive required English scores.",
+      "quote": "",
+      "url": "https://www.kyoto-u.ac.jp/en/education-campus/education-and-admissions/graduate-degree-programs/how-to-apply"
+    }
+  },
+  "notes": "QS WUR 2027 #64. Covers all 18 STEM PhD fields across the Graduate Schools of Science, Engineering, Informatics, Biostudies, Medicine, and Global Environmental Studies (Yoshida and Katsura campuses in Kyoto). Graduates of overseas universities must complete the Admissions Assistance Office (AAO) online preliminary review 2-3 months before Graduate School deadlines. Standard graduate admission fee is JPY 282,000 and annual tuition is JPY 535,800 (JPY 267,900/semester). Approximately 50% of doctoral students receive financial assistance equivalent to tuition fees; MEXT University Recommendation (General Program) is discontinued from AY2027, leaving MEXT Embassy Recommendation, school-specific Special Selections (e.g. GSGES IEMP), and competitive DoGS SPRING grants (JPY 2.56M/yr + half tuition waiver)."
+}

@@ -1,0 +1,72 @@
+{
+  "id": "kyoto--cs",
+  "university": "kyoto",
+  "field": "cs",
+  "also_fields": [],
+  "department": "Graduate School of Informatics — Department of Informatics, Intelligence Science and Technology Course (International Program)",
+  "program_page": "https://www.i.kyoto-u.ac.jp/en/course/ist/",
+  "checked": "2026-12-10",
+  "fields": {
+    "deadline": {
+      "code": "2026-12-22",
+      "value": "December 22, 2026 at 5:00 pm JST (online registration, fee payment, and transcript mailing window December 9-22, 2026) for October 2027 Doctoral Program admission (February 2027 exam; also applies to April 2027 Supplementary Round). Eligibility Screening for non-standard degrees closes December 7, 2026, and overseas-university graduates must complete AAO verification well in advance of December 22, 2026.",
+      "quote": "Application Period: Wednesday, December 9 to Tuesday, December 22, 2026, at 5:00 p.m. JST",
+      "url": "https://www.i.kyoto-u.ac.jp/assets/pdf/admission/application/doctor-r9-10-en.pdf",
+      "time_sensitive": "2026-12-07",
+      "also": [
+        {
+          "quote": "applicants should send the documents below to the Student Affairs Division of the School (1st floor, Research Bldg. No. 8) no later than 5:00 p.m. on Monday, December 7, 2026.",
+          "url": "https://www.i.kyoto-u.ac.jp/assets/pdf/admission/application/doctor-r9-10-en.pdf"
+        }
+      ]
+    },
+    "gre_subject": {
+      "code": "No subject test",
+      "value": "No ETS GRE Subject Test exists for this field (ETS offers Subject Tests only in Mathematics, Physics, and Psychology).",
+      "quote": "The GRE Subject Tests in Mathematics, Physics and Psychology measure undergraduate achievement in a particular field of study",
+      "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
+    },
+    "english_waiver": {
+      "code": "No",
+      "value": "Applicants must upload TOEFL iBT (including Home Edition; evaluated on the conventional 0-120 scale through AY2027/March 2028), TOEIC L&R, or IELTS Academic taken within 2 years (unsubmitted score receives zero points). Only current/graduated Kyoto University Informatics Master's students are exempt, so an English-medium Indian degree does not waive the test.",
+      "quote": "If applicants do not submit a score record of one of the above tests, the School will record their English examination score as zero point. | Applicants currently enrolled in or who have completed a master’s program at the Graduate School of Informatics, Kyoto University, are exempt from submitting TOEFL/TOEIC/IELTS scores.",
+      "url": "https://www.i.kyoto-u.ac.jp/assets/pdf/admission/application/doctor-r9-10-en.pdf"
+    },
+    "supervisor": {
+      "code": "Required",
+      "value": "Doctoral applicants must contact a prospective faculty member in their chosen Application Group before applying, and overseas-university graduates must complete mandatory AAO educational background verification prior to online application registration (enter 'Undecided' for advisor on the AAO form).",
+      "quote": "Doctoral Program: You must contact a faculty member before applying.",
+      "url": "https://www.i.kyoto-u.ac.jp/assets/pdf/admission/application/FAQ_en.pdf",
+      "also": [
+        {
+          "quote": "Applicants who have graduated (or are expected to graduate) from a university outside Japan and wish to enroll as graduate students in the Graduate School of Informatics, Kyoto University, must apply for educational background verification through the Kyoto University Admissions Assistance Office (AAO) prior to completing the application procedure.",
+          "url": "https://www.i.kyoto-u.ac.jp/assets/pdf/admission/application/doctor-r9-10-en.pdf"
+        }
+      ]
+    },
+    "funding": {
+      "code": "Competitive",
+      "value": "PhD funding is competitive rather than guaranteed at admission; options include Kyoto University DoGS SPRING grants (JPY 2,560,000/year: JPY 2,160,000 research incentive + JPY 400,000 research grant, plus half tuition exemption; open to international D1 students), MEXT Scholarships (JPY 145,000/month + JPY 3,000 Kyoto City allowance and fee exemption via Embassy Recommendation, as University Recommendation General Program is discontinued from AY2027), JSPS fellowships, tuition exemptions, and private foundation scholarships.",
+      "quote": "As part of the DoGS SPRING Program, outstanding doctoral students will be selected from existing frameworks such as graduate schools and research laboratories, and research grants and other support will be provided. | Research grant annual amount: 2,160,000 yen",
+      "url": "https://www.kugs.k.kyoto-u.ac.jp/en/tuition/support/",
+      "also": [
+        {
+          "quote": "There are no age restrictions, and international students are also eligible. | (1) 2.56 million yen per year (2.16 million yen for research incentive grant + 0.4 million yen for research grant)",
+          "url": "https://www.kugd.k.kyoto-u.ac.jp/wp-content/uploads/2026/02/EnRC_00_youkou_2026spring.pdf"
+        },
+        {
+          "quote": "Doctoral students 145,000 yen | The University Recommendation (General Program), a scheme for prospective graduate and research students, is expected to be discontinued starting in the 2027 academic year in accordance with MEXT policy.",
+          "url": "https://www.kyoto-u.ac.jp/en/education-campus/procedures/scholarships/mext"
+        }
+      ]
+    },
+    "entry_route": {
+      "code": "Master's usually required",
+      "value": "Requires a Master's or professional degree (or foreign equivalent) by September 30, 2027 for October 2027 entry; bachelor's graduates qualify only via advance Eligibility Screening (deadline Dec 7, 2026) with >= 2 years of research experience or age >= 24.",
+      "quote": "Applicants who have a master's degree, a master's-level professional degree, or a juris doctor (JD) degree awarded by a Japanese graduate school. | Applicants who have completed a program equivalent to the Master's Program or Professional Degree Program of the Graduate Schools of Kyoto University in foreign countries",
+      "url": "https://www.i.kyoto-u.ac.jp/assets/pdf/admission/application/doctor-r9-10-en.pdf"
+    }
+  },
+  "notes": "Official English-taught International Program allowing doctoral completion exclusively in English (AI, ML, NLP, Computer Vision, Algorithms & Optimization, Speech, HCI, Bioinformatics, Cognitive/Neuroinformatics). Entrance exam (in-person at Kyoto University; Feb 8-9, 2027) comprises a specialized short essay (100 pts, English allowed), oral exam (200 pts), and TOEFL/TOEIC/IELTS (100 pts; TOEFL evaluated on 0-120 scale through March 2028). Companion English-taught CS International Programs in the same Department of Informatics (same Dec 22, 2026 deadline): Communications and Computer Engineering Course (Algorithms, Complexity, PL/Software, Distributed Systems, Cybersecurity, HPC, Quantum Computing; TOEFL/TOEIC only, no IELTS) and Social Informatics Course. Separate Overseas AO Admission (10,000 JPY fee, document/online-interview screening) ran in April 2026 for October 2026 entry; 2027 AO dates not yet posted.",
+  "name": "Intelligence Science and Technology (International Program / Computer Science), Ph.D."
+}
