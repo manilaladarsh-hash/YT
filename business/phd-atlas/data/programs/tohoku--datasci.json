@@ -1,0 +1,55 @@
+{
+  "id": "tohoku--datasci",
+  "university": "tohoku",
+  "field": "datasci",
+  "also_fields": [],
+  "department": "Graduate School of Information Sciences (GSIS) — DAIF (Developing Adaptive Professionals to Apply Data Science and AI across Interdisciplinary Fields)",
+  "program_page": "https://sgpis.is.tohoku.ac.jp/daif/",
+  "checked": "2026-12-10",
+  "fields": {
+    "deadline": {
+      "code": "2026-12-23",
+      "value": "December 23, 2026 at 23:59 JST (application period December 14-23, 2026; application fee payment due January 5, 2027; Zoom interviews January 12-22, 2027) for October 1, 2027 Fall enrollment.",
+      "quote": "Application Period December 14–23, 2026 | Application Deadline December 23, 2026 (by 23:59 JST)",
+      "url": "https://sgpis.is.tohoku.ac.jp/daif/downloads/daif-2027-application-guidelines.pdf"
+    },
+    "gre_subject": {
+      "code": "No subject test",
+      "value": "No ETS GRE Subject Test exists for this field (ETS offers Subject Tests only in Mathematics, Physics, and Psychology).",
+      "quote": "The GRE Subject Tests in Mathematics, Physics and Psychology measure undergraduate achievement in a particular field of study",
+      "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
+    },
+    "english_waiver": {
+      "code": "Conditional",
+      "value": "English-medium Indian degrees qualify to satisfy DAIF's English requirement by submitting Option [B]: an official certificate confirming English was the primary language of instruction for the most recent degree program (though submitting Option [A] — CEFR B2+ score from TOEFL iBT, IELTS, or 4-skill TOEIC — is strongly recommended for non-native speakers; native speakers require none).",
+      "quote": "Have completed, or be expected to complete, their previous degree program in a curriculum where English was the primary language of instruction. | [B] An official certificate confirming that English was the primary language of instruction for your most recent degree program.",
+      "url": "https://sgpis.is.tohoku.ac.jp/daif/downloads/daif-2027-application-guidelines.pdf"
+    },
+    "supervisor": {
+      "code": "Required",
+      "value": "Applicants must contact a prospective GSIS professor or associate professor directly by email and obtain a signed 'Letter of Acceptance' (Form A) before submitting their DAIF application.",
+      "quote": "First, find prospective academic advisor in GSIS and contact them directly via email to request their formal consent to supervise you. Then, you must request and obtain a letter of acceptance confirming that a professor or an associate professor agrees to serve as your academic advisor",
+      "url": "https://sgpis.is.tohoku.ac.jp/daif/downloads/daif-2027-application-guidelines.pdf"
+    },
+    "funding": {
+      "code": "Typical",
+      "value": "DAIF is a MEXT University Recommendation Special Selection program (up to 4 M+D slots at JPY 146,000/month during the 2-year Master's + limited 3-year D-track slots at JPY 147,000/month, covering application fee refund, entrance/tuition exemption, and airfare; note M+D doctoral MEXT extension is not guaranteed). Self-funded or non-MEXT doctoral enrollees qualify for the TU-AGS LEAP Standard Track stipend (JPY 1,272,000/yr, no intl tuition waiver) or competitive LEAP DP-Track (e.g., Graduate Program in Data Science GP-DS: JPY 2,400,000/yr + full tuition waiver).",
+      "quote": "Currently Tohoku University offers research grants to most doctoral students. | Monthly stipend: 147,000 JPY* for the 3-year of doctoral program in the D track",
+      "url": "https://sgpis.is.tohoku.ac.jp/daif/downloads/daif-2027-application-guidelines.pdf",
+      "also": [
+        {
+          "quote": "① Incentive Stipend (Standard Track): All eligible doctoral students (subject to conditions*) receive JPY 1,272,000 per year. | ② Incentive Stipend (DP-Track): Exceptionally outstanding students affiliated with the graduate degree programs receive JPY 2,400,000 per year.",
+          "url": "https://pgd.tohoku.ac.jp/data/r8/LEAP_E20260930.pdf"
+        }
+      ]
+    },
+    "entry_route": {
+      "code": "Either",
+      "value": "DAIF admits both bachelor's graduates (16 years of formal education by Sept 30, 2027) into the 5-year Integrated Master's & Doctoral (M+D) track and Master's graduates (or 2+ years research / age 24+ via individual screening) directly into the 3-year Doctoral (D) track.",
+      "quote": "The DAIF program is an integrated 5-year graduate program, combining a 2-year master’s program with a 3-year doctoral program. | For Applicants to the Integrated 5-year Graduate Program (M+D Track): a. Those who have graduated, or are expected to graduate, from a university, completing a total of 16 years of school education by September 30, 2027 | For Applicants to the 3-year Doctoral Program (D Track): a. Those who hold a master’s degree, or are expected to earn one by September 30, 2027.",
+      "url": "https://sgpis.is.tohoku.ac.jp/daif/downloads/daif-2027-application-guidelines.pdf"
+    }
+  },
+  "notes": "Brand-new Fall 2027 MEXT Special Graduate Program in GSIS succeeding DSP, DSPII, AIQDS, and NIFS. Requires minimum GPA Evaluation Point of 2.30/3.00 and English proficiency at CEFR B2+ (TOEFL iBT / IELTS / 4-skill TOEIC L&R+S&W) or official MOI certificate; no specific TOEFL/IELTS numerical score is printed. Remote Zoom interview Jan 12-22, 2027; DAIF results late Feb 2027; credit card payment of JPY 30,000 fee (refunded to MEXT recipients). Also integrates with the university-wide Graduate Program in Data Science (GP-DS, LEAP DP-Track).",
+  "name": "Data Science & AI (DAIF, GSIS), Ph.D."
+}
