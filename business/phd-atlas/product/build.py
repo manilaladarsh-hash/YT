@@ -353,7 +353,9 @@ def explorer_payload(recs):
         progs.append({"i": r["id"], "u": r["uni"], "f": r["field"], "a": r["also_fields"], "d": r["department"],
                       "n": r["name"], "p": u(r["program_page"]), "k": r["checked"], "x": own, "o": r["notes"],
                       "inr": fee_inr(r), "usd": round(usd) if usd is not None else None})
-    fx = {"date": FX["date"], "source": FX["source"], "usd_inr": round(FX["cad_per_unit"]["USD"] / FX["cad_per_unit"]["INR"], 2)}
+    fx = {"date": FX["date"], "source": FX["source"],
+          "usd_inr": round(FX["cad_per_unit"]["USD"] / FX["cad_per_unit"]["INR"], 2),
+          "rates": FX["cad_per_unit"]}
     lean = {"version": VERSION, "title": TITLE, "checked": max(r["checked"] for r in recs), "fx": fx,
             "taxonomy": TAXONOMY["fields"], "groups": TAXONOMY["groups"], "urls": urls, "unis": unis, "programs": progs}
     return lean, {"u": uni_detail, "p": prog_detail}
