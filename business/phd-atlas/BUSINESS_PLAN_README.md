@@ -1,6 +1,6 @@
 # STEM PhD Atlas 2027: business plan and research handoff
 
-**Status as of 2026-12-10 (UTC).** After testing v1.2 (physics only), the owner asked for a full overhaul before launch and for **every STEM field** [D, 2026-10-22]. The STEM edition (v2.0) is being researched and built; **launch is paused until the release gate in §2 passes**. A Gemini deep-research audit was checked claim by claim, and the changes are in `research/AUDIT_RESPONSE.md`. There are **zero customers, sales, revenue and testimonials**. Every number below is labelled as one of:
+**Status as of 2026-12-17 (UTC).** After testing v1.2 (physics only), the owner asked for a full overhaul before launch and for **every STEM field** [D, 2026-10-22]. The STEM edition (v2.0) is being researched and built; **launch is paused until the release gate in §2 passes**. A Gemini deep-research audit was checked claim by claim, and the changes are in `research/AUDIT_RESPONSE.md`. There are **zero customers, sales, revenue and testimonials**. Every number below is labelled as one of:
 
 - **[F] fact:** verified, with a source and date in §16;
 - **[E] estimate or assumption:** not verified;
@@ -25,7 +25,7 @@ The research questions where your work would change the plan most are in **§13*
 
 ## 1. One-paragraph summary
 
-**STEM PhD Atlas 2027** is a downloadable kit for international, mostly Indian, students applying to PhD programs in **any STEM field** (physics, astronomy, chemistry, materials, maths, statistics, computer science, data science and AI, biology, biomedical sciences, neuroscience, earth and environmental science, and five engineering fields) for 2027 entry. It covers 404 universities (4,170 programs across 18 fields; 20% Not stated) in the **US, the UK, continental Europe, Canada, Australia & NZ, and Asia (Singapore, Hong Kong, South Korea & Japan)**. Other directories don't collect the rules that trip international applicants up, so the Atlas does:
+**STEM PhD Atlas 2027** is a downloadable kit for international, mostly Indian, students applying to PhD programs in **any STEM field** (physics, astronomy, chemistry, materials, maths, statistics, computer science, data science and AI, biology, biomedical sciences, neuroscience, earth and environmental science, and five engineering fields) for 2027 entry. It covers 404+ universities (4,170+ programs across 18 fields) across **6 world regions: the US, the UK, continental Europe, Canada, Australia & NZ, and Asia & Middle East (Japan, Hong Kong, South Korea, Singapore, Taiwan & Saudi Arabia)**. Other directories don't collect the rules that trip international applicants up, so the Atlas does:
 - international fee waivers;
 - whether an English-medium Indian degree waives TOEFL or IELTS;
 - whether the GRE General or the field's GRE Subject test is required this cycle;
@@ -34,7 +34,7 @@ The research questions where your work would change the plan most are in **§13*
 - whether funding is guaranteed;
 - deadlines.
 
-Every value carries the exact official sentence it came from, the link and the check date. It is sold on **Gumroad** for **$5**. Gumroad's purchasing-power pricing brings that to **about ₹190 in India**, and Indian buyers can pay by **UPI**. A **$20 batch licence** covers up to 30 students. There is a **free 12-program sample** across fields as the lead magnet, and a free copy for any student who can't pay. Alumni abroad can **sponsor a batch** by buying the batch licence at full price.
+Every value carries the exact official sentence it came from, the link and the check date. It is sold on **Gumroad** for **$5**. Gumroad's purchasing-power pricing brings that to **about ₹190 in India**, and Indian buyers can pay by **UPI**. A **$20 batch licence** covers up to 30 students. There is a **free 12-program sample** across fields and regions as the lead magnet, and a free copy for any student who can't pay. Alumni abroad can **sponsor a batch** by buying the batch licence at full price.
 
 ---
 
@@ -42,15 +42,15 @@ Every value carries the exact official sentence it came from, the link and the c
 
 | Item | State |
 |---|---|
-| Dataset | **Schema 2.0, two levels:** a university record holds the graduate-school rules (fee, fee waiver, GRE General, TOEFL and IELTS minimums, English waiver for Indian degrees); a program record per field holds the department's rules (deadline, GRE Subject, supervisor-first, funding, entry route) and any override. The frozen list has 412 universities and 18 fields (404 universities and 4,170 programs covered; 20% Not stated). One research agent per university writes to `data/staging/`; each university is reviewed and promoted. `python3 scripts/coverage.py` shows live progress. |
+| Dataset | **Schema 2.0, two levels:** a university record holds the graduate-school rules (fee, fee waiver, GRE General, TOEFL and IELTS minimums, English waiver for Indian degrees); a program record per field holds the department's rules (deadline, GRE Subject, supervisor-first, funding, entry route) and any override. The university list has 412 universities and 18 fields (404+ universities and 4,170+ programs covered across 6 world regions). Research agents write to `data/staging/`; each batch is validated, reviewed, and promoted via `scripts/promote.py`. `python3 scripts/coverage.py --gate` shows live progress. |
 | Release gate | ≥180 universities, ≥12 fields, every quote verified, Not stated under 15% overall and under 25% in every field with 30+ programs, explorer tests on desktop and phone, explorer ≤5 MB and loading in under 2 s on a 4× slower CPU, PDFs clean. `python3 scripts/coverage.py --gate`. |
-| Verification | A script checks that every quote appears verbatim on the cached official page (0 errors required at both levels). Pages that block automated reads (Oxford, UCL, Michigan) can be saved by the owner in a browser and imported with `scripts/import_saved_page.py`. |
-| Product | Offline explorer (HTML), planner workbook (XLSX), CSV, Playbook (PDF), START-HERE (PDF), licence, and a free sample (PDF). Built into a ZIP by `product/build.py`. |
-| Tests | 24 automated end-to-end tests: data checks, ZIP contents, PDFs (START-HERE one page, sample ≤3 pages), the explorer in a real browser with the network blocked (the fit engine checked against the written rules for a fixture applicant, My plan, a valid .ics, CSV, persistence, phone layout, load time) and workbook formulas recalculated in LibreOffice. |
+| Verification | `scripts/validate_data.py --require-cache` checks that every quote appears verbatim on the cached official page (0 errors required at both levels), and `scripts/audit_quality.py` checks for generic/off-topic/anomaly pages. Pages that block automated reads (UCL, Leeds, UCSF, NUS) can be saved by the owner in a browser and imported with `scripts/import_saved_page.py`. |
+| Product | Offline Explorer v2 (HTML), planner workbook (XLSX), CSV, Playbook (PDF), START-HERE (PDF), licence, and a free sample (PDF). Built into a ZIP by `product/build.py`. |
+| Tests | Automated end-to-end and pipeline tests (`tests/test_product.py`, `tests/test_ops.py`, `tests/test_pipeline.py`, `tests/explorer_check.cjs`, `tests/explorer_features_check.cjs`): data & pipeline checks, source-watch unit tests, ZIP contents, PDFs (START-HERE one page, sample ≤3 pages), Explorer v2 in headless Chromium with the network blocked (fit engine, Compare, Saved searches, My plan, valid `.ics`, CSV, backup/restore, phone layout, 4× CPU load budget), and workbook formulas recalculated in LibreOffice. |
 | Store | Listing copy, cover images, Gumroad setup steps, emails and policies are written. **The Gumroad account doesn't exist yet** (owner action). Gumroad emails stay locked until the first $100 payout, so the receipt does the welcome (§11). |
 | Launch | Messages are drafted for WhatsApp, group posts, alumni sponsors, Reddit (no links, with a pinned profile post) and LinkedIn, all with per-channel tracking links. **Nothing has been sent.** |
-| Ops | Weekly checklist, maintenance plan, support playbook, and an owner dashboard workbook with actuals, gates, forecast, expenses and a study-permit hours log. A weekly GitHub Action re-checks every cited page (live on `main`). |
-| Repo | `manilaladarsh-hash/YT`, folder `business/phd-atlas/`. Work happens on branch `claude/magical-dirac-6pfq3g` and is merged to `main`. **The repo is still public** (R1). The paid ZIP is no longer tracked in git, but the history still holds v1.1. |
+| Ops | Weekly checklist, maintenance plan, support playbook, and an owner dashboard workbook (`ops/build_ops_workbook.py` → `Business-Dashboard.xlsx`) with actuals, gates, forecast, expenses and a study-permit hours log. A hardened weekly GitHub Action (`.github/workflows/atlas-source-watch.yml`) checks cited HTTP/PDF pages concurrently, skips browser-only URLs via `data/source_manifest.json`, posts a bounded `<55 KB` summary to the review issue, and uploads the full `report.md` artifact (active on `main` once merged). |
+| Repo | `manilaladarsh-hash/YT`, folder `business/phd-atlas/`. Active work happens on branch `claude/magical-dirac-6pfq3g` and must be merged to `main` so scheduled GitHub Actions runs pick up workflow, script, data, and manifest updates. **The repo is still public** (R1). The paid ZIP is no longer tracked in git, but the history still holds v1.1. |
 | Revenue | $0. No customers. |
 
 ---
@@ -84,7 +84,7 @@ Every value carries the exact official sentence it came from, the link and the c
 
 **Canada, a fact for the playbook, not a pivot:** since Jan 1, 2026, master's and doctoral students at public institutions need no provincial attestation letter, and IRCC targets 2-week study-permit processing for PhD applicants [F, canada.ca].
 
-**Problem.** Each program publishes its rules across 2–4 pages, and the rules international applicants most need are the hardest to find. Getting them wrong costs money (US application fees: median USD 95, about ₹9,000, in this dataset [F, computed]), missed deadlines or rejected files. Real examples from the data [F]:
+**Problem.** Each program publishes its rules across 2–4 pages, and the rules international applicants most need are the hardest to find. Getting them wrong costs money (US application fees: median USD 75, about ₹6,900, in this dataset [F, computed at 2026-12-16 FX]), missed deadlines or rejected files. Real examples from the data [F]:
 - GRE Subject tests are still required at a number of US physics, maths and chemistry programs (for example the Physics GRE at Berkeley, Caltech, Stanford and UChicago);
 - Alberta's English-exemption list includes the IITs and IISc but not the IISERs;
 - Waterloo rejects medium-of-instruction letters;
@@ -100,14 +100,14 @@ Every value carries the exact official sentence it came from, the link and the c
 
 | Component | What it does |
 |---|---|
-| `Atlas.html` | Offline single-file explorer (gzip-embedded data). **Your situation:** fields, regions, degree, GRE Subject and General plans, English route or scores, fee budget, funding need, supervisor preference. A **fit engine** marks each program Strong match / Check first / Obstacle and names the reasons; best fit sorts first. Results are cards (or a table on desktop), with fees in ₹ and deadline countdowns; tap any value to read the official quote, marked university-wide or department. **My plan:** starred programs' deadlines in date order, total fees in ₹ net of waivers, an auto-generated checklist per program, and export to calendar (.ics with a 7-day reminder), CSV and print. Light/dark theme, phone-first. |
+| `Atlas.html` | Offline single-file Explorer v2 (self-contained embedded data, zero network requests). Left filter rail + docked detail pane on desktop (Filters and Detail bottom sheets on mobile). **Your situation:** fields, regions, country multi-select, degree, GRE Subject and General plans, English route or scores (including TOEFL new scale), fee budget, funding need, supervisor preference. **Quick filters & tools:** Hide obstacles, Hide passed deadlines, multi-currency switcher (`INR`, `USD`, `EUR`, `GBP`, `CAD`, `AUD`, `Local`), side-by-side **Compare** (up to 4 programs), **Saved searches**, and JSON **Backup/Restore**. A **fit engine** marks each program Strong match / Check first / Obstacle and names the reasons; best fit sorts first. Results are cards (or a full-width table on desktop), with deadline countdowns; click any value to read the official quote, marked university-wide or department. **My plan:** starred programs with triage chips, stage tracker, deadlines in date order, total fees net of waivers, an auto-generated checklist per program, and export to calendar (`.ics` with a 7-day reminder), CSV and print. Light/dark theme, phone-first. |
 | `Atlas.xlsx` | Planner workbook. The **Shortlist** sheet auto-fills from a drop-down. There is a deadline countdown, a **Budget** sheet converting all fees to rupees (with an editable rate pre-filled from the Bank of Canada), a recommender tracker, a supervisor-outreach log with automatic follow-up dates, and a Sources sheet with every quote. |
-| `Playbook.pdf` | About 13 pages. Facts are computed from the data at build time (field-by-field admission table, GRE by field, English rules, deadlines grouped by university). It covers:<br>• late-season timeline and deadline calendar;<br>• budgeting in rupees;<br>• English tests (including TOEFL's January 2026 scale change);<br>• the GRE and GRE Subject tests by field;<br>• how each field admits PhD students (physical, mathematical, computing, life, earth and engineering sciences);<br>• the UK (funding deadlines, English rules for Indian degrees);<br>• **how the rest of Europe differs** (positions versus calls, fees, master's-first rules, funding as a job, English rules), plus **Max Planck Schools, MSCA Doctoral Networks and APS**;<br>• Australia and NZ (supervisor first);<br>• Canada (supervisor-first rules and the 2026 study-permit changes);<br>• a 6-sentence supervisor email;<br>• an SOP framework (outline only, no ghost-writing);<br>• a letter-request kit;<br>• ethical fee-waiver requests;<br>• a checklist;<br>• scam warnings. |
-| `START-HERE.pdf`, `LICENSE.txt` | Quick start, and the personal or batch licence terms. |
-| Free sample PDF | 3 pages: 12 program cards across fields and regions, chosen from the best-documented records, plus data-driven "What applicants miss", the price line and the free-copy offer. |
+| `Playbook.pdf` | About 12–13 pages. Facts are computed from the data at build time (field-by-field admission table, GRE by field, English rules, deadlines grouped by university). It covers:<br>• season timeline and deadline calendar;<br>• budgeting in rupees;<br>• English tests (including TOEFL's January 2026 scale change);<br>• the GRE and GRE Subject tests by field;<br>• how each field admits PhD students (physical, mathematical, computing, life, earth and engineering sciences);<br>• the UK (funding deadlines, English rules for Indian degrees);<br>• **how the rest of Europe differs** (positions versus calls, fees, master's-first rules, funding as a job, English rules), plus **Max Planck Schools, MSCA Doctoral Networks and APS**;<br>• Australia and NZ (supervisor first);<br>• Canada (supervisor-first rules and the 2026 study-permit changes);<br>• **Asia & Middle East** (Japan, Hong Kong, South Korea, Singapore, Taiwan, Saudi Arabia);<br>• a 6-sentence supervisor email;<br>• an SOP framework (outline only, no ghost-writing);<br>• a letter-request kit;<br>• ethical fee-waiver requests;<br>• a checklist;<br>• scam warnings. |
+| `START-HERE.pdf`, `LICENSE.txt` | Quick start (1 page), and the personal or batch licence terms. |
+| Free sample PDF | 3 pages: 12 program cards across fields and all 6 world regions, chosen from the best-documented records, plus data-driven "What applicants miss", the price line and the free-copy offer. |
 | Updates | Free for the 2027 cycle. The owner replaces the ZIP, and each buyer's receipt link and Gumroad Library serve the new file. No email is needed, which matters while Gumroad's email lock applies. |
 
-**Data method.** Program pages are fetched (plain HTTP, falling back to headless Chromium) and cached. Values are extracted with exact quotes. `scripts/validate_data.py` checks every quote appears on its cached page. `scripts/check_sources.py` runs weekly through GitHub Actions and opens an issue when a cited quote disappears.
+**Data method.** Program pages are fetched (plain HTTP, PDF extraction via `pdftotext`, falling back to headless Chromium) and cached. Values are extracted with exact quotes. `scripts/validate_data.py --require-cache` checks every quote appears verbatim on its cached page, `scripts/audit_quality.py` screens for generic/off-topic/anomaly pages, and `scripts/promote.py` promotes verified staging batches into live `data/`. `scripts/check_sources.py` runs weekly through GitHub Actions (`.github/workflows/atlas-source-watch.yml`) with concurrent HTTP/PDF checking, manifest-based skipping of browser-only pages (`data/source_manifest.json`), a bounded `<55 KB` issue summary, and a full `source-watch-report` artifact.
 
 The schema has two levels. A university record holds what the graduate school sets once (fee, fee waiver, GRE General, TOEFL, IELTS, English waiver for Indian degrees). A program record holds what each department decides (deadline, GRE Subject, supervisor rule, funding, entry route) plus any department override, which wins. Every value has a code, a plain-English value, a quote and a URL, plus optional flags: year inferred, time-sensitive, scope, and sources-conflict.
 
@@ -151,7 +151,7 @@ The schema has two levels. A university record holds what the graduate school se
 - **[F, computed]** A $20 batch licence bought abroad nets **$16.62**, as much as about 17.7 Indian personal sales. Bought from India at PPP ($8), it nets about $6.17. That's why the alumni sponsor-a-batch channel (E5) matters.
 - **[F] Email lock.** Gumroad: "You cannot send emails until you've earned $100 after fees and received a payout." This covers Workflows and update emails. At these prices, that's roughly 30–100 sales away.
 - **[D] Payments fallback.** Topmate as a second, India-only store is a last resort, used only if the India checkout test fails, and only after Topmate confirms in writing that it handles India GST for non-resident sellers. Never use an Indian gateway into an Indian bank account (NRI/FEMA).
-- **[E]** India's PPP factor (about 22 INR per international dollar) is far below the market rate (94.5 INR per USD, Bank of Canada, Oct 21, 2026) [F]. So India should get Gumroad's full 60% discount. This is **untested until the owner's account exists.** A friend in India should check the rupee price and UPI option before launch.
+- **[E]** India's PPP factor (about 22 INR per international dollar) is far below the market rate (92.11 INR per USD, Bank of Canada, Dec 16, 2026) [F]. So India should get Gumroad's full 60% discount. This is **untested until the owner's account exists.** A friend in India should check the rupee price and UPI option before launch.
 
 ---
 
@@ -259,14 +259,14 @@ Please research these, cite primary sources, and say what you would change.
 - *Q3 confirmed ₹190, and PWYW at ₹99–149 was rejected on fee math.*
 - *Q4 recommended alumni sponsorship, which was adopted.*
 - *Q5: keep Gumroad, with Topmate as a guarded fallback.*
-- *Q7: Max Planck Schools and MSCA were added; Asia is deferred.*
+- *Q7: Max Planck Schools, MSCA, and Asia & Middle East (Japan, Hong Kong, South Korea, Singapore, Taiwan, Saudi Arabia — including NUS, NTU, HKUST, KAIST, UTokyo, Kyoto, Osaka, Tohoku, ISCT, SNU, Yonsei, Korea, CUHK, HKU, PolyU, CityU, KFUPM) as well as MIT and Oxford are now in the dataset.*
 - *Q9: sell under the legal name, and the 24 h/week cap applies all year.*
 
 *Still open: Q2 (current community rules, which need a human Reddit or Telegram account), Q6 and Q8.*
 
-7. **Product priorities.** For Indian STEM applicants, which missing programs or fields matter most? Candidates:
-   - Asia: OIST, NUS, NTU, HKUST, KAIST;
-   - MIT, Oxford and the other blocked sites;
+7. **Product priorities.** For Indian STEM applicants, which remaining gaps or features matter most? Candidates:
+   - remaining queued QS Top 300 Asia/Middle East unis (e.g., POSTECH, OIST, SKKU, NTHU, Nagoya, King Saud, Khalifa);
+   - WAF-blocked sites needing manual browser saves via `import_saved_page.py` (UCL, Leeds, UCSF, NUS);
    - stipend amounts in rupee terms;
    - BS-MS recognition as a master's;
    - interview formats;
@@ -306,19 +306,21 @@ Please research these, cite primary sources, and say what you would change.
 | `research/OPPORTUNITY_RESEARCH.md` | The five-option comparison, with sources |
 | `research/AUDIT_RESPONSE.md` | Claim-by-claim check of the Gemini deep-research audit |
 | `research/VALIDATION_PLAN.md`, `research/BUSINESS_DESIGN.md`, `research/financials.py` | Gates, design, scenario model |
-| `data/programs/*.json` | One verified record per program |
-| `data/pending/` | Incomplete records |
-| `data/staging/` | Draft records from research sessions, waiting for review (not built) |
-| `data/schema.json`, `data/fx.json`, `data/source_manifest.json` | Schema, exchange rates, sources |
-| `scripts/` | `research.py` (fetch and extract), `validate_data.py`, `check_sources.py`, `fx.py`, `rec.py`, `import_saved_page.py` (pages saved by hand) |
-| `product/` | `build.py`, the explorer template, playbook and START-HERE content |
-| `dist/` | Built deliverables. Only the free sample PDF is tracked in git. The paid ZIP is rebuilt locally and sent to the owner in chat |
-| `store/` | Listing copy, Gumroad setup, emails, policies, images |
+| `data/universities/*.json` | One verified graduate-school record per university (shared rules) |
+| `data/programs/*.json` | One verified record per program (department rules and overrides) |
+| `data/pending/` | Incomplete records (`ifae-phd.json`) |
+| `data/staging/` | Draft records from research sessions, waiting for review and `promote.py` (not built) |
+| `data/schema.json`, `data/fields.json`, `data/universities.json`, `data/fx.json`, `data/source_manifest.json` | Schema, taxonomy, university list, exchange rates, source-watch manifest |
+| `scripts/` | `research.py` (fetch and extract), `validate_data.py`, `audit_quality.py`, `coverage.py`, `promote.py`, `check_sources.py`, `fx.py`, `rec.py`, `import_saved_page.py` (pages saved by hand) |
+| `handoff/` | Research queue (`next.py`, `qs_top300.csv`), `audit_reviewed.csv`, `PROGRESS.md`, and session handoffs |
+| `product/` | `build.py`, `templates/atlas.html` (Explorer v2), `playbook_stats.py`, `sample.py`, and Playbook/START-HERE content |
+| `dist/` | Built deliverables. Only the free sample PDF is tracked in git. The paid ZIP is rebuilt locally and uploaded to Gumroad |
+| `store/` | Listing copy, Gumroad setup, emails, policies, images (`render_images.py`) |
 | `launch/` | Launch plan, message drafts, experiment log |
-| `ops/` | Weekly checklist, maintenance, expenses, support playbook, `Business-Dashboard.xlsx` |
-| `tests/` | End-to-end tests |
+| `ops/` | Weekly checklist, maintenance, expenses, support playbook, `build_ops_workbook.py`, `Business-Dashboard.xlsx` |
+| `tests/` | End-to-end, browser, ops, and pipeline tests (`test_product.py`, `test_ops.py`, `test_pipeline.py`, `explorer_check.cjs`, `explorer_features_check.cjs`) |
 
-Rebuild: `python3 scripts/validate_data.py && python3 product/build.py && python3 -m pytest -q tests`
+Rebuild: `python3 scripts/validate_data.py --require-cache && python3 scripts/audit_quality.py && python3 product/build.py && python3 -m pytest -q tests`
 
 ---
 
@@ -344,6 +346,6 @@ Rebuild: `python3 scripts/validate_data.py && python3 product/build.py && python
 | INR among checkout currencies for eligible card purchases | [Gumroad: currency](https://gumroad.com/help/article/46-what-currency-does-gumroad-use) (2026-10-21) |
 | PWYW minimum $0.99 | [Gumroad: pay what you want](https://gumroad.com/help/article/133-pay-what-you-want-pricing) (2026-10-21) |
 | UTM links feature; tipping default 0% | [Gumroad announcement, Jan 30, 2025](https://gumroad.gumroad.com/p/paypal-is-back-on-gumroad-utm-links) |
-| USD 1 = 94.47 INR (and CAD cross rates) on 2026-10-21 | [Bank of Canada daily rates](https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates/) (Valet API, saved in `data/fx.json`) |
+| USD 1 = 92.11 INR (and CAD cross rates, with ExchangeRate-API fallback for 9 non-BoC currencies) on 2026-12-16 | [Bank of Canada daily rates](https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates/) (Valet API, saved in `data/fx.json`) |
 | Cards issued in India since Mar 2020 have international online use off by default | RBI circular RBI/2019-20/142 (Jan 2020), as reported by banks' FAQs (e.g., [HDFC](https://www.hdfc.bank.in/credit-cards/enhanced-security-for-card-transactions)); not re-read from RBI directly |
-| All program facts (deadlines, fees, waivers, GRE, English, supervisor, funding, entry) | Per value in `data/programs/*.json`, each with the exact quote, URL and check date |
+| All program facts (deadlines, fees, waivers, GRE, English, supervisor, funding, entry) | Per value in `data/universities/*.json` and `data/programs/*.json`, each with the exact quote, URL and check date |

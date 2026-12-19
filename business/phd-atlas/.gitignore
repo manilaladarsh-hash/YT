@@ -3,7 +3,14 @@
 !.cache/pages/
 .cache/pages/*.tmp
 __pycache__/
-*.pyc
+*.py[cod]
+.pytest_cache/
+.scratch/
+scratch/
+*.exe
+report.md
+comment.md
+.DS_Store
 # The paid kit is built locally and delivered via Gumroad; keep it out of the repo.
 dist/Physics-PhD-Atlas-2027/
 dist/STEM-PhD-Atlas-2027/

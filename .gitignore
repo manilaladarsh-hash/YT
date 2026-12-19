@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Installers & local binaries
+*.exe
+
+# Scratch & generated CI reports
+.scratch/
+scratch/
+report.md
+comment.md
