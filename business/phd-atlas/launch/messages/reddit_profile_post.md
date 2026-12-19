@@ -7,10 +7,10 @@ Post this to your profile (Profile → Create post), then pin it (••• → 
 
 **Body:**
 
-I'm an IISER graduate doing a physics PhD in Canada. For the Fall 2027 cycle, I read the admissions pages of 4,170 PhD programs in 18 STEM fields at 404 universities (US, UK, Europe, Canada and Australia). For each one I recorded deadlines, application fees and international fee waivers, GRE and GRE Subject rules, TOEFL/IELTS minimums and English-test waivers for Indian degrees, supervisor-first rules, funding and whether a master's is needed. Every value comes with the exact official sentence and link.
+I'm an IISER graduate doing a physics PhD in Canada. For the 2027-entry cycle, I read the admissions pages of 4,170 PhD programs in 18 STEM fields at 404 universities across all 6 world regions (US, UK, Europe, Canada, Australia & NZ, and Asia & Middle East). For each one I recorded deadlines (1,753 still upcoming plus 699 rolling/per-position openings), application fees and international fee waivers, GRE and GRE Subject rules, TOEFL/IELTS minimums and English-test waivers for Indian degrees, supervisor-first rules, funding and whether a master's is needed. Every value comes with the exact official sentence and link.
 
-- **Free sample (12 programs plus what applicants miss):** {SAMPLE_URL}?utm_source=reddit_profile&utm_medium=pinned&utm_campaign=launch2026
-- **Full kit:** an offline explorer that checks programs against your situation, fees in ₹, a planner workbook and a playbook. It's $5, or about ₹190 in India via Gumroad's regional pricing, and UPI works: {PAID_URL}?utm_source=reddit_profile&utm_medium=pinned&utm_campaign=launch2026
+- **Free sample (12 programs across all 6 regions + what applicants miss):** {SAMPLE_URL}?utm_source=reddit_profile&utm_medium=pinned&utm_campaign=launch2026
+- **Full kit:** an offline explorer that checks programs against your situation (with Hide passed, side-by-side Compare, Saved searches and multi-currency fees in ₹ and 6 other currencies), a planner workbook and a playbook. It's $5, or about ₹190 in India via Gumroad's regional pricing, and UPI works: {PAID_URL}?utm_source=reddit_profile&utm_medium=pinned&utm_campaign=launch2026
 - **Can't afford it?** Message me and I'll send a free copy, no questions asked.
 
 Not affiliated with any university. Not visa advice. Check every value on the official page before paying a fee.

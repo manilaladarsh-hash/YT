@@ -28,6 +28,7 @@ from datetime import date
 from pathlib import Path
 
 from openpyxl import Workbook
+from openpyxl.formatting.rule import CellIsRule
 from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.utils import get_column_letter
 from openpyxl.worksheet.datavalidation import DataValidation
@@ -151,6 +152,22 @@ SHORT = {
     "uwmilwaukee": "UW-Milwaukee", "claremontgrad": "Claremont Graduate", "portlandstate": "Portland State",
     "rit": "RIT", "umaryland": "Maryland (Baltimore)", "snu": "Seoul National", "unf": "North Florida",
     "utokyo": "Tokyo",
+    "afit": "AFIT", "astate": "Arkansas State", "bcm": "Baylor Medicine", "catholic": "Catholic U.",
+    "cityuhk": "CityU Hong Kong", "cmich": "Central Michigan", "cuanschutz": "CU Denver / Anschutz",
+    "cuhk": "CUHK (Hong Kong)", "cunygc": "CUNY Grad Center", "desu": "Delaware State",
+    "emich": "Eastern Michigan", "etsu": "East Tennessee State", "famu": "Florida A&M (FAMU)",
+    "hku": "HKU (Hong Kong)", "hkust": "HKUST", "isct": "Science Tokyo", "iuindy": "IU Indianapolis",
+    "kaist": "KAIST", "kfupm": "KFUPM", "lsuneworleans": "LSU Health New Orleans",
+    "montclair": "Montclair State", "musc": "MUSC", "ncat": "NC A&T", "nova": "Nova Southeastern",
+    "ntu": "NTU Taiwan", "ntusg": "NTU Singapore", "nus": "NUS Singapore", "polyu": "PolyU Hong Kong",
+    "pvamu": "Prairie View A&M", "rutgerscamden": "Rutgers-Camden", "rutgersnewark": "Rutgers-Newark",
+    "subr": "Southern University", "sunyesf": "SUNY ESF", "tamucc": "Texas A&M-Corpus Christi",
+    "tamuk": "Texas A&M-Kingsville", "tnstate": "Tennessee State", "tntech": "Tennessee Tech",
+    "tsu": "Texas Southern", "ualr": "UA Little Rock", "uccs": "UC Colorado Springs", "ucsf": "UCSF",
+    "umassboston": "UMass Boston", "umassd": "UMass Dartmouth", "umdearborn": "UM-Dearborn",
+    "umsl": "UMSL", "uncw": "UNC Wilmington", "unmc": "UNMC (Nebraska Med)", "unomaha": "UNO (Omaha)",
+    "uthealth": "UTHealth Houston", "uthsc": "UT Health Science Center", "uthscsa": "UT Health San Antonio",
+    "utrgv": "UT Rio Grande Valley", "utsw": "UT Southwestern", "uttyler": "UT Tyler", "uwf": "West Florida (UWF)",
 }
 
 
@@ -308,78 +325,187 @@ def not_stated_share(recs):
 # ---------------------------------------------------------------- explorer
 
 def explorer_payload(recs):
-    """Two payloads. The core holds codes, flags and names for the first screen; the detail holds
-    sentences, quotes and sources, loaded the first time a programme's details or a CSV are opened.
-    URLs and university-level values are stored once."""
-    urls, url_ix = [], {}
+    """Two payloads. The core holds string-interned codes, interned flags, core URLs and pre-sorted
+    deadline order (gzipped so C++ DecompressionStream runs off the main thread in parallel with
+    HTML parsing); the 64 university-sharded detail payloads hold sentences, quotes and source URLs,
+    decompressed lazily one tiny shard at a time when details/compare/CSV open."""
+    core_urls, core_url_ix = [], {}
 
-    def u(x):
-        if x not in url_ix:
-            url_ix[x] = len(urls)
-            urls.append(x)
-        return url_ix[x]
+    def cu(x):
+        if x not in core_url_ix:
+            core_url_ix[x] = len(core_urls)
+            core_urls.append(x)
+        return core_url_ix[x]
 
-    def core(f):
+    str_list, str_ix = [], {}
+
+    def intern(val):
+        if not val:
+            return 0
+        i = str_ix.get(val)
+        if i is None:
+            i = len(str_list) + 1
+            str_ix[val] = i
+            str_list.append(val)
+        return i
+
+    extra_list, extra_ix = [], {}
+
+    def intern_extra(extra):
+        key = tuple(extra.items())
+        i = extra_ix.get(key)
+        if i is None:
+            i = len(extra_list)
+            extra_ix[key] = i
+            extra_list.append(extra)
+        return i
+
+    def core_val(f):
         extra = {k: f[k] for k in ("inferred", "rolling", "conflict", "time_sensitive", "scope") if f.get(k)}
-        return [f["code"], extra] if extra else [f["code"]]
+        si = intern(f["code"])
+        return [si, intern_extra(extra)] if extra else si
 
-    def detail(f):
-        out = [f["value"], f["quote"], u(f["url"])]
+    # 32 shards indexed by uni_idx & 31 so a uni's defaults and all its programs live in one compact shard.
+    n_shards = 32
+    shard_mask = n_shards - 1
+    shards = [{"s": [], "_si": {}, "urls": [], "_ui": {}, "u": {}, "p": {}} for _ in range(n_shards)]
+
+    def sh_intern(sh, val):
+        if not val:
+            return 0
+        i = sh["_si"].get(val)
+        if i is None:
+            i = len(sh["s"]) + 1
+            sh["_si"][val] = i
+            sh["s"].append(val)
+        return i
+
+    def sh_url(sh, x):
+        i = sh["_ui"].get(x)
+        if i is None:
+            i = len(sh["urls"])
+            sh["_ui"][x] = i
+            sh["urls"].append(x)
+        return i
+
+    def detail_val(sh, f):
+        out = [sh_intern(sh, f["value"]), sh_intern(sh, f["quote"]), sh_url(sh, f["url"])]
         if f.get("also"):
-            out.append([[a["quote"], u(a["url"])] for a in f["also"]])
+            seen = {f["quote"].strip()} if f.get("quote") else set()
+            also_dedup = []
+            for a in f["also"]:
+                q = (a.get("quote") or "").strip()
+                if not q or q in seen:
+                    continue
+                seen.add(q)
+                also_dedup.append([sh_intern(sh, a["quote"]), sh_url(sh, a["url"])])
+            if also_dedup:
+                out.append(also_dedup)
         return out
 
-    unis, uni_detail, progs, prog_detail = {}, {}, [], {}
+    date_rx = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+    field_ix = {f["id"]: i for i, f in enumerate(TAXONOMY["fields"])}
+    uni_list, uni_ix = [], {}
+    uni_uf = []
+    progs = []
+    region_counts, country_counts = {}, {}
+    reg_countries = collections.defaultdict(set)
+    fields_seen = set()
+
     for r in recs:
-        if r["uni"] not in unis:
-            unis[r["uni"]] = {"n": r["institution"], "s": short_uni(r), "c": r["country"], "r": r["region"],
-                              "g": u(r["grad_page"]), "school": UNI_LIST.get(r["uni"], {}).get("kind") == "school",
-                              "f": {}, "o": r["uni_notes"]}
-            uni_detail[r["uni"]] = {}
-        uf = unis[r["uni"]]["f"]
-        own, own_detail = {}, {}
-        for k in ALL_FIELDS:
+        uid = r["uni"]
+        if uid not in uni_ix:
+            ui = len(uni_list)
+            uni_ix[uid] = ui
+            uf = [0] * len(ALL_FIELDS)
+            uni_uf.append(uf)
+            uni_list.append([
+                uid, r["institution"], short_uni(r), intern(r["country"]), intern(r["region"]),
+                cu(r["grad_page"]), 1 if UNI_LIST.get(uid, {}).get("kind") == "school" else 0,
+                uf, r["uni_notes"],
+            ])
+            shards[ui & shard_mask]["u"][uid] = {}
+        ui = uni_ix[uid]
+        sh = shards[ui & shard_mask]
+        uf = uni_uf[ui]
+        u_det = sh["u"][uid]
+        px, own_detail = [], {}
+        for fi, k in enumerate(ALL_FIELDS):
             if r["level"][k] == "university":
-                if k not in uf:
-                    uf[k] = core(r["fields"][k])
-                    uni_detail[r["uni"]][k] = detail(r["fields"][k])
+                if uf[fi] == 0:
+                    uf[fi] = core_val(r["fields"][k])
+                    u_det[str(fi)] = detail_val(sh, r["fields"][k])
             else:
-                own[k] = core(r["fields"][k])
-                own_detail[k] = detail(r["fields"][k])
+                px.append(fi)
+                px.append(core_val(r["fields"][k]))
+                own_detail[str(fi)] = detail_val(sh, r["fields"][k])
         if own_detail:
-            prog_detail[r["id"]] = own_detail
+            sh["p"][r["id"]] = own_detail
         amount, cur = fee_parts(r["fields"]["app_fee"]["code"])
         usd = convert(amount, cur, "USD") if cur else (0 if amount == 0 else None)
-        progs.append({"i": r["id"], "u": r["uni"], "f": r["field"], "a": r["also_fields"], "d": r["department"],
-                      "n": r["name"], "p": u(r["program_page"]), "k": r["checked"], "x": own, "o": r["notes"],
-                      "inr": fee_inr(r), "usd": round(usd) if usd is not None else None})
+        also_ix = [field_ix[a] for a in r["also_fields"]] if r["also_fields"] else 0
+        progs.append([
+            r["id"], ui, field_ix[r["field"]], also_ix, intern(r["department"]), intern(r["name"]),
+            cu(r["program_page"]), intern(r["checked"]), px, r["notes"],
+            fee_inr(r), round(usd) if usd is not None else None,
+        ])
+        reg = region_of(r)
+        region_counts[reg] = region_counts.get(reg, 0) + 1
+        country_counts[r["country"]] = country_counts.get(r["country"], 0) + 1
+        reg_countries[reg].add(r["country"])
+        fields_seen.add(r["field"])
+        fields_seen.update(r["also_fields"])
+
+    # Pre-compute deadline-first index order so default rendering skips O(N log N) sorting on boot.
+    def ord_key(idx):
+        r = recs[idx]
+        dl = r["fields"]["deadline"]["code"]
+        lbl = label(r)
+        return (0 if date_rx.match(dl) else 1, dl, lbl.lower(), lbl)
+
+    ord_idx = sorted(range(len(recs)), key=ord_key)
+    regions_order = ["US", "UK", "Europe", "Australia & NZ", "Canada", "Asia & Middle East", "Latin America"]
+    countries_by_region = {
+        reg: sorted(reg_countries.get(reg, ()), key=lambda c: (-country_counts[c], c))
+        for reg in regions_order
+    }
     fx = {"date": FX["date"], "source": FX["source"],
           "usd_inr": round(FX["cad_per_unit"]["USD"] / FX["cad_per_unit"]["INR"], 2),
           "rates": FX["cad_per_unit"]}
-    lean = {"version": VERSION, "title": TITLE, "checked": max(r["checked"] for r in recs), "fx": fx,
-            "taxonomy": TAXONOMY["fields"], "groups": TAXONOMY["groups"], "urls": urls, "unis": unis, "programs": progs}
-    return lean, {"u": uni_detail, "p": prog_detail}
+    lean = {"fmt": 3, "version": VERSION, "title": TITLE, "checked": max(r["checked"] for r in recs), "fx": fx,
+            "taxonomy": TAXONOMY["fields"], "groups": TAXONOMY["groups"], "s": str_list, "e": extra_list,
+            "urls": core_urls, "unis": uni_list, "programs": progs, "ord": ord_idx, "shards": n_shards,
+            "rc": region_counts, "cc": country_counts, "cbr": countries_by_region,
+            "nFields": len(fields_seen), "nUnis": len(uni_list)}
+    clean_shards = [{"s": sh["s"], "urls": sh["urls"], "u": sh["u"], "p": sh["p"]} for sh in shards]
+    return lean, clean_shards
 
 
 def write_explorer(recs, path):
     tpl = (TEMPLATES / "atlas.html").read_text(encoding="utf-8")
-    lean, detail = explorer_payload(recs)
-    raw = json.dumps(lean, ensure_ascii=False, separators=(",", ":")).encode()
-    raw_detail = json.dumps(detail, ensure_ascii=False, separators=(",", ":")).encode()
-    packed = base64.b64encode(gzip.compress(raw, 9, mtime=0)).decode()
-    packed_detail = base64.b64encode(gzip.compress(raw_detail, 9, mtime=0)).decode()
-    for marker in ('"__ATLAS_GZ__"', '"__ATLAS_DETAIL__"'):
+    lean, detail_shards = explorer_payload(recs)
+    raw_core = json.dumps(lean, ensure_ascii=False, separators=(",", ":")).encode()
+    packed_core = base64.b64encode(gzip.compress(raw_core, 9, mtime=0)).decode()
+    raw_detail_bytes = 0
+    shard_tags = []
+    for i, sh in enumerate(detail_shards):
+        raw_sh = json.dumps(sh, ensure_ascii=False, separators=(",", ":")).encode()
+        raw_detail_bytes += len(raw_sh)
+        b64 = base64.b64encode(gzip.compress(raw_sh, 9, mtime=0)).decode()
+        shard_tags.append(f'<script id="ad-{i}" type="text/plain">{b64}</script>')
+    detail_html = "\n".join(shard_tags)
+    for marker in ("__ATLAS_CORE__", "__ATLAS_DETAIL__"):
         if marker not in tpl:
             raise RuntimeError("explorer template marker missing: " + marker)
-    html = tpl.replace('"__ATLAS_GZ__"', '"' + packed + '"', 1).replace('"__ATLAS_DETAIL__"', '"' + packed_detail + '"', 1)
-    path.write_text(html.replace("__TITLE__", TITLE), encoding="utf-8")
-    return len(raw) + len(raw_detail), path.stat().st_size
+    out_html = tpl.replace("__ATLAS_CORE__", packed_core, 1).replace("__ATLAS_DETAIL__", detail_html, 1)
+    path.write_text(out_html.replace("__TITLE__", TITLE), encoding="utf-8")
+    return len(raw_core) + raw_detail_bytes, path.stat().st_size
 
 
 # ---------------------------------------------------------------- csv + workbook
 
 def write_csv(recs, path):
-    head = ["Program", "Field", "Also covers", "University", "Department", "Country", "Region"]
+    head = ["Program", "Field", "Also covers", "University", "Department", "Country", "Region", "State / Province", "Fee approx. INR"]
     for k in ALL_FIELDS:
         lab = FIELD_LABELS[k]
         head += [lab, f"{lab} - detail", f"{lab} - source", f"{lab} - set by"]
@@ -388,8 +514,10 @@ def write_csv(recs, path):
         w = csv.writer(fh)
         w.writerow(head)
         for r in recs:
+            inr = fee_inr(r)
             row = [label(r), r["field_name"], ", ".join(FIELD_BY_ID[x]["name"] for x in r["also_fields"]),
-                   r["institution"], r["department"], r["country"], r["region"]]
+                   r["institution"], r["department"], r["country"], region_of(r), r["region"],
+                   inr if inr is not None else ""]
             for k in ALL_FIELDS:
                 f = r["fields"][k]
                 detail = f["value"] + (f" [{flags_text(f)}]" if flags_text(f) else "")
@@ -401,15 +529,28 @@ def write_csv(recs, path):
 HEADER_FILL = PatternFill("solid", fgColor="1F5F8B")
 HEADER_FONT = Font(bold=True, color="FFFFFF")
 INPUT_FILL = PatternFill("solid", fgColor="FFF7D6")
+TOTAL_FILL = PatternFill("solid", fgColor="E8F4FA")
+OVERDUE_FILL = PatternFill("solid", fgColor="FDEDED")
+OVERDUE_FONT = Font(color="B91C1C", bold=True)
+SOON_FILL = PatternFill("solid", fgColor="FDF3E6")
+SOON_FONT = Font(color="B45309", bold=True)
 
 
-def style_header(ws, widths):
+def setup_print(ws, landscape=True):
+    ws.page_setup.orientation = ws.ORIENTATION_LANDSCAPE if landscape else ws.ORIENTATION_PORTRAIT
+    ws.sheet_properties.pageSetUpPr.fitToPage = True
+    ws.page_setup.fitToWidth = 1
+    ws.page_setup.fitToHeight = 0
+
+
+def style_header(ws, widths, landscape=True):
     for i, wdt in enumerate(widths, start=1):
         c = ws.cell(row=1, column=i)
         c.fill, c.font = HEADER_FILL, HEADER_FONT
         c.alignment = Alignment(wrap_text=True, vertical="top")
         ws.column_dimensions[get_column_letter(i)].width = wdt
     ws.freeze_panes = "B2"
+    setup_print(ws, landscape=landscape)
 
 
 def write_xlsx(recs, path, values):
@@ -432,7 +573,9 @@ def write_xlsx(recs, path, values):
     for i, (txt, bold) in enumerate(lines, start=1):
         c = st.cell(row=i, column=1, value=txt)
         c.font = Font(bold=bold, size=14 if bold else 11)
-    st.column_dimensions["A"].width = 120
+        c.alignment = Alignment(wrap_text=True, vertical="top")
+    st.column_dimensions["A"].width = 110
+    setup_print(st, landscape=False)
 
     ws = wb.create_sheet("Programs")
     head = ["Program", "Field", "Group", "University and department", "Country", "Region", "Deadline", "Deadline note",
@@ -457,10 +600,14 @@ def write_xlsx(recs, path, values):
         row = ws.max_row
         if dl:
             ws.cell(row=row, column=7).number_format = "yyyy-mm-dd"
+        if isinstance(amount, (int, float)):
+            ws.cell(row=row, column=9).number_format = "#,##0"
+        if inr is not None:
+            ws.cell(row=row, column=11).number_format = '"₹"#,##0'
         link = ws.cell(row=row, column=26)
         link.hyperlink = r["program_page"]
         link.font = Font(color="1F5F8B", underline="single")
-    style_header(ws, [34, 22, 16, 30, 10, 12, 12, 40, 10, 9, 10, 14, 40, 13, 16, 12, 11, 13, 40, 14, 40, 12, 40, 18, 40, 40, 11])
+    style_header(ws, [34, 24, 18, 32, 18, 18, 12, 40, 11, 10, 12, 14, 40, 13, 16, 14, 12, 14, 40, 14, 40, 12, 40, 26, 40, 40, 11])
     ws.auto_filter.ref = f"A1:{get_column_letter(len(head))}{ws.max_row}"
     for row in ws.iter_rows(min_row=2):
         for c in row:
@@ -474,8 +621,11 @@ def write_xlsx(recs, path, values):
     sl.append(sl_head)
     rng = f"Programs!$A$2:$A${last}"
 
-    def look(col, r):
-        return f'=IF($A{r}="","",INDEX(Programs!${col}$2:${col}${last},MATCH($A{r},{rng},0)))'
+    def look(col, r, empty_str=False):
+        idx = f"INDEX(Programs!${col}$2:${col}${last},MATCH($A{r},{rng},0))"
+        if empty_str:
+            return f'=IF($A{r}="","",IFERROR(IF({idx}="","",{idx}),""))'
+        return f'=IF($A{r}="","",IFERROR({idx},"Not found"))'
 
     for r in range(2, 42):
         sl[f"A{r}"].fill = INPUT_FILL
@@ -483,59 +633,75 @@ def write_xlsx(recs, path, values):
         sl[f"C{r}"] = look("G", r)
         sl[f"C{r}"].number_format = "yyyy-mm-dd"
         sl[f"D{r}"] = f'=IF(ISNUMBER(C{r}),C{r}-TODAY(),"")'
+        sl[f"D{r}"].number_format = "0"
         sl[f"E{r}"] = look("I", r)
-        sl[f"F{r}"] = look("J", r)
+        sl[f"E{r}"].number_format = "#,##0"
+        sl[f"F{r}"] = look("J", r, empty_str=True)
         sl[f"G{r}"] = look("L", r)
         sl[f"H{r}"] = look("O", r)
         sl[f"I{r}"] = look("R", r)
         sl[f"J{r}"] = look("T", r)
         for col in "KLMNO":
             sl[f"{col}{r}"].fill = INPUT_FILL
+    sl.conditional_formatting.add("D2:D41", CellIsRule(operator="lessThan", formula=["0"], fill=OVERDUE_FILL, font=OVERDUE_FONT))
+    sl.conditional_formatting.add("D2:D41", CellIsRule(operator="between", formula=["0", "14"], fill=SOON_FILL, font=SOON_FONT))
     dv_prog = DataValidation(type="list", formula1=rng, allow_blank=True)
-    dv_status = DataValidation(type="list", formula1='"Researching,Emailed supervisor,Writing,Submitted,Interview,Offer,Declined,Accepted"', allow_blank=True)
+    dv_status = DataValidation(type="list", formula1='"Researching,Contacting,Drafting,Submitted,Interview,Decision"', allow_blank=True)
     dv_yes = DataValidation(type="list", formula1='"Yes,No"', allow_blank=True)
     dv_letters = DataValidation(type="list", formula1='"0,1,2,3"', allow_blank=True)
     dv_fee = DataValidation(type="list", formula1='"Not yet,Waiver requested,Waived,Paid"', allow_blank=True)
     for dv, ref in [(dv_prog, "A2:A41"), (dv_status, "K2:K41"), (dv_yes, "L2:L41"), (dv_letters, "M2:M41"), (dv_fee, "N2:N41")]:
         sl.add_data_validation(dv)
         dv.add(ref)
-    style_header(sl, [40, 9, 12, 9, 8, 9, 14, 16, 14, 14, 18, 9, 9, 16, 40])
+    style_header(sl, [40, 16, 12, 10, 10, 10, 14, 16, 14, 14, 16, 10, 10, 16, 40])
 
     bd = wb.create_sheet("Budget")
+    used_curs = {fee_parts(r["fields"]["app_fee"]["code"])[1] for r in recs} - {""}
+    budget_curs = [c for c in CURRENCIES if c in used_curs or c in ("USD", "GBP", "EUR", "CAD", "AUD")]
     bd.column_dimensions["A"].width = 58
-    cols = [get_column_letter(i) for i in range(2, 2 + len(CURRENCIES))]
-    notes_col = get_column_letter(2 + len(CURRENCIES))
+    cols = [get_column_letter(i) for i in range(2, 2 + len(budget_curs))]
+    notes_col = get_column_letter(2 + len(budget_curs))
     for col in cols:
-        bd.column_dimensions[col].width = 11
+        bd.column_dimensions[col].width = 12
     bd.column_dimensions[notes_col].width = 40
-    bd.append(["Item"] + CURRENCIES + ["Notes"])
+    bd.append(["Item"] + budget_curs + ["Notes"])
     fee_row = ["Application fees on your shortlist (excludes rows marked Waived)"]
-    for cur in CURRENCIES:
+    for cur in budget_curs:
         fee_row.append(f'=SUMIFS(Shortlist!$E$2:$E$41,Shortlist!$F$2:$F$41,"{cur}",Shortlist!$N$2:$N$41,"<>Waived")')
     bd.append(fee_row + ["Calculated"])
     for item, note in [("English test (booking + extra score reports)", "Enter from the official test website"),
                        ("GRE General / Subject (booking + score reports)", "Enter only if a program on your list needs it"),
                        ("Transcripts, credential evaluation, courier", "Enter from your university / evaluator"),
                        ("Other", "")]:
-        bd.append([item] + [None] * len(CURRENCIES) + [note])
+        bd.append([item] + [None] * len(budget_curs) + [note])
     bd.append(["Total"] + [f"=SUM({c}2:{c}6)" for c in cols] + [""])
     bd.append([])
-    inr = FX["cad_per_unit"]["INR"]
+    inr_rate = FX["cad_per_unit"]["INR"]
     bd.append([f"Rupees per 1 unit ({FX['source']}, {FX['date']}): edit to today's rate"]
-              + [round(FX["cad_per_unit"][c] / inr, 2) if c in FX["cad_per_unit"] else None for c in CURRENCIES]
+              + [round(FX["cad_per_unit"][c] / inr_rate, 2) if c in FX["cad_per_unit"] else None for c in budget_curs]
               + ["Pre-filled; banks and cards add a margin"])
     conv = "+".join(f'IF({c}9="",0,{c}7*{c}9)' for c in cols)
-    bd.append(["Total in rupees (approximate)", f"={conv}"] + [None] * (len(CURRENCIES) - 1) + ["Currencies without a rate are left out"])
-    bd["B10"].number_format = "#,##0"
+    bd.append(["Total in rupees (approximate)", f"={conv}"] + [None] * (len(budget_curs) - 1) + ["Shown in INR (₹); currencies without a rate are left out"])
+    bd["B10"].number_format = '"₹"#,##0'
+    bd["B10"].font = Font(bold=True, size=12)
+    bd["B10"].fill = TOTAL_FILL
     for c in bd[1]:
         c.fill, c.font = HEADER_FILL, HEADER_FONT
-    for r in range(3, 7):
+        c.alignment = Alignment(wrap_text=True, vertical="top")
+    for r in range(2, 8):
         for col in cols:
-            bd[f"{col}{r}"].fill = INPUT_FILL
+            bd[f"{col}{r}"].number_format = "#,##0"
+            if 3 <= r <= 6:
+                bd[f"{col}{r}"].fill = INPUT_FILL
     for col in cols:
         bd[f"{col}9"].fill = INPUT_FILL
+        bd[f"{col}9"].number_format = "0.00"
+        bd[f"{col}7"].font = Font(bold=True)
     bd["A7"].font = Font(bold=True)
-    bd["A10"].font = Font(bold=True)
+    bd["A10"].font = Font(bold=True, size=12)
+    bd["A10"].fill = TOTAL_FILL
+    bd.freeze_panes = "B2"
+    setup_print(bd, landscape=True)
 
     rc = wb.create_sheet("Recommenders")
     rc.append(["Recommender", "Email", "Relationship", "Asked on", "Packet sent", "Programs invited", "Status", "Follow up by"])
@@ -578,7 +744,14 @@ def write_xlsx(recs, path, values):
 
 def node_env():
     env = dict(os.environ)
-    env["NODE_PATH"] = subprocess.run([shutil.which("npm") or "npm", "root", "-g"], capture_output=True, text=True, encoding="utf-8").stdout.strip()
+    npm_bin = shutil.which("npm") or shutil.which("npm.cmd") or "npm"
+    global_root = subprocess.run([npm_bin, "root", "-g"], capture_output=True, text=True, encoding="utf-8").stdout.strip()
+    existing = env.get("NODE_PATH", "").strip()
+    if global_root:
+        parts = [p for p in existing.split(os.pathsep) if p] if existing else []
+        if global_root not in parts:
+            parts.append(global_root)
+        env["NODE_PATH"] = os.pathsep.join(parts)
     return env
 
 
@@ -660,7 +833,7 @@ def build(only=None):
         raise SystemExit(f"data validation failed ({len(errors)} errors); not building")
     recs = load()
     labels = [label(r) for r in recs]
-    dupes = {x for x in labels if labels.count(x) > 1}
+    dupes = [k for k, v in collections.Counter(labels).items() if v > 1]
     if dupes:
         raise SystemExit(f"program labels must be unique (add SHORT names): {sorted(dupes)}")
     OUT.mkdir(parents=True, exist_ok=True)

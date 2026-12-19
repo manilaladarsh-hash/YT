@@ -57,7 +57,7 @@ Thanks,
 
 Hi,
 
-You downloaded the free 12-program sample of the STEM PhD Atlas. If it was useful, the full kit covers {N} PhD programs in every STEM field across the US, UK, Europe, Canada and Australia. Its offline explorer checks each program against your situation and builds a deadline plan with fees in rupees, and it comes with a planner sheet and the playbook. It's about ₹190 in India: {PAID_URL}
+You downloaded the free 12-program sample of the STEM PhD Atlas. If it was useful, the full kit covers {N} PhD programs in every STEM field across the US, UK, Europe, Canada, Australia & NZ, and Asia & Middle East. Its offline explorer checks each program against your situation, compares programs side by side, and builds a deadline plan with fees in rupees (or 6 other currencies), and it comes with a planner sheet and the playbook. It's about ₹190 in India: {PAID_URL}
 
 If it wasn't useful, reply and tell me why. That's useful too.
 
@@ -75,4 +75,4 @@ What changed:
 - {program}: {field} is now {new value} (source checked {date})
 - Added: {programs}
 
-Re-download the ZIP to get it. Your workbook shortlist won't carry over automatically, so copy your column A choices into the new file.
+Re-download the ZIP to get it. In **Atlas.html**, use **Backup / Restore** in My plan to carry your shortlist, checklists and saved searches into the new file. In the workbook, copy your Shortlist column A choices into the new file.

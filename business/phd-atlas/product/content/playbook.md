@@ -2,42 +2,56 @@
 title: "STEM PhD Atlas 2027 · The International Applicant's Playbook"
 ---
 
+<style>
+h2 { margin: 14pt 0 5pt; break-after: avoid; page-break-after: avoid; }
+h3 { break-after: avoid; page-break-after: avoid; }
+h2 + p, h2 + ul, h2 + ol, h3 + p, h3 + ul, h3 + ol { break-before: avoid; page-break-before: avoid; }
+h2 + p { break-after: avoid; page-break-after: avoid; }
+hr { margin: 10pt 0; break-after: avoid; }
+ul.task-list { list-style: none; padding-left: 0; }
+ul.task-list li { margin: 3pt 0; break-inside: avoid; }
+ul.task-list label { display: flex; align-items: flex-start; gap: 7pt; }
+ul.task-list input[type="checkbox"] { margin: 2.5pt 0 0; flex-shrink: 0; }
+</style>
+
 # STEM PhD Atlas 2027
 
-## The International Applicant's Playbook: every STEM field, US, UK, Europe, Australia & NZ and Canada
+## The International Applicant's Playbook: every STEM field, US, UK, Europe, Australia & NZ, Canada and Asia & Middle East
 
-**Version {{VERSION}} · data checked {{CHECKED}} · {{N}} PhD programs in {{N_FIELDS}} fields at {{N_UNIS}} universities: {{N_US}} US, {{N_UK}} UK, {{N_EU}} rest of Europe, {{N_AU}} Australia & NZ, {{N_CA}} Canada**
+**Version {{VERSION}} · data checked {{CHECKED}} · {{N}} PhD programs in {{N_FIELDS}} fields at {{N_UNIS}} universities: {{N_US}} US, {{N_EU}} rest of Europe, {{N_UK}} UK, {{N_ASIA}} Asia & Middle East, {{N_CA}} Canada, {{N_AU}} Australia & NZ**
 
-This playbook is the "how" that goes with the Atlas data. Every program-specific fact below comes from the Atlas, where each value links to an exact quote on an official university page. General advice is labelled **advice**. Nothing here is immigration, visa or legal advice. For those topics, use only official government sources (Section 16).
+This playbook is the "how" that goes with the Atlas data. Every program-specific fact below comes from the Atlas, where each value links to an exact quote on an official university page. General advice is labelled **advice**. Nothing here is immigration, visa or legal advice. For those topics, use only official government sources (Section 17).
 
 ---
 
 ## 1. Start here (15 minutes)
 
-1. Open **Atlas.html** in any browser. It works offline. Fill in **Your situation**: your field(s), regions, degree, whether you'll take the GRE, how you'll prove English, whether fees must be waivable, and whether you need full funding. Every program then shows ✕ obstacles, ! things to check and ✓ confirmed points.
-2. Tap ☆ on 8 to 15 programs. **My plan** then lists every deadline in date order, totals your application fees in rupees and builds a checklist per program. **Add deadlines to my calendar** downloads them all, with a reminder a week before each.
-3. Read Sections 2 to 6 of this playbook today. They cover the decisions with deadlines attached: timeline, budget, English tests, the GRE, and how your field admits students. Then read the section for each region on your list (7 to 10).
+1. Open **Atlas.html** in any browser. It works offline. In the left **Filters** rail (or the **Filters** bottom sheet on a phone), fill in **Your situation** (degree, GRE, English plan, fee budget, funding), then filter by **Field**, **Region** (including country multi-select) and **Quick filters** (such as **Hide passed**). Switch display currency anytime (`INR`, `USD`, `EUR`, `GBP`, `CAD`, `AUD`, or `Local`). Every program shows ✕ obstacles, ! things to check and ✓ confirmed points. Save frequent filter views under **Saved searches**.
+2. Click any program to inspect official quotes and links in the docked detail pane (slide-over drawer on narrower screens), or select up to 4 programs to **Compare** side by side. Tap ☆ on 8 to 15 programs: **My plan** lists every deadline in date order, totals your application fees in your chosen currency, and builds a checklist per program. Use **Add to calendar (.ics)** to download upcoming deadlines with a 7-day reminder, and **Backup / Restore** in My plan to save or transfer your shortlist between devices.
+3. Read Sections 2 to 6 of this playbook today. They cover the decisions with deadlines attached: timeline, budget, English tests, the GRE, and how your field admits students. Then read the section for each region on your list (Sections 7 to 11).
 4. Before you pay any fee or book any test, open the value in the Atlas and read the official page. Programs change rules mid-cycle. *Not stated* means the pages we checked did not say. It does **not** mean "no".
 
 ---
 
-## 2. Your remaining timeline (late-October start)
+## 2. Your remaining timeline (2027-entry cycle)
 
-Treat these as working targets (advice). The dates themselves come from the programs.
+As of {{BUILD_DATE}}, **{{UPCOMING_COUNT}} dated deadlines** are still ahead (plus **{{ROLLING_COUNT}} rolling or per-position** programs), while {{PASSED_COUNT}} earlier fall rounds (including {{NOV_COUNT}} in November and the early-December US peak around {{TOP_US_DATE}}) have already closed. Turn on **Hide passed** in the Explorer to focus on open options. Treat the milestones below as working targets (advice); the dates themselves come from the programs.
 
 | When | Do this |
 |---|---|
-| This week | Shortlist 8 to 15 programs. Check which need a **GRE** (Section 5), whether your English plan covers every program (Section 4), and which need a **supervisor's agreement** before you apply (Section 6 and the region sections). |
-| November | {{NOV_COUNT}} programs in this Atlas close in November, many of them European calls and UK scholarship rounds. Email supervisors wherever they decide admission (Australia and NZ, much of the UK and Europe, Canada, and research-group-driven US fields such as engineering and earth science). Send recommenders their packet (Section 13). |
-| December | {{DEC_COUNT}} programs close in December. **{{TOP_US_DATE}}** is the most common US date ({{TOP_US_DATE_COUNT}} of {{US_DATED_COUNT}} dated US programs). Many departments start reviewing as soon as a deadline passes. |
-| January | {{JAN_COUNT}} programs close in January, including most Canadian programs and many US biology, neuroscience and engineering programs. |
-| February–April | Interviews and offers. US programs commonly hold interview or visit weekends for biology, neuroscience and chemistry. Most US programs ask admitted students to decide by **April 15** (advice: check each offer letter). Spring rounds in Europe, and positions advertised all year. |
+| This week | Shortlist 8 to 15 open programs using **Hide passed**. Check remaining December dates ({{DEC_UPCOMING_COUNT}} still open), confirm which programs need a **GRE** (Section 5), verify English-test rules (Section 4), and flag **supervisor-first** programs (Section 6 and Sections 7–11). Send recommenders their packet immediately if you have not already (Section 14). |
+| January 2027 | **{{JAN_COUNT}} programs** close in January — the largest remaining wave, led by **{{TOP_UPCOMING_DATE}}** ({{TOP_UPCOMING_DATE_COUNT}} programs). This wave covers most Canadian programs plus many US engineering, math, physics, earth-science and life-science deadlines, and UK January funding rounds. |
+| February 2027 | **{{FEB_COUNT}} programs** close in February across North America, Europe, the UK and Asia & Middle East. Email supervisors now for spring/summer deadlines and position-based openings (Section 12). |
+| March–August 2027 | **{{LATER_COUNT}} dated programs** plus **{{ROLLING_COUNT}} rolling and per-position openings** remain active across Europe, the UK, Australia & NZ, Asia & Middle East and select North American departments. |
+| February–April | Interviews and offers for winter rounds. US programs commonly hold interview or visit weekends for biology, neuroscience and chemistry. Most US programs ask admitted students to decide by **April 15** (advice: check each offer letter). |
 
-### The earliest deadlines in this Atlas
+*Earlier cycle note: across the full Fall 2027 dataset, {{NOV_COUNT}} programs closed in November (European calls and UK scholarship rounds) and {{DEC_COUNT}} fell in December (led by {{TOP_US_DATE}} with {{TOP_US_DATE_COUNT}} of {{US_DATED_COUNT}} dated US programs). If a target program has closed, check whether it offers a spring intake or note the date for 2028.*
+
+### The next upcoming deadlines in this Atlas
 
 {{DEADLINE_TABLE}}
 
-*"Year inferred" means the page gave a day and month but no year; we assumed the Fall 2027 cycle. Confirm on the page. The Atlas shows all {{N_DATED}} dated deadlines, and My plan puts yours in date order.*
+*"Year inferred" means the page gave a day and month but no year; we assumed the 2027-entry cycle. Confirm on the page. The Atlas tracks all {{N_DATED}} dated deadlines ({{UPCOMING_COUNT}} upcoming), and My plan puts yours in date order.*
 
 ---
 
@@ -47,8 +61,8 @@ Treat these as working targets (advice). The dates themselves come from the prog
 
 - **Fit test:** for each program, name two faculty members and one recent paper from each that you could discuss. If you can't, it isn't a fit yet.
 - **Spread:** mix programs where your profile is typical of admits with a few reaches. Use each department's own descriptions (several state typical GPAs or class sizes on their pages) rather than forum rumours.
-- **Cost reality:** where a fee is stated, the median application fee in this Atlas is **{{MEDIAN_USD}} USD (about {{MEDIAN_USD_INR}})** in the US, **{{MEDIAN_GBP}} GBP (about {{MEDIAN_GBP_INR}})** in the UK and **{{MEDIAN_CAD}} CAD (about {{MEDIAN_CAD_INR}})** in Canada. Ten US applications therefore cost roughly **{{TEN_US_INR}}** before test-score fees. **{{NO_FEE_COUNT}} programs charge no fee at all**, and {{WAIVER_ROUTE_COUNT}} more offer a waiver route to international applicants (Section 14). Rupee figures use {{FX_SOURCE}} ({{FX_DATE}}; 1 USD ≈ ₹{{USD_INR}}), and your bank adds a margin.
-- **Budget it** in My plan, or in the workbook's **Budget** tab, which converts every currency to rupees with an editable rate. Add score-sending and transcript costs from the official sites; we don't estimate those.
+- **Cost reality:** where a fee is stated, the median application fee in this Atlas is **{{MEDIAN_USD}} USD (about {{MEDIAN_USD_INR}})** in the US and **{{MEDIAN_CAD}} CAD (about {{MEDIAN_CAD_INR}})** in Canada. In the UK, **{{UK_NO_FEE_COUNT}} of {{UK_STATED_FEE_COUNT}}** stated-fee programs charge **no fee** (overall median **{{UK_ALL_MEDIAN_GBP}} GBP**; the {{UK_PAID_COUNT}} that charge have a median of **{{MEDIAN_GBP}} GBP**, about {{MEDIAN_GBP_INR}}). Across Asia & Middle East, paid programs have a median fee of about **{{ASIA_MEDIAN_INR}}**. Ten US applications therefore cost roughly **{{TEN_US_INR}}** before test-score fees. **{{NO_FEE_COUNT}} programs charge no fee at all**, and {{WAIVER_ROUTE_COUNT}} more offer a waiver route to international applicants (Section 15). Rupee figures use {{FX_SOURCE}} ({{FX_DATE}}; 1 USD ≈ ₹{{USD_INR}}), and your bank adds a margin.
+- **Budget it** in My plan (using the currency switcher for INR, USD, EUR, GBP, CAD, AUD or Local), or in the workbook's **Budget** tab, which converts every currency to rupees with an editable rate. Add score-sending and transcript costs from the official sites; we don't estimate those.
 
 ---
 
@@ -56,7 +70,7 @@ Treat these as working targets (advice). The dates themselves come from the prog
 
 **Verified change:** TOEFL iBT moved to a new **1–6 score scale on January 21, 2026**. Programs now often list two minimums, one per scale (e.g., 90 on the old scale or 4.5 on the new one). Check which scale your score is on. Many universities also list an IELTS Academic minimum, and the Atlas shows both.
 
-The English rule is usually set **once for the whole university**, so it is the same for physics, CS or biology there, unless a department adds its own higher bar. Across the {{N_UNIS}} universities in this Atlas:
+The English rule is usually set **once for the whole university**, so it is the same for physics, CS or biology there, unless a department adds its own higher bar. Across the {{N_UNIS}} universities in this Atlas (counted from each university's central policy):
 
 1. **An English-medium Indian degree is accepted ("Yes"), at {{ENGLISH_YES_COUNT}} universities**, including {{ENGLISH_YES_LIST}}. Most look at your university's language of instruction; many want an official medium-of-instruction (MOI) letter or a transcript note. A few list India itself as exempt.
 2. **Conditional or list-based, at {{ENGLISH_CONDITIONAL_COUNT}} universities**, including {{ENGLISH_CONDITIONAL_LIST}}. The exemption depends on a specific test: your institution must be on a named list, all instruction must have been in English, the degree must be recent, or you need a minimum Class XII English mark. (For example, Alberta's list includes the IITs and IISc but not the IISERs; QMUL accepts 70% in CBSE or ISC Class XII English.) Read the quote.
@@ -69,9 +83,11 @@ The English rule is usually set **once for the whole university**, so it is the 
 
 ## 5. The GRE: General and Subject tests
 
-**GRE General.** Across the {{N}} programs in this Atlas, the GRE General is required by **{{GRE_REQUIRED_COUNT}}**, optional or not required by **{{GRE_OPTIONAL_COUNT}}**, and will not be looked at by **{{GRE_NOT_CONSIDERED_COUNT}}** (they ignore a score even if you send one). Outside North America it is rarely used at all. By field:
+**GRE General.** Across the {{N}} programs in this Atlas, the GRE General is required by **{{GRE_REQUIRED_COUNT}}**, recommended by **{{GRE_RECOMMENDED_COUNT}}**, optional or not required by **{{GRE_OPTIONAL_COUNT}}**, and will not be looked at by **{{GRE_NOT_CONSIDERED_COUNT}}** (they ignore a score even if you send one). Outside North America it is rarely used at all. By field:
 
 {{GRE_FIELD_TABLE}}
+
+*Percentages cover US programs that state a GRE General rule; columns are mutually exclusive and sum to 100% (subject to rounding).*
 
 **GRE Subject tests.** ETS now offers Subject tests only in **Mathematics, Physics and Psychology** (the Chemistry test was discontinued in May 2023, and Biology in May 2021). Programs that **require** a Subject test for this cycle:
 
@@ -96,7 +112,7 @@ Rules differ more **between fields** than most applicants expect. Each line belo
 ### Physical sciences: physics, astronomy, chemistry, materials
 
 - **US programs admit a cohort** through a committee. You usually choose an adviser in year 1 (chemistry and materials departments often run formal rotations or lab visits). The Physics GRE Subject test still matters at some physics and astronomy programs (Section 5); ETS discontinued the Chemistry test in May 2023.
-- **Europe and Australia** usually admit you to a group or an advertised position, often after a master's. Max Planck graduate schools (IMPRS) and the Max Planck Schools run central calls with fixed deadlines.
+- **Europe, Australia and Japan** usually admit you to a group or an advertised position, often after a master's. Max Planck graduate schools (IMPRS) and the Max Planck Schools run central calls with fixed deadlines.
 - **Advice:** in your statement, name instruments, techniques and code you have actually used (e.g., XRD, DFT, cleanroom, Python analysis pipelines). Lab skills transfer.
 
 ### Mathematical sciences: mathematics, statistics and biostatistics
@@ -115,17 +131,17 @@ Rules differ more **between fields** than most applicants expect. Each line belo
 
 ### Life sciences: biology, biomedical sciences, neuroscience
 
-- **US biology is usually an "umbrella" admission.** You apply once to a large program, are interviewed (often January–February, frequently with travel or virtual visits), do 2 to 3 lab rotations, then choose a lab. Funding is usually guaranteed. The Atlas shows the umbrella under its main field, with the other fields it covers in brackets.
+- **US biology is usually an "umbrella" admission.** You apply once to a large program, are interviewed (often January–February, frequently with travel or virtual visits), do 2 to 3 lab rotations, then choose a lab. Funding is usually guaranteed. The Atlas lists the umbrella under its main field with a **+ N** tag for the additional fields it covers (click the program to see every covered field).
 - **Biomedical sciences** programs are often in a medical school, with their own portal and fee.
 - **Neuroscience** programs may sit in biology, psychology or medicine; check which.
-- **UK, Europe and Australia** usually admit you to one project or supervisor (UK four-year doctoral training programmes, called DTPs, recruit cohorts with set deadlines).
+- **UK, Europe, Australia and Asia** usually admit you to one project or supervisor (UK four-year doctoral training programmes, called DTPs, recruit cohorts with set deadlines).
 - **Advice:** research experience beats grades here. Describe your own role in each project, the techniques, and what you would do next.
 
 ### Earth and environment: geoscience, atmospheric, ocean and environmental science
 
 - **Even in the US, admission is often adviser-driven**: many departments expect you to contact potential advisers first, and funding comes from their grants.
 - Fieldwork and quantitative skills (GIS, remote sensing, modelling, coding) are strong signals.
-- **Advice:** email 2 to 3 faculty early (Section 11). Ask whether they have funded positions for Fall 2027.
+- **Advice:** email 2 to 3 faculty early (Section 12). Ask whether they have funded positions for 2027 entry.
 
 ### Engineering: electrical/computer, mechanical/aerospace, chemical, civil, biomedical
 
@@ -143,14 +159,14 @@ The {{N_UK}} UK programs in this Atlas mostly work like this:
 - funding is decided in separate studentship and scholarship competitions, which close well before the final admission deadline.
 
 **Apply by the funding deadline, not the final one.** Examples from this Atlas:
-- Imperial's President's PhD Scholarship rounds: Nov 2, Jan 11 and Mar 1.
-- Warwick's Chancellor's Scholarship: Dec 7.
-- Cambridge: Dec 8 for most funding competitions.
-- UK doctoral training programmes (DTPs and CDTs) in biology, environment and engineering often recruit between December and February.
+- Imperial's President's PhD Scholarship has remaining rounds on **Jan 11** and **Mar 1, 2027** (after its closed Nov 2 round).
+- Oxford and Cambridge have **Jan 6** and **Jan 27, 2027** funding rounds still open for several departments (their early-December rounds have closed).
+- Warwick's Dec 7 Chancellor's Scholarship round has closed, though general research admissions remain open through August 2027.
+- UK doctoral training programmes (DTPs and CDTs) in biology, environment and engineering actively recruit through January and February, alongside rolling year-round departmental admissions (e.g. St Andrews, Glasgow, Edinburgh).
 
 **Funding for international students is limited.** St Andrews says research councils permit only 30% of their funded places to go to international applicants, and Imperial says studentships for overseas applicants are very restricted. Without funding, international tuition is high: Glasgow lists £33,708 a year for 2027/28. Apply for every scholarship you're eligible for, and check each university's India page for country-specific schemes (advice).
 
-**Application fees:** {{UK_NO_FEE_COUNT}} of the {{N_UK}} UK programs here charge no application fee. Cambridge charges a small fee per applicant per year.
+**Application fees:** {{UK_NO_FEE_COUNT}} of the {{N_UK}} UK programs here charge no application fee (Oxford and Cambridge charge £20).
 
 **English is the biggest UK trap for Indian applicants.** Most UK universities exempt only degrees from UKVI "majority English-speaking" countries, and India isn't one of them. UK universities in this Atlas with **no** exemption route for an Indian degree: {{UK_ENGLISH_NO_LIST}}. Some India-specific route exists at: {{UK_ENGLISH_ROUTE_LIST}}. **Advice:** if your list mixes both kinds, book IELTS or TOEFL anyway. It's the only evidence every UK university accepts.
 
@@ -162,7 +178,7 @@ The {{N_UK}} UK programs in this Atlas mostly work like this:
 
 The {{N_EU}} programs in continental Europe and Ireland ({{EU_COUNTRIES}}) use two very different ways in:
 
-1. **Calls with a deadline.** You apply to a graduate school by a published date, often followed by interviews. Examples: Max Planck graduate schools (IMPRS) and the Max Planck Schools (apply Sep 1 to Dec 1, 2026, open to bachelor's graduates), EPFL's doctoral rounds, SISSA's calls, and German cluster graduate schools.
+1. **Calls with a deadline.** You apply to a graduate school by a published date, often followed by interviews. Examples: EPFL's doctoral rounds (Jan 15 and Apr 30), ISTA (Jan 8), SISSA's calls, and German cluster graduate schools (the Max Planck Schools' Sep 1–Dec 1, 2026 call has now closed, while individual IMPRS calls open throughout the year).
 2. **Apply for a paid position, or agree a supervisor first.** There is no central committee: PhD places are advertised as jobs, or a professor must accept you before you apply. This is the norm in Sweden, Denmark, Norway, Finland, the Netherlands, Belgium, Switzerland (ETH, UZH) and much of Germany and Austria. {{EU_POSITION_COUNT}} of the {{N_EU}} programs here are per-position or supervisor-first.
 
 **Fees are often low or zero.** {{EU_NO_FEE_COUNT}} of these programs charge no application fee. Watch for tuition instead: from January 2027, Copenhagen charges PhD tuition of DKK 85,000 a year, which your funding must cover.
@@ -175,7 +191,7 @@ The {{N_EU}} programs in continental Europe and Ireland ({{EU_COUNTRIES}}) use t
 - **Marie Skłodowska-Curie Doctoral Networks (MSCA-DN, EU-funded):** individual paid PhD positions across Europe in every STEM field, open to **any nationality** if you don't already have a doctorate. **Mobility rule:** you must not have lived or had your main activity in the recruiting country for more than 12 months in the 36 months before recruitment. Search EURAXESS (euraxess.ec.europa.eu → Jobs) for "MSCA Doctoral Network" plus your field, weekly.
 - **APS certificate (Germany):** many German programs and the German student visa route ask Indian applicants for an APS certificate. Check each program's page and aps-india.de, and apply early if you need it.
 
-**Advice.** In position-based systems your supervisor email (Section 11) *is* the application. Check vacancy pages weekly, and allow about 3 months after an offer for contracts and permits.
+**Advice.** In position-based systems your supervisor email (Section 12) *is* the application. Check vacancy pages weekly, and allow about 3 months after an offer for contracts and permits.
 
 ---
 
@@ -185,7 +201,7 @@ The {{N_AU}} programs in this Atlas ({{AU_COUNTRIES}}) share a pattern:
 
 - **Find a supervisor before you apply.** Most Australian and New Zealand universities require a supervisor's support before or with your application. {{AU_SUP_PCT}} of the programs here that state the rule require it.
 - **No application fee for research degrees** at {{AU_NO_FEE_COUNT}} of the {{N_AU}} programs here.
-- **Scholarships run in rounds and are competitive.** An offer of admission doesn't guarantee a scholarship. The Australian academic year starts around February–March, so the main international rounds for 2027 starts may already be closed; mid-year and later rounds exist (the Atlas shows each university's next date).
+- **Scholarships run in rounds and are competitive.** An offer of admission doesn't guarantee a scholarship. The Australian academic year starts around February–March, so early 2027 rounds have closed, while mid-year and later 2027/2028 rounds (plus rolling admission at many universities) stay open.
 - **Entry needs research experience:** usually an honours or 4-year bachelor's with a research component, or a master's. Advice: a 4-year BS or a BS-MS with a thesis fits these rules better than a 3-year BSc.
 
 ---
@@ -206,19 +222,31 @@ These rules change. Check canada.ca on the day you apply. This kit is not immigr
 
 ---
 
-## 11. Supervisor emails that get answered (advice)
+## 11. Asia and the Middle East: supervisor consent, combined tracks and later deadlines
+
+The {{N_ASIA}} programs at {{ASIA_UNIS}} research universities across {{ASIA_COUNTRIES}} offer major STEM research groups and many deadlines extending well into 2027 (**{{ASIA_UPCOMING_COUNT}} dated deadlines** remain open across January–June 2027):
+
+- **Supervisor contact matters heavily — and is mandatory in Japan.** {{ASIA_SUP_PCT}} of the Asia & Middle East programs that state the rule require or recommend contacting a faculty member before applying ({{ASIA_SUP_REQ_PCT}} require it outright, including virtually all Japanese doctoral tracks at Tokyo, Kyoto, Osaka, Tohoku and Institute of Science Tokyo). Start with a concise supervisor email (Section 12).
+- **Entry routes split by country.** Overall, {{ASIA_BACHELORS_PCT}} of stated programs accept bachelor's graduates (common for 4-year PhD tracks in Hong Kong, Singapore and combined MS–PhD tracks in South Korea), whereas {{ASIA_MASTERS_PCT}} expect a master's (standard for 3-year doctoral programs in Japan and Taiwan).
+- **Funding is largely competitive ({{ASIA_COMPETITIVE_PCT}} of stated programs).** Stipends and tuition waivers often come through national or university fellowships alongside admission — such as Hong Kong's HKPFS and university studentships, Japan's MEXT or university fellowships, KAIST/GKS scholarships in South Korea, SINGA/university scholarships in Singapore, and KFUPM graduate fellowships in Saudi Arabia. Check whether the scholarship deadline closes earlier than the admission deadline.
+- **English waivers are mostly conditional.** {{ASIA_ENGLISH_CONDITIONAL_COUNT}} of the {{ASIA_UNIS}} universities here offer a conditional English-medium-of-instruction route (covering Hong Kong, Singapore, South Korea and Taiwan), while Japanese universities set English rules per graduate school and KFUPM requires a test from Indian-degree holders.
+- **Application fees** are paid in local currency (median paid fee about **{{ASIA_MEDIAN_INR}}** — typically 30,000 JPY in Japan, 180–780 HKD in Hong Kong, 90,000–130,000 KRW in South Korea, 50 SGD in Singapore and 2,000 TWD in Taiwan).
+
+---
+
+## 12. Supervisor emails that get answered (advice)
 
 **Find people, not just programs.** Use faculty pages, the group's own website (look for "accepting students" or "open positions"), and papers from the last two years. Shortlist 2 to 4 people per university.
 
 **The 6-sentence email:**
 
-> **Subject:** Prospective PhD student (Fall 2027): [specific topic] in your group
+> **Subject:** Prospective PhD student (2027 entry): [specific topic] in your group
 >
 > 1. Who you are: degree, institution, expected graduation.
 > 2. The specific work of theirs you read, and one genuine connection to your own work. Don't add a quiz-style question they'd have to research to answer.
 > 3. Your most relevant research experience and what *you* did in it.
 > 4. One skill or result that would help their group (a technique, code, a dataset, a measurement).
-> 5. The ask: "Are you planning to take new PhD students for Fall 2027, and would you be open to my application?"
+> 5. The ask: "Are you planning to take new PhD students for 2027 entry, and would you be open to my application?"
 > 6. Thanks, with CV and transcript attached as PDFs named Lastname_CV.pdf.
 
 **Cadence:** one polite follow-up after about 10 days if you get no reply, then move on. Log every email in the workbook's **Supervisor outreach** tab; it calculates the follow-up date.
@@ -232,7 +260,7 @@ These rules change. Check canada.ca on the day you apply. This kit is not immigr
 
 ---
 
-## 12. Statement of purpose: a framework for any STEM field (advice)
+## 13. Statement of purpose: a framework for any STEM field (advice)
 
 Programs set their own length and prompt rules. Read each prompt and obey it exactly.
 
@@ -246,7 +274,7 @@ Programs set their own length and prompt rules. Read each prompt and obey it exa
 
 ---
 
-## 13. Recommendation letters: the request kit (advice)
+## 14. Recommendation letters: the request kit (advice)
 
 - **Who:** research supervisors first, then instructors of advanced courses who know your work. Programs differ on number (some want exactly two, most want three). The Atlas notes list it where a page states it.
 - **When:** ask at least 4 to 6 weeks before your earliest deadline, and send portal invitations early.
@@ -255,12 +283,12 @@ Programs set their own length and prompt rules. Read each prompt and obey it exa
 
 ---
 
-## 14. Fee waivers, ethically
+## 15. Fee waivers, ethically
 
 What this Atlas found for international applicants (counts are programs):
 
 - **No application fee, or waived for everyone this cycle:** {{NO_FEE_COUNT}}.
-- **A waiver route open to internationals** (need, hardship, events or a time-boxed window): {{WAIVER_AVAILABLE_COUNT}}, including {{WAIVER_AVAILABLE_LIST}}.
+- **A waiver route open to internationals** (need, hardship, events or a time-boxed window): {{WAIVER_AVAILABLE_COUNT}} programs across {{WAIVER_AVAILABLE_UNI_COUNT}} universities, including {{WAIVER_AVAILABLE_LIST}}.
 - **Limited or conditional routes** (for example only at a faculty member's request): {{WAIVER_LIMITED_COUNT}}.
 - **Domestic applicants only, or no waivers:** {{WAIVER_NONE_COUNT}}.
 
@@ -272,7 +300,7 @@ What this Atlas found for international applicants (counts are programs):
 
 ---
 
-## 15. Submission checklist
+## 16. Submission checklist
 
 - [ ] Program-specific statement prompt answered (length, format, required sections)
 - [ ] CV in PDF, with research section, publications/posters/code, skills
@@ -286,15 +314,15 @@ What this Atlas found for international applicants (counts are programs):
 
 ---
 
-## 16. Money, safety and what this kit does not cover
+## 17. Money, safety and what this kit does not cover
 
 - **Scams:** be wary of anyone who guarantees admission, sells "special" fee-waiver codes, or asks for your portal passwords. Real waiver codes come from the program itself.
 - **Paying fees:** many portals take Visa or Mastercard credit cards, and some accept debit cards processed as credit. Enable international online transactions with your bank before the deadline week.
-- **Visas and study permits:** out of scope. Use only official sources: travel.state.gov for US student visas, gov.uk for UK student visas and ATAS, canada.ca (IRCC) for Canadian study permits, the Australian Department of Home Affairs, and for Europe the host university's international office and the national immigration authority it points you to.
+- **Visas and study permits:** out of scope. Use only official sources: travel.state.gov for US student visas, gov.uk for UK student visas and ATAS, canada.ca (IRCC) for Canadian study permits, the Australian Department of Home Affairs, and for Europe and Asia & Middle East the host university's international office and the national immigration authority it points you to.
 
 ---
 
-## 17. How this data was built (and how to report an error)
+## 18. How this data was built (and how to report an error)
 
 - Each of the {{N}} programs was checked against its department page and its university's graduate-admissions pages; the newest check was on {{CHECKED}}. Every value stores the exact sentence it came from, the URL and whether the university or the department set the rule. A script confirms that each quote appears verbatim on the fetched page.
 - Research and drafting were AI-assisted. Every published value is tied to an official quote, and uncertain items are labelled *Not stated*, *Conditional*, *year inferred* or *sources conflict* instead of guessed. {{NOT_STATED_PCT}} of all values are *Not stated*.

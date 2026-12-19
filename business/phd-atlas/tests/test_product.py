@@ -293,3 +293,280 @@ def test_workbook_formulas_calculate_in_libreoffice():
     assert b[f"{col['USD']}2"].value == 0                                          # marked Waived, so excluded
     assert b["B10"].value > 0                                                     # converted to rupees
     assert str(calc["Supervisor outreach"]["F2"].value).startswith("2026-11-13")
+
+
+# ---------- v2+ overhaul coverage (additive; all 20 baseline tests above kept intact) ----------
+
+_NEW_TOEFL_RX = re.compile(r"^(\d(?:\.\d)?)\s*\(new scale\)", re.I)
+
+
+def _eval_toefl_fit(t, ts):
+    if t is None or t <= 0:
+        return None
+    if re.match(r"^\d{2,3}$", ts):
+        tm = float(ts)
+        if tm > 120:
+            return "warn"
+        if t <= 6:
+            return "warn"
+        return "bad" if t < tm else "good"
+    nm = _NEW_TOEFL_RX.match(ts)
+    if nm:
+        min_new = float(nm.group(1))
+        if t <= 6:
+            return "bad" if t < min_new else "good"
+        return "warn"
+    if ts == "Sections":
+        return "warn"
+    return None
+
+
+def _eval_ielts_fit(i, is_):
+    if i is None or i <= 0:
+        return None
+    if re.match(r"^\d(?:\.\d)?$", is_):
+        im = float(is_)
+        return "bad" if i < im else "good"
+    return None
+
+
+def expected_english_test_fit(r, toefl, ielts, today):
+    """Mirror Codex PR #4 english='test' fit rules (new-scale TOEFL, PBT, TOEFL-or-IELTS)."""
+    bad = warn = 0
+    dl = code(r, "deadline")
+    if re.match(r"^\d{4}-\d{2}-\d{2}$", dl) and dl < today:
+        bad += 1
+    ts, is_ = code(r, "toefl_min"), code(r, "ielts_min")
+    if ts != "Not required" and is_ != "Not required":
+        t_tone = _eval_toefl_fit(float(toefl) if toefl else None, ts)
+        i_tone = _eval_ielts_fit(float(ielts) if ielts else None, is_)
+        if t_tone and i_tone:
+            if t_tone == "good" or i_tone == "good":
+                pass
+            elif t_tone == "warn" or i_tone == "warn":
+                warn += 1
+            else:
+                bad += 1
+        elif t_tone == "bad" or i_tone == "bad":
+            bad += 1
+        elif t_tone == "warn" or i_tone == "warn":
+            warn += 1
+    return "obstacle" if bad else "check" if warn else "match"
+
+
+def test_explorer_features_suite():
+    """Run the full Playwright feature & v2+ regression suite against the built Atlas.html."""
+    res = subprocess.run(
+        ["node", str(ROOT / "tests" / "explorer_features_check.cjs"), str(OUT / "Atlas.html")],
+        capture_output=True, text=True, encoding="utf-8", env=node_env(), timeout=300,
+    )
+    assert res.returncode == 0, f"{res.stdout}\n{res.stderr}"
+    data = json.loads(res.stdout)
+    assert data["ok"] is True
+    assert data["errors"] == []
+    assert data["requests"] == []
+    assert data["results"]["pr4FitAndSanitize"]["status"] == "passed"
+
+
+def test_fit_engine_english_test_rules():
+    """Verify Codex PR #4 english='test' rules (new-scale TOEFL, PBT 550, TOEFL-or-IELTS) across all programs."""
+    cases = [
+        ("new_5_0", "5.0", ""),
+        ("new_4_0", "4.0", ""),
+        ("old_100", "100", ""),
+        ("fail_toefl_pass_ielts", "60", "7.5"),
+        ("pass_toefl_fail_ielts", "110", "5.0"),
+        ("fail_new_toefl_pass_ielts", "3.5", "7.5"),
+        ("fail_both", "60", "5.0"),
+    ]
+    script = r"""
+const path = require("path");
+const { pathToFileURL } = require("url");
+const { chromium } = require("playwright");
+(async () => {
+  const file = pathToFileURL(path.resolve(process.argv[1])).href;
+  const cases = JSON.parse(process.argv[2]);
+  const browser = await chromium.launch();
+  const errors = [], requests = [];
+  try {
+    const ctx = await browser.newContext({ viewport: { width: 1366, height: 900 } });
+    await ctx.route("**/*", (route) => {
+      const u = route.request().url();
+      if (/^(file|blob|data):/.test(u)) return route.continue();
+      requests.push(u);
+      return route.abort();
+    });
+    const page = await ctx.newPage();
+    page.on("console", (m) => { if (m.type() === "error") errors.push(m.text()); });
+    page.on("pageerror", (e) => errors.push(String(e)));
+    await page.goto(file, { waitUntil: "load" });
+    await page.waitForFunction(() => window.ATLAS_READY === true, null, { timeout: 20000 });
+    const out = await page.evaluate((cases) => {
+      const progs = window.atlasTest.programs;
+      const blank = { degree: "", sgre: "", ggre: "", english: "test", fees: "", funding: "", supervisor: "", toefl: "", ielts: "" };
+      const statuses = {};
+      for (const [name, toefl, ielts] of cases) {
+        window.atlasTest.setProfile(Object.assign({}, blank, { toefl, ielts }));
+        statuses[name] = progs.map(p => [p.id, window.atlasTest.fit(p).status]);
+      }
+      const now = new Date();
+      const todayIso = new Date(now.getTime() - now.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+      const isPast = (p) => /^\d{4}-\d{2}-\d{2}$/.test(p.f.deadline.code) && p.f.deadline.code < todayIso;
+      const pbtReal = progs.find(p => /^\d{3}$/.test(p.f.toefl_min.code) && parseFloat(p.f.toefl_min.code) > 120);
+      const base = progs.find(p => !isPast(p) && /^\d{2,3}$/.test(p.f.toefl_min.code) && parseFloat(p.f.toefl_min.code) <= 120 && /^\d(?:\.\d)?$/.test(p.f.ielts_min.code));
+      const newP = progs.find(p => !isPast(p) && /^4\.5\s*\(new scale\)/i.test(p.f.toefl_min.code))
+        || progs.find(p => !isPast(p) && /^(\d(?:\.\d)?)\s*\(new scale\)/i.test(p.f.toefl_min.code));
+      const pbtClone = Object.assign({}, base, {
+        f: Object.assign({}, base.f, { deadline: { code: "Rolling" }, toefl_min: { code: "550" }, ielts_min: { code: "Not stated" } })
+      });
+      const evalOne = (prof, prog) => { window.atlasTest.setProfile(Object.assign({}, blank, prof)); return window.atlasTest.fit(prog); };
+      return {
+        statuses,
+        pbtClone: evalOne({ toefl: "100" }, pbtClone),
+        pbtReal: pbtReal ? evalOne({ toefl: "100" }, pbtReal) : null,
+        newWarn: newP ? evalOne({ toefl: "100" }, newP) : null,
+        altFailT: base ? evalOne({ toefl: "50", ielts: "8.0" }, base) : null,
+        altFailI: base ? evalOne({ toefl: "115", ielts: "4.5" }, base) : null,
+      };
+    }, cases);
+    await ctx.close();
+    process.stdout.write(JSON.stringify({ errors, requests, ...out }));
+  } finally {
+    await browser.close();
+  }
+})().catch((e) => { console.error(e); process.exit(1); });
+"""
+    res = subprocess.run(
+        ["node", "-e", script, str(OUT / "Atlas.html"), json.dumps(cases)],
+        capture_output=True, text=True, encoding="utf-8", env=node_env(), timeout=180,
+    )
+    assert res.returncode == 0, res.stderr
+    out = json.loads(res.stdout)
+    assert out["errors"] == []
+    assert out["requests"] == []
+
+    today = date.today().isoformat()
+    for name, toefl, ielts in cases:
+        want = {r["id"]: expected_english_test_fit(r, toefl, ielts, today) for r in RECS}
+        got = dict(out["statuses"][name])
+        wrong = [(k, got.get(k), v) for k, v in want.items() if got.get(k) != v]
+        assert wrong == [], f"case {name}: {wrong[:5]}"
+
+    # PBT 550 warning (clone + real record if present)
+    assert out["pbtClone"]["status"] == "check"
+    assert any(r["tone"] == "warn" and "paper-based TOEFL 550" in r["text"] for r in out["pbtClone"]["reasons"])
+    assert not any(r["tone"] == "bad" for r in out["pbtClone"]["reasons"])
+    if out["pbtReal"]:
+        assert any(r["tone"] == "warn" and "paper-based TOEFL 550" in r["text"] for r in out["pbtReal"]["reasons"])
+        assert not any(r["tone"] == "bad" and "TOEFL" in r["text"] for r in out["pbtReal"]["reasons"])
+
+    # 0-120 score against 1-6 new-scale program warns instead of failing
+    assert out["newWarn"] is not None and out["newWarn"]["status"] == "check"
+    assert any(r["tone"] == "warn" and "1–6 scale" in r["text"] for r in out["newWarn"]["reasons"])
+
+    # TOEFL-or-IELTS alternative emits only good reasons when either test passes
+    assert out["altFailT"]["status"] == "match" and all(r["tone"] == "good" for r in out["altFailT"]["reasons"])
+    assert out["altFailI"]["status"] == "match" and all(r["tone"] == "good" for r in out["altFailI"]["reasons"])
+
+
+def test_csv_has_unambiguous_region_and_state_province():
+    """Atlas.csv distinguishes world Region from State / Province and matches build.region_of."""
+    with (OUT / "Atlas.csv").open(encoding="utf-8-sig") as fh:
+        reader = csv.DictReader(fh)
+        fields = reader.fieldnames or []
+        rows = list(reader)
+    assert "Region" in fields and "State / Province" in fields and "Fee approx. INR" in fields
+    assert len(rows) == len(RECS)
+    by_label = {build.label(r): r for r in RECS}
+    valid_regions = {"US", "UK", "Europe", "Canada", "Australia & NZ", "Asia & Middle East", "Latin America"}
+    seen_regions = set()
+    seen_states = set()
+    for row in rows:
+        rec = by_label[row["Program"]]
+        assert row["Region"] == build.region_of(rec), row["Program"]
+        assert row["Region"] in valid_regions
+        assert row["State / Province"] == rec["region"], row["Program"]
+        seen_regions.add(row["Region"])
+        if row["State / Province"]:
+            seen_states.add(row["State / Province"])
+    assert {"US", "UK", "Europe", "Canada", "Australia & NZ", "Asia & Middle East"} <= seen_regions
+    assert not (seen_regions & {"Texas", "England", "Ontario", "California"})
+    assert seen_states & {"Texas", "England", "Ontario", "California"}
+
+
+def test_workbook_v2_structure_and_guards():
+    """Atlas.xlsx includes IFERROR guards, blank-currency guard, Budget freeze_panes, and matched stages."""
+    wb = load_workbook(OUT / "Atlas.xlsx")
+    bd = wb["Budget"]
+    assert bd.freeze_panes == "B2"
+    assert bd["B10"].number_format == '"₹"#,##0'
+    assert wb["Start"]["A1"].alignment.wrap_text is True
+
+    sl = wb["Shortlist"]
+    for col in ("B", "C", "E", "F", "G", "H", "I", "J"):
+        formula = str(sl[f"{col}2"].value or "")
+        assert "IFERROR(" in formula, f"Shortlist!{col}2 missing IFERROR: {formula}"
+    assert '=""' in str(sl["F2"].value), "Shortlist!F2 must guard empty currency against displaying 0"
+    dvs = list(sl.data_validations.dataValidation)
+    assert any(
+        "Researching,Contacting,Drafting,Submitted,Interview,Decision" in (dv.formula1 or "")
+        for dv in dvs
+    ), "Shortlist Status dropdown must match Explorer STAGES"
+    assert len(sl.conditional_formatting) >= 1
+    for name in ("Start", "Programs", "Shortlist", "Budget"):
+        assert wb[name].page_setup.fitToWidth == 1, f"{name} missing fitToWidth=1"
+
+
+@pytest.mark.skipif(shutil.which("soffice") is None, reason="LibreOffice not installed")
+def test_workbook_v2_fixes_in_libreoffice():
+    """Recalculate Shortlist with free, Not stated, and typo rows: 0 Currency=0 cells and clean IFERROR."""
+    wb = load_workbook(OUT / "Atlas.xlsx")
+    free_rec = next(r for r in RECS if code(r, "app_fee").startswith("0"))
+    ns_rec = next(r for r in RECS if code(r, "app_fee") == "Not stated")
+    sl = wb["Shortlist"]
+    sl["A2"] = build.label(free_rec)
+    sl["A3"] = build.label(ns_rec)
+    sl["A4"] = "Nonexistent University · Typo PhD"
+    with tempfile.TemporaryDirectory() as tmp:
+        src = Path(tmp) / "v2_fixes.xlsx"
+        wb.save(src)
+        outdir = Path(tmp) / "out"
+        subprocess.run(["soffice", "--headless", "--calc", "--convert-to", "xlsx", "--outdir", str(outdir), str(src)],
+                       capture_output=True, check=True, timeout=180)
+        calc = load_workbook(outdir / "v2_fixes.xlsx", data_only=True)
+    s = calc["Shortlist"]
+    # Free and Not stated rows must never display Currency = 0
+    assert s["F2"].value in ("", None), f"free row Currency showed {s['F2'].value!r}"
+    assert s["F3"].value in ("", None), f"Not stated row Currency showed {s['F3'].value!r}"
+    for r in range(5, 42):
+        assert s[f"F{r}"].value in ("", None), f"empty Shortlist!F{r} showed {s[f'F{r}'].value!r}"
+    # Typo row must be guarded by IFERROR (zero #N/A across B:C, E:J)
+    for col in ("B", "C", "E", "G", "H", "I", "J"):
+        val = s[f"{col}4"].value
+        assert not str(val).startswith("#"), f"Shortlist!{col}4 erupted error: {val!r}"
+        assert val == "Not found", f"Shortlist!{col}4 expected 'Not found', got {val!r}"
+    assert s["F4"].value in ("", None), f"Shortlist!F4 expected blank on typo, got {s['F4'].value!r}"
+
+
+def test_sample_covers_six_regions_and_playbook_covers_asia():
+    """Free-Sample spans all 6 world regions and Playbook.pdf covers Asia & Middle East."""
+    import sample
+    chosen = sample.pick(RECS, build)
+    regions = {build.region_of(r) for r in chosen}
+    assert set(sample.REGION_ORDER) <= regions, f"Free-Sample missing regions: {set(sample.REGION_ORDER) - regions}"
+    assert len({r["uni"] for r in chosen}) == len(chosen), "Free-Sample cards must be distinct universities"
+
+    sample_text = " ".join(pdf_text(SAMPLE).split())
+    assert "6 regions" in sample_text or "6 world regions" in sample_text
+    assert "Reply to your receipt for a free copy" not in sample_text
+    for reg in sample.REGION_ORDER:
+        reg_unis = [build.short_uni(r) for r in chosen if build.region_of(r) == reg]
+        assert any(u in sample_text for u in reg_unis), f"Free-Sample PDF missing university for region {reg}"
+
+    playbook_text = " ".join(pdf_text(OUT / "Playbook.pdf").split())
+    values = build.stats(RECS)
+    assert "Asia and the Middle East" in playbook_text
+    assert f"{values['N_ASIA']} Asia & Middle East" in playbook_text
+    assert "Asia isn't covered" not in playbook_text
+    assert "Alaska Fairbanks, Alaska Fairbanks" not in playbook_text
+
