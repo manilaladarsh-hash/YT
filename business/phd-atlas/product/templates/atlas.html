@@ -322,9 +322,13 @@ button { cursor: pointer; }
 .act:hover { background: var(--sunk); color: var(--ink); }
 .act .ic { width: 12px; height: 12px; transition: transform .15s ease; }
 .act[aria-expanded="true"] .ic { transform: rotate(180deg); }
-.why.match { color: var(--good); } .why.check { color: var(--warn); } .why.obstacle { color: var(--bad); }
-.cmp-btn { min-width: 98px; }
-.cmp-btn[aria-pressed="true"] { color: var(--accent); }
+.why.match { color: var(--good); background: var(--good-bg); } .why.check { color: var(--warn); background: var(--warn-bg); } .why.obstacle { color: var(--bad); background: var(--bad-bg); }
+.why.match:hover, .why.check:hover, .why.obstacle:hover { background: color-mix(in srgb, currentColor 14%, var(--panel)); }
+.c-btns .why { min-width: 82px; justify-content: space-between; }
+.c-btns .c-det, .c-btns .cmp-btn { color: var(--muted); }
+.card:hover .c-btns .c-det, .card:hover .c-btns .cmp-btn, .card:focus-within .c-btns .c-det, .card:focus-within .c-btns .cmp-btn { color: var(--ink-2); }
+.cmp-btn { min-width: 92px; }
+.c-btns .cmp-btn[aria-pressed="true"], .cmp-btn[aria-pressed="true"] { color: var(--accent); }
 .star {
   grid-area: star; width: 28px; height: 28px; display: grid; place-items: center; flex: none;
   border: 0; border-radius: var(--r-sm); background: none; color: var(--faint); transition: color .15s ease, background-color .15s ease;
@@ -347,6 +351,13 @@ button { cursor: pointer; }
   .key span { display: none; }
   .key.soon span, .key.past span { display: inline; flex: none; }
 }
+@container (max-width: 720px) {
+  .card { grid-template-columns: 8px minmax(0, 1fr) auto 28px; grid-template-areas: "dot l1 l1 star" "dot sub sub sub" "dot facts btns btns"; row-gap: 3px; }
+  .c-facts { margin-top: 3px; grid-template-columns: repeat(3, auto); gap: 14px; justify-content: start; }
+  .c-btns { margin-top: 3px; }
+  .fdot { align-self: start; margin-top: 6px; }
+  .star { align-self: start; margin: -5px 0 -5px; }
+}
 @container (max-width: 560px) {
   .cards { border: 0; background: none; gap: 8px; overflow: visible; border-radius: 0; }
   .card {
@@ -354,21 +365,23 @@ button { cursor: pointer; }
     row-gap: 6px; padding: 12px 8px 0 14px; border: 1px solid var(--line); border-radius: var(--r); background: var(--panel);
   }
   .card + .card { border-top: 1px solid var(--line); }
-  .card:nth-child(n+13) { contain-intrinsic-size: auto 156px; }
+  .card:nth-child(n+13) { contain-intrinsic-size: auto 148px; }
   .c-l1 { flex-wrap: wrap; align-items: baseline; gap: 2px 8px; }
   .card h3 { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; font-size: 15px; }
   .c-field { display: inline; flex: 0 1 auto; font-size: 12px; color: var(--muted); }
   .star { width: 40px; height: 40px; align-self: start; margin-top: -8px; }
-  .fdot { grid-area: facts; justify-self: end; align-self: center; margin-right: 8px; }
-  .c-facts { display: flex; flex-wrap: wrap; align-items: baseline; min-width: 0; padding-right: 24px; overflow: visible; gap: 2px 0; }
+  .fdot { display: none; }
+  .c-facts { display: flex; flex-wrap: wrap; align-items: baseline; min-width: 0; margin-top: 0; padding-right: 8px; overflow: visible; gap: 2px 0; }
   .key { flex-direction: row; flex: 0 1 auto; gap: 4px; }
   .key b { flex: 0 1 auto; }
   .key + .key::before { content: "·"; margin: 0 6px; color: var(--faint); }
   .key span { display: none; }
   .key.soon span, .key.past span { display: inline; flex: none; font-size: 11px; }
   .c-main { display: block; grid-area: main; }
-  .c-btns { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); justify-self: stretch; margin: 2px 0 0 -6px; border-top: 1px solid var(--line-2); }
+  .c-btns { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: center; justify-self: stretch; margin: 2px 0 0 -6px; border-top: 1px solid var(--line-2); }
   .c-btns .act { height: 44px; font-size: 13px; }
+  .c-btns .why { justify-self: start; height: 32px; min-width: 0; margin-left: 6px; padding: 0 10px; gap: 6px; }
+  .c-btns .c-det, .c-btns .cmp-btn { color: var(--ink-2); }
   .cmp-btn { min-width: 0; }
   .c-why { grid-column: 1 / -1; margin-top: 0; padding-bottom: 12px; }
 }
@@ -764,6 +777,7 @@ footer p { margin: 2px 0; }
   .tabs .count-pill.zero { display: none; }
   .views { display: none; }
   .res-bar { align-items: flex-start; }
+  .fitbar { display: none; }
   .results-col { padding: 10px 12px 24px; }
   .rail.sheet-open { top: 0; border-radius: 0; max-width: none; }
   .sheet-grab { display: none; }
