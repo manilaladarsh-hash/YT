@@ -5,14 +5,14 @@
   "also_fields": [],
   "department": "Department of Chemistry",
   "program_page": "https://bulletin.uakron.edu/graduate/colleges-programs/arts-sciences/chemistry/chemistry-phd/",
-  "checked": "2026-10-29",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "No hard closing deadline is published; the bulletin states that review of applicants for fall enrollment begins February 1.",
-      "quote": "Review of applicants for fall enrollment begins February 1 | The application package must be complete for review to occur",
-      "url": "https://bulletin.uakron.edu/graduate/colleges-programs/arts-sciences/chemistry/chemistry-phd/",
-      "time_sensitive": "2027-02-01"
+      "code": "2027-02-01",
+      "value": "Application review for Fall enrollment begins February 1 (priority consideration for funding and admission), with a final deadline of April 15.",
+      "quote": "Fall enrollment: Review begins Feb. 1; final deadline Apr. 15",
+      "url": "https://www.uakron.edu/academic/programs/chemistry-phd",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -27,16 +27,22 @@
       "url": "https://bulletin.uakron.edu/graduate/colleges-programs/arts-sciences/chemistry/chemistry-phd/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The bulletin does not state the funding offer for Chemistry PhD students.",
-      "quote": "",
-      "url": "https://bulletin.uakron.edu/graduate/colleges-programs/arts-sciences/chemistry/chemistry-phd/"
+      "code": "Competitive",
+      "value": "Competitive teaching and research assistantships are available for up to five years, including a stipend starting at $25,000/year and a full tuition waiver.",
+      "quote": "Competitive teaching and research assistantships are available for up to five years of study. | Assistantships include a stipend starting at $25,000 per year and a full tuition waiver.",
+      "url": "https://www.uakron.edu/academic/programs/chemistry-phd"
     },
     "entry_route": {
       "code": "Either",
       "value": "Applicants with a bachelor's or a master's degree may be admitted.",
       "quote": "Students with either a baccalaureate or master’s degree may be admitted to the program",
       "url": "https://bulletin.uakron.edu/graduate/colleges-programs/arts-sciences/chemistry/chemistry-phd/"
+    },
+    "gre_general": {
+      "code": "Optional",
+      "value": "GRE scores are not required for the Chemistry PhD, though applicants may submit them.",
+      "quote": "GRE scores are not required, but may be submitted.",
+      "url": "https://www.uakron.edu/academic/programs/chemistry-phd"
     }
   },
   "notes": "Application needs the graduate application, official transcripts, three letters of recommendation, a statement of purpose and a resume. Department admissions page blocked (403)."

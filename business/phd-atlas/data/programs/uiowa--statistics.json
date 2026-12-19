@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Statistics and Actuarial Science",
   "program_page": "https://grad.admissions.uiowa.edu/academics/statistics-ms-or-phd",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "notes": "Statistics (MS, PhD)",
   "fields": {
     "deadline": {
@@ -37,6 +37,12 @@
       "value": "U.S. bachelor's degree (or foreign equivalent) required by the Graduate College for departmental admission.",
       "quote": "For admission to the University of Iowa Graduate College (necessary for departmental admission) applicants must have: | a U.S. bachelor's degree from a regionally accredited college or university, or an equivalent degree from another country as determined by the Office of Admissions",
       "url": "https://grad.uiowa.edu/admissions"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "The GRE is not required for Statistics PhD admission.",
+      "quote": "The GRE is not required.",
+      "url": "https://stat.uiowa.edu/graduate"
     }
   }
 }

@@ -1,48 +1,48 @@
 {
- "id": "virginiatech--bme",
- "university": "virginiatech",
- "field": "bme",
- "also_fields": [],
- "department": "Department of Biomedical Engineering and Mechanics",
- "program_page": "https://catalog.vt.edu/graduate/degree-programs/biomedical-engineering/biomedical-engineering-phd/",
- "checked": "2026-10-30",
- "notes": "Biomedical Engineering, PhD.",
- "fields": {
-  "deadline": {
-   "code": "2026-12-15",
-   "value": "December 15 application deadline for Fall admission.",
-   "quote": "Admission application deadlines: Dec 15 (or Friday before)",
-   "url": "https://catalog.vt.edu/graduate/degree-programs/biomedical-engineering/biomedical-engineering-phd/"
-  },
-  "gre_general": {
-   "code": "Optional",
-   "value": "GRE is optional for Biomedical Engineering PhD.",
-   "quote": "GRE: optional",
-   "url": "https://catalog.vt.edu/graduate/degree-programs/biomedical-engineering/biomedical-engineering-phd/"
-  },
-  "gre_subject": {
-   "code": "No subject test",
-   "value": "ETS offers no GRE Subject Test in this field.",
-   "quote": "The GRE Subject Tests in Mathematics, Physics and Psychology measure undergraduate achievement in a particular field of study and help departments evaluate applicants' readiness for graduate school.",
-   "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
-  },
-  "supervisor": {
-   "code": "Not stated",
-   "value": "Not stated on program admission pages.",
-   "quote": "",
-   "url": "https://catalog.vt.edu/graduate/graduate-policies/"
-  },
-  "funding": {
-   "code": "Not stated",
-   "value": "Not stated on program admission pages.",
-   "quote": "",
-   "url": "https://catalog.vt.edu/graduate/graduate-policies/"
-  },
-  "entry_route": {
-   "code": "Direct from bachelor's",
-   "value": "Regular admission requires an earned bachelor's degree with a minimum 3.0 GPA.",
-   "quote": "Regular admission to a graduate degree is open to applicants whose grade point average (GPA) meets or exceeds the 3.00 required by the Graduate School for the last half of the credits earned for the undergraduate (bachelor\u2019s) degree, and whose academic background meets the requirements of the admitting academic unit.",
-   "url": "https://catalog.vt.edu/graduate/graduate-policies/"
+  "id": "virginiatech--bme",
+  "university": "virginiatech",
+  "field": "bme",
+  "also_fields": [],
+  "department": "Department of Biomedical Engineering and Mechanics",
+  "program_page": "https://catalog.vt.edu/graduate/degree-programs/biomedical-engineering/biomedical-engineering-phd/",
+  "checked": "2026-12-17",
+  "notes": "Biomedical Engineering, PhD.",
+  "fields": {
+    "deadline": {
+      "code": "2026-12-15",
+      "value": "December 15 application deadline for Fall admission.",
+      "quote": "Admission application deadlines: Dec 15 (or Friday before)",
+      "url": "https://catalog.vt.edu/graduate/degree-programs/biomedical-engineering/biomedical-engineering-phd/"
+    },
+    "gre_general": {
+      "code": "Optional",
+      "value": "GRE is optional for Biomedical Engineering PhD.",
+      "quote": "GRE: optional",
+      "url": "https://catalog.vt.edu/graduate/degree-programs/biomedical-engineering/biomedical-engineering-phd/"
+    },
+    "gre_subject": {
+      "code": "No subject test",
+      "value": "ETS offers no GRE Subject Test in this field.",
+      "quote": "The GRE Subject Tests in Mathematics, Physics and Psychology measure undergraduate achievement in a particular field of study and help departments evaluate applicants' readiness for graduate school.",
+      "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
+    },
+    "supervisor": {
+      "code": "Recommended",
+      "value": "Applicants are asked on the supplemental application to name up to three preferred SBES faculty advisors; faculty review applications and select students for admission and funding.",
+      "quote": "On the \"Supplemental\" page of the application, you will be asked to specify research concentrations and faculty members with whom you would like to work with. | You may also choose up to three (3) faculty members from the SBES Primary/Affiliate list. We encourage you to explore each one in order to find those with research interests that appeal to you.",
+      "url": "https://bme.vt.edu/content/dam/bme_vt_edu/graduate/SBES%20Admissions%20Handbook%202025.pdf"
+    },
+    "funding": {
+      "code": "Competitive",
+      "value": "Funding is not centrally managed and depends on faculty advisor, campus, and applicant; PhD candidates have priority and pursue assistantship packages (stipend, tuition remission, health insurance subsidy) at recruiting weekend.",
+      "quote": "Students are chosen by our faculty for admissions and are given the opportunity to pursue funding during our graduate recruiting weekend, held in the spring. Financial funding is not centrally managed and varies between the two campuses depending on the applicant, degree program, campus location, and faculty advisor. Funding is available for both M.S. and Ph.D. candidates, but Ph.D. candidates have priority.",
+      "url": "https://bme.vt.edu/graduate/biomedical/financial.html"
+    },
+    "entry_route": {
+      "code": "Direct from bachelor's",
+      "value": "Regular admission requires an earned bachelor's degree with a minimum 3.0 GPA.",
+      "quote": "Regular admission to a graduate degree is open to applicants whose grade point average (GPA) meets or exceeds the 3.00 required by the Graduate School for the last half of the credits earned for the undergraduate (bachelor’s) degree, and whose academic background meets the requirements of the admitting academic unit.",
+      "url": "https://catalog.vt.edu/graduate/graduate-policies/"
+    }
   }
- }
 }

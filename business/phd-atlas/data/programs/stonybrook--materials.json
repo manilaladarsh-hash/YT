@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Materials Science and Chemical Engineering",
   "program_page": "https://www.stonybrook.edu/matsci-chemeng/academics/graduate-program/graduate-programs-in-materials-science-and-engineering/index.html",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-01",
@@ -20,10 +20,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated on the department pages checked",
-      "quote": "",
-      "url": "https://www.stonybrook.edu/matsci-chemeng/academics/graduate-program/graduate-programs-in-materials-science-and-engineering/index.html"
+      "code": "Not required",
+      "value": "No supervisor agreement is required prior to admission; students must select a research advisor before completing one year of full-time residency.",
+      "quote": "Before completion of one year of full-time residency, the student must have selected a research advisor who agrees to serve in that capacity.",
+      "url": "https://catalog.stonybrook.edu/preview_program.php?catoid=12&poid=1717&returnto=1358"
     },
     "funding": {
       "code": "Guaranteed",
@@ -32,10 +32,16 @@
       "url": "https://www.stonybrook.edu/matsci-chemeng/academics/graduate-program/graduate-programs-in-materials-science-and-engineering/index.html"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "Not stated on the department pages checked",
-      "quote": "",
-      "url": "https://www.stonybrook.edu/matsci-chemeng/academics/graduate-program/graduate-programs-in-materials-science-and-engineering/index.html"
+      "code": "Direct from bachelor's",
+      "value": "Requires a bachelor's degree in engineering, mathematics, physics, chemistry, or a closely related field.",
+      "quote": "A bachelor’s degree in Engineering, Mathematics, Physics, Chemistry, or a closely related area from an accredited college or university",
+      "url": "https://catalog.stonybrook.edu/preview_program.php?catoid=12&poid=1717&returnto=1358"
+    },
+    "gre_general": {
+      "code": "Optional",
+      "value": "The GRE General Test is optional for the Materials Science and Engineering PhD.",
+      "quote": "Graduate Record Examination (GRE) general test (Optional)",
+      "url": "https://catalog.stonybrook.edu/preview_program.php?catoid=12&poid=1717&returnto=1358"
     }
   },
   "notes": ""

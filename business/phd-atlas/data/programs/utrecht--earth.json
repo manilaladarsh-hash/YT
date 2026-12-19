@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Graduate School of Geosciences (Faculty of Geosciences)",
   "program_page": "https://www.uu.nl/en/education/graduate-school-of-geosciences/phds/future-phd-candidates",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "Per position",
@@ -20,10 +20,16 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The graduate school page does not state a supervisor-first rule for vacancy posts.",
-      "quote": "",
-      "url": "https://www.uu.nl/en/education/graduate-school-of-geosciences/phds/future-phd-candidates"
+      "code": "Required",
+      "value": "In Geosciences, applicants either apply to a specific vacancy (reviewed by the prospective first supervisor) or, for scholarship/external tracks, must find a supervisor themselves; the first supervisor checks eligibility before committing.",
+      "quote": "The first supervisor must check whether a prospective PhD candidate adheres to the admission criteria of the GSG, before committing to the candidate, e.g., before sending a scholarship acceptance or invitation letter, or offering an employment contract.",
+      "url": "https://www.uu.nl/en/education/graduate-school-of-geosciences/phd-supervisors/selection-and-acceptance",
+      "also": [
+        {
+          "quote": "You will need to find a supervisor yourself.",
+          "url": "https://www.uu.nl/en/education/graduate-school-of-geosciences/phds/future-phd-candidates"
+        }
+      ]
     },
     "funding": {
       "code": "Typical",
@@ -36,6 +42,42 @@
       "value": "A recognised master's or equivalent degree is needed for admission.",
       "quote": "hold a recognised Master’s degree (or equivalent)",
       "url": "https://www.uu.nl/en/education/graduate-school-of-geosciences/phds/future-phd-candidates"
+    },
+    "toefl_min": {
+      "code": "4.5 (new scale)",
+      "value": "Graduate School of Geosciences requires UU's EMI-experienced English level: TOEFL iBT 4.5 overall (new scale from 21 Jan 2026; min 4 speaking/writing, 4.5 listening/reading) or 93 overall (pre-21 Jan 2026; min 20 per section).",
+      "quote": "TOEFL iBT (including Home Edition)*~ Scores for tests taken from 21 January 2026 onward | 4.5 | 4 | 4.5 | 4.5 | 4 | TOEFL iBT (including Home Edition)*~ Scores for tests taken before 21 January 2026 | 93 | 20 | 20 | 20 | 20",
+      "url": "https://www.uu.nl/en/masters/general-information/application-and-admission/english-language-requirements/emi-experienced",
+      "also": [
+        {
+          "quote": "You must demonstrate an oral and written proficiency in English at the experienced level (EMI-experienced, with proof and exceptions as defined for UU Master students).",
+          "url": "https://www.uu.nl/en/education/graduate-school-of-geosciences/phds/future-phd-candidates"
+        }
+      ]
+    },
+    "ielts_min": {
+      "code": "6.5",
+      "value": "Graduate School of Geosciences requires UU's EMI-experienced level: IELTS Academic 6.5 overall with at least 6.0 in every section (IELTS Online and One Skill Retake are not accepted).",
+      "quote": "IELTS Academic*^ | 6.5 | 6.0 | 6.0 | 6.0 | 6.0",
+      "url": "https://www.uu.nl/en/masters/general-information/application-and-admission/english-language-requirements/emi-experienced",
+      "also": [
+        {
+          "quote": "You must demonstrate an oral and written proficiency in English at the experienced level (EMI-experienced, with proof and exceptions as defined for UU Master students).",
+          "url": "https://www.uu.nl/en/education/graduate-school-of-geosciences/phds/future-phd-candidates"
+        }
+      ]
+    },
+    "english_waiver": {
+      "code": "No",
+      "value": "India is not on Utrecht University's EMI-experienced exempt-country list (EU plus listed English-speaking countries), so Indian English-medium degrees do not waive TOEFL/IELTS for Geosciences PhD admission.",
+      "quote": "You are exempt from the English language requirements for EMI-experienced Master’s programmes if: | You hold a fully English-taught Bachelor’s or Master’s degree from a country in the European Union or one of the following:",
+      "url": "https://www.uu.nl/en/masters/general-information/application-and-admission/english-language-requirements/emi-experienced",
+      "also": [
+        {
+          "quote": "You must demonstrate an oral and written proficiency in English at the experienced level (EMI-experienced, with proof and exceptions as defined for UU Master students).",
+          "url": "https://www.uu.nl/en/education/graduate-school-of-geosciences/phds/future-phd-candidates"
+        }
+      ]
     }
   },
   "notes": "The graduate school says its Master's and PhD programmes focus on the Earth system and sustainability; environmental science is not claimed as a separate programme."

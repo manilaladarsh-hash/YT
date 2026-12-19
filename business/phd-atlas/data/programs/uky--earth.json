@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Earth and Environmental Sciences",
   "program_page": "https://ees.as.uky.edu/grad-admission-ees",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "Rolling",
@@ -32,10 +32,16 @@
       "url": "https://ees.as.uky.edu/grad-admission-ees"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The page does not say whether a master's degree is needed.",
-      "quote": "",
-      "url": "https://ees.as.uky.edu/grad-admission-ees"
+      "code": "Master's usually required",
+      "value": "PhD applicants typically hold or are completing a master's degree, though direct admission with a bachelor's degree is possible in special circumstances.",
+      "quote": "Applicants to the Ph.D. program typically will hold or will be completing a master's degree from an accredited institution either in the U.S. or abroad, but in special circumstances, a student can be admitted directly to the Ph.D. program with a bachelor’s degree only.",
+      "url": "https://ees.as.uky.edu/sites/default/files/EES_Grad_Handbook_AY26-27.pdf"
+    },
+    "gre_general": {
+      "code": "Optional",
+      "value": "GRE scores are not required for admission, though applicants may submit them if they choose.",
+      "quote": "Students may submit Graduate Record Exam (GRE) scores for admissions consideration if they so choose. However as of Fall 2020, EES no longer requires the GRE for an admissions decision.",
+      "url": "https://ees.as.uky.edu/sites/default/files/EES_Grad_Handbook_AY26-27.pdf"
     }
   },
   "notes": "The department's TOEFL and IELTS text quotes older Graduate School minimums (550 / 213 / 79); not used. The Mini App is a free pre-application form for matching with an adviser.",

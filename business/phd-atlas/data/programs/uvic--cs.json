@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Computer Science",
   "program_page": "https://www.uvic.ca/graduate/programs/graduate-programs/credential-pages/computer-science-msc/computer-science-phd.php",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-15",
@@ -27,16 +27,22 @@
       "url": "https://www.uvic.ca/graduate/programs/graduate-programs/credential-pages/computer-science-msc/computer-science-phd.php"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The pages checked do not say whether Computer Science PhD students are funded.",
-      "quote": "",
-      "url": "https://www.uvic.ca/graduate/finances/funding-employment/index.php"
+      "code": "Typical",
+      "value": "Consideration for funding is automatic and a funding offer (fellowships, TAs and/or research assistantships) is normally included with an offer of admission.",
+      "quote": "Consideration for funding is automatic. A funding offer is normally included with an offer of admission.",
+      "url": "https://www.uvic.ca/ecs/computerscience/programs/phd/index.php"
     },
     "entry_route": {
       "code": "Master's usually required",
       "value": "Doctoral admission needs a completed master's degree (or equivalent) from a recognized institution.",
       "quote": "Completion of an acceptable master’s degree (or equivalent) from an institution recognized by UVic",
       "url": "https://www.uvic.ca/graduate/admissions/admission-requirements/index.php"
+    },
+    "gre_general": {
+      "code": "Recommended",
+      "value": "GRE is recommended but not mandatory; a high score may improve chances of acceptance.",
+      "quote": "GRE is recommended but not mandatory. However, you can submit your score if you have one. A high GRE score may improve your chance of acceptance.",
+      "url": "https://www.uvic.ca/ecs/computerscience/programs/graduate-admission-faqs/index.php"
     }
   },
   "notes": "Entry rule taken from the university-wide doctoral requirement; the program page states none."

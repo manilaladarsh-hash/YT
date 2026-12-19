@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "School of Computing and Information (Computer Science PhD)",
   "program_page": "https://www.sci.pitt.edu/academics/doctoral-degrees/computer-science-phd",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
       "code": "85 USD",
@@ -32,16 +32,10 @@
       "url": "https://www.sci.pitt.edu/academics/doctoral-degrees/computer-science-phd"
     },
     "english_waiver": {
-      "code": "Not stated",
-      "value": "The test is waived only for degrees from the U.S. or a country whose official language is English; India is not named, so confirm with the school. The Dietrich School country list does not apply to SCI.",
-      "quote": "",
-      "url": "https://www.sci.pitt.edu/admissions/graduate-admissions-faqs",
-      "also": [
-        {
-          "quote": "Computer Science programs: The test will be waived if the applicant has or will have a bachelor’s or master’s degree from the U.S. or a country whose official language is English.",
-          "url": "https://www.sci.pitt.edu/admissions/graduate-admissions-faqs"
-        }
-      ]
+      "code": "Conditional",
+      "value": "Department grants waivers case by case, almost exclusively for degrees from countries whose official languages include English; English as mode of instruction alone is not enough",
+      "quote": "Waivers of this requirement are ultimately granted by your program’s department. Please note that waivers almost exclusively involve a prior degree completed in a country whose official languages include English. English as mode of instruction is NOT enough to grant a waiver if the degree is from a country where English is not an official language.",
+      "url": "https://www.sci.pitt.edu/admissions/graduate-admissions-faqs"
     },
     "funding": {
       "code": "Typical",

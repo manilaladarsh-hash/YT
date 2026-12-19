@@ -5,13 +5,15 @@
   "also_fields": [],
   "department": "Electrical & Computer Engineering, FAMU-FSU College of Engineering",
   "program_page": "https://eng.famu.fsu.edu/ece/graduate/admission-requirements",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The page highly encourages international applicants to apply by January 15, without a year.",
-      "quote": "International applicants living outside of the United States are highly encouraged to apply by January 15 for the fall semester",
-      "url": "https://eng.famu.fsu.edu/ece/graduate/admission-requirements"
+      "code": "2027-05-01",
+      "value": "Fall PhD final application deadline is May 1 (year inferred for Fall 2027); international applicants living outside the U.S. are highly encouraged to apply by January 15.",
+      "quote": "International applicants living outside of the United States are highly encouraged to apply by January 15 for the fall semester. | Electrical Engineering - PhD | Fall | 1 May",
+      "url": "https://eng.famu.fsu.edu/ece/graduate/admission-requirements",
+      "inferred": "year",
+      "time_sensitive": "2027-01-15"
     },
     "supervisor": {
       "code": "Not stated",

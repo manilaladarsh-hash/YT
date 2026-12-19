@@ -6,14 +6,15 @@
     "neuro"
   ],
   "department": "Graduate Biomedical Sciences (GBS)",
-  "program_page": "https://catalog.uab.edu/graduate/jointhealthscience/graduatebiomedicalscience/",
-  "checked": "2026-10-29",
+  "program_page": "https://www.uab.edu/gbs/home/admissions",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The GBS admissions page, which holds the deadlines, could not be fetched (www.uab.edu returned 502).",
-      "quote": "",
-      "url": "https://catalog.uab.edu/graduate/jointhealthscience/graduatebiomedicalscience/"
+      "code": "2026-11-30",
+      "value": "Fall entry only; priority application deadline is November 30 and final application deadline is December 31.",
+      "quote": "Priority Application Deadline: November 30 - $50 domestic application fee (covered by the Graduate School); $60 international application fee | Final Application Deadline: December 31 - $50 domestic application fee; $60 international application fee",
+      "url": "https://www.uab.edu/gbs/home/admissions",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -22,16 +23,16 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "gre_general": {
-      "code": "Not stated",
-      "value": "The GBS catalog page gives no GRE rule; the admissions page could not be fetched.",
-      "quote": "",
-      "url": "https://catalog.uab.edu/graduate/jointhealthscience/graduatebiomedicalscience/"
+      "code": "Optional",
+      "value": "GRE scores are not required for GBS PhD admission, though applicants may submit them voluntarily.",
+      "quote": "As a reminder, GRE scores are not required for application, but scores can be provided voluntarily.",
+      "url": "https://www.uab.edu/gbs/home/admissions/faq"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The page does not say whether a supervisor must agree before admission.",
-      "quote": "",
-      "url": "https://catalog.uab.edu/graduate/jointhealthscience/graduatebiomedicalscience/"
+      "code": "Not required",
+      "value": "Applicants do not need to contact faculty before applying; admission is decided by committee and first-year students complete three lab rotations before choosing a lab.",
+      "quote": "You do not need to contact faculty for admission. Students in our program do three research rotations with different faculty in the first year before joining a lab, so admission is decided by a committee rather than individual faculty members.",
+      "url": "https://www.uab.edu/gbs/home/admissions/faq"
     },
     "funding": {
       "code": "Guaranteed",
@@ -40,10 +41,16 @@
       "url": "https://catalog.uab.edu/graduate/jointhealthscience/graduatebiomedicalscience/neuroscience/"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The page does not say whether a bachelor's or master's is needed.",
-      "quote": "",
-      "url": "https://catalog.uab.edu/graduate/jointhealthscience/graduatebiomedicalscience/"
+      "code": "Direct from bachelor's",
+      "value": "A master's degree is not required to apply to the GBS PhD program.",
+      "quote": "Do I need a master's degree to apply? | No, a master's degree is not required.",
+      "url": "https://www.uab.edu/gbs/home/admissions/faq"
+    },
+    "fee_waiver": {
+      "code": "Domestic only",
+      "value": "The Graduate School covers the $50 domestic fee for applications completed by the November 30 priority deadline and notes domestic fee waivers, whereas international applicants pay $60 at both priority and final deadlines.",
+      "quote": "Priority Application Deadline: November 30 - $50 domestic application fee (covered by the Graduate School); $60 international application fee | Final Application Deadline: December 31 - $50 domestic application fee; $60 international application fee",
+      "url": "https://www.uab.edu/gbs/home/admissions"
     }
   },
   "notes": "Umbrella program: eight interdisciplinary themes, including Neuroscience (listed in also_fields). Students select a theme on application. Admission rules are on the GBS Admissions page (www.uab.edu/gbs/home/admissions), which returned 502. The funding quote comes from the Neuroscience theme page. The MD/PhD program (MSTP) is not saved as a separate record."

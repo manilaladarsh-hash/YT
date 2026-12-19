@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Chemistry (Chemistry and Chemical Biology Ph.D.)",
   "program_page": "https://chemistry.ucdavis.edu/graduate/prospective-students/PhD-how-apply",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -52,10 +52,10 @@
       "url": "https://chemistry.ucdavis.edu/graduate/prospective-students/PhD-how-apply"
     },
     "gre_general": {
-      "code": "Not stated",
-      "value": "The GRE FAQ answer is collapsed in the cached page.",
-      "quote": "",
-      "url": "https://grad.ucdavis.edu/programs/gccb"
+      "code": "Not considered",
+      "value": "For 2027-28 admissions, GRE is not required or accepted for the Chemistry and Chemical Biology PhD.",
+      "quote": "Chemistry and Chemical Biology | Ph.D. Not Available December 1* June 1 GRE not required or accepted",
+      "url": "https://grad.ucdavis.edu/program-application-deadlines"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -64,10 +64,16 @@
       "url": "https://www.ets.org/gre/test-takers/subject-tests/scores.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The faculty-contact FAQ answer is collapsed in the cached page.",
-      "quote": "",
-      "url": "https://chemistry.ucdavis.edu/graduate/prospective-students/PhD-how-apply"
+      "code": "Not required",
+      "value": "Applications are reviewed holistically by the faculty admissions committee; students join a research group and receive faculty advisor research appointments after admission.",
+      "quote": "Our faculty admissions committee uses holistic review practices to review each and every application we receive.",
+      "url": "https://chemistry.ucdavis.edu/graduate/prospective-students/PhD-how-apply",
+      "also": [
+        {
+          "quote": "Research appointments are funded by grants from a faculty adviser, after being formally accepted into a research group.",
+          "url": "https://chemistry.ucdavis.edu/graduate/prospective-students/PhD-funding-and-financial-support"
+        }
+      ]
     }
   },
   "notes": "The FAQ answers on the GRE and faculty contact are collapsed in the cached render, so those fields are Not stated. Graduate program page: General Dec 1, 2026; Space Available May 1, 2027."

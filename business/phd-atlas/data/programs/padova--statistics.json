@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Statistical Sciences, Statistical Sciences",
   "program_page": "https://wwwassets.unipd.it/sites/default/files/2026-04/STATISTICAL%20SCIENCES.pdf",
-  "checked": "2026-10-29",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "Not stated",
@@ -42,6 +42,42 @@
       "value": "The sheet says GRE scores are welcome 'if available' (GRE General and GRE Mathematics). No minimum is stated.",
       "quote": "At most 2 reference letters. GRE, GRE ... Mathematics, if available",
       "url": "https://wwwassets.unipd.it/sites/default/files/2026-04/STATISTICAL%20SCIENCES.pdf"
+    },
+    "toefl_min": {
+      "code": "Not required",
+      "value": "TOEFL is optional ('if available'); English proficiency is assessed at the oral examination.",
+      "quote": "Mathematics, if available; TOEFL, IELTS and | similar Language certifications, if available.",
+      "url": "https://wwwassets.unipd.it/sites/default/files/2026-04/STATISTICAL%20SCIENCES.pdf",
+      "also": [
+        {
+          "quote": "At the oral examination the commission will assess the knowledge of the following language/s: English",
+          "url": "https://wwwassets.unipd.it/sites/default/files/2026-04/STATISTICAL%20SCIENCES.pdf"
+        }
+      ]
+    },
+    "ielts_min": {
+      "code": "Not required",
+      "value": "IELTS is optional ('if available'); English proficiency is assessed at the oral examination.",
+      "quote": "Mathematics, if available; TOEFL, IELTS and | similar Language certifications, if available.",
+      "url": "https://wwwassets.unipd.it/sites/default/files/2026-04/STATISTICAL%20SCIENCES.pdf",
+      "also": [
+        {
+          "quote": "At the oral examination the commission will assess the knowledge of the following language/s: English",
+          "url": "https://wwwassets.unipd.it/sites/default/files/2026-04/STATISTICAL%20SCIENCES.pdf"
+        }
+      ]
+    },
+    "english_waiver": {
+      "code": "Yes",
+      "value": "No English language test certificate (TOEFL/IELTS) is required of any applicant (submitted only if available); English is assessed at the oral examination.",
+      "quote": "Mathematics, if available; TOEFL, IELTS and | similar Language certifications, if available.",
+      "url": "https://wwwassets.unipd.it/sites/default/files/2026-04/STATISTICAL%20SCIENCES.pdf",
+      "also": [
+        {
+          "quote": "At the oral examination the commission will assess the knowledge of the following language/s: English",
+          "url": "https://wwwassets.unipd.it/sites/default/files/2026-04/STATISTICAL%20SCIENCES.pdf"
+        }
+      ]
     }
   },
   "notes": "TOEFL, IELTS and similar certificates are also 'if available' in the sheet, with no minimum. Admission exam in English; English proficiency assessed at the oral exam."

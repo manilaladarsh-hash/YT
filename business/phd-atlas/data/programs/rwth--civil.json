@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Faculty of Civil Engineering",
   "program_page": "https://www.fb3.rwth-aachen.de/cms/bauingenieurwesen/studium/nach-dem-studium/promotion/~cbaz/zulassungsvoraussetzungen-1/?lidx=1",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "Not stated",
@@ -26,16 +26,16 @@
       "url": "https://www.fb3.rwth-aachen.de/cms/bauingenieurwesen/studium/nach-dem-studium/promotion/~cbaz/zulassungsvoraussetzungen-1/?lidx=1"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The civil engineering page does not say whether doctoral candidates are funded.",
-      "quote": "",
-      "url": "https://www.fb3.rwth-aachen.de/cms/bauingenieurwesen/studium/nach-dem-studium/promotion/~cbaz/zulassungsvoraussetzungen-1/?lidx=1"
+      "code": "Typical",
+      "value": "Doctoral candidates at RWTH are frequently employed as salaried research assistants at university departments or institutes (arranged individually with the supervisor/chair rather than centrally guaranteed).",
+      "quote": "frequently, doctoral candidates are employed as research assistants at university departments or institutes.",
+      "url": "https://www.rwth-aachen.de/go/id/cfov/lidx/1"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The page points to sections 8 to 10 of the doctoral regulation for admission requirements, which were not fetched.",
-      "quote": "",
-      "url": "https://www.fb3.rwth-aachen.de/cms/bauingenieurwesen/studium/nach-dem-studium/promotion/~cbaz/zulassungsvoraussetzungen-1/?lidx=1"
+      "code": "Master's usually required",
+      "value": "A qualifying university degree, usually a Master's degree or equivalent (verified by Division 2.1 – International Admissions for degrees from outside Germany), is normally required for doctoral admission at RWTH.",
+      "quote": "Prospective doctoral candidates who have obtained their qualifying degree, usually the Master's degree, in Germany | International applicants who acquired their Master’s degree or equivalent at a university outside Germany",
+      "url": "https://www.rwth-aachen.de/cms/root/studium/vor-dem-studium/zugangsvoraussetzungen/~ddxg/zugangsvoraussetzungen-zur-promotion/?lidx=1"
     }
   },
   "notes": "Only the admission page was fetched. The doctoral regulation (sections 8-10) and the Faculty 3 deadlines page were not reached."

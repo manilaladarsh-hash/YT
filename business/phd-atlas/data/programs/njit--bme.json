@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Joint Ph.D. Program in Biomedical Engineering (NJIT with Rutgers Newark Health Science Campus)",
   "program_page": "https://biomedical.njit.edu/academics/graduate/doctoral.php",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The joint program page gives no application deadline.",
-      "quote": "",
-      "url": "https://biomedical.njit.edu/academics/graduate/doctoral.php"
+      "code": "2026-12-15",
+      "value": "Fall PhD application deadline for priority department funding consideration is December 15 (year inferred for Fall 2027; Spring entry is October 15).",
+      "quote": "Complete your application by December 15 for Fall entry or October 15 for Spring entry. | To receive priority consideration for department funding, complete your application before the deadline.",
+      "url": "https://www.njit.edu/graduate-international-admissions",
+      "inferred": "year"
     },
     "gre_general": {
       "code": "Required",
@@ -33,16 +34,22 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The page does not say whether a supervisor must agree before admission.",
-      "quote": "",
+      "code": "Not required",
+      "value": "Admission is by a joint NJIT-Rutgers admission committee, and students complete two laboratory rotations (one at NJIT and one at Rutgers) before starting dissertation research.",
+      "quote": "The program has a joint admission committee, which reviews all applications and allows students to apply through either institution. | All student are required to take two laboratory rotations (one at NJIT and one at Rutgers) prior to engaging in the dissertation research",
       "url": "https://biomedical.njit.edu/academics/graduate/doctoral.php"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The page says teaching assistantships and fellowships are limited, without a stated share of funded students.",
-      "quote": "",
-      "url": "https://biomedical.njit.edu/academics/graduate/doctoral.php"
+      "code": "Competitive",
+      "value": "Admission depends on available funding in individual laboratories alongside a limited number of teaching assistantships and university fellowships; NJIT PhD awards cover tuition, fees, health insurance, and a stipend.",
+      "quote": "As the PhD program is significantly based on faculty research, admission depends upon available opportunities and funding in individual laboratories, in addition to prior academic performance. Limited number of teaching assistantships and university fellowships are available",
+      "url": "https://biomedical.njit.edu/academics/graduate/doctoral.php",
+      "also": [
+        {
+          "quote": "NJIT funding awards cover tuition, fees and health insurance, plus a stipend.",
+          "url": "https://www.njit.edu/graduate-international-admissions"
+        }
+      ]
     },
     "entry_route": {
       "code": "Either",

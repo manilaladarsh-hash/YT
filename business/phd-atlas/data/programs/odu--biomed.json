@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Biomedical Sciences PhD (Eastern Virginia Medical School)",
   "program_page": "https://www.odu.edu/eastern-virginia-medical-school/biomedical-sciences-phd/application-process",
-  "checked": "2026-10-27",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -27,16 +27,22 @@
       "url": "https://www.odu.edu/eastern-virginia-medical-school/biomedical-sciences-phd/application-process"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The page does not say whether a supervisor must agree before admission.",
-      "quote": "",
-      "url": "https://www.odu.edu/eastern-virginia-medical-school/biomedical-sciences-phd/application-process"
+      "code": "Not required",
+      "value": "No research mentor is required to apply; students complete laboratory rotations during the first year and select a dissertation mentor at the end of year one.",
+      "quote": "Am I required to have a research mentor/adviser to apply for the program? | No. The dissertation mentor is selected at the end of the first year of studies. Laboratory rotations will assist the student in choosing an adviser.",
+      "url": "https://www.odu.edu/academics/programs/doctoral/biomedical-sciences"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The page does not describe PhD funding.",
-      "quote": "",
-      "url": "https://www.odu.edu/eastern-virginia-medical-school/biomedical-sciences-phd/application-process"
+      "code": "Typical",
+      "value": "Admitted full-time Biomedical Sciences PhD students receive a stipend ($30,800/year in 2024–25) plus full tuition and fee waivers (committed for Year 1, then primarily PI-funded; the handbook notes the stipend is intended until graduation but not guaranteed).",
+      "quote": "If accepted into the program, students will receive a competitive stipend of $30,800 per year for 2024-2025, and all tuition and fees will be waived.",
+      "url": "https://www.odu.edu/academics/programs/doctoral/biomedical-sciences",
+      "also": [
+        {
+          "quote": "The intent of the program is to provide a stipend to all PhD students in good standing until graduation. However, the stipend is not guaranteed.",
+          "url": "https://www.odu.edu/sites/default/files/documents/Biomedical_Sciences_Research_PhD_Handbook_MS_2025-26.pdf"
+        }
+      ]
     },
     "entry_route": {
       "code": "Not stated",
@@ -51,9 +57,9 @@
       "url": "https://www.odu.edu/eastern-virginia-medical-school/biomedical-sciences-phd/application-process"
     },
     "toefl_min": {
-      "code": "Not stated",
-      "value": "The school lists TOEFL iBT 80 with no date or scale note; it is not saved as a number.",
-      "quote": "IBT exam: 80",
+      "code": "80",
+      "value": "Eastern Virginia Medical School (BioMedCAS) requires a minimum TOEFL iBT score of 80 (or 550 paper-based / 213 computer-based); no new 1–6 scale equivalent is published on EVMS's page.",
+      "quote": "TOEFL: International applicants whose native language is not English must take the TOEFL exam and receive a score as follows: | IBT exam: 80",
       "url": "https://www.odu.edu/eastern-virginia-medical-school/biomedical-sciences-phd/application-process"
     },
     "ielts_min": {
@@ -66,6 +72,12 @@
       "code": "Not stated",
       "value": "The school's application page names no fee waiver; the Graduate School's McNair waiver is not assumed.",
       "quote": "",
+      "url": "https://www.odu.edu/eastern-virginia-medical-school/biomedical-sciences-phd/application-process"
+    },
+    "english_waiver": {
+      "code": "No",
+      "value": "EVMS requires all international applicants whose native language is not English to take the TOEFL exam, with no exemption stated for English-medium Indian degrees.",
+      "quote": "TOEFL: International applicants whose native language is not English must take the TOEFL exam and receive a score as follows:",
       "url": "https://www.odu.edu/eastern-virginia-medical-school/biomedical-sciences-phd/application-process"
     }
   },

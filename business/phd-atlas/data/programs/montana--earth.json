@@ -5,13 +5,15 @@
   "also_fields": [],
   "department": "Department of Earth Sciences",
   "program_page": "https://www.montana.edu/earthsciences/graduate-program/",
-  "checked": "2026-10-27",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The page gives January 15 for Fall 2026 admission only; no Fall 2027 date is posted. Check the page before applying.",
-      "quote": "Application Deadline: January 15th for Fall 2026 Admission.",
-      "url": "https://www.montana.edu/earthsciences/graduate-program/"
+      "code": "2027-01-15",
+      "value": "Earth Sciences accepts Fall applications only; completed applications and letters of recommendation must be received by January 15, 2027.",
+      "quote": "Open applications are only accepted for admission in fall semesters.If you would like to be considered for entry to our graduate program, your completed application including all required materials and letters of recommendation must be received by January 15th.",
+      "url": "https://www.montana.edu/earthsciences/graduate-program/",
+      "inferred": "year",
+      "time_sensitive": "2027-01-15"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -26,16 +28,16 @@
       "url": "https://www.montana.edu/earthsciences/graduate-program/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The page says funding is generally from faculty grants and advisers can say what funding is available, but gives no share of funded students.",
-      "quote": "contact them directly to find out if they anticipate bringing on new students and what projects or funding may be available",
-      "url": "https://www.montana.edu/earthsciences/graduate-program/"
+      "code": "Competitive",
+      "value": "Earth Sciences awards a limited number of Teaching Assistantships competitively; Research Assistantships depend on prospective advisors' grants.",
+      "quote": "department has a limited number of Graduate Teaching Assistantships, which are awarded on a competitive basis. Students are encouraged to reach out to prospective advisors to learn about additional funding available as Graduate Research Assistantships or scholarships.",
+      "url": "https://catalog.montana.edu/graduate/letters-science/earth-sciences/earth-sciences.pdf"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The page lists application requirements but does not say whether a master's is needed for the PhD.",
-      "quote": "",
-      "url": "https://www.montana.edu/earthsciences/graduate-program/"
+      "code": "Direct from bachelor's",
+      "value": "Applicants must hold a BS, BA, or MSc degree in Earth Sciences or a closely related field.",
+      "quote": "Students seeking admission to the Earth Sciences graduate program must hold a BS, BA, or MSc degree and demonstrate scholarship in areas closely related",
+      "url": "https://catalog.montana.edu/graduate/letters-science/earth-sciences/earth-sciences.pdf"
     },
     "gre_general": {
       "code": "Not required",
@@ -44,8 +46,8 @@
       "url": "https://www.montana.edu/earthsciences/graduate-program/"
     },
     "toefl_min": {
-      "code": "Not stated",
-      "value": "The department gives a TOEFL internet minimum of 93, an old-scale score, so no number is recorded.",
+      "code": "93",
+      "value": "Earth Sciences requires a minimum TOEFL iBT score of 93.",
       "quote": "The department minimum scores for the TOEFL test are of 237 (computer), 580 (paper) or 93 (internet).",
       "url": "https://www.montana.edu/earthsciences/graduate-program/"
     },

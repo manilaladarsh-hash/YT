@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Biological Sciences",
   "program_page": "https://catalog.mst.edu/graduate/graduatedegreeprograms/biologicalsciences/",
-  "checked": "2026-10-29",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-02-15",
@@ -39,10 +39,16 @@
       "url": "https://www.ets.org/gre/test-takers/subject-tests/scores.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The catalog asks for an identified faculty mentor, but does not say the mentor must agree before admission.",
-      "quote": "",
-      "url": "https://catalog.mst.edu/graduate/graduatedegreeprograms/biologicalsciences/"
+      "code": "Recommended",
+      "value": "Missouri S&T Graduate School encourages prospective Biological Sciences students to reach out to faculty who share their research interests to find a graduate advisor.",
+      "quote": "Finding a Graduate Advisor | We encourage you to reach out to faculty who share your research interests. | Biological Sciences",
+      "url": "https://grad.mst.edu/funding/findinganadvisor/"
+    },
+    "gre_general": {
+      "code": "Required",
+      "value": "GRE General is required for Biological Sciences PhD.",
+      "quote": "The GRE is required for the following programs: | Biological Sciences, MS and PhD",
+      "url": "https://futurestudents.mst.edu/admissions/graduate/"
     }
   },
   "notes": "The catalog page has no GRE or English rule."

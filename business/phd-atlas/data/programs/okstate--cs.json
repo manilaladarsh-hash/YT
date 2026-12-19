@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Department of Computer Science",
   "program_page": "https://catalog.okstate.edu/arts-sciences/computer-science/",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "No deadline on the catalog page; cs.okstate.edu and cas.okstate.edu admissions pages returned 403 or 503.",
-      "quote": "",
-      "url": "https://catalog.okstate.edu/arts-sciences/computer-science/"
+      "code": "2027-03-01",
+      "value": "Fall PhD application deadline is March 1 (year inferred for Fall 2027; Spring is August 1).",
+      "quote": "Application Deadlines: | March 1 (fall admission) | August 1 (spring admission)",
+      "url": "https://go.okstate.edu/graduate-academics/programs/doctoral/computer-science-phd",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -26,16 +27,22 @@
       "url": "https://catalog.okstate.edu/arts-sciences/computer-science/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "No funding rule appears on any official page we could read.",
-      "quote": "",
-      "url": "https://catalog.okstate.edu/arts-sciences/computer-science/"
+      "code": "Competitive",
+      "value": "The department offers teaching, research, and teaching lab assistantships to qualified candidates, plus departmental and Graduate College scholarships/fellowships.",
+      "quote": "The department offers teaching and research assistantships to qualified candidates. There are also a number of graduate teaching lab assistantship positions available for graduate students.",
+      "url": "https://go.okstate.edu/graduate-academics/programs/doctoral/computer-science-phd"
     },
     "entry_route": {
       "code": "Either",
       "value": "The PhD needs 90 hours beyond a bachelor's degree, or 60 hours beyond a master's degree.",
       "quote": "For the PhD, 60 credit hours beyond a master's degree or 90 credit hours beyond a bachelor's degree are required.",
       "url": "https://catalog.okstate.edu/arts-sciences/computer-science/"
+    },
+    "gre_general": {
+      "code": "Required",
+      "value": "GRE is required with no stated minimum score.",
+      "quote": "GRE required with no minimum score",
+      "url": "https://go.okstate.edu/graduate-academics/programs/doctoral/computer-science-phd"
     }
   },
   "notes": "Department admissions and deadline pages on the OSU domain returned 403 or 502, so only the university catalog was read."

@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Specialized PhD in Neuroscience (BENEFRI), within the Graduate School of Health Sciences and the GCB",
   "program_page": "https://phdneuroscience.unibe.ch/",
-  "checked": "2026-10-29",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "Rolling",
@@ -26,10 +26,16 @@
       "url": "https://www.unibe.ch/studies/programs/doctorate/application/index_eng.html"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The page gives no funding rule for admitted PhD students.",
-      "quote": "",
-      "url": "https://phdneuroscience.unibe.ch/"
+      "code": "Competitive",
+      "value": "Doctoral funding at the University of Bern is arranged per position (as a salaried doctoral candidate or assistant at SNSF rates, funded by external or state funds) or through independent fellowships.",
+      "quote": "A doctorate can be financed through a position as a doctoral candidate, an assistant, or a combination of both positions. It is also possible to complete a doctorate without being employed – in this case, the doctoral candidate is independently responsible for its funding.",
+      "url": "https://junioracademics.unibe.ch/advice/faq/index_eng.html",
+      "also": [
+        {
+          "quote": "They will receive compensation in accordance with the rates of the Swiss National Science Foundation (SNSF).",
+          "url": "https://junioracademics.unibe.ch/advice/faq/index_eng.html"
+        }
+      ]
     },
     "entry_route": {
       "code": "Master's usually required",

@@ -4,7 +4,7 @@
   "country": "Australia",
   "region": "South Australia",
   "grad_page": "https://adelaide.edu.au/study/how-to-apply/research/",
-  "checked": "2026-11-12",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
       "code": "0 (no fee)",
@@ -19,10 +19,10 @@
       ]
     },
     "fee_waiver": {
-      "code": "Limited",
-      "value": "International students with a major Graduate Research School scholarship get a tuition fee waiver for the standard candidature length (up to 4 years for a PhD). No other international waiver is stated.",
-      "quote": "international graduate researchers with any major scholarship administered by the Adelaide University Graduate Research School are entitled to a fee waiver for the standard duration of candidature",
-      "url": "https://adelaide.edu.au/research/research-degrees/research-scholarships/"
+      "code": "No fee",
+      "value": "No application fee is charged for research degree applications, so no application fee waiver is needed.",
+      "quote": "Application fees will not be charged for research degrees",
+      "url": "https://adelaide.edu.au/study/international-students/how-to-apply/"
     },
     "gre_general": {
       "code": "Not stated",
@@ -31,13 +31,13 @@
       "url": "https://adelaide.edu.au/study/how-to-apply/research/"
     },
     "toefl_min": {
-      "code": "Not stated",
-      "value": "No explicit TOEFL iBT minimum is stated on the official pages checked.",
-      "quote": "",
+      "code": "79",
+      "value": "Equivalent to IELTS 6.5 overall (6.0 each band) for STEM research degrees: TOEFL iBT 79 overall (Speaking 18, Reading 13, Listening 12, Writing 21). Adelaide University accepts only the 0-120 TOEFL iBT score format taken at a registered test centre (not the 1-6 scale).",
+      "quote": "English language test equivalency table | IELTS (Academic)* 6.0 6.5 ... TOEFL iBT 60 79 | All programs except language rich disciplines require an overall IELTS band score of 6.5 overall, and a minimum of 6.0 in listening, reading, writing and speaking.",
       "url": "https://adelaide.edu.au/study/international-students/how-to-apply/entry-requirements/english-language-proficiency/",
       "also": [
         {
-          "quote": "The University only accepts the TOEFL iBT for Australia",
+          "quote": "The University only accepts the TOEFL iBT for Australia (0 – 120 score format) conducted at a registered test centre.",
           "url": "https://adelaide.edu.au/study/how-to-apply/research/"
         }
       ]

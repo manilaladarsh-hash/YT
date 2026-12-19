@@ -5,20 +5,26 @@
   "also_fields": [],
   "department": "Neurosciences Graduate Program",
   "program_page": "https://catalog.ucsd.edu/curric/NEU.html",
-  "checked": "2026-10-29",
+  "checked": "2026-12-17",
   "notes": "",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "Follows general graduate admissions schedule.",
-      "quote": "While some departments require GRE scores, many have chosen to no longer require applicants to submit GRE scores for consideration.",
-      "url": "https://grad.ucsd.edu/admissions/requirements/exam-requirements.html"
+      "code": "2026-11-19",
+      "value": "Fall 2027 Neurosciences PhD application opens September 2, 2026 and closes November 19, 2026 at 11:59 PM PST.",
+      "quote": "Application Deadline: November 19th, 2026 at 11:59 PM (Pacific Standard Time)",
+      "url": "https://neurograd.ucsd.edu/apply/application-info.html",
+      "also": [
+        {
+          "quote": "Fall 2027 Cohort Application will open September 2nd, 2026. Application deadline is November 19th, 2026 at 11:59 PM PST.",
+          "url": "https://neurograd.ucsd.edu/"
+        }
+      ]
     },
     "gre_general": {
-      "code": "Not stated",
-      "value": "GRE requirement follows department policy as noted by Graduate Division.",
-      "quote": "While some departments require GRE scores, many have chosen to no longer require applicants to submit GRE scores for consideration.",
-      "url": "https://grad.ucsd.edu/admissions/requirements/exam-requirements.html"
+      "code": "Not required",
+      "value": "The GRE is not required for the Neurosciences PhD.",
+      "quote": "The GRE is not required.",
+      "url": "https://neurograd.ucsd.edu/apply/application-info.html"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -27,10 +33,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Pre-application supervisor requirement is not stated.",
-      "quote": "",
-      "url": "https://catalog.ucsd.edu/curric/NEU.html"
+      "code": "Not required",
+      "value": "Incoming PhD students complete three nine-week laboratory rotations during their first year to identify a dissertation advisor and lab.",
+      "quote": "Through the rotations, students identify a faculty member under whose sponsorship and in whose laboratory their dissertation research will be completed. | Students must complete three rotations for a minimum period of nine weeks each.",
+      "url": "https://neurograd.ucsd.edu/handbook/prog-requirement/program-requirements1.html"
     },
     "funding": {
       "code": "Typical",

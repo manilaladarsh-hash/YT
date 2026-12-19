@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Mathematics",
   "program_page": "https://www.math.princeton.edu/graduate/admissions",
-  "checked": "2026-12-10",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-15",
@@ -49,10 +49,10 @@
       ]
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "No supervisor rule is stated.",
-      "quote": "",
-      "url": "https://www.math.princeton.edu/graduate/admissions"
+      "code": "Not required",
+      "value": "Not required before admission; Mathematics PhD students choose a thesis adviser after completing the general examination.",
+      "quote": "Selection of a Research Adviser | Upon completion of the general exam, the student is expected to choose a thesis adviser.",
+      "url": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/mathematics"
     },
     "funding": {
       "code": "Guaranteed",
@@ -61,10 +61,10 @@
       "url": "https://www.math.princeton.edu/graduate/financial-support"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The pages do not state whether applicants come straight from a bachelor's degree.",
-      "quote": "",
-      "url": "https://www.math.princeton.edu/graduate/admissions"
+      "code": "Direct from bachelor's",
+      "value": "Admits directly from undergraduate mathematics training (a solid background in undergraduate mathematics is expected).",
+      "quote": "A solid background in undergraduate mathematics is expected of applicants to Princeton",
+      "url": "https://web.math.princeton.edu/graduate/FAQs.html"
     }
   },
   "notes": "Conflict on the GRE: the admissions page says General and Subject are optional; the older FAQ (web.math.princeton.edu/graduate/FAQs.html, undated) says both are required parts of the application. Both quotes kept. Applied and Computational Mathematics is a separate PhD (deadline December 15) and is not saved as a separate record.",

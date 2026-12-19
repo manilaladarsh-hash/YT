@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Mechanical Engineering",
   "program_page": "https://umbc.edu/programs/graduate/mechanical-engineering-programs/mechanical-engineering-phd/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-02-01",
@@ -40,10 +40,16 @@
       "url": "https://umbc.edu/programs/graduate/mechanical-engineering-programs/mechanical-engineering-phd/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The page says applying by February 1 gives best consideration for assistantships, but does not say that admitted students are funded.",
-      "quote": "for best consideration for assistantship funding, apply by February 1",
-      "url": "https://me.umbc.edu/graduate-program-admission-process-and-requirements/"
+      "code": "Competitive",
+      "value": "GTAs, GRAs, and fellowships are awarded competitively with highest priority given to full-time PhD students; GRAs are awarded at the discretion of individual faculty PIs.",
+      "quote": "Graduate teaching assistantships (GTA), graduate research assistantships (GRA) and graduate fellowships are available in the Department of Mechanical Engineering. | It is departmental policy to give priority for financial aid to students committed to pursuing the doctorate at UMBC. | The Mechanical Engineering graduate committee evaluates all applications for admission to the Mechanical Engineering graduate program and makes the selection for awarding these assistantships in a competitive manner",
+      "url": "https://catalog.umbc.edu/preview_entity.php?catoid=43&ent_oid=2918&returnto=3183",
+      "also": [
+        {
+          "quote": "The Department strives to support all full-time graduate students. The highest priority for Departmental support is given to full-time Ph.D. students.",
+          "url": "https://me.umbc.edu/graduate-program-financial-aid/"
+        }
+      ]
     },
     "entry_route": {
       "code": "Either",
@@ -58,10 +64,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated on the department pages checked.",
-      "quote": "",
-      "url": "https://umbc.edu/programs/graduate/mechanical-engineering-programs/mechanical-engineering-phd/"
+      "code": "Recommended",
+      "value": "The department does not assign advisors; applicants are encouraged to begin contacting faculty upon application and must finalize a PhD dissertation advisor by the end of their first year.",
+      "quote": "The Mechanical Engineering Department does not assign PhD students to advisors; rather, students are encouraged to contact faculty with whom they are most interested in studying and who they feel are best suited to supporting their research goals. Students are encouraged to begin that process upon application to the program and are required to finalize their PhD Dissertation advisor by the end of their first year in the program.",
+      "url": "https://me.umbc.edu/ph-d-program/"
     }
   },
   "notes": "PhD requires a GPA above 3.3 on the 4.0 scale. The Graduate School's new GRE rule and this department's GRE rule are both stated; the department rule is used."

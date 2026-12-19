@@ -4,8 +4,8 @@
   "field": "chemistry",
   "also_fields": [],
   "department": "Department of Chemistry",
-  "program_page": "https://catalog.uab.edu/graduate/collegeofartsciences/chemistry/",
-  "checked": "2026-10-29",
+  "program_page": "https://www.uab.edu/cas/chemistry/graduate/admissions",
+  "checked": "2026-12-17",
   "fields": {
     "gre_subject": {
       "code": "No subject test",
@@ -14,16 +14,17 @@
       "url": "https://www.ets.org/gre/test-takers/subject-tests/scores.html"
     },
     "gre_general": {
-      "code": "Not stated",
-      "value": "The GRE table on the page sits under the M.S. program's application deadlines, not the PhD, so no PhD GRE rule is stated.",
-      "quote": "",
-      "url": "https://catalog.uab.edu/graduate/collegeofartsciences/chemistry/"
+      "code": "Not required",
+      "value": "GRE scores are not required for Chemistry PhD admission.",
+      "quote": "GRE scores are not required.",
+      "url": "https://www.uab.edu/cas/chemistry/graduate/admissions"
     },
     "deadline": {
-      "code": "Not stated",
-      "value": "Entry is each semester, with materials due six weeks before term begins; the catalog gives no date.",
-      "quote": "Six weeks before term begins",
-      "url": "https://catalog.uab.edu/graduate/collegeofartsciences/chemistry/"
+      "code": "2026-12-01",
+      "value": "Priority deadline for Blazer Fellowship consideration is December 1; rolling admissions begin December 15, visit-weekend deadline is January 15, and final space-available deadline is March 1.",
+      "quote": "December 1st: Priority Deadline & Blazer Fellowship Consideration | December 15th: Begin Rolling Admissions | January 15th: Final Day to be Considered for Visit Weekend | March 1st: Final Deadline, Consideration if space is available",
+      "url": "https://www.uab.edu/cas/chemistry/graduate/admissions",
+      "inferred": "year"
     },
     "supervisor": {
       "code": "Not required",
@@ -32,17 +33,17 @@
       "url": "https://catalog.uab.edu/graduate/collegeofartsciences/chemistry/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The chemistry page does not describe PhD funding.",
-      "quote": "",
-      "url": "https://catalog.uab.edu/graduate/collegeofartsciences/chemistry/"
+      "code": "Guaranteed",
+      "value": "All admitted PhD-seeking students in Chemistry are supported by graduate stipends covering tuition, fees, and insurance.",
+      "quote": "All Ph.D.-seeking graduate students admitted to the UAB Chemistry Department are supported by graduate stipends, including tuition, fees, and insurance.",
+      "url": "https://www.uab.edu/cas/chemistry/graduate/admissions"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The page does not say whether a master's is needed before the PhD.",
-      "quote": "",
-      "url": "https://catalog.uab.edu/graduate/collegeofartsciences/chemistry/"
+      "code": "Either",
+      "value": "Applicants with either a bachelor's or a master's degree in chemistry or a closely related field are eligible for PhD admission.",
+      "quote": "Admission to the Graduate Program in Chemistry at UAB requires a student to have earned a bachelor’s or master’s degree in Chemistry or a closely related field",
+      "url": "https://www.uab.edu/cas/chemistry/graduate/admissions"
     }
   },
-  "notes": "Chemistry M.S. and Ph.D. on the same catalog page. The only application table sits in the M.S. section, so it is not used for the PhD. Rotations in the first year are described on the page."
+  "notes": "Department admissions page notes minimum TOEFL 95 for international applicants."
 }

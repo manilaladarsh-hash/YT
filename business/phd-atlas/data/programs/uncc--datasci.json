@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "School of Data Science",
   "program_page": "https://datasciencephd.charlotte.edu/admissions/application-requirements/",
-  "checked": "2026-10-27",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "Not stated",
@@ -50,14 +50,14 @@
       "url": "https://datasciencephd.charlotte.edu/admissions/application-requirements/"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The page does not say whether a faculty agreement is needed before admission; applicants may contact faculty.",
-      "quote": "",
-      "url": "https://datasciencephd.charlotte.edu/admissions/application-requirements/",
+      "code": "Not required",
+      "value": "Applications are reviewed by the School of Data Science PhD admission review committee; students select an academic advisor or co-advisors after enrolling.",
+      "quote": "The Ph.D. admission review committee includes faculty from across the School of Data Science. This committee evaluates applications, essays, test scores, and recommendations",
+      "url": "https://datasciencephd.charlotte.edu/admissions-2/",
       "also": [
         {
-          "quote": "Prospective students are welcome to reach out to faculty members to discuss their research interests and fit with the program",
-          "url": "https://datasciencephd.charlotte.edu/faqs/"
+          "quote": "Students must choose a single advisor or two co-advisors.",
+          "url": "https://datasciencephd.charlotte.edu/degree-requirements/"
         }
       ]
     },

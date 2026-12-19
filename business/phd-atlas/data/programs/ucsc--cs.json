@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Computer Science & Engineering",
   "program_page": "https://engineering.ucsc.edu/departments/computer-science-and-engineering/",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "notes": "Computer Science & Engineering Ph.D.",
   "fields": {
     "deadline": {
@@ -37,6 +37,12 @@
       "value": "Awarding of a bachelor's degree or equivalent prior to enrollment.",
       "quote": "Awarding of a bachelor’s degree or its equivalent from an accredited university prior to the quarter for which admission is sought",
       "url": "https://graduateadmissions.ucsc.edu/help-for-applicants/"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "GRE scores are no longer required for Computer Science and Engineering admissions.",
+      "quote": "GRE scores are no longer required",
+      "url": "https://grad.engineering.ucsc.edu/cse/admissions/"
     }
   }
 }

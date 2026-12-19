@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Department of Physics",
   "program_page": "https://catalog.unt.edu/preview_program.php?catoid=36&poid=17124",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The fetched catalog gives no physics application deadline.",
-      "quote": "",
-      "url": "https://catalog.unt.edu/preview_program.php?catoid=36&poid=17124"
+      "code": "2027-03-01",
+      "value": "Fall application review normally runs from March 1 to April 30.",
+      "quote": "Review of applications for Fall semesters normally occurs between March 1 and April 30.",
+      "url": "https://cos.unt.edu/physics/graduate-studies/admissions/index.html",
+      "inferred": "year"
     },
     "gre_general": {
       "code": "Required",
@@ -32,10 +33,10 @@
       "url": "https://catalog.unt.edu/preview_program.php?catoid=36&poid=17124"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The catalog mentions departmental assistantships but does not say most students are funded.",
-      "quote": "",
-      "url": "https://catalog.unt.edu/preview_program.php?catoid=36&poid=17124"
+      "code": "Typical",
+      "value": "Most physics graduate students are supported through TAs or faculty grant-funded RAs (up to 6 years for PhD), with most TA offers including tuition support via the Tuition Benefits Program.",
+      "quote": "Most physics graduate students are supported through teaching assistantships (TAs) or research assistantships (RAs) funded through research grants to faculty. | Funding commitments may be up to a maximum of 3 years for the master's degree and 6 years for the PhD.",
+      "url": "https://cos.unt.edu/physics/graduate-studies/financial-support.html"
     },
     "entry_route": {
       "code": "Either",

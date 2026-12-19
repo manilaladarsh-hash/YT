@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Neuroscience and Neurotechnology PhD (interdisciplinary; Biological Sciences is the default home school)",
   "program_page": "https://neuroscience.cos.gatech.edu/application",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -50,10 +50,16 @@
       "url": "https://neuroscience.cos.gatech.edu/graduate-program"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The pages do not say whether a master's is needed; applicants come from psychology, biology, mathematics, engineering and computing undergraduate backgrounds.",
-      "quote": "",
-      "url": "https://neuroscience.cos.gatech.edu/application"
+      "code": "Direct from bachelor's",
+      "value": "A 4-year U.S. bachelor's degree or equivalent is required; the program welcomes applicants with undergraduate training across psychology, biology, mathematics, engineering, and computing.",
+      "quote": "Award of a 4-year U.S. Bachelor's degree or equivalent",
+      "url": "https://gradapp.gatech.edu/portal/program-info?cmd=view-program&program=ec0ee646-bf96-85f5-6524-996e37f15aa1",
+      "also": [
+        {
+          "quote": "The interdisciplinary Neuroscience and Neurotechnology Ph.D. program at Georgia Institute of Technology welcomes applications from students with undergraduate training in a broad range of areas, including psychology, biology, mathematics, engineering, and computing.",
+          "url": "https://neuroscience.cos.gatech.edu/application/"
+        }
+      ]
     }
   },
   "notes": "Pick the home school of your first-choice advisor (Biological Sciences is the default); the choice does not lock you to that advisor.",

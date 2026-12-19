@@ -9,7 +9,7 @@
   ],
   "department": "Department of Applied Science (Data Science concentration)",
   "program_page": "https://catalog.wm.edu/graduate/school-computing-data-sciences-physics/departments/apsc/",
-  "checked": "2026-10-27",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-02-05",
@@ -25,22 +25,46 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The catalog page does not say whether a faculty supervisor must agree before admission.",
-      "quote": "",
-      "url": "https://catalog.wm.edu/graduate/school-computing-data-sciences-physics/departments/apsc/"
+      "code": "Recommended",
+      "value": "Applied Science advises prospective PhD applicants to review faculty webpages and contact faculty directly to discuss research interests.",
+      "quote": "Please review faculty web pages to identify whose work is of most interest to you. Faculty members can be contacted directly via email, phone, or Zoom.",
+      "url": "https://cdsp.wm.edu/admissions/graduate/applied-science/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The catalog page does not say how many students are funded.",
-      "quote": "",
-      "url": "https://catalog.wm.edu/graduate/school-computing-data-sciences-physics/departments/apsc/"
+      "code": "Guaranteed",
+      "value": "The Applied Science PhD is fully funded with a Graduate Assistantship stipend ($32,949/academic year), full tuition and fees, and health insurance.",
+      "quote": "The Applied Science Ph.D. is a fully funded program offering a Graduate Assistantship stipend of $32,949 per academic year, in addition to covering the cost of tuition & fees, and health insurance.",
+      "url": "https://cdsp.wm.edu/admissions/graduate/applied-science/"
     },
     "entry_route": {
       "code": "Direct from bachelor's",
       "value": "The minimum is a bachelor's degree with a major in a physical or natural science, mathematics or engineering.",
       "quote": "Minimally, each applicant must have a Bachelor's degree with a major in a physical or natural science, mathematics, or an engineering discipline",
       "url": "https://catalog.wm.edu/graduate/school-computing-data-sciences-physics/departments/apsc/"
+    },
+    "toefl_min": {
+      "code": "4.5 (new scale)",
+      "value": "School of Computing, Data Sciences & Physics requires TOEFL iBT 4.5 overall on the new scale (90 overall for tests taken before January 21, 2026).",
+      "quote": "TOEFL iBT Score Requirements | 4.5 overall",
+      "url": "https://cdsp.wm.edu/admissions/graduate/applied-science/",
+      "also": [
+        {
+          "quote": "TOEFL iBT Score Requirements | 4.5 overall",
+          "url": "https://cdsp.wm.edu/admissions/graduate/international-applicants/"
+        }
+      ]
+    },
+    "ielts_min": {
+      "code": "6.5",
+      "value": "School of Computing, Data Sciences & Physics requires IELTS Academic 6.5 overall.",
+      "quote": "IELTS Score Requirements | 6.5 overall",
+      "url": "https://cdsp.wm.edu/admissions/graduate/applied-science/",
+      "also": [
+        {
+          "quote": "IELTS Score Requirements | 6.5 overall",
+          "url": "https://cdsp.wm.edu/admissions/graduate/international-applicants/"
+        }
+      ]
     }
   },
   "notes": "Applied Science PhD (Department of Applied Science, CDSP). The Data Science concentration is the official data science track (catalog Data Science page: 'The PhD program in Applied Science is offered with a Data Science concentration'). The same PhD also lists concentrations in Applied Mathematics, Materials Science & Engineering and Neuroscience, recorded as also_fields. The Data Science page on cdsp.wm.edu (blocked) may give a different deadline, so check it before applying.",

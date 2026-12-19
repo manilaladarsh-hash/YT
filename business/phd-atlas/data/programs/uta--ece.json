@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Electrical Engineering",
   "program_page": "https://catalog.uta.edu/engineering/electrical/graduate/electrical-engr-bs-to-phd/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "entry_route": {
       "code": "Either",
@@ -38,10 +38,11 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "deadline": {
-      "code": "Not stated",
-      "value": "The page refers to an admission deadline but gives no date.",
-      "quote": "",
-      "url": "https://catalog.uta.edu/engineering/electrical/graduate/electrical-engr-bs-to-phd/"
+      "code": "2027-02-01",
+      "value": "UTA Graduate Admissions lists February 1 as the Doctoral Application Priority Date for Fall (some departments set earlier dates for funding or admission).",
+      "quote": "Doctoral Application Priority Dates | Fall: February 1",
+      "url": "https://www.uta.edu/admissions/apply/graduate",
+      "inferred": "year"
     }
   },
   "notes": "Covers the Electrical Engineering PhD (BS and MS entry). The Computer Engineering PhD (CSE department) says GRE General not required; that rule is not applied here. The department says it 'will give preference' to TOEFL 79 (sections 22/21/20/16) or IELTS 6.5 in all categories; these are preferences, so the university minimums stay.",

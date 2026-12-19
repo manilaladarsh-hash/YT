@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Medical Sciences Division / Radcliffe Department of Medicine",
   "program_page": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-medical-sciences",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -36,6 +36,18 @@
       "value": "No GRE Subject Test exists for this field; ETS offers Subject Tests only in Mathematics, Physics and Psychology.",
       "quote": "The GRE Subject Tests in Mathematics, Physics and Psychology measure undergraduate achievement in a particular field of study",
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
+    },
+    "ielts_min": {
+      "code": "7",
+      "value": "Standard level (IELTS Academic 7.0 overall, min 6.5 per component) is usually required; specific clinical projects involving patient contact may require Oxford's Higher level (7.5 overall, min 7.0 per component).",
+      "quote": "This course requires proficiency in English at the University's standard level. ... IELTS Academic (Institution code: 0713) 7.0 6.5 | For specific projects the higher level of the University's English language requirement may be required - for example, if you will be working on a clinical project involving patient contact.",
+      "url": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-medical-sciences"
+    },
+    "toefl_min": {
+      "code": "100",
+      "value": "Standard level (TOEFL iBT 100 overall: L22, R24, S25, W24) is usually required; clinical projects with patient contact may require Higher level (110). Revised TOEFL iBT tests taken from 21 January 2026 are not accepted pending review.",
+      "quote": "Minimum scores required to meet the University's standard level requirement | TOEFL iBT* | (Institution code: 0490) 100 Listening: 22 | Reading: 24 | Speaking: 25 | Writing: 24 | For specific projects the higher level of the University's English language requirement may be required - for example, if you will be working on a clinical project involving patient contact.",
+      "url": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-medical-sciences"
     }
   },
   "notes": "DPhil in Medical Sciences at the University of Oxford."

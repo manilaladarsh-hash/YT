@@ -5,13 +5,15 @@
   "also_fields": [],
   "department": "Neuroscience",
   "program_page": "https://www.uvic.ca/graduate/programs/graduate-programs/credential-pages/neuroscience-cred/neuroscience-phd.php",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The page recommends applying six months before entry but sets no deadline.",
-      "quote": "We recommend that you submit your application at least six months before the program entry date.",
-      "url": "https://www.uvic.ca/graduate/programs/graduate-programs/credential-pages/neuroscience-cred/neuroscience-phd.php"
+      "code": "2027-04-01",
+      "value": "Rolling applications (apply anytime; international students advised 6-9 months ahead), with April 1 suggested for Fall entry to be considered for fellowships and entrance awards. Year inferred.",
+      "quote": "You can apply to the neuroscience program anytime. | Additionally, we suggest you apply by April 1 for entry to the fall term (September to December) to be considered for graduate fellowships and entrance awards.",
+      "url": "https://www.uvic.ca/health/medsci/neuroscience/admissions/index.php",
+      "inferred": "year",
+      "rolling": true
     },
     "gre_subject": {
       "code": "Not stated",
@@ -26,10 +28,10 @@
       "url": "https://www.uvic.ca/graduate/programs/graduate-programs/credential-pages/neuroscience-cred/neuroscience-phd.php"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Funding is not stated as guaranteed; applicants need a supervisor who agrees to provide support.",
-      "quote": "",
-      "url": "https://www.uvic.ca/graduate/programs/graduate-programs/credential-pages/neuroscience-cred/neuroscience-phd.php"
+      "code": "Guaranteed",
+      "value": "Admitted Neuroscience PhD students are guaranteed a minimum stipend of CAD 24,000 per year for four years (scholarships, research grants and optional TAs), subject to satisfactory progress.",
+      "quote": "When you are accepted into the neuroscience graduate program, you are guaranteed a minimum stipend. | PhD students $24,000 per annum for 4 years.",
+      "url": "https://www.uvic.ca/health/medsci/neuroscience/student-finances/index.php"
     },
     "entry_route": {
       "code": "Master's usually required",

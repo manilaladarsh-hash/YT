@@ -4,7 +4,7 @@
   "country": "USA",
   "region": "Idaho",
   "grad_page": "https://www.boisestate.edu/global-international/apply/ia-international-graduate-admission/",
-  "checked": "2026-10-27",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
       "code": "95 USD",
@@ -31,16 +31,10 @@
       "url": "https://www.boisestate.edu/global-international/apply/ia-international-graduate-admission/"
     },
     "toefl_min": {
-      "code": "Not stated",
-      "value": "The Graduate College lists TOEFL iBT 80, an old-scale score, and the university says new-scale minimums are still being finalised, so no TOEFL number is recorded.",
-      "quote": "Boise State is currently finalizing its minimum score requirements for the new TOEFL scoring scale.",
-      "url": "https://www.boisestate.edu/global-international/apply/ia-international-graduate-admission/",
-      "also": [
-        {
-          "quote": "TOEFL iBT and iBT Home Edition 80",
-          "url": "https://www.boisestate.edu/global-international/apply/ia-international-graduate-admission/"
-        }
-      ]
+      "code": "80",
+      "value": "Boise State Graduate College requires a minimum TOEFL iBT score of 80 on the 0-120 scale (new-scale minimums are being finalized; some departments require higher scores).",
+      "quote": "TOEFL iBT and iBT Home Edition 80",
+      "url": "https://www.boisestate.edu/global-international/apply/ia-international-graduate-admission/"
     },
     "ielts_min": {
       "code": "6.5",

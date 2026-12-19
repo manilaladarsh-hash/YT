@@ -5,13 +5,20 @@
   "also_fields": [],
   "department": "Department of Civil & Environmental Engineering",
   "program_page": "https://www.lsu.edu/eng/cee/academics/graduate/phd-civil-engineering.php",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The department follows the Graduate School's deadlines, which are shown only in a split table.",
-      "quote": "The Department of Civil & Environmental Engineering follows the application deadlines set forth by the LSU Graduate School",
-      "url": "https://www.lsu.edu/eng/cee/academics/graduate/gradfaq.php"
+      "code": "2027-04-15",
+      "value": "International on-campus Fall deadline is April 15 (domestic June 30) on the department FAQ; the Graduate School's general international Fall deadline is May 1.",
+      "quote": "The Department of Civil & Environmental Engineering follows the application deadlines set forth by the LSU Graduate School. | International Students | April 15",
+      "url": "https://www.lsu.edu/eng/cee/academics/graduate/gradfaq.php",
+      "inferred": "year",
+      "also": [
+        {
+          "quote": "International Students | May 1",
+          "url": "https://www.lsu.edu/graduateschool/admissions/requirements-deadlines.php"
+        }
+      ]
     },
     "fee_waiver": {
       "code": "None",
@@ -69,10 +76,16 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The department page does not address this.",
-      "quote": "",
-      "url": "https://www.lsu.edu/eng/cee/academics/graduate/phd-civil-engineering.php"
+      "code": "Direct from bachelor's",
+      "value": "Applicants may enter the PhD directly with a bachelor's degree in civil engineering (42 course credits required without a master's).",
+      "quote": "Students who desire to obtain a M.S. or Ph.D. degree in civil engineering are normally expected to hold bachelor’s degrees in civil engineering from an accredited program.",
+      "url": "https://www.lsu.edu/eng/cee/academics/graduate/index.php",
+      "also": [
+        {
+          "quote": "Students with a bachelor's degree and without a master's degree are required to earn a minimum of forty-two (42) credit hours of course work",
+          "url": "https://www.lsu.edu/eng/cee/academics/graduate/phd-civil-engineering.php"
+        }
+      ]
     }
   },
   "notes": "PhD requirements: a Qualifying Examination, and a peer-reviewed manuscript accepted before the final defense (phd-civil-engineering.php). Funding for graduate assistants depends on grant-holding faculty."

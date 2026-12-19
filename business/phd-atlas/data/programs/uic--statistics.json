@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Mathematics, Statistics, and Computer Science",
   "program_page": "https://mscs.uic.edu/graduate/admissions/",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "notes": "Statistics Ph.D.",
   "fields": {
     "deadline": {
@@ -21,10 +21,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Supervisor contact prior to admission not specified.",
-      "quote": "",
-      "url": "https://mscs.uic.edu/graduate/admissions/"
+      "code": "Not required",
+      "value": "Faculty Mentor assigned during first semester of enrollment until a thesis adviser is selected",
+      "quote": "During the first semester of enrollment, students are assigned a Faculty Mentor in their major area who will advise them until a thesis adviser is selected.",
+      "url": "https://mscs.uic.edu/graduate/current-students/advising-and-registration/"
     },
     "funding": {
       "code": "Typical",
@@ -37,6 +37,12 @@
       "value": "Students may apply with or without a master's degree (typically 5 years with a prior MS, 6 years without).",
       "quote": "Students may apply with or without a master’s degree. The duration of the PhD program varies from student to student. Typically, for those with a previous master’s degree in statistics (or related field) the PhD is 5 years in duration, whereas for those without a previous master’s degree it is 6 years.",
       "url": "https://mscs.uic.edu/graduate/degree-programs/phd-in-statistics/"
+    },
+    "gre_general": {
+      "code": "Optional",
+      "value": "GRE General and Subject exams not required; optional to submit",
+      "quote": "Tests: Neither the GRE General Exam nor the GRE Subject Exam are required. You may still submit GRE scores; however, an absence of GRE scores will not negatively impact your application.",
+      "url": "https://mscs.uic.edu/graduate/admissions-and-financial-aid/how-to-apply/"
     }
   }
 }

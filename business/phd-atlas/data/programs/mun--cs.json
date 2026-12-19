@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Computer Science",
   "program_page": "https://www.mun.ca/computerscience/graduate-students/graduate-programs/phd/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -43,6 +43,12 @@
       "value": "Applicants are expected to hold a master's in computer science or a related field.",
       "quote": "Applicants to this program are expected to have completed a Master’s degree in Computer Science or a related field",
       "url": "https://www.mun.ca/computerscience/graduate-students/graduate-programs/phd/"
+    },
+    "gre_general": {
+      "code": "Recommended",
+      "value": "The GRE is highly recommended but not required for Computer Science.",
+      "quote": "Do you require the GRE test? | GRE test is highly recommended but not required.",
+      "url": "https://www.mun.ca/computerscience/graduate-students/application-process-frequently-asked-questions/"
     }
   },
   "notes": "PhD starts in September, January or May. The department's PhD deadlines are Dec 1 (Fall), Apr 1 (Winter), Aug 1 (Spring). The deadlines table lists Scientific Computing (MSc, PhD) for Feb 15 Fall, an interdisciplinary program not saved here. Data Science (MDSc) and AI (MAI) are master's only, so no datasci record."

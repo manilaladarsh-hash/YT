@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "School of Chemical Engineering",
   "program_page": "https://catalog.okstate.edu/engineering-architecture-technology/chemical-engineering/",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "No deadline on the catalog page; che.okstate.edu/graduate_students/faq returned 403.",
-      "quote": "",
-      "url": "https://catalog.okstate.edu/engineering-architecture-technology/chemical-engineering/"
+      "code": "2027-01-15",
+      "value": "Fall PhD application deadline is January 15 (year inferred for Fall 2027; Spring deadline is July 15).",
+      "quote": "Application deadlines are January 15 for the fall semester and July 15 for the spring semester.",
+      "url": "https://go.okstate.edu/graduate-academics/programs/doctoral/chemical-engineering-phd",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -26,10 +27,10 @@
       "url": "https://catalog.okstate.edu/engineering-architecture-technology/chemical-engineering/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "No funding rule appears on the catalog page.",
-      "quote": "",
-      "url": "https://catalog.okstate.edu/engineering-architecture-technology/chemical-engineering/"
+      "code": "Guaranteed",
+      "value": "All admitted graduate students are provided financial support including an assistantship, tuition waiver, and subsidized health insurance (automatic consideration).",
+      "quote": "All graduate students admitted to the program are provided financial support, which includes an assistantship, tuition waiver, and subsidized health insurance. Every applicant is automatically considered for financial support and no additional information is required.",
+      "url": "https://go.okstate.edu/graduate-academics/programs/doctoral/chemical-engineering-phd"
     },
     "entry_route": {
       "code": "Direct from bachelor's",

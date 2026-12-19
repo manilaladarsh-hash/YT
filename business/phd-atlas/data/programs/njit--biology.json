@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Department of Biological Sciences (federated NJIT and Rutgers-Newark)",
   "program_page": "https://biology.njit.edu/phd-biology-how-apply",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The page gives December 15 with no year. The December 15, 2025 round closed for Fall 2026.",
-      "quote": "To be considered for financial support, your completed application should be submitted by December 15, 2025 for admission for Fall 2026.",
-      "url": "https://biology.njit.edu/phd-biology-how-apply"
+      "code": "2026-12-15",
+      "value": "Fall PhD application deadline is December 15 (year inferred for Fall 2027; Spring admission is considered only in exceptional cases).",
+      "quote": "The program application deadline is December 15 to be considered for admission the following fall.",
+      "url": "https://biology.njit.edu/phd-biology-how-apply",
+      "inferred": "year"
     },
     "gre_general": {
       "code": "Not required",
@@ -38,9 +39,9 @@
       "url": "https://biology.njit.edu/phd-biology-how-apply"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The page gives a GPA minimum but does not state whether a master's is required.",
-      "quote": "",
+      "code": "Direct from bachelor's",
+      "value": "An undergraduate degree in biology or a pertinent area of science is required for PhD admission.",
+      "quote": "An undergraduate degree in biology or other pertinent area of science.",
       "url": "https://biology.njit.edu/phd-biology-how-apply"
     }
   },

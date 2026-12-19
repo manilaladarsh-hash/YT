@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Electrical & Computer Engineering",
   "program_page": "https://www.odu.edu/academics/programs/doctoral/electrical-computer-engineering",
-  "checked": "2026-10-27",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-04-15",
@@ -33,23 +33,23 @@
       "url": "https://www.odu.edu/academics/programs/doctoral/electrical-computer-engineering"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The page does not describe PhD funding.",
-      "quote": "",
-      "url": "https://www.odu.edu/academics/programs/doctoral/electrical-computer-engineering"
+      "code": "Competitive",
+      "value": "Active faculty research projects provide financial support for qualified graduate students, and international PhD students may apply for competitive departmental teaching and research assistantships.",
+      "quote": "Faculty are very active in conducting cutting-edge research projects which provide both research experiences and financial support for qualified graduate students",
+      "url": "https://www.odu.edu/academics/programs/doctoral/electrical-computer-engineering",
+      "also": [
+        {
+          "quote": "International graduate students are eligible to apply for financial assistance in the form of departmental research and teaching assistantships.",
+          "url": "https://www.odu.edu/admission/international"
+        }
+      ]
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The page sets a 3.5 master's GPA for regular admission but does not state the degree needed.",
-      "quote": "",
-      "url": "https://www.odu.edu/academics/programs/doctoral/electrical-computer-engineering"
-    },
-    "toefl_min": {
-      "code": "Not stated",
-      "value": "The department sets a TOEFL minimum of 550 with no test format, so it is not saved as an iBT number.",
-      "quote": "A minimum TOEFL score of 550 is required for all international students when English is not their first language",
+      "code": "Master's usually required",
+      "value": "Regular PhD admission requires a master's degree with at least a 3.5 GPA (provisional admission may be possible otherwise).",
+      "quote": "Doctoral candidates must have a minimum GPA of 3.5 in their master's degree program for regular admission.",
       "url": "https://www.odu.edu/academics/programs/doctoral/electrical-computer-engineering"
     }
   },
-  "notes": "Doctoral candidates need a 3.5 master's GPA for regular admission; otherwise provisional admission is possible."
+  "notes": "Doctoral candidates need a 3.5 master's GPA for regular admission; otherwise provisional admission is possible. Department page also prints legacy TOEFL 550; ODU Graduate Admissions' 4.5 (new scale) applies."
 }

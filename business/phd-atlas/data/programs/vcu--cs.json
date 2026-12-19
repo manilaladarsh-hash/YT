@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Computer Science",
   "program_page": "https://bulletin.vcu.edu/graduate/school-engineering/computer-science/computer-science-phd/",
-  "checked": "2026-10-27",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-02-15",
@@ -27,21 +27,27 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The catalog asks for a letter of intent but does not say a supervisor must agree before admission.",
-      "quote": "",
-      "url": "https://bulletin.vcu.edu/graduate/school-engineering/computer-science/computer-science-phd/"
+      "code": "Recommended",
+      "value": "Engineering PhD admission is typically contingent on identifying a faculty advisor; applicants are encouraged to contact faculty and the graduate program director.",
+      "quote": "Applicants should be aware that admission is highly competitive and is typically contingent upon first identifying a faculty advisor. | The timing to identify an advisor varies by program, and applicants are encouraged to contact their respective graduate program director for assistance during any stage of the application process.",
+      "url": "https://egr.vcu.edu/future-students/graduate/faq/",
+      "also": [
+        {
+          "quote": "To identify a potential advisor, explore college research areas and the faculty directory. Contact faculty with expertise related to your interests and ask about research assistantship opportunities.",
+          "url": "https://egr.vcu.edu/future-students/graduate/"
+        }
+      ]
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The catalog does not say how many students are funded.",
-      "quote": "",
-      "url": "https://bulletin.vcu.edu/graduate/school-engineering/computer-science/computer-science-phd/"
+      "code": "Competitive",
+      "value": "The Computer Science department financially supports a limited number of graduate students on a competitive basis via Graduate Assistantships.",
+      "quote": "The department financially supports a limited number of graduate students, and such awards are made on a competitive basis.",
+      "url": "https://egr.vcu.edu/departments/computer-science/academics/graduate/"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The catalog does not say whether a master's is needed.",
-      "quote": "",
+      "code": "Direct from bachelor's",
+      "value": "Students can enter the PhD directly via post-baccalaureate study (minimum 72 credit hours) or post-master's study.",
+      "quote": "Students can earn the Ph.D. in Computer Science through two routes: post-baccalaureate study and post-master’s study.",
       "url": "https://bulletin.vcu.edu/graduate/school-engineering/computer-science/computer-science-phd/"
     }
   },

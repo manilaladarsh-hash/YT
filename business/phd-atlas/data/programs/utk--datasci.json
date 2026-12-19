@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Bredesen Center for Interdisciplinary Research and Graduate Education",
   "program_page": "https://catalog.utk.edu/preview_program.php?catoid=57&poid=36923",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "notes": "Data Science and Engineering Major, PhD.",
   "fields": {
     "deadline": {
@@ -15,10 +15,10 @@
       "url": "https://gradschool.utk.edu/future-students/office-of-graduate-admissions/applying-to-graduate-school/admissions-for-international-students/"
     },
     "gre_general": {
-      "code": "Not stated",
-      "value": "General GRE requirement not specified in catalog program section.",
-      "quote": "",
-      "url": "https://catalog.utk.edu/preview_program.php?catoid=57&poid=36923"
+      "code": "Optional",
+      "value": "The GRE is optional for Bredesen Center PhD applications (including Data Science and Engineering).",
+      "quote": "GRE Test Scores (Optional) | The GRE is optional. If you feel your scores will add value to your application, you are welcome to submit them",
+      "url": "https://bredesencenter.utk.edu/apply/"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -27,16 +27,22 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Prior supervisor contact not specified.",
-      "quote": "",
-      "url": "https://catalog.utk.edu/preview_program.php?catoid=57&poid=36923"
+      "code": "Recommended",
+      "value": "Applicants are encouraged to identify and email UTK or ORNL researchers about advising and funding and list contacts in their application; enrolled students must confirm an advisor by the end of their first spring semester.",
+      "quote": "List any advisors you are interested in working with and let us know if you have been in contact with any of them. | When you find a researcher of interest, introduce yourself via email | Inquire if they have the capacity to advise and financially support a doctoral student",
+      "url": "https://bredesencenter.utk.edu/apply/",
+      "also": [
+        {
+          "quote": "Each graduate student must confirm and begin work with a research advisor (committee chair) by the end of the first spring semester.",
+          "url": "https://catalog.utk.edu/preview_program.php?catoid=57&poid=36923"
+        }
+      ]
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Funding package details not stated on catalog page.",
-      "quote": "",
-      "url": "https://catalog.utk.edu/preview_program.php?catoid=57&poid=36923"
+      "code": "Competitive",
+      "value": "All applicants are considered for Graduate Research Assistantships, with faculty/ORNL advisor capacity to financially support a doctoral student factored into matching.",
+      "quote": "All applicants are considered for Graduate Research Assistantships. | Inquire if they have the capacity to advise and financially support a doctoral student",
+      "url": "https://bredesencenter.utk.edu/apply/"
     },
     "entry_route": {
       "code": "Direct from bachelor's",

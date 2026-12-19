@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Department of Mechanical and Energy Engineering",
   "program_page": "https://catalog.unt.edu/preview_program.php?catoid=34&poid=15650&returnto=3831",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The fetched pages give no mechanical engineering deadline.",
-      "quote": "",
-      "url": "https://catalog.unt.edu/preview_program.php?catoid=34&poid=15650&returnto=3831"
+      "code": "2027-03-15",
+      "value": "Submit all application materials by March 15 to be considered for Fall funding opportunities.",
+      "quote": "Fall admission: To be considered for funding opportunities, submit all required application materials by March 15.",
+      "url": "https://engineering.unt.edu/me/graduate/admissions.html",
+      "inferred": "year"
     },
     "gre_general": {
       "code": "Required",
@@ -26,16 +27,16 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The catalog says students plan their program with a major professor, not as an admission rule.",
-      "quote": "",
-      "url": "https://catalog.unt.edu/preview_program.php?catoid=34&poid=15650&returnto=3831"
+      "code": "Not required",
+      "value": "Students choose their major professor after enrolling (usually by the end of the first semester and no later than the end of the first year) after interviewing research faculty.",
+      "quote": "Usually by the end of the initial semester in graduate school, and certainly by no later than the end of the first year, the student will be expected to determine his or her specialization and choose a major professor.",
+      "url": "https://engineering.unt.edu/me/sites/default/files/me_handbook.pdf"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "No funding rule was on the fetched pages.",
-      "quote": "",
-      "url": "https://catalog.unt.edu/preview_program.php?catoid=34&poid=15650&returnto=3831"
+      "code": "Competitive",
+      "value": "Support is available competitively through departmental teaching assistantships, faculty grant-funded research fellowships, and university/college scholarships.",
+      "quote": "Financial support for graduate students is provided in a number of ways in the Mechanical Engineering Department which include: (a) teaching assistantships, instructional assistants-graders, instructional assistants-technicians, (b) research fellowships made available through research grants to individual faculty members, (c) individual student scholarships or awards available to qualified students",
+      "url": "https://engineering.unt.edu/me/sites/default/files/me_handbook.pdf"
     },
     "entry_route": {
       "code": "Either",

@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Electrical and Computer Engineering (Howard R. Hughes College of Engineering)",
   "program_page": "https://www.unlv.edu/degree/phd-electrical-engineering",
-  "checked": "2026-11-12",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-05-01",
@@ -22,10 +22,10 @@
       ]
     },
     "gre_general": {
-      "code": "Not stated",
-      "value": "Sources disagree: the Dec 2024 table marks the GRE as required, but the handbook asks for GRE scores only for teaching-assistant consideration. Confirm with the department.",
-      "quote": "To be considered for a teaching assistantship, a student must submit Graduate Record Examination (GRE) scores",
-      "url": "https://www.unlv.edu/sites/default/files/media/document/2024-02/Electrical-Engineering-Graduate-Program-Handbook.pdf"
+      "code": "Required",
+      "value": "GRE General test is required for the Electrical Engineering PhD.",
+      "quote": "Electrical Engineering Ph.D. Yes GRE",
+      "url": "https://www.unlv.edu/sites/default/files/media/document/2024-12/Grad-Programs-Standardized-Tests%20FINAL%20(1).pdf"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -34,16 +34,16 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The handbook does not say whether a supervisor must agree before admission.",
-      "quote": "",
+      "code": "Not required",
+      "value": "No advisor is required before admission; entering students are temporarily assigned the graduate coordinator and select a faculty advisor before completing their first semester.",
+      "quote": "All entering graduate students are temporarily assigned the graduate coordinator as a faculty advisor. Graduate students should select a faculty advisor in their particular field of interest before completing their first semester.",
       "url": "https://www.unlv.edu/sites/default/files/media/document/2024-02/Electrical-Engineering-Graduate-Program-Handbook.pdf"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The handbook describes teaching assistantships for superior students but does not say PhD students are funded.",
-      "quote": "",
-      "url": "https://www.unlv.edu/sites/default/files/media/document/2024-02/Electrical-Engineering-Graduate-Program-Handbook.pdf"
+      "code": "Competitive",
+      "value": "College of Engineering graduate assistantships are awarded on a competitive basis to students with strong academic and test records.",
+      "quote": "Are there assistantships for graduate students? | Yes, on a competitive basis. Students with very high GPA, TOEFL, and GRE scores can be awarded assistantships.",
+      "url": "https://www.unlv.edu/engineering/iep/graduate"
     },
     "entry_route": {
       "code": "Either",

@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Mechanical Engineering",
   "program_page": "https://catalog.utdallas.edu/current/graduate/programs/ecs/mechanical-engineering",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "notes": "Mechanical Engineering PhD.",
   "fields": {
     "deadline": {
@@ -27,16 +27,22 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Prior supervisor contact not specified.",
-      "quote": "",
-      "url": "https://catalog.utdallas.edu/current/graduate/programs/ecs/mechanical-engineering"
+      "code": "Not required",
+      "value": "PhD students must secure an advisor by the end of their first semester in the program (prospective students may contact faculty directly regarding RA support, and admitted files are circulated to faculty).",
+      "quote": "PhD students need to secure an advisor by the end of their first semester in the program.",
+      "url": "https://me.utdallas.edu/graduate-advising-faqs/",
+      "also": [
+        {
+          "quote": "Prospective students may contact faculty members directly to discuss their research interests and possible RA support. After admission, student files are circulated to faculty for funding consideration.",
+          "url": "https://me.utdallas.edu/financial-assistance/"
+        }
+      ]
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Funding package details not stated on catalog page.",
-      "quote": "",
-      "url": "https://catalog.utdallas.edu/current/graduate/programs/ecs/mechanical-engineering"
+      "code": "Competitive",
+      "value": "Financial assistance (TAs, faculty grant-funded RAs, and scholarships) is competitive and merit-based, ranging from a small stipend to a full assistantship with tuition assistance.",
+      "quote": "Full-time graduate students have four competitive options for financial assistance through the Department of Mechanical Engineering. | Funding opportunities are competitive, merit-based and can range from a small stipend to a full assistantship with tuition assistance depending upon available funding.",
+      "url": "https://me.utdallas.edu/financial-assistance/"
     },
     "entry_route": {
       "code": "Direct from bachelor's",

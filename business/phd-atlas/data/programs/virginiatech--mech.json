@@ -1,48 +1,48 @@
 {
- "id": "virginiatech--mech",
- "university": "virginiatech",
- "field": "mech",
- "also_fields": [],
- "department": "Department of Mechanical Engineering",
- "program_page": "https://catalog.vt.edu/graduate/degree-programs/mechanical-engineering/mechanical-engineering-phd/",
- "checked": "2026-10-30",
- "notes": "Mechanical Engineering, PhD.",
- "fields": {
-  "deadline": {
-   "code": "2027-01-04",
-   "value": "January 4, 2027 priority deadline for funding.",
-   "quote": "January 4, 2027: priority deadline for funding",
-   "url": "https://me.vt.edu/for-students/graduate/admissions-funding.html"
-  },
-  "gre_general": {
-   "code": "Optional",
-   "value": "The GRE is optional for all applicants in Mechanical Engineering.",
-   "quote": "The GRE is optional for all applicants.",
-   "url": "https://me.vt.edu/for-students/graduate/admissions-funding.html"
-  },
-  "gre_subject": {
-   "code": "No subject test",
-   "value": "ETS offers no GRE Subject Test in this field.",
-   "quote": "The GRE Subject Tests in Mathematics, Physics and Psychology measure undergraduate achievement in a particular field of study and help departments evaluate applicants' readiness for graduate school.",
-   "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
-  },
-  "supervisor": {
-   "code": "Not stated",
-   "value": "Not stated on program admission pages.",
-   "quote": "",
-   "url": "https://catalog.vt.edu/graduate/graduate-policies/"
-  },
-  "funding": {
-   "code": "Not stated",
-   "value": "Not stated on program admission pages.",
-   "quote": "",
-   "url": "https://catalog.vt.edu/graduate/graduate-policies/"
-  },
-  "entry_route": {
-   "code": "Direct from bachelor's",
-   "value": "Regular admission requires an earned bachelor's degree with a minimum 3.0 GPA.",
-   "quote": "Regular admission to a graduate degree is open to applicants whose grade point average (GPA) meets or exceeds the 3.00 required by the Graduate School for the last half of the credits earned for the undergraduate (bachelor\u2019s) degree, and whose academic background meets the requirements of the admitting academic unit.",
-   "url": "https://catalog.vt.edu/graduate/graduate-policies/"
+  "id": "virginiatech--mech",
+  "university": "virginiatech",
+  "field": "mech",
+  "also_fields": [],
+  "department": "Department of Mechanical Engineering",
+  "program_page": "https://catalog.vt.edu/graduate/degree-programs/mechanical-engineering/mechanical-engineering-phd/",
+  "checked": "2026-12-17",
+  "notes": "Mechanical Engineering, PhD.",
+  "fields": {
+    "deadline": {
+      "code": "2027-01-04",
+      "value": "January 4, 2027 priority deadline for funding.",
+      "quote": "January 4, 2027: priority deadline for funding",
+      "url": "https://me.vt.edu/for-students/graduate/admissions-funding.html"
+    },
+    "gre_general": {
+      "code": "Optional",
+      "value": "The GRE is optional for all applicants in Mechanical Engineering.",
+      "quote": "The GRE is optional for all applicants.",
+      "url": "https://me.vt.edu/for-students/graduate/admissions-funding.html"
+    },
+    "gre_subject": {
+      "code": "No subject test",
+      "value": "ETS offers no GRE Subject Test in this field.",
+      "quote": "The GRE Subject Tests in Mathematics, Physics and Psychology measure undergraduate achievement in a particular field of study and help departments evaluate applicants' readiness for graduate school.",
+      "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
+    },
+    "supervisor": {
+      "code": "Not required",
+      "value": "Research-based PhD and MS students meet with faculty after enrolling and are expected to identify a faculty advisor before the end of their first semester.",
+      "quote": "Students are expected to take the initiative in selecting their faculty advisor. Students should meet with faculty to discuss research opportunities and expectations of conducting research under their supervision. Students seeking research-based degrees (PhD and MS) should identify a faculty advisor before the end of the first semester of full-time enrollment.",
+      "url": "https://me.vt.edu/content/dam/me_vt_edu/documents/academic/graduate/me-grad-manual.pdf"
+    },
+    "funding": {
+      "code": "Typical",
+      "value": "VT ME is committed to funding PhD students through fellowships, GTAs, and GRAs; most new PhD students receive a multi-year funding package contingent on satisfactory progress.",
+      "quote": "VT ME is committed to providing funding to all PhD students through fellowships, teaching assistantships, and research assistantships. Most new PhD students receive a multi-year funding package that is contingent on making satisfactory academic progress.",
+      "url": "https://me.vt.edu/for-students/graduate/admissions-funding.html"
+    },
+    "entry_route": {
+      "code": "Direct from bachelor's",
+      "value": "Regular admission requires an earned bachelor's degree with a minimum 3.0 GPA.",
+      "quote": "Regular admission to a graduate degree is open to applicants whose grade point average (GPA) meets or exceeds the 3.00 required by the Graduate School for the last half of the credits earned for the undergraduate (bachelor’s) degree, and whose academic background meets the requirements of the admitting academic unit.",
+      "url": "https://catalog.vt.edu/graduate/graduate-policies/"
+    }
   }
- }
 }

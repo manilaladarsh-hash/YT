@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Computer Science",
   "program_page": "https://grad.admissions.uiowa.edu/academics/computer-science-phd",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "notes": "Computer Science (PhD)",
   "fields": {
     "deadline": {
@@ -27,16 +27,22 @@
       "url": "https://grad.admissions.uiowa.edu/academics/computer-science-phd"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Funding details not stated on academics profile.",
-      "quote": "",
-      "url": "https://grad.admissions.uiowa.edu/academics/computer-science-phd"
+      "code": "Competitive",
+      "value": "Support comes primarily through Teaching or Research Assistantships (limited to four years for PhD students), with annual renewal contingent on performance, progress, and funding availability.",
+      "quote": "Most of the financial support provided for graduate students in the Computer Science Department comes in the form of Teaching Assistantships or Research Assistantships. | The CS Department limits assistantship support to four years for those pursuing a doctoral degree. Each year, approval of renewal will be based on factors including the quality of work during the previous appointment, satisfactory progress toward the degree, satisfactory completion of all duties related to the appointment, and availability of funding.",
+      "url": "https://cs.uiowa.edu/graduate/funding"
     },
     "entry_route": {
       "code": "Direct from bachelor's",
       "value": "Students need not have a master's degree to begin the PhD program.",
       "quote": "Students need not have a master's degree to begin the PhD program. Students admitted without a master's degree may choose to be granted an MS or the MCS while working toward the doctorate.",
       "url": "https://catalog.registrar.uiowa.edu/liberal-arts-sciences/computer-science/computer-science-phd/"
+    },
+    "gre_general": {
+      "code": "Optional",
+      "value": "The GRE General Test is not required but optional for Computer Science PhD applicants (applicants without scores are not disadvantaged).",
+      "quote": "For applicants to the PhD and MCS programs, international or domestic, the Graduate Record Examination (GRE) General Test is not required but optional.",
+      "url": "https://cs.uiowa.edu/graduate/admissions"
     }
   }
 }

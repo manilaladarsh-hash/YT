@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Biological Sciences",
   "program_page": "https://www.memphis.edu/biology/graduate/",
-  "checked": "2026-10-27",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-02-01",
@@ -33,10 +33,10 @@
       "url": "https://www.memphis.edu/biology/graduate/"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The department page does not state the degree prerequisite; the Graduate Handbook was not fetched.",
-      "quote": "",
-      "url": "https://www.memphis.edu/biology/graduate/"
+      "code": "Direct from bachelor's",
+      "value": "Bachelor's degree (or foreign equivalent) required for regular graduate admission",
+      "quote": "To be eligible for Degree Regular Admission an applicant must have a U.S. baccalaureate degree from a regionally accredited college or university or foreign equivalent and be in good academic standing at the last institution attended.",
+      "url": "https://www.memphis.edu/graduateadmissions/future/admproc.php"
     }
   },
   "notes": "Department page used; its Graduate Handbook and the Graduate Catalog PhD entry (catalog.memphis.edu, HTTP 502) were not fetched, so the entry route and GRE policy are Not stated.",

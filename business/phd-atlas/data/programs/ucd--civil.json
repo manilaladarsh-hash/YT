@@ -5,13 +5,19 @@
   "also_fields": [],
   "department": "UCD School of Civil Engineering",
   "program_page": "https://www.ucd.ie/civileng/study/graduateresearchstudy/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The School page gives no closing date; a closed application link follows supervisor acceptance.",
-      "quote": "",
-      "url": "https://www.ucd.ie/civileng/study/graduateresearchstudy/"
+      "code": "Per position",
+      "value": "No fixed annual closing date; funded PhD opportunities are advertised per PI-won project on the School's Vacancies & Scholarships page, and accepted candidates receive a closed online application link from their supervisor.",
+      "quote": "When lecturers win these projects, they look for good candidates to undertake funded PhD studies. In many cases, such opportunities are advertised. | Current Vacancies:",
+      "url": "https://www.ucd.ie/civileng/research/vacanciesscholarships/",
+      "also": [
+        {
+          "quote": "Once accepted by a supervisor, you will be sent a closed link to the online admissions system, so you can submit your official application.",
+          "url": "https://www.ucd.ie/civileng/study/graduateresearchstudy/"
+        }
+      ]
     },
     "gre_subject": {
       "code": "No subject test",
@@ -26,16 +32,16 @@
       "url": "https://www.ucd.ie/civileng/study/graduateresearchstudy/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The School lists funded posts, but the pages checked do not describe a typical or competitive funding rule.",
-      "quote": "",
-      "url": "https://www.ucd.ie/civileng/study/graduateresearchstudy/"
+      "code": "Competitive",
+      "value": "PhD funding comes competitively from national/EU schemes (such as Government of Ireland Scholarships, EPA, Science Foundation Ireland, and EU projects) or PI-won and industry-funded project posts advertised by the School.",
+      "quote": "There are some general funding schemes such as the ‘Government of Ireland scholarships’ | and many other sources of funding such as European Union projects, national agencies (such as EPA or Science Foundation Ireland) and industry-funded projects. When lecturers win these projects, they look for good candidates to undertake funded PhD studies. In many cases, such opportunities are advertised.",
+      "url": "https://www.ucd.ie/civileng/research/vacanciesscholarships/"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "Not stated on the School of Civil Engineering or course catalogue pages.",
-      "quote": "",
-      "url": "https://www.ucd.ie/civileng/study/graduateresearchstudy/"
+      "code": "Either",
+      "value": "UCD's university-wide graduate research entry requirement is at least an upper second-class (2:1) honours bachelor's degree or equivalent in a relevant field, though a master's degree may also be required for a significant number of PhD programmes.",
+      "quote": "To be eligible to enter a research master’s degree or PhD programme an applicant must have obtained a minimum of an upper second-class degree or equivalent in a relevant bachelor degree. For a significant number of PhD programmes a master’s degree may also be required.",
+      "url": "https://www.ucd.ie/graduateadmissions/admissions/entryrequirements/"
     }
   },
   "notes": "The School's graduate research page links to the university's application process; the English rule is not repeated there."

@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Biomedical Engineering collaborative specialization (Chemical, Electrical and Computer, Mechanical Engineering)",
   "program_page": "https://www.queensu.ca/academic-calendar/graduate-studies/programs-study/biomedical-engineering/",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "Not stated",
@@ -20,10 +20,24 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Set by the home department.",
-      "quote": "",
-      "url": "https://www.queensu.ca/academic-calendar/graduate-studies/programs-study/biomedical-engineering/"
+      "code": "Recommended",
+      "value": "All three member departments (Chemical, Electrical and Computer, Mechanical and Materials Engineering) encourage applicants to identify and contact potential supervisors before applying.",
+      "quote": "Applicants are accepted under the general regulations of the School of Graduate Studies and Postdoctoral Affairs and of the member graduate departments.",
+      "url": "https://www.queensu.ca/academic-calendar/graduate-studies/programs-study/biomedical-engineering/",
+      "also": [
+        {
+          "quote": "We encourage you to identify an area of research interest and contact potential supervisor(s) before applying.",
+          "url": "https://smithengineering.queensu.ca/chee/graduate/phd.html"
+        },
+        {
+          "quote": "We encourage you to identify an area of research interest and contact potential supervisor(s) before applying.",
+          "url": "https://smithengineering.queensu.ca/ece/graduate/phd.html"
+        },
+        {
+          "quote": "We encourage you to identify an area of research interest and contact potential supervisor(s) before applying.",
+          "url": "https://smithengineering.queensu.ca/mme/graduate/phd.html"
+        }
+      ]
     },
     "funding": {
       "code": "Guaranteed",
@@ -36,6 +50,26 @@
       "value": "Students enrol in and must meet the requirements of their home department.",
       "quote": "Students will enroll in their respective home departments and must meet the degree program requirements of their home departments.",
       "url": "https://www.queensu.ca/academic-calendar/graduate-studies/programs-study/biomedical-engineering/"
+    },
+    "gre_general": {
+      "code": "Not considered",
+      "value": "None of the three member departments (Chemical, Electrical and Computer, Mechanical and Materials Engineering) require or use GRE scores.",
+      "quote": "The collaborative specialization is available to doctoral students and research masters students associated with the three member graduate departments at Queen’s University. | Applicants are accepted under the general regulations of the School of Graduate Studies and Postdoctoral Affairs and of the member graduate departments.",
+      "url": "https://www.queensu.ca/academic-calendar/graduate-studies/programs-study/biomedical-engineering/",
+      "also": [
+        {
+          "quote": "A GRE is not required or considered.",
+          "url": "https://smithengineering.queensu.ca/chee/graduate/phd.html"
+        },
+        {
+          "quote": "We do not require the GRE. | Please do not send us official GRE scores.",
+          "url": "https://smithengineering.queensu.ca/ece/graduate/phd.html"
+        },
+        {
+          "quote": "The Department of Mechanical and Materials Engineering (MME) does not use Graduate Record Examination (GRE) to assess applications.",
+          "url": "https://smithengineering.queensu.ca/mme/graduate/phd.html"
+        }
+      ]
     }
   },
   "notes": "Not a stand-alone PhD: a collaborative specialization for PhD students in Chemical, Electrical and Computer, or Mechanical Engineering.",

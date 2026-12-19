@@ -4,14 +4,15 @@
   "field": "cs",
   "also_fields": [],
   "department": "Department of Computer Science",
-  "program_page": "https://catalog.uab.edu/graduate/collegeofartsciences/computerscience/",
-  "checked": "2026-10-26",
+  "program_page": "https://www.uab.edu/cas/computerscience/graduate-programs/doctoral-program/doctoral-admissions",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The catalog page gives no deadline; it points to the department website, which could not be fetched.",
-      "quote": "",
-      "url": "https://catalog.uab.edu/graduate/collegeofartsciences/computerscience/"
+      "code": "2027-01-01",
+      "value": "Fall PhD admission deadline is January 1 (Spring admission deadline is September 1).",
+      "quote": "Application Deadlines | Spring Admission: September 1 | Fall Admission: January 1",
+      "url": "https://www.uab.edu/cas/computerscience/graduate-programs/doctoral-program/doctoral-admissions",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -20,29 +21,47 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "gre_general": {
-      "code": "Not stated",
-      "value": "The catalog page does not state a GRE rule.",
-      "quote": "",
-      "url": "https://catalog.uab.edu/graduate/collegeofartsciences/computerscience/"
+      "code": "Not required",
+      "value": "No GRE exams are required for Computer Science PhD admission.",
+      "quote": "Graduate Record Examinations (GRE): No GRE exams are required.",
+      "url": "https://www.uab.edu/cas/computerscience/graduate-programs/doctoral-program/doctoral-admissions"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The catalog page does not state a supervisor rule.",
-      "quote": "",
-      "url": "https://catalog.uab.edu/graduate/collegeofartsciences/computerscience/"
+      "code": "Not required",
+      "value": "Applications are evaluated by the entire admissions committee (pre-evaluation by individual faculty is not available); once admitted, the department assigns a faculty advisor matching the applicant's stated research interests.",
+      "quote": "Pre-evaluation of students before formal application is not available, since the application is considered as a whole by the entire admissions committee.",
+      "url": "https://www.uab.edu/cas/computerscience/graduate-programs/doctoral-program/doctoral-admissions",
+      "also": [
+        {
+          "quote": "Once admitted we will assign you a specific faculty advisor whose research interests are closest to those you have indicated on your application.",
+          "url": "https://www.uab.edu/cas/computerscience/graduate-programs/faqs"
+        }
+      ]
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The catalog page does not state a funding rule.",
-      "quote": "",
-      "url": "https://catalog.uab.edu/graduate/collegeofartsciences/computerscience/"
+      "code": "Competitive",
+      "value": "All graduate applications are automatically considered for financial assistance (Blazer Fellowships, TAs, and RAs); competitiveness depends on research fit and available positions.",
+      "quote": "We regularly have many positions open for full financial assistance, both due to graduating students and new research grants. All graduate applications are automatically considered for financial assistance.",
+      "url": "https://www.uab.edu/cas/computerscience/graduate-programs/doctoral-program/doctoral-admissions",
+      "also": [
+        {
+          "quote": "This is very important, as it will determine the faculty advisor you will be assigned to and how competitive your application is for financial aid.",
+          "url": "https://www.uab.edu/cas/computerscience/graduate-programs/faqs"
+        }
+      ]
     },
     "entry_route": {
       "code": "Either",
       "value": "The degree rule counts 45 graduate hours for entry with a bachelor's and 24 hours with a master's in CS.",
       "quote": "Select 45 hours from the Computer Science courses at the graduate level (24 hours if entering with a master's degree appropriate to CS field)",
       "url": "https://catalog.uab.edu/graduate/collegeofartsciences/computerscience/"
+    },
+    "fee_waiver": {
+      "code": "None",
+      "value": "The Department of Computer Science does not offer application fee waivers for PhD applications.",
+      "quote": "CS does not offer application fee waivers for PhD applications.",
+      "url": "https://www.uab.edu/cas/computerscience/graduate-programs/doctoral-program/doctoral-admissions"
     }
   },
-  "notes": "The catalog page lists the Ph.D. and M.S. programs with contact cisgradprogram@uab.edu, but gives no English, GRE, deadline or funding rule. The department's application page could not be fetched."
+  "notes": "Department doctoral admissions page notes international English minimums of TOEFL 100 (5.0 new scale) or IELTS 7.0."
 }

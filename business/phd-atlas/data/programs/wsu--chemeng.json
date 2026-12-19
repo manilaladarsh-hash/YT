@@ -1,48 +1,54 @@
 {
- "id": "wsu--chemeng",
- "university": "wsu",
- "field": "chemeng",
- "also_fields": [],
- "department": "Gene and Linda Voiland School of Chemical Engineering and Bioengineering",
- "program_page": "https://gradschool.wsu.edu/degrees/doctor-of-philosophy-chemical-engineering/",
- "checked": "2026-10-30",
- "notes": "Doctor of Philosophy in Chemical Engineering.",
- "fields": {
-  "deadline": {
-   "code": "2027-01-10",
-   "value": "January 10 priority deadline for Fall admission.",
-   "quote": "Fall January 10 January 1",
-   "url": "https://gradschool.wsu.edu/degrees/doctor-of-philosophy-chemical-engineering/"
-  },
-  "gre_general": {
-   "code": "Not stated",
-   "value": "Not stated on program fact sheet.",
-   "quote": "",
-   "url": "https://gradschool.wsu.edu/degrees/doctor-of-philosophy-chemical-engineering/"
-  },
-  "gre_subject": {
-   "code": "No subject test",
-   "value": "ETS offers no GRE Subject Test in this field.",
-   "quote": "The GRE Subject Tests in Mathematics, Physics and Psychology measure undergraduate achievement in a particular field of study and help departments evaluate applicants' readiness for graduate school.",
-   "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
-  },
-  "supervisor": {
-   "code": "Not stated",
-   "value": "Not stated on program fact sheet.",
-   "quote": "",
-   "url": "https://gradschool.wsu.edu/degrees/doctor-of-philosophy-chemical-engineering/"
-  },
-  "funding": {
-   "code": "Not stated",
-   "value": "Not stated on program fact sheet.",
-   "quote": "",
-   "url": "https://gradschool.wsu.edu/degrees/doctor-of-philosophy-chemical-engineering/"
-  },
-  "entry_route": {
-   "code": "Direct from bachelor's",
-   "value": "Regular admission requires an earned equivalent of a 4-year U.S. bachelor's degree with a minimum 3.0 GPA.",
-   "quote": "Have earned the equivalent of a U.S. bachelor\u2019s degree from a regionally accredited institution. Typically, students should have completed a minimum of four years of study beyond grade 12.",
-   "url": "https://gradschool.wsu.edu/international-requirements/"
+  "id": "wsu--chemeng",
+  "university": "wsu",
+  "field": "chemeng",
+  "also_fields": [],
+  "department": "Gene and Linda Voiland School of Chemical Engineering and Bioengineering",
+  "program_page": "https://gradschool.wsu.edu/degrees/doctor-of-philosophy-chemical-engineering/",
+  "checked": "2026-12-17",
+  "notes": "Doctor of Philosophy in Chemical Engineering.",
+  "fields": {
+    "deadline": {
+      "code": "2027-01-10",
+      "value": "January 10 priority deadline for Fall admission.",
+      "quote": "Fall January 10 January 1",
+      "url": "https://gradschool.wsu.edu/degrees/doctor-of-philosophy-chemical-engineering/"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "The Voiland School of Chemical Engineering and Bioengineering does not require GRE scores.",
+      "quote": "Do I need to send my GRE scores? | No, our department does not require GRE scores.",
+      "url": "https://voiland.wsu.edu/academics/graduate-program/faq/"
+    },
+    "gre_subject": {
+      "code": "No subject test",
+      "value": "ETS offers no GRE Subject Test in this field.",
+      "quote": "The GRE Subject Tests in Mathematics, Physics and Psychology measure undergraduate achievement in a particular field of study and help departments evaluate applicants' readiness for graduate school.",
+      "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
+    },
+    "supervisor": {
+      "code": "Not required",
+      "value": "Students without a direct lab offer start on a TA with the Voiland School Director as interim advisor, complete laboratory rotations across three faculty labs, and select a permanent advisor typically by the end of the first semester.",
+      "quote": "If a direct offer is not made to a student to join a specific lab/mentor, then students in the Chemical Engineering program are employed as Teaching Assistants during their first semester at WSU. | If a student does not join a lab directly, the Voiland School Director will serve as the student’s advisor until a permanent chair is obtained, typically by the end of the first semester.",
+      "url": "https://voiland.wsu.edu/academics/graduate-program/che-graduate-student-handbooks-bylaws-deadlines/graduate-student-handbook/"
+    },
+    "funding": {
+      "code": "Typical",
+      "value": "The Voiland School tries to award TA/RA financial support to all PhD students (52 of 55 students in the program receive assistantships), though funding is not always guaranteed and continuation depends on progress and fund availability.",
+      "quote": "While the Voiland School tries to award financial support to all Ph.D. students, funding is not always guaranteed.",
+      "url": "https://voiland.wsu.edu/academics/graduate-program/admissions/",
+      "also": [
+        {
+          "quote": "PhD students will receive financial support while completing their degree at WSU. However, continuation of financial support depends upon research aptitude and productivity, maintenance of a satisfactory grade-point average, academic integrity, timely progress toward degree completion, and the availability of funds.",
+          "url": "https://voiland.wsu.edu/academics/graduate-program/che-graduate-student-handbooks-bylaws-deadlines/graduate-student-handbook/"
+        }
+      ]
+    },
+    "entry_route": {
+      "code": "Direct from bachelor's",
+      "value": "Regular admission requires an earned equivalent of a 4-year U.S. bachelor's degree with a minimum 3.0 GPA.",
+      "quote": "Have earned the equivalent of a U.S. bachelor’s degree from a regionally accredited institution. Typically, students should have completed a minimum of four years of study beyond grade 12.",
+      "url": "https://gradschool.wsu.edu/international-requirements/"
+    }
   }
- }
 }

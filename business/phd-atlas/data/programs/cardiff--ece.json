@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "School of Engineering",
   "program_page": "https://www.cardiff.ac.uk/study/postgraduate/research/programmes/area/engineering-health,-technology-and-the-digital-world",
-  "checked": "2026-10-31",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "Rolling",
@@ -14,10 +14,16 @@
       "url": "https://www.cardiff.ac.uk/study/postgraduate/applying/how-to-apply"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "Not stated on the page checked",
-      "quote": "",
-      "url": "https://www.cardiff.ac.uk/study/postgraduate/applying/admissions-criteria"
+      "code": "Master's usually required",
+      "value": "Open to graduates in engineering and related sciences; for Indian applicants applying to Cardiff research degrees, evidence of prior research is required, usually via a relevant master's degree alongside a 55%–60% bachelor's.",
+      "quote": "If you are applying for research courses from India, you will be required to provide evidence that you have already carried out research, usually via the successful completion of a relevant master's degree. | You will need successful completion of a relevant bachelor's degree from a recognised institution, with a grade of approximately 55% - 60%. Some Schools will also require the successful completion of a relevant master's programme from a recognised institution.",
+      "url": "https://www.cardiff.ac.uk/study/international/your-country/asia/india/entry-requirements",
+      "also": [
+        {
+          "quote": "Suitable for graduates in engineering and related subject areas such as physics, mathematics, earth sciences and computer science.",
+          "url": "https://www.cardiff.ac.uk/study/postgraduate/research/programmes/programme/engineering#section-entry-requirements"
+        }
+      ]
     },
     "supervisor": {
       "code": "Required",

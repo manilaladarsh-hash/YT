@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Electrical and Computer Engineering",
   "program_page": "https://catalog.gmu.edu/colleges-schools/engineering-computing/engineering/electrical-computer/electrical-computer-engineering-phd/index.html",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -33,10 +33,16 @@
       "url": "https://catalog.gmu.edu/colleges-schools/engineering-computing/engineering/electrical-computer/electrical-computer-engineering-phd/index.html"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The catalog does not describe PhD funding.",
-      "quote": "",
-      "url": "https://catalog.gmu.edu/colleges-schools/engineering-computing/engineering/electrical-computer/electrical-computer-engineering-phd/index.html"
+      "code": "Competitive",
+      "value": "Many graduate students are funded via faculty GRAs or departmental GTAs, alongside competitive Presidential Scholarships (2 fully funded per doctoral program); students should contact faculty about research funding.",
+      "quote": "Many master's and PhD students' research is funded through a Graduate Research Assistantship (GRA) or a Graduate Teaching Assistantship (GTA). If you're interested in pursuing research in a specific field, contact individual faculty members related to their areas of interest.",
+      "url": "https://ece.gmu.edu/why-study-here/student-research-opportunities",
+      "also": [
+        {
+          "quote": "The Graduate Division will fully fund two presidential scholarships per doctoral program.",
+          "url": "https://graduate.gmu.edu/faculty-staff/presidential-scholarship"
+        }
+      ]
     },
     "entry_route": {
       "code": "Either",

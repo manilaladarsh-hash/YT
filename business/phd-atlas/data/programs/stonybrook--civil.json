@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Civil Engineering",
   "program_page": "https://www.stonybrook.edu/civileng/academics/graduate/admissions/index.html",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-15",
@@ -27,22 +27,34 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated on the department pages checked",
-      "quote": "",
-      "url": "https://www.stonybrook.edu/civileng/academics/graduate/admissions/index.html"
+      "code": "Recommended",
+      "value": "PhD applicants are encouraged to contact faculty directly to identify a prospective advisor and should confirm an academic advisor before initial enrollment.",
+      "quote": "PhD applicants are encouraged to identify a prospective academic advisor by contacting faculty members directly to discuss research interests and academic goals.",
+      "url": "https://www.stonybrook.edu/civileng/academics/graduate/admissions/doctor-of-philosophy/financial-support.html",
+      "also": [
+        {
+          "quote": "Each PhD student should select and confirm an academic advisor in the area of interest before the initial enrollment.",
+          "url": "https://catalog.stonybrook.edu/preview_program.php?catoid=16&poid=2557&returnto=2136"
+        }
+      ]
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Not stated on the department pages checked",
-      "quote": "",
-      "url": "https://www.stonybrook.edu/civileng/academics/graduate/admissions/index.html"
+      "code": "Typical",
+      "value": "Admitted PhD students are automatically considered for comprehensive funding packages typically offered via research project assistantships (RPAs), TAs, GAs, or competitive fellowships.",
+      "quote": "The Department of Civil Engineering is dedicated to providing admitted PhD students with comprehensive funding packages ... Funding is typically offered through research project assistantships (RPAs), teaching assistantships (TAs), graduate assistantships (GAs), or competitive fellowships.",
+      "url": "https://www.stonybrook.edu/civileng/academics/graduate/admissions/doctor-of-philosophy/financial-support.html"
     },
     "entry_route": {
       "code": "Master's usually required",
       "value": "The PhD requirements are written as 24 graduate credits beyond the MS degree, so applicants normally hold an MS; confirm direct entry with the department.",
       "quote": "Minimum of 24 approved graduate course credits beyond the MS degree.",
       "url": "https://www.stonybrook.edu/civileng/academics/graduate/degrees-and-programs-offered/doctor-of-philosophy.html"
+    },
+    "gre_general": {
+      "code": "Optional",
+      "value": "The GRE General Test is optional for Civil Engineering PhD applicants.",
+      "quote": "At this time, the Graduate Record Examination (GRE) General Test is optional.",
+      "url": "https://catalog.stonybrook.edu/preview_program.php?catoid=16&poid=2557&returnto=2136"
     }
   },
   "notes": ""

@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Computer Science",
   "program_page": "https://csc.as.miami.edu/programs/graduate-admission/index.html",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-01",
@@ -39,16 +39,22 @@
       "url": "https://csc.as.miami.edu/programs/doctor-of-philosophy/index.html"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The page says assistantships go only to PhD students, but does not say most or all admitted students get one.",
-      "quote": "Assistantships are offered only to PhD students",
+      "code": "Competitive",
+      "value": "Teaching assistantships and fellowships providing a stipend and tuition waiver are offered to PhD students (applicants submit an optional assistantship form with their application).",
+      "quote": "Optional: For Ph.D. applications, this form to apply for an assistantship. | Teaching Assistantships provide a stipend and tuition waiver. Assistantships are offered only to PhD students. | Fellowships provide a stipend and tuition waiver.",
       "url": "https://csc.as.miami.edu/programs/graduate-admission/index.html"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The CS pages do not say whether a master's is needed for the PhD.",
-      "quote": "",
-      "url": "https://csc.as.miami.edu/programs/graduate-admission/index.html"
+      "code": "Either",
+      "value": "The Graduate School requires 60 credits beyond the bachelor's degree for the PhD (or at least 24 credits in residence beyond a master's in the same field); CS PhD follows this 60-credit structure.",
+      "quote": "60 credit hours beyond the baccalaureate degree are the minimum requirement for the Ph.D. | Graduate students studying for the Ph.D. who have received their master’s degree in the same field must take at least 24 credit hours in residence at the University of Miami in doctoral status.",
+      "url": "https://bulletin.miami.edu/general-university-information/graduate-policies-and-procedures/doctoral-degree/",
+      "also": [
+        {
+          "quote": "For graduation students must complete at least 60 credits (as required by the Graduate School)",
+          "url": "https://bulletin.miami.edu/graduate-academic-programs/arts-sciences/computer-science/computer-science-phd/"
+        }
+      ]
     },
     "gre_subject": {
       "code": "No subject test",

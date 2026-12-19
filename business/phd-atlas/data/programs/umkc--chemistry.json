@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Natural Sciences Ph.D. Program (School of Graduate Studies): Chemistry",
   "program_page": "https://sgs.umkc.edu/academics/natural-sciences-phd/chemistry-phd.php",
-  "checked": "2026-10-28",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-15",
@@ -21,22 +21,28 @@
       "url": "https://www.ets.org/gre/test-takers/subject-tests/scores.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated on the page checked (program page only recommends contacting the discipline coordinator).",
-      "quote": "",
+      "code": "Not required",
+      "value": "Full-time Chemistry PhD students select a research advisor and supervisory committee by the end of their first regular semester on campus.",
+      "quote": "Full-time students are to select a research advisor from the doctoral faculty of the Department of Chemistry and a supervisory committee by the end of their first regular (e.g. fall or spring) semester on campus.",
       "url": "https://catalog.umkc.edu/colleges-schools/graduate-studies/chemistry/phd/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The page says assistantships may be available but does not say most students are funded.",
-      "quote": "",
-      "url": "https://sgs.umkc.edu/academics/natural-sciences-phd/chemistry-phd.php"
+      "code": "Competitive",
+      "value": "Graduate teaching and research assistantships are available through academic departments; minimum 0.50 FTE stipend is $20/hour ($14,400/9 months) and typically includes at least 6 credits of resident/non-resident tuition remission.",
+      "quote": "Graduate Assistantships are designed to provide academic and professional work experience for graduate students in exchange for compensation and tuition remission based on campus standards. | The minimum assistantship stipend is $20/hour ($14,400 for a .50 FTE nine-month assistantship). | A 0.5 FTE level graduate assistant typically receives a minimum of 6 credits tuition remission (resident and non-resident, if applicable).",
+      "url": "https://sgs.umkc.edu/current-students/assistantships/",
+      "also": [
+        {
+          "quote": "Graduate Research Assistants (GRAs) may receive a stipend and/or credit waiver for fulfillment of a certain number of hours assisting with research.",
+          "url": "https://catalog.umkc.edu/general-graduate-academic-regulations-information/graduate-teaching-research-assistantships/"
+        }
+      ]
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The page does not say whether applicants come directly from a bachelor's degree.",
-      "quote": "",
-      "url": "https://sgs.umkc.edu/academics/natural-sciences-phd/chemistry-phd.php"
+      "code": "Direct from bachelor's",
+      "value": "Full admission expects the equivalent of an ACS-approved bachelor's degree in chemistry.",
+      "quote": "applicants are expected to have the equivalent of an American Chemical Society-approved bachelor's degree in chemistry",
+      "url": "https://catalog.umkc.edu/colleges-schools/graduate-studies/chemistry/phd/"
     },
     "english_waiver": {
       "code": "Yes",

@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Chemistry and Biochemistry",
   "program_page": "https://www.utoledo.edu/nsm/chemistry/grad/degrees/doctorate.html",
-  "checked": "2026-10-27",
+  "checked": "2026-12-17",
   "fields": {
     "gre_general": {
       "code": "Optional",
@@ -20,22 +20,22 @@
       "url": "https://www.ets.org/gre/test-takers/subject-tests/scores.html"
     },
     "deadline": {
-      "code": "Not stated",
-      "value": "No deadline was on the fetched chemistry pages.",
-      "quote": "",
-      "url": "https://www.utoledo.edu/nsm/chemistry/grad/degrees/doctorate.html"
+      "code": "Rolling",
+      "value": "Applications are evaluated on a rolling ('round robin') basis until all admission offers have been made and accepted (extending into March/April).",
+      "quote": "We have a round robin application deadline and evaluation process. Completed application files are evaluated until all offers of admission have been made and accepted. (This process may extend into March/April.)",
+      "url": "https://www.utoledo.edu/nsm/chemistry/grad/apply-now.html"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The fetched chemistry pages do not say how many PhD students are funded.",
-      "quote": "",
-      "url": "https://www.utoledo.edu/nsm/chemistry/grad/degrees/doctorate.html"
+      "code": "Guaranteed",
+      "value": "Every entering graduate student in the research-based MS or PhD program is awarded an assistantship with a complete tuition waiver and a 12-month base stipend ($24,000 for PhD, up to $27,000 with merit supplements).",
+      "quote": "The Department of Chemistry and Biochemistry awards each entering graduate student | enrolled in the research-based M.S. or Ph.D. program an assistantship that includes a base stipend with complete waiver of tuition. | The twelve-month base stipends will be $24,000 for Ph.D. students",
+      "url": "https://www.utoledo.edu/nsm/chemistry/grad/assistantships.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The fetched chemistry pages do not say whether a faculty sponsor is needed.",
-      "quote": "",
-      "url": "https://www.utoledo.edu/nsm/chemistry/grad/degrees/doctorate.html"
+      "code": "Not required",
+      "value": "No pre-admission advisor is required; Chemistry PhD students choose a Research Advisor by the end of their first academic semester.",
+      "quote": "By the end of the first academic semester, doctoral students must choose a Research Advisor.",
+      "url": "https://www.utoledo.edu/nsm/chemistry/pdfs/graduate-student-handbook.pdf"
     },
     "entry_route": {
       "code": "Direct from bachelor's",

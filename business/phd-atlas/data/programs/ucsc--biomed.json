@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Program in Biomedical Sciences and Engineering (PBSE)",
   "program_page": "https://pbse.ucsc.edu/",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "notes": "PBSE: Chemical Biology, Biochemistry & Biophysics / METX Ph.D.",
   "fields": {
     "deadline": {
@@ -21,10 +21,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Pre-application supervisor contact is not stated as required.",
-      "quote": "",
-      "url": "https://graduateadmissions.ucsc.edu/help-for-applicants/"
+      "code": "Recommended",
+      "value": "PBSE MCD Biology highly recommends contacting prospective faculty before applying (students usually join a lab in Spring quarter after rotations, though direct lab admission is also possible).",
+      "quote": "Yes, we highly recommend that applicants directly contact faculty members with whom they would like to work before applying. | Direct admission into a lab is possible with the approval of the faculty member.",
+      "url": "https://mcd.ucsc.edu/academics/graduate/application-faqs/"
     },
     "funding": {
       "code": "Guaranteed",
@@ -37,6 +37,12 @@
       "value": "Awarding of a bachelor's degree or equivalent prior to enrollment.",
       "quote": "Awarding of a bachelor’s degree or its equivalent from an accredited university prior to the quarter for which admission is sought",
       "url": "https://graduateadmissions.ucsc.edu/help-for-applicants/"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "General and Subject GRE scores are not required to apply or be admitted to the PBSE MCD Biology Ph.D. program.",
+      "quote": "No, General and Subject GRE scores are not required to apply or to be admitted to the MCD Biology PhD program.",
+      "url": "https://mcd.ucsc.edu/academics/graduate/application-faqs/"
     }
   }
 }

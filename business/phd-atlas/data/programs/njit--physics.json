@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Department of Physics, Jordan Hu College of Science and Liberal Arts",
   "program_page": "https://catalog.njit.edu/graduate/science-liberal-arts/physics/applied-physics-phd/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The physics department page could not be fetched, and the graduate pages give December 15 (Fall) with no year.",
-      "quote": "",
-      "url": "https://catalog.njit.edu/graduate/science-liberal-arts/physics/applied-physics-phd/"
+      "code": "2026-12-15",
+      "value": "Fall PhD application deadline for priority department funding consideration is December 15 (year inferred for Fall 2027; Spring entry is October 15).",
+      "quote": "Complete your application by December 15 for Fall entry or October 15 for Spring entry. | To receive priority consideration for department funding, complete your application before the deadline.",
+      "url": "https://www.njit.edu/graduate-international-admissions",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "Not stated",
@@ -26,10 +27,10 @@
       "url": "https://catalog.njit.edu/graduate/science-liberal-arts/physics/applied-physics-phd/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "No funding rule was found on the catalog page, and the department page could not be fetched.",
-      "quote": "",
-      "url": "https://catalog.njit.edu/graduate/science-liberal-arts/physics/applied-physics-phd/"
+      "code": "Typical",
+      "value": "NJIT PhD students typically receive a departmental funding package covering tuition, fees, health insurance, and a stipend; all admitted PhD students are automatically considered for funding.",
+      "quote": "Ph.D. students typically receive a funding package from their academic department. NJIT funding awards cover tuition, fees and health insurance, plus a stipend. We consider every admitted Ph.D. student for funding automatically.",
+      "url": "https://www.njit.edu/graduate-international-admissions"
     },
     "entry_route": {
       "code": "Either",

@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Machine Learning PhD (interdisciplinary; nine home schools)",
   "program_page": "https://ml.gatech.edu/admissions",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -27,16 +27,16 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The ML PhD page does not say whether a supervisor's agreement is needed before applying.",
-      "quote": "",
-      "url": "https://ml.gatech.edu/admissions"
+      "code": "Not required",
+      "value": "Admission is decided jointly by the applicant's home school and the ML Faculty Advisory Committee; home schools provide mechanisms to match admitted ML PhD students with any affiliated ML faculty advisor.",
+      "quote": "Admissions decisions are made by the home school, and then submitted to the ML FAC for final approval. | The ML PhD homeschools provide various mechanisms to match ML PhD students with advisors; ML PhD students are encouraged to take advantage of these mechanisms.",
+      "url": "https://ml.gatech.edu/sites/default/files/uploads/202505%20Machine%20Learning%20PhD%20Handbook%20%28Current%29.pdf"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Funding, including any teaching-assistantship or fellowship guarantee, is set by the home school you apply through.",
-      "quote": "support for incoming students (including guarantees of teaching assistantships and/or fellowships) are determined by the home units",
-      "url": "https://ml.gatech.edu/admissions"
+      "code": "Typical",
+      "value": "ML PhD students are generally funded via GRA or GTA positions with tuition waivers and stipends, though exact packages and guarantees are set by each participating home school.",
+      "quote": "Additionally, Ph.D. students are generally funded with graduate teaching or research assistantships and include tuition waivers and stipends, which require full-time enrollment.",
+      "url": "https://ml.gatech.edu/program-faq"
     },
     "entry_route": {
       "code": "Either",

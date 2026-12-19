@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Natural Resources and Environment (UPC Manresa, EMIT)",
   "program_page": "https://emit.upc.edu/en/doctorate",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "Rolling",
@@ -20,10 +20,16 @@
       "url": "https://emit.upc.edu/en/doctorate"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The page says having a means of funding is essential for admission, which is a funding-before-admission rule, so no funding code is given.",
-      "quote": "",
-      "url": "https://emit.upc.edu/en/doctorate"
+      "code": "Competitive",
+      "value": "Having a means of funding is essential; doctoral candidates compete for state, Catalan government, UPC, or private predoctoral grants.",
+      "quote": "Having a means of funding is essential.",
+      "url": "https://emit.upc.edu/en/doctorate",
+      "also": [
+        {
+          "quote": "General calls of predoctoral grants, financed by state and autonomous public bodies, the UPC, and private foundations.",
+          "url": "https://doctorat.upc.edu/en/future-doctoral-candidates/grants"
+        }
+      ]
     },
     "entry_route": {
       "code": "Master's usually required",

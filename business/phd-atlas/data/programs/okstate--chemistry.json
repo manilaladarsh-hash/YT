@@ -5,13 +5,15 @@
   "also_fields": [],
   "department": "Department of Chemistry",
   "program_page": "https://catalog.okstate.edu/arts-sciences/chemistry/",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "No deadline on the catalog page; chemistry.okstate.edu/gradapp returned 502.",
-      "quote": "",
-      "url": "https://catalog.okstate.edu/arts-sciences/chemistry/"
+      "code": "2027-02-15",
+      "value": "Fall PhD application deadline is February 15 (year inferred for Fall 2027; fee waiver requests reviewed February 1; Spring deadline is September 15).",
+      "quote": "Application Deadline: | February 15th (fall admission)",
+      "url": "https://go.okstate.edu/graduate-academics/programs/doctoral/chemistry-phd",
+      "inferred": "year",
+      "time_sensitive": "2027-02-01"
     },
     "gre_subject": {
       "code": "Not required",
@@ -26,10 +28,10 @@
       "url": "https://catalog.okstate.edu/arts-sciences/chemistry/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "No funding rule appears on any official page we could read.",
-      "quote": "",
-      "url": "https://catalog.okstate.edu/arts-sciences/chemistry/"
+      "code": "Typical",
+      "value": "Most graduate students in Chemistry (including international students) are supported as teaching or research assistants, with competitive fellowships also available.",
+      "quote": "Most graduate students in the Department of Chemistry are supported as either teaching assistants or research assistants (this includes International students).",
+      "url": "https://go.okstate.edu/graduate-academics/programs/doctoral/chemistry-phd"
     },
     "entry_route": {
       "code": "Direct from bachelor's",
@@ -42,6 +44,12 @@
       "value": "The Graduate Record Examination is not required for this program.",
       "quote": "Graduate Record Examination scores are not required.",
       "url": "https://catalog.okstate.edu/arts-sciences/chemistry/"
+    },
+    "fee_waiver": {
+      "code": "Available",
+      "value": "Department considers application fee waiver requests 15 days before the deadline (February 1 for Fall; application must be complete other than payment).",
+      "quote": "We will consider all application fee waiver requests at the same time 15 days prior to the application deadline (so Feb 1st for Fall and Sep 1st for Spring). Applications must be complete other than payment to be considered.",
+      "url": "https://go.okstate.edu/graduate-academics/programs/doctoral/chemistry-phd"
     }
   },
   "notes": "Department admissions and deadline pages on the OSU domain returned 403 or 502, so only the university catalog was read."

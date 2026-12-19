@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Chemistry and Biochemistry",
   "program_page": "https://www.utep.edu/science/chemistry/academic-programs/graduate/phd-program-description.html",
-  "checked": "2026-10-27",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-05",
@@ -27,21 +27,21 @@
       "url": "https://www.utep.edu/science/chemistry/academic-programs/graduate/phd-program-description.html"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The chemistry page does not describe assistantships or stipends.",
-      "quote": "",
-      "url": "https://www.utep.edu/science/chemistry/academic-programs/graduate/phd-program-description.html"
+      "code": "Competitive",
+      "value": "PhD students may be appointed to departmental TA/RA/GA/AI assistantships (with stipend and health insurance access); qualified doctoral student employees working 20 hours/week receive automatic Graduate School tuition remission for up to 5 years.",
+      "quote": "UTEP invests in your doctoral education by providing tuition remission to eligible students. This benefit covers tuition costs for qualified doctoral students who work as graduate assistants",
+      "url": "https://www.utep.edu/graduate/funding/doctoral-tuition-remission.html",
+      "also": [
+        {
+          "quote": "In addition to receiving income to offset living expenses, graduate student employees (GSEs) are eligible for certain benefits like assistantship opportunities, tuition waivers, and access to UTEP’s student health insurance plan (SHIP).",
+          "url": "https://www.utep.edu/graduate/funding/paying.html"
+        }
+      ]
     },
     "entry_route": {
       "code": "Direct from bachelor's",
       "value": "A bachelor's degree in chemistry or a related science is required by the start of graduate study.",
       "quote": "Must have a Bachelor’s degree in chemistry or related science discipline from an accredited institution by the start of the first term of graduate study",
-      "url": "https://www.utep.edu/science/chemistry/academic-programs/graduate/phd-program-description.html"
-    },
-    "toefl_min": {
-      "code": "Not stated",
-      "value": "The chemistry page gives only the old 550 paper-based and 79 internet-based scores, which are not recorded; the Graduate School's 4.5 (new scale) applies.",
-      "quote": "Official TOEFL scores of 550 or higher (paper-based), 79 or higher (internet-based)",
       "url": "https://www.utep.edu/science/chemistry/academic-programs/graduate/phd-program-description.html"
     },
     "ielts_min": {
@@ -51,6 +51,6 @@
       "url": "https://www.utep.edu/science/chemistry/academic-programs/graduate/phd-program-description.html"
     }
   },
-  "notes": "",
+  "notes": "Department page prints legacy TOEFL 79 iBT / 550 PBT; UTEP Graduate School's 4.5 (new scale) applies.",
   "name": "Ph.D. in Chemistry"
 }

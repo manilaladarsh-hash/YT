@@ -4,7 +4,7 @@
   "country": "Canada",
   "region": "Newfoundland and Labrador",
   "grad_page": "https://www.mun.ca/become/graduate/apply-to-memorial/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
       "code": "120 CAD",
@@ -13,10 +13,16 @@
       "url": "https://www.mun.ca/become/graduate/apply-to-memorial/"
     },
     "fee_waiver": {
-      "code": "Not stated",
-      "value": "No application-fee waiver for international applicants is listed on the pages checked.",
-      "quote": "",
-      "url": "https://www.mun.ca/become/graduate/apply-to-memorial/"
+      "code": "None",
+      "value": "Memorial's School of Graduate Studies does not offer application-fee waivers.",
+      "quote": "Can I request an application fee waiver? | The School of Graduate Studies does not offer application fee waivers.",
+      "url": "https://www.mun.ca/medicine/phahs/education/programs/master-of-public-health/population-and-public-health-stream/frequently-asked-questions/",
+      "also": [
+        {
+          "quote": "Do you offer application fee waiver? Can my application fee be refunded? | No.",
+          "url": "https://www.mun.ca/engineering/graduate/faq-for-prospective-research-students/"
+        }
+      ]
     },
     "gre_general": {
       "code": "Not stated",

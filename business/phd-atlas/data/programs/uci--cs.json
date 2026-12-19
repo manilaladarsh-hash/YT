@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Computer Science (Donald Bren School of ICS)",
   "program_page": "https://catalogue.uci.edu/donaldbrenschoolofinformationandcomputersciences/departmentofcomputerscience/computerscience_phd/",
-  "checked": "2026-10-24",
+  "checked": "2026-12-17",
   "fields": {
     "supervisor": {
       "code": "Not required",
@@ -20,10 +20,10 @@
       "url": "https://catalogue.uci.edu/donaldbrenschoolofinformationandcomputersciences/departmentofcomputerscience/computerscience_phd/"
     },
     "deadline": {
-      "code": "Not stated",
-      "value": "Not stated on the pages checked",
-      "quote": "",
-      "url": "https://catalogue.uci.edu/donaldbrenschoolofinformationandcomputersciences/departmentofcomputerscience/computerscience_phd/"
+      "code": "2026-12-15",
+      "value": "Fall 2027 Computer Science PhD application deadline is December 15, 2026.",
+      "quote": "Computer Science | Application Deadline: December 15, 2026 | Donald Bren School of Information and Computer Sciences",
+      "url": "https://apply.grad.uci.edu/portal/degree_program?cmd=getresults&school=&degree="
     },
     "gre_subject": {
       "code": "No subject test",
@@ -36,6 +36,12 @@
       "value": "Not stated on the pages checked",
       "quote": "",
       "url": "https://catalogue.uci.edu/donaldbrenschoolofinformationandcomputersciences/departmentofcomputerscience/computerscience_phd/"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "GRE is not required for Computer Science PhD admission.",
+      "quote": "Computer Science | Application Deadline: December 15, 2026 | GRE Requirement: Not Required | Donald Bren School of Information and Computer Sciences",
+      "url": "https://apply.grad.uci.edu/portal/degree_program?cmd=getresults&school=&degree="
     }
   },
   "notes": "The Bren School ICS admissions pages (deadline, GRE, funding) could not be fetched; those fields are Not stated."

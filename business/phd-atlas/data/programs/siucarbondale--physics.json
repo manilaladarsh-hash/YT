@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "School of Physics and Applied Physics",
   "program_page": "https://academics.siu.edu/science-and-mathematics/physics/doctoral/",
-  "checked": "2026-10-28",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The physics pages do not give an application deadline.",
-      "quote": "",
-      "url": "https://academics.siu.edu/science-and-mathematics/physics/doctoral/"
+      "code": "2027-01-15",
+      "value": "Fall application deadline for the Ph.D. in Applied Physics is January 15 (Spring October 15).",
+      "quote": "Applied Physics | Deadlines: | Fall semester: Jan 15th | Spring semester: Oct 15th",
+      "url": "https://siu.edu/admissions/graduate/academics/",
+      "inferred": "year"
     },
     "gre_general": {
       "code": "Required",
@@ -32,9 +33,9 @@
       "url": "https://academics.siu.edu/science-and-mathematics/physics/doctoral/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Teaching or research assistantships may be available, but the page does not say most students are funded.",
-      "quote": "Financial assistance may be available in the form of Teaching Assistantships or Research Assistantships",
+      "code": "Competitive",
+      "value": "Financial assistance may be available on a competitive basis through Teaching Assistantships or Research Assistantships.",
+      "quote": "Financial assistance may be available in the form of Teaching Assistantships or Research Assistantships.",
       "url": "https://academics.siu.edu/science-and-mathematics/physics/doctoral/"
     },
     "entry_route": {

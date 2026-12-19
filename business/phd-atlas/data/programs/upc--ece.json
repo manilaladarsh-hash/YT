@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Electronic Engineering (UPC)",
   "program_page": "https://electronicengineering.phd.upc.edu/en/admission/admission",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "Rolling",
@@ -44,9 +44,21 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "english_waiver": {
-      "code": "Not stated",
-      "value": "Fluent English must be shown by interview or an official certificate (Cambridge, TOEFL, IELTS, TOEIC, EOI); no waiver for Indian or English-medium degrees is stated.",
-      "quote": "",
+      "code": "Yes",
+      "value": "No English language certificate (TOEFL/IELTS) is required; applicants without a certificate demonstrate English proficiency in a personal interview.",
+      "quote": "Ability to communicate fluently, in writing and orally, using English language, proven either through personal interview, or by means of official academic certificates (Cambridge, TOEFL, IELTS, TOEIC, EOI). | Attach an English language certificate (if any).",
+      "url": "https://electronicengineering.phd.upc.edu/en/admission/admission"
+    },
+    "toefl_min": {
+      "code": "Not required",
+      "value": "English proficiency can be demonstrated via personal interview instead of a TOEFL certificate; attaching a certificate is optional ('if any').",
+      "quote": "Ability to communicate fluently, in writing and orally, using English language, proven either through personal interview, or by means of official academic certificates (Cambridge, TOEFL, IELTS, TOEIC, EOI). | Attach an English language certificate (if any).",
+      "url": "https://electronicengineering.phd.upc.edu/en/admission/admission"
+    },
+    "ielts_min": {
+      "code": "Not required",
+      "value": "English proficiency can be demonstrated via personal interview instead of an IELTS certificate; attaching a certificate is optional ('if any').",
+      "quote": "Ability to communicate fluently, in writing and orally, using English language, proven either through personal interview, or by means of official academic certificates (Cambridge, TOEFL, IELTS, TOEIC, EOI). | Attach an English language certificate (if any).",
       "url": "https://electronicengineering.phd.upc.edu/en/admission/admission"
     }
   },

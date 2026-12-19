@@ -4,7 +4,7 @@
   "country": "Switzerland",
   "region": "Zurich",
   "grad_page": "https://www.uzh.ch/en/studies/application/doctoralstudies.html",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
       "code": "100 CHF",
@@ -13,10 +13,16 @@
       "url": "https://www.uzh.ch/en/studies/application/fees.html"
     },
     "fee_waiver": {
-      "code": "Not stated",
-      "value": "No fee waiver is described on the UZH fee page.",
-      "quote": "",
-      "url": "https://www.uzh.ch/en/studies/application/fees.html"
+      "code": "None",
+      "value": "The CHF 100 application processing fee is payable for every application and is non-refundable and non-creditable; UZH's Student Financial Aid Office supports only prospective Master's students with a Swiss Bachelor's degree.",
+      "quote": "A processing fee of CHF 100 is payable for the examination of each | Both fees will not be refunded or credited against other fees.",
+      "url": "https://www.uzh.ch/dam/jcr:f0f9af71-25fe-4ce3-9729-40f9ce18e7ff/415.321_Ordinance_Governing_Tuition_and_Fees_20120305.pdf",
+      "also": [
+        {
+          "quote": "Application fees will not be refunded or credited against other fees. | Please note: We can only financially support prospective Master's students who have a Swiss Bachelor's degree.",
+          "url": "https://www.uzh.ch/en/studies/application/fees.html"
+        }
+      ]
     },
     "gre_general": {
       "code": "Not stated",

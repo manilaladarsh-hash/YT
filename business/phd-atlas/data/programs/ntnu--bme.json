@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Medical Technology PhD board (cross-faculty)",
   "program_page": "https://www.ntnu.edu/studies/phmedt",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "Rolling",
@@ -27,10 +27,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The Medical Technology page does not say whether a supervisor must be agreed before admission.",
-      "quote": "",
-      "url": "https://www.ntnu.edu/studies/phmedt"
+      "code": "Required",
+      "value": "The main supervisor should be ready when you apply for admission to the PhD programme, and your application is written up in cooperation with your main supervisor.",
+      "quote": "The main supervisor should be ready when you apply for the programme, and you should have at least two academic supervisors. | Your application is written up in cooperation with your main supervisor.",
+      "url": "https://www.ntnu.edu/phd/admission-and-financing"
     },
     "funding": {
       "code": "Typical",

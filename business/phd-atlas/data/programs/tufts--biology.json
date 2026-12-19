@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Biology",
   "program_page": "https://asegrad.tufts.edu/program/biology-doctorate",
-  "checked": "2026-10-29",
+  "checked": "2026-12-17",
   "fields": {
     "supervisor": {
       "code": "Recommended",
@@ -37,6 +37,18 @@
       "value": "The official programme page does not say whether a bachelor's or a master's is needed.",
       "quote": "",
       "url": "https://asegrad.tufts.edu/program/biology-doctorate"
+    },
+    "toefl_min": {
+      "code": "5.0 (new scale)",
+      "value": "Biology requires a minimum TOEFL iBT score of 97 (or 5.0 on the new 1-6 scale), overriding the general ASE guideline.",
+      "quote": "TOEFL Total: 97 (or 5.0 on new 1-6 scale)",
+      "url": "https://asegrad.tufts.edu/program/biology-doctorate"
+    },
+    "ielts_min": {
+      "code": "7.5",
+      "value": "Biology requires a minimum IELTS score of 7.5, overriding the general ASE guideline.",
+      "quote": "minimum acceptable score on the IELTS is 7.5",
+      "url": "https://as.tufts.edu/biology/prospective-students/faqs-prospective-graduate-students"
     }
   },
   "notes": "The page's 'competitive scores' (TOEFL 97, IELTS 7, Duolingo 125) are not minimums and are not used. Deadline is the PhD Fall column of the official application-deadlines table. The Graduate School of Biomedical Sciences also runs a Genetics, Molecular and Cellular Biology PhD; see the tufts--biomed record."

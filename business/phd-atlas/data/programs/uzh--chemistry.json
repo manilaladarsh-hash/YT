@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Graduate School of Chemical and Molecular Sciences Zurich (CMSZH)",
   "program_page": "https://www.cmszh.uzh.ch/en/Application.html",
-  "checked": "2026-11-12",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "Per position",
@@ -38,10 +38,20 @@
       "url": "https://www.ets.org/gre/test-takers/subject-tests/scores.html"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Not stated on the pages checked",
-      "quote": "",
-      "url": "https://www.cmszh.uzh.ch/en/Application.html"
+      "code": "Competitive",
+      "value": "CMSZH PhD candidates are employed via a research group at the Department of Chemistry (at UZH/SNSF PhD salary scales, CHF 50,504–53,725/year) or funded externally / via competitive fellowships such as UZH Candoc Grants.",
+      "quote": "PhD candidates employed at the DoC receive the prepared form from the HR department of the Institute | PhD candidates employed outside of the DoC arrange for the “Individual outline of rights and responsibilities” with their employer and/or supervisor",
+      "url": "https://www.cmszh.uzh.ch/en/information/Information-about-the--Pflichtenheft-.html",
+      "also": [
+        {
+          "quote": "The UZH salary for PhD students is CHF 50’504 in the first year, CHF 52’115 in the second year, and CHF 53’725 in the third | and fourth years.",
+          "url": "https://www.research.uzh.ch/dam/jcr:c7f1dfd6-67e4-4096-bb31-8aebfa95d70f/UZH_Factsheet_SNSF%20StG%202026.pdf"
+        },
+        {
+          "quote": "The following opportunities enable you to fully or partially finance your doctoral research at UZH. | UZH Candoc Grant",
+          "url": "https://www.research.uzh.ch/en/funding/phd.html"
+        }
+      ]
     }
   },
   "notes": "Open positions page showed none at time of checking."

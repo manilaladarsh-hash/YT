@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Bioengineering",
   "program_page": "https://bioeng.ucr.edu/",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "notes": "PhD in Bioengineering offered by the Department of Bioengineering at UC Riverside.",
   "fields": {
     "deadline": {
@@ -21,10 +21,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Pre-application supervisor agreement is not stated as required.",
-      "quote": "",
-      "url": "https://graduate.ucr.edu/programs"
+      "code": "Not required",
+      "value": "No advisor is required before admission; incoming Bioengineering students complete at least three 3-week lab rotations in their first quarter before lab placement.",
+      "quote": "Entering BIG students interested in research are expected to complete at least 3 rotations that are each 3 weeks in length by the end of their first quarter in the graduate program.",
+      "url": "https://bioeng.ucr.edu/media/6/download"
     },
     "funding": {
       "code": "Competitive",
@@ -37,6 +37,12 @@
       "value": "Direct admission from a bachelor's degree or recognized international equivalent.",
       "quote": "A bachelor's degree from a regionally accredited institution, or a recognized international equivalent. The degree must represent the completion of a program equivalent in subject matter and scholarship to that offered by the University of California.",
       "url": "https://graduate.ucr.edu/admission-requirements"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "GRE is no longer required to apply to the MS or PhD program.",
+      "quote": "The GRE is no longer required to apply to the M.S. or Ph.D. program.",
+      "url": "https://bioeng.ucr.edu/graduate-application-overview"
     }
   }
 }

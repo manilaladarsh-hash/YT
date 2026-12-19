@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Biochemistry and Chemical Biology",
   "program_page": "https://www.binghamton.edu/biochemistry-and-chemical-biology/graduate/index.html",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-15",
@@ -27,16 +27,22 @@
       "url": "https://www.binghamton.edu/biochemistry-and-chemical-biology/graduate/index.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The page does not say whether a faculty supervisor must agree before admission.",
-      "quote": "",
-      "url": "https://www.binghamton.edu/biochemistry-and-chemical-biology/graduate/index.html"
+      "code": "Not required",
+      "value": "A research advisor is not required before admission; the BCCB director advises incoming students until they select a research advisor, normally by the end of the second semester.",
+      "quote": "The BCCB director will assist you with registration and course selection until a research advisor is selected.",
+      "url": "https://www.binghamton.edu/biochemistry-and-chemical-biology/graduate/faq.html",
+      "also": [
+        {
+          "quote": "students begin research as early in their training as possible, after the selection of an advisor and a research problem, normally no later than the end of the second semester.",
+          "url": "https://www.binghamton.edu/biochemistry-and-chemical-biology/graduate/doctorate.html"
+        }
+      ]
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The page does not describe funding for PhD students.",
-      "quote": "",
-      "url": "https://www.binghamton.edu/biochemistry-and-chemical-biology/graduate/index.html"
+      "code": "Guaranteed",
+      "value": "All full-time BCCB PhD students receive an academic-year stipend (~$24,000) and a full tuition scholarship, with most also receiving an additional ~$4,000 summer stipend.",
+      "quote": "Yes, all full-time PhD students in the BCCB program receive an academic year stipend of ~24 K and they receive a full tuition scholarship. Most BCCB PhD students are further supported over the summer months with an additional stipend of 4K.",
+      "url": "https://www.binghamton.edu/biochemistry-and-chemical-biology/graduate/faq.html"
     },
     "gre_subject": {
       "code": "No subject test",

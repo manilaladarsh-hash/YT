@@ -7,20 +7,20 @@
   ],
   "department": "Scripps Institution of Oceanography",
   "program_page": "https://scripps.ucsd.edu/doctoral/cost-funding",
-  "checked": "2026-10-29",
+  "checked": "2026-12-17",
   "notes": "",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "Scripps program adheres to central graduate admission deadlines.",
-      "quote": "While some departments require GRE scores, many have chosen to no longer require applicants to submit GRE scores for consideration.",
-      "url": "https://grad.ucsd.edu/admissions/requirements/exam-requirements.html"
+      "code": "2026-12-02",
+      "value": "Fall 2027 Scripps Institution of Oceanography PhD application opens September 16, 2026 and closes December 2, 2026 (SDSU Joint Doctoral Program in Geophysics closes December 1, 2026).",
+      "quote": "The Fall 2027 application will open in September 16 and close in December 2.",
+      "url": "https://scripps.ucsd.edu/doctoral/admissions/how-apply"
     },
     "gre_general": {
-      "code": "Not stated",
-      "value": "GRE requirement follows department policy as noted by Graduate Division.",
-      "quote": "While some departments require GRE scores, many have chosen to no longer require applicants to submit GRE scores for consideration.",
-      "url": "https://grad.ucsd.edu/admissions/requirements/exam-requirements.html"
+      "code": "Optional",
+      "value": "GRE scores are not required for admission; applicants who have already taken the test may include their scores.",
+      "quote": "GRE test scores are not be required for admission. If you have already taken the test, you can include your scores on your application.",
+      "url": "https://scripps.ucsd.edu/doctoral/admissions/how-apply"
     },
     "gre_subject": {
       "code": "Optional",
@@ -29,10 +29,20 @@
       "url": "https://catalog.ucsd.edu/curric/SIO-gr.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Pre-application supervisor requirement is not stated.",
-      "quote": "",
-      "url": "https://scripps.ucsd.edu/doctoral/cost-funding"
+      "code": "Recommended",
+      "value": "Scripps encourages all prospective PhD students to identify and contact faculty in their research area; several curricular groups operate direct-admit models where prospective advisor support is decisive (e.g., required in Climate Sciences, encouraged though not required to apply in Biological Oceanography).",
+      "quote": "We encourage all prospective students to identify and contact faculty who are conducting research in your field of study.",
+      "url": "https://scripps.ucsd.edu/doctoral/frequently-asked-questions",
+      "also": [
+        {
+          "quote": "Prospective Ph.D. and M.S. applicants should reach out to potential advisors based on research interests to ascertain whether they are encouraged to apply. The support of a prospective main advisor(s) is a requirement for the acceptance of an applicant.",
+          "url": "https://scripps.ucsd.edu/doctoral/climate-sciences"
+        },
+        {
+          "quote": "Prospective Ph.D. and M.S. applicants are encouraged to contact potential advisors whose research aligns with their interests to learn more about research opportunities and potential funding. Prior contact with a potential advisor is not required to apply.",
+          "url": "https://scripps.ucsd.edu/doctoral/biological-oceanography"
+        }
+      ]
     },
     "funding": {
       "code": "Typical",

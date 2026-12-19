@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Faculty of Mechanical Engineering",
   "program_page": "https://www.maschinenbau.rwth-aachen.de/cms/Maschinenbau/Studium/Nach-dem-Studium/Promotion/Waehrend-der-Promotion/~nahi/Ablauf/?lidx=1",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "Per position",
@@ -32,10 +32,10 @@
       "url": "https://www.maschinenbau.rwth-aachen.de/cms/Maschinenbau/Studium/Nach-dem-Studium/Promotion/Waehrend-der-Promotion/~nahi/Ablauf/?lidx=1"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The prerequisites page covers German degrees only; the rule for a foreign degree was not on the pages fetched.",
-      "quote": "",
-      "url": "https://www.maschinenbau.rwth-aachen.de/cms/maschinenbau/studium/absolventen/promotion/vor-der-promotion/~nagx/voraussetzungen/?lidx=1"
+      "code": "Master's usually required",
+      "value": "A qualifying university degree, usually a Master's degree or equivalent (verified by Division 2.1 – International Admissions for degrees from outside Germany), is normally required for doctoral admission at RWTH.",
+      "quote": "Prospective doctoral candidates who have obtained their qualifying degree, usually the Master's degree, in Germany | International applicants who acquired their Master’s degree or equivalent at a university outside Germany",
+      "url": "https://www.rwth-aachen.de/cms/root/studium/vor-dem-studium/zugangsvoraussetzungen/~ddxg/zugangsvoraussetzungen-zur-promotion/?lidx=1"
     }
   },
   "notes": "Prerequisites page (~nagx) is titled Domestic University Degree; the foreign-degree route was not found. The eligibility application must reach the faculty three weeks before a Faculty Council meeting; the dates were not fetched."

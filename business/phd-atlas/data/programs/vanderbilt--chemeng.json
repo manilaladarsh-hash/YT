@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Chemical and Biomolecular Engineering",
   "program_page": "https://engineering.vanderbilt.edu/departments/chemical-biomolecular-engineering/graduate-programs/",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -39,16 +39,22 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated on the page checked",
-      "quote": "",
-      "url": "https://engineering.vanderbilt.edu/departments/chemical-biomolecular-engineering/graduate-programs/"
+      "code": "Not required",
+      "value": "No pre-admission advisor is required; research advisors are assigned during the Fall semester of the first year in residence after talking with faculty.",
+      "quote": "Research advisors will be assigned during the Fall semester of the first year in residence.",
+      "url": "https://cdn.vanderbilt.edu/vu-sub/wp-content/uploads/sites/282/2025/02/12230747/GraduateStudentHandbook2024-25-v2.pdf"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "Not stated on the page checked",
-      "quote": "",
-      "url": "https://engineering.vanderbilt.edu/departments/chemical-biomolecular-engineering/graduate-programs/"
+      "code": "Direct from bachelor's",
+      "value": "Applicants seeking a PhD apply directly with a 4-year bachelor's degree or equivalent rather than entering through a master's program.",
+      "quote": "Persons interested in obtaining a Ph.D. should apply directly to the Ph.D. program instead.",
+      "url": "https://engineering.vanderbilt.edu/departments/chemical-biomolecular-engineering/graduate-programs/",
+      "also": [
+        {
+          "quote": "Applicants must hold either a US bachelor's degree or its equivalent from a regionally accredited institution.",
+          "url": "https://gradschool.vanderbilt.edu/how-to-apply/"
+        }
+      ]
     }
   },
   "notes": ""

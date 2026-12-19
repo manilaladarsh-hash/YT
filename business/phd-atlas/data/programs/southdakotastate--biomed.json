@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Pharmaceutical Sciences",
   "program_page": "https://www.sdstate.edu/programs/graduate/pharmaceutical-sciences-phd",
-  "checked": "2026-10-29",
+  "checked": "2026-12-17",
   "fields": {
     "gre_general": {
       "code": "Not required",
@@ -14,22 +14,29 @@
       "url": "https://catalog.sdstate.edu/preview_program.php?catoid=61&poid=15300"
     },
     "deadline": {
-      "code": "Not stated",
-      "value": "The department admits students in all three semesters, so no single deadline is stated.",
-      "quote": "The Department admits students in all three semesters",
-      "url": "https://catalog.sdstate.edu/preview_program.php?catoid=61&poid=15300"
+      "code": "2027-04-30",
+      "value": "Pharmaceutical Sciences reviews PhD applications on a rolling basis until April 30 (year inferred for Fall 2027 entry).",
+      "quote": "Ph.D. – Rolling admissions until April 30. Admissions depend on the availability of funding.",
+      "url": "https://www.sdstate.edu/pharmacy-allied-health-professions/pharmaceutical-sciences/pharmaceutical-sciences-application",
+      "inferred": "year"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Admission depends on research openings in faculty laboratories; the page does not say a faculty agreement is required.",
-      "quote": "contingent upon the availability of funds and research openings in faculty laboratories",
-      "url": "https://catalog.sdstate.edu/preview_program.php?catoid=61&poid=15300"
+      "code": "Not required",
+      "value": "Applications are submitted to the department graduate program rather than an individual professor, with admissions decided by the Pharmaceutical Sciences Admissions Committee.",
+      "quote": "In general, applications are made to the department graduate program, not to an individual professor or research group. However, faculty with funding are allowed to select their own students who meet the minimum requirements, but the selection needs to be approved by the Pharmaceutical Sciences Admissions Committee.",
+      "url": "https://www.sdstate.edu/pharmacy-allied-health-professions/phd-pharmaceutical-sciences-details"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Admission is contingent on the availability of funds; the page does not say most students are funded.",
-      "quote": "contingent upon the availability of funds and research openings in faculty laboratories",
-      "url": "https://catalog.sdstate.edu/preview_program.php?catoid=61&poid=15300"
+      "code": "Guaranteed",
+      "value": "All admitted Pharmaceutical Sciences PhD students are supported by a departmental teaching or research assistantship with tuition and fees waived.",
+      "quote": "Ph.D. program: All admitted students will be supported by a teaching or research assistantship from the department.",
+      "url": "https://www.sdstate.edu/pharmacy-allied-health-professions/pharmaceutical-sciences/pharmaceutical-sciences-application",
+      "also": [
+        {
+          "quote": "Tuition and fees for students supported by an assistantship from the department are waived.",
+          "url": "https://www.sdstate.edu/pharmacy-allied-health-professions/pharmaceutical-sciences/pharmaceutical-sciences-application"
+        }
+      ]
     },
     "entry_route": {
       "code": "Either",

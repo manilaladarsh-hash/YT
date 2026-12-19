@@ -4,7 +4,7 @@
   "country": "USA",
   "region": "North Carolina",
   "grad_page": "https://catalog.ncsu.edu/about/admission-enrollment/admission/graduate-admission/",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
       "code": "95 USD",
@@ -43,10 +43,20 @@
       "url": "https://catalog.ncsu.edu/graduate/graduate-handbook/international-student-admissions/"
     },
     "english_waiver": {
-      "code": "Not stated",
-      "value": "The waiver is based on citizenship of an English-official country (plus a year of US study), not on an Indian English-medium degree; India is not named, so assume a test is needed.",
-      "quote": "",
-      "url": "https://catalog.ncsu.edu/graduate/graduate-handbook/international-student-admissions/"
+      "code": "No",
+      "value": "India is not on NC State's list of exempt English-official countries, so an English-medium Indian degree does not waive TOEFL/IELTS/DET; exemption requires citizenship of a listed country or at least one year of full-time study at an accredited four-year US university.",
+      "quote": "India is not on the list of countries exempt from the English proficiency requirement—Indian applicants must take the Test of English as a Foreign Language (TOEFL), International English Language Testing System (IELTS) or Duolingo English Test even if English was their undergraduate language of instruction.",
+      "url": "https://mem.grad.ncsu.edu/faq/",
+      "also": [
+        {
+          "quote": "be a citizen of a country where English is the official language and the language of instruction in higher education; | have successfully (cumulative GPA of 3.0 or higher) completed at least one year of full-time study in a degree program at a regionally accredited four-year US based College or university.",
+          "url": "https://catalog.ncsu.edu/graduate/graduate-handbook/international-student-admissions/"
+        },
+        {
+          "quote": "Countries with English as an official language and the language of instruction in higher education.",
+          "url": "https://grad.ncsu.edu/students/rules-and-regulations/handbook/english-as-official-language/"
+        }
+      ]
     }
   },
   "notes": "grad.ncsu.edu returned 502 for every page; Graduate School rules taken from the official Graduate Handbook and catalog. The program list is the catalog Programs A-Z."

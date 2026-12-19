@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "School of Civil, Environmental, and Infrastructure Engineering",
   "program_page": "https://gradcatalog.siu.edu/programs/ce/index.php",
-  "checked": "2026-10-28",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The catalog gives no application deadline for the PhD.",
-      "quote": "",
-      "url": "https://gradcatalog.siu.edu/programs/ce/index.php"
+      "code": "2027-03-01",
+      "value": "Fall application deadline for Civil and Environmental Engineering is March 1.",
+      "quote": "Civil and Environmental Engineering - M.S., M.E. - STEM | Ph.D. in Civil and Environmental Engineering | Deadlines - Fall - March 1",
+      "url": "https://siu.edu/admissions/graduate/academics/",
+      "inferred": "year"
     },
     "gre_general": {
       "code": "Required",
@@ -32,15 +33,15 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The catalog does not say whether a faculty agreement is needed before admission.",
-      "quote": "",
+      "code": "Required",
+      "value": "Admission to the Civil and Environmental Engineering PhD program requires identification of an initial graduate advisor for each student.",
+      "quote": "Admission to the doctoral program also requires the identification of an initial graduate adviser for each student.",
       "url": "https://gradcatalog.siu.edu/programs/ce/index.php"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The catalog does not say whether admitted PhD students are funded.",
-      "quote": "",
+      "code": "Competitive",
+      "value": "Teaching or research assistantships and fellowships are available on a competitive basis for qualified applicants in Civil and Environmental Engineering.",
+      "quote": "Teaching or research assistantships and fellowships are available for qualified applicants.",
       "url": "https://gradcatalog.siu.edu/programs/ce/index.php"
     },
     "entry_route": {

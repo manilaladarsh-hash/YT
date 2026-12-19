@@ -7,7 +7,7 @@
   ],
   "department": "Graduate School of Biomedical Sciences (Basic Science Division)",
   "program_page": "https://gsbs.tufts.edu/academics/basic-science-phd-programs",
-  "checked": "2026-10-29",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
       "code": "90 USD",
@@ -77,16 +77,22 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The official programme page states no rule on needing a supervisor's agreement before admission.",
-      "quote": "",
-      "url": "https://gsbs.tufts.edu/academics/basic-science-phd-programs"
+      "code": "Not required",
+      "value": "All GSBS Basic Science PhD students complete first-year laboratory rotations before selecting a thesis lab and mentor.",
+      "quote": "All Basic Science PhD and Master’s students participate in laboratory rotations during their first year to learn skills, experience different lab environments, and help identify a thesis lab.",
+      "url": "https://gsbs.tufts.edu/student-life/new-students"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The official programme page does not say whether a bachelor's or a master's is needed.",
-      "quote": "",
-      "url": "https://gsbs.tufts.edu/academics/basic-science-phd-programs"
+      "code": "Direct from bachelor's",
+      "value": "A master's degree is not required for GSBS Basic Science PhD programs; most applicants apply directly after a bachelor's degree in biological sciences or a related field.",
+      "quote": "No. A master’s degree is not required to apply to the Tufts PhD in Immunology program. Applicants typically enter the program with a bachelor’s degree in biological sciences or a related field",
+      "url": "https://gsbs.tufts.edu/academics/basic-science-phd-programs/immunology/immunology-admissions",
+      "also": [
+        {
+          "quote": "No. Most applicants apply directly after completing a bachelor’s degree in biology or a related field.",
+          "url": "https://gsbs.tufts.edu/academics/basic-science-phd-programs/molecular-microbiology/molecular-microbiology-admissions"
+        }
+      ]
     }
   },
   "notes": "One umbrella record for the Basic Science Division: Genetics, Molecular and Cellular Biology; Immunology; Molecular Microbiology; Neuroscience (with Neuro at JAX); Mammalian Genetics at JAX. Neuroscience is listed as a separate PhD degree, so it is covered through also_fields. Clinical & Translational Science and Pharmacology are separate GSBS programmes and are not used. The GSBS English rules (TOEFL 100, IELTS 7.0) are the Basic Science PhD minimums and override the graduate-school view. Supervisor is not stated; students do three lab rotations in the first year."

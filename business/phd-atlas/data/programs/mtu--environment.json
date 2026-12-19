@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Atmospheric Sciences",
   "program_page": "https://www.mtu.edu/gradschool/programs/degrees/atmospheric-sciences/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-31",
@@ -21,16 +21,28 @@
       "url": "https://www.mtu.edu/gradschool/programs/degrees/atmospheric-sciences/"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The page does not say whether a supervisor must agree before admission.",
-      "quote": "",
-      "url": "https://www.mtu.edu/gradschool/programs/degrees/atmospheric-sciences/"
+      "code": "Not required",
+      "value": "Applicants review faculty research interests for their Statement of Purpose and the program suggests a home department; under Graduate School policy students may start with the graduate program director as advisor and must select an advisor before the end of their second academic-year semester.",
+      "quote": "Initially, students may be advised by the graduate program director for their degree program. | Students must have an advisor prior to the end of the second academic-year semester in residence or a registration hold will be placed on their account.",
+      "url": "https://www.mtu.edu/gradschool/policies-procedures/requirements/advisor/",
+      "also": [
+        {
+          "quote": "Because of the interdisciplinary nature of the program, be sure to review the research interests of our faculty before writing a Statement of Purpose. We will suggest a home department based on your interests and background.",
+          "url": "https://www.mtu.edu/academics/atmospheric/"
+        }
+      ]
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The page gives no funding rule.",
-      "quote": "",
-      "url": "https://www.mtu.edu/gradschool/programs/degrees/atmospheric-sciences/"
+      "code": "Competitive",
+      "value": "Applicants are automatically considered for graduate assistantships (apply by January 31 for full financial consideration), and Atmospheric Sciences students often work on research assistantships, though funding is not guaranteed.",
+      "quote": "All applicants to the Graduate School are automatically considered for graduate assistantship opportunities. | Funding is typically reserved for PhD applicants, although not guaranteed.",
+      "url": "https://www.mtu.edu/gradschool/financial/assistantships/",
+      "also": [
+        {
+          "quote": "Students have often the opportunity to work through research assistantships.",
+          "url": "https://www.mtu.edu/academics/atmospheric/"
+        }
+      ]
     },
     "entry_route": {
       "code": "Either",

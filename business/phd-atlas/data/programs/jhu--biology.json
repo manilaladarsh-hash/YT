@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Cell, Molecular, Developmental Biology and Biophysics (CMDB) PhD, Department of Biology",
   "program_page": "https://cmdb.jhu.edu/admissions/",
-  "checked": "2026-10-24",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -21,10 +21,16 @@
       "url": "https://cmdb.jhu.edu/admissions/"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The page does not mention contacting a supervisor before applying.",
-      "quote": "",
-      "url": "https://cmdb.jhu.edu/admissions/"
+      "code": "Not required",
+      "value": "Four 8-week research rotations required in first year before choosing a thesis lab",
+      "quote": "Four, 8-week long research rotations in the labs of CMDB training faculty (AS.020.823 - AS.020.826).",
+      "url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/biology/cellular-molecular-developmental-biology-biophysics-phd/",
+      "also": [
+        {
+          "quote": "All graduate students are required to complete the core courses and research rotations during the first year.",
+          "url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/biology/cellular-molecular-developmental-biology-biophysics-phd/"
+        }
+      ]
     },
     "funding": {
       "code": "Not stated",
@@ -33,10 +39,10 @@
       "url": "https://cmdb.jhu.edu/admissions/"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The page does not say whether a master's is expected.",
-      "quote": "",
-      "url": "https://cmdb.jhu.edu/admissions/"
+      "code": "Either",
+      "value": "Open to applicants with a bachelor's or master's degree in biological or physical sciences",
+      "quote": "A program of study leading to the PhD is open to students who are candidates for, or who already have, the bachelor’s or master’s degree in the biological or physical sciences.",
+      "url": "https://e-catalogue.jhu.edu/arts-sciences/full-time-residential-programs/degree-programs/biology/cellular-molecular-developmental-biology-biophysics-phd/"
     },
     "gre_subject": {
       "code": "No subject test",

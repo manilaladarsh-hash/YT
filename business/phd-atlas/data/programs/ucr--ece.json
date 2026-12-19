@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Electrical and Computer Engineering",
   "program_page": "https://www.ece.ucr.edu/",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "notes": "PhD in Electrical Engineering offered by the Department of Electrical and Computer Engineering at UC Riverside.",
   "fields": {
     "deadline": {
@@ -21,10 +21,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Pre-application supervisor agreement is not stated as required.",
-      "quote": "",
-      "url": "https://graduate.ucr.edu/programs"
+      "code": "Not required",
+      "value": "Applicants are encouraged to identify faculty of interest in their Statement of Purpose, but are not required to contact faculty before applying.",
+      "quote": "Applicants, however, are not required to contact their faculty of interest before submitting their application as part of the admissions process.",
+      "url": "https://ece.ucr.edu/academics/graduate-faq"
     },
     "funding": {
       "code": "Competitive",
@@ -37,6 +37,12 @@
       "value": "Direct admission from a bachelor's degree or recognized international equivalent.",
       "quote": "A bachelor's degree from a regionally accredited institution, or a recognized international equivalent. The degree must represent the completion of a program equivalent in subject matter and scholarship to that offered by the University of California.",
       "url": "https://graduate.ucr.edu/admission-requirements"
+    },
+    "gre_general": {
+      "code": "Optional",
+      "value": "GRE General test is optional for all applicants.",
+      "quote": "The GRE general test is now optional for all applicants seeking admission.",
+      "url": "https://ece.ucr.edu/international-applicants"
     }
   }
 }

@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Biomedical Engineering",
   "program_page": "https://www.bme.uh.edu/graduate/admissions",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "notes": "Biomedical Engineering Ph.D.",
   "fields": {
     "deadline": {
@@ -21,22 +21,28 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Pre-application supervisor contact not specified as mandatory.",
-      "quote": "",
-      "url": "https://www.bme.uh.edu/graduate/admissions"
+      "code": "Recommended",
+      "value": "Biomedical Engineering encourages applicants to reach out to faculty about finding an advisor and funding; admitted PhD students must find an advisor within one year.",
+      "quote": "The Biomedical Engineering Department encourages students to reach out to faculty in regards to finding an advisor and funding opportunities. | If a Ph.D. student does not find an Advisor within 1 year of starting the program, they may be asked to continue as a M.S. student.",
+      "url": "https://www.bme.uh.edu/graduate/scholarships"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Funding details not stated on program admissions page.",
-      "quote": "",
-      "url": "https://www.bme.uh.edu/graduate/admissions"
+      "code": "Competitive",
+      "value": "Biomedical Engineering TA and RA positions are highly competitive and limited; assistantships are awarded only to PhD students supported by a faculty advisor or department selection.",
+      "quote": "RA positions are highly competitive and are traditionally awarded to Ph.D. students | TA positions are highly competitive and are traditionally awarded to Ph.D. students. | Not all students recommended for a TA will receive one due to the limited available positions.",
+      "url": "https://www.bme.uh.edu/sites/bme/files/files/financialsupport_website.pdf"
     },
     "entry_route": {
       "code": "Direct from bachelor's",
       "value": "BS or MS degree in Biomedical Engineering or closely related field.",
       "quote": "(MS) 3.00/4.00 on last 60 hours (Ph.D.) 3.30/4.00 on last 60 hours or Graduate hours if hold MS degree",
       "url": "https://www.bme.uh.edu/graduate/admissions"
+    },
+    "gre_general": {
+      "code": "Optional",
+      "value": "GRE General scores are optional for Biomedical Engineering graduate applicants.",
+      "quote": "The GRE is optional for applicants to the Biomedical Engineering graduate program.",
+      "url": "https://www.bme.uh.edu/graduate/faqs"
     }
   }
 }

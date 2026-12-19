@@ -5,13 +5,20 @@
   "also_fields": [],
   "department": "Department of Chemistry and Biochemistry",
   "program_page": "https://chemistry.nmsu.edu/students/grad-admisissions-faq.html",
-  "checked": "2026-10-27",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The FAQ gives a July 15 date only for spring admission; no Fall date is on a fetched page.",
-      "quote": "all application materials must be received before the July 15 deadline for international students",
-      "url": "https://chemistry.nmsu.edu/students/grad-admisissions-faq.html"
+      "code": "2027-01-15",
+      "value": "International Fall admission deadline is January 15 on the degree-program page (year inferred for Fall 2027; the department's graduate program page lists February 15 for Fall international applications).",
+      "quote": "For international students applying for fall admission, the application deadline is January 15.",
+      "url": "https://nmsu.edu/degree-programs/graduate/doctoral/chemistry.html",
+      "inferred": "year",
+      "also": [
+        {
+          "quote": "International application deadline dates: February 15 for Fall, July 15 for Spring",
+          "url": "https://chemistry.nmsu.edu/students/graduate-program.html"
+        }
+      ]
     },
     "gre_general": {
       "code": "Not required",

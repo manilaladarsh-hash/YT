@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Computer Science",
   "program_page": "https://asegrad.tufts.edu/program/computer-science-doctorate",
-  "checked": "2026-10-29",
+  "checked": "2026-12-17",
   "fields": {
     "gre_general": {
       "code": "Required",
@@ -54,6 +54,18 @@
       "code": "Not stated",
       "value": "The official programme page does not say whether a bachelor's or a master's is needed.",
       "quote": "",
+      "url": "https://asegrad.tufts.edu/program/computer-science-doctorate"
+    },
+    "toefl_min": {
+      "code": "100",
+      "value": "Computer Science requires TOEFL iBT 100 (Reading 26, Listening 26, Writing 22, Speaking 25), overriding the general ASE guideline.",
+      "quote": "TOEFL Total: 100 (Reading 26, Listening 26, Writing 22, Speaking 25)",
+      "url": "https://asegrad.tufts.edu/program/computer-science-doctorate"
+    },
+    "ielts_min": {
+      "code": "7.5",
+      "value": "Computer Science requires IELTS 7.5 overall with a minimum of 7.0 in each subscore, overriding the general ASE guideline.",
+      "quote": "IELTS Total: 7.5 (minimum of 7.0 for each subscore)",
       "url": "https://asegrad.tufts.edu/program/computer-science-doctorate"
     }
   },

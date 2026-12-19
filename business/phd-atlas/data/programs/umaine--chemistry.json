@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Chemistry",
   "program_page": "https://gradcatalog.umaine.edu/preview_program.php?catoid=41&poid=5487&returnto=1015",
-  "checked": "2026-10-29",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-15",
@@ -37,6 +37,12 @@
       "value": "Consideration for admission to the Graduate School will be given to applicants holding a bachelor’s degree from an accredited institution, or the equivalent.",
       "quote": "Consideration for admission to the Graduate School will be given to applicants holding a bachelor’s degree from an accredited institution, or the equivalent.",
       "url": "https://gradcatalog.umaine.edu/content.php?catoid=41&navoid=1009"
+    },
+    "gre_general": {
+      "code": "Optional",
+      "value": "GRE scores are not required for Chemistry PhD admission, though strong submitted scores receive preference.",
+      "quote": "GRE scores – Graduate examination scores (GRE and/or GMAT) are not required. However, the admissions committee gives preference to students with a strong performance on these examinations if the results are provided",
+      "url": "https://umaine.edu/las/chemistry/prospective-graduate-students/"
     }
   },
   "notes": ""

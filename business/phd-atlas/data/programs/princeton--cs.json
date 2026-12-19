@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Computer Science",
   "program_page": "https://www.cs.princeton.edu/grad/admissions-requirements",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-15",
@@ -26,10 +26,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "No supervisor rule is stated.",
-      "quote": "",
-      "url": "https://www.cs.princeton.edu/grad/admissions-requirements"
+      "code": "Not required",
+      "value": "Not required before admission; CS graduate students are assigned a first-year academic adviser and are expected to secure a research adviser by the end of their first academic year.",
+      "quote": "Graduate students in the computer science department are assigned a first year academic adviser (who may or may not become their research adviser) | Doctoral students are expected to secure a research adviser by the end of their first academic year.",
+      "url": "https://www.cs.princeton.edu/grad/advisers-contacts"
     },
     "funding": {
       "code": "Typical",
@@ -44,10 +44,10 @@
       ]
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The page says applicants typically have a degree in CS, engineering, science or mathematics, but not whether a master's is needed.",
-      "quote": "",
-      "url": "https://www.cs.princeton.edu/grad/admissions-requirements"
+      "code": "Direct from bachelor's",
+      "value": "A master's degree is not required; most Princeton CS PhD applicants enter directly from a bachelor's degree program.",
+      "quote": "Do I have to have a master's degree to apply to the Ph.D. program? | No. Most of our applicants come directly from a bachelor's degree program.",
+      "url": "https://www.cs.princeton.edu/grad/faq"
     },
     "english_waiver": {
       "code": "Conditional",

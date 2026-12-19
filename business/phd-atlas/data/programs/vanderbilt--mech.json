@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Mechanical Engineering",
   "program_page": "https://engineering.vanderbilt.edu/departments/mechanical-engineering/graduate-programs/",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-08",
@@ -39,16 +39,22 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated on the page checked",
-      "quote": "",
+      "code": "Not required",
+      "value": "No pre-admission supervisor is required; the choices of major professor and area of specialization are left up to the student.",
+      "quote": "The choices of major professor and area of specialization are left up to the student.",
       "url": "https://engineering.vanderbilt.edu/departments/mechanical-engineering/graduate-programs/"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "Not stated on the page checked",
-      "quote": "",
-      "url": "https://engineering.vanderbilt.edu/departments/mechanical-engineering/graduate-programs/"
+      "code": "Either",
+      "value": "Vanderbilt Graduate School admits applicants holding a 4-year bachelor's degree or equivalent, and the PhD requires 48 research hours beyond the 24 didactic hours of the master's degree.",
+      "quote": "Applicants must hold either a US bachelor's degree or its equivalent from a regionally accredited institution.",
+      "url": "https://gradschool.vanderbilt.edu/how-to-apply/",
+      "also": [
+        {
+          "quote": "The doctoral program requires 48 research hours beyond the 24 didactic hours for the master's degree.",
+          "url": "https://engineering.vanderbilt.edu/departments/mechanical-engineering/graduate-programs/"
+        }
+      ]
     }
   },
   "notes": "ME page offers an automatic fee waiver based on the completed application; the Graduate School table still lists an older Jan. 1 date."

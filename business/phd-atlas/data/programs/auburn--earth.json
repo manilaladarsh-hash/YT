@@ -4,14 +4,14 @@
   "field": "earth",
   "also_fields": [],
   "department": "Geosciences",
-  "program_page": "https://cosam.auburn.edu/geosciences/",
-  "checked": "2026-10-29",
+  "program_page": "https://cosam.auburn.edu/geosciences/students/graduate/index.php",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The department page could not be fetched, so this is not stated here.",
-      "quote": "",
-      "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
+      "code": "2027-01-15",
+      "value": "Fall 2027 applications are due January 15, 2027 for GTA funding support consideration.",
+      "quote": "Applications are due Jan. 15, 2027, to be considered for GTA funding support.",
+      "url": "https://cosam.auburn.edu/geosciences/students/graduate/index.php"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -20,22 +20,28 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The department page could not be fetched, so this is not stated here.",
-      "quote": "",
-      "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
+      "code": "Recommended",
+      "value": "Prospective applicants are encouraged to contact faculty members whose research aligns with their interests and to identify potential mentors in their statement.",
+      "quote": "Prospective applicants are encouraged to contact faculty members whose research program aligns with their interests.",
+      "url": "https://cosam.auburn.edu/geosciences/students/graduate/index.php",
+      "also": [
+        {
+          "quote": "Prospective students are encouraged to contact potential faculty advisers to discuss research alignment and funding opportunities.",
+          "url": "https://cosam.auburn.edu/geosciences/students/graduate/phd-earth-system-science.php"
+        }
+      ]
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The department page could not be fetched, so this is not stated here.",
-      "quote": "",
-      "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
+      "code": "Competitive",
+      "value": "Competitive assistantships (GTA/GRA) and fellowships include stipend and tuition support; for Fall 2027 Geosciences expects to recruit a cohort of about a dozen students on fully funded teaching assistantships ($26,500 12-month salary plus tuition waiver).",
+      "quote": "The Department of Geosciences offers competitive funding opportunities for qualified graduate students. | We expect to recruit a cohort of a dozen students, all with fully funded teaching assistantships. Our assistantships include a $26,500 12-month salary and tuition waiver.",
+      "url": "https://cosam.auburn.edu/geosciences/students/graduate/index.php"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The department page could not be fetched, so this is not stated here.",
-      "quote": "",
-      "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
+      "code": "Either",
+      "value": "The Earth System Science PhD requires 60 graduate credit hours beyond the bachelor's degree, and students with a completed master's degree may petition to count up to 30 hours toward the 60-hour requirement.",
+      "quote": "Total hours: A minimum of 60 graduate credit hours beyond the bachelor's degree | Students may petition to count up to 30 hours of relevant graduate coursework from a completed master's degree toward the 60-hour requirement",
+      "url": "https://cosam.auburn.edu/geosciences/students/graduate/phd-earth-system-science.php"
     },
     "gre_general": {
       "code": "Not required",
@@ -44,5 +50,5 @@
       "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
     }
   },
-  "notes": "Department pages (cosam.auburn.edu, eng.auburn.edu) fail TLS verification through the proxy, so deadline, subject GRE, supervisor, funding and entry route are not stated. The GRE rule is from the Graduate School waiver list."
+  "notes": "Interdisciplinary Earth System Science PhD housed in Geosciences. Statement of Purpose and CV must also be emailed to the GPO."
 }

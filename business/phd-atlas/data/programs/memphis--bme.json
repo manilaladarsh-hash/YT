@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Joint Graduate Program in Biomedical Engineering (UofM and UTHSC)",
   "program_page": "https://www.memphis.edu/bme/future/graduate-students.php",
-  "checked": "2026-10-27",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-05-15",
@@ -33,28 +33,28 @@
       "url": "https://www.memphis.edu/bme/future/graduate-students.php"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The fetched page does not state the degree prerequisite.",
-      "quote": "",
-      "url": "https://www.memphis.edu/bme/future/graduate-students.php"
+      "code": "Direct from bachelor's",
+      "value": "Bachelor's degree or equivalent with at least 3.0 GPA required",
+      "quote": "Admission as a full-time student requires a bachelor’s degree or its equivalent with an undergraduate grade point average of at least 3.0 from an accredited college or university.",
+      "url": "https://catalog.uthsc.edu/preview_program.php?catoid=53&poid=4486&print"
     },
     "app_fee": {
-      "code": "Not stated",
-      "value": "Fall applications go through the UTHSC application portal, which sets its own fee; the fetched page gives no amount.",
-      "quote": "Applicants for Fall semester admission to the Joint Graduate Program must apply via the application portal hosted on UTHSC website",
-      "url": "https://www.memphis.edu/bme/future/graduate-students.php"
+      "code": "0 (no fee)",
+      "value": "No application fee (UTHSC College of Graduate Health Sciences joint portal)",
+      "quote": "Students may apply online. There is no application fee.",
+      "url": "https://www.uthsc.edu/graduate-health-sciences/programs/"
     },
     "fee_waiver": {
-      "code": "Not stated",
-      "value": "The UTHSC portal sets its own rules; no waiver is stated on the fetched page.",
-      "quote": "Applicants for Fall semester admission to the Joint Graduate Program must apply via the application portal hosted on UTHSC website",
-      "url": "https://www.memphis.edu/bme/future/graduate-students.php"
+      "code": "No fee",
+      "value": "No application fee charged",
+      "quote": "Students may apply online. There is no application fee.",
+      "url": "https://www.uthsc.edu/graduate-health-sciences/programs/"
     },
     "gre_general": {
-      "code": "Not stated",
-      "value": "The fetched page does not mention the GRE; the UTHSC-run application sets its own rules.",
-      "quote": "",
-      "url": "https://www.memphis.edu/bme/future/graduate-students.php"
+      "code": "Not required",
+      "value": "GRE is not required",
+      "quote": "The GRE is not required.",
+      "url": "https://www.memphis.edu/bme/graduate-students.php"
     },
     "english_waiver": {
       "code": "Conditional",

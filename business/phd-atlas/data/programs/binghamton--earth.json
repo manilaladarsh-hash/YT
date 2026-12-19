@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Earth Sciences (Geological Sciences)",
   "program_page": "https://www.binghamton.edu/earth-sciences/graduate/index.html",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "funding": {
       "code": "Competitive",
@@ -14,16 +14,17 @@
       "url": "https://www.binghamton.edu/earth-sciences/graduate/index.html"
     },
     "deadline": {
-      "code": "Not stated",
-      "value": "The department page gives no deadline; the catalog table is not quoted.",
-      "quote": "",
-      "url": "https://www.binghamton.edu/earth-sciences/graduate/index.html"
+      "code": "2027-01-15",
+      "value": "Fall application deadline for the Geological Sciences PhD is January 15.",
+      "quote": "Deadlines Fall January 15",
+      "url": "https://www.binghamton.edu/apps/catalog/application-requirement/view/C26",
+      "inferred": "year"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The department page does not state the entry degree.",
-      "quote": "",
-      "url": "https://www.binghamton.edu/earth-sciences/graduate/index.html"
+      "code": "Master's usually required",
+      "value": "Most PhD students enter with a master's degree, though applicants with a bachelor's degree may be admitted directly in some cases.",
+      "quote": "The majority of students in the PhD program have completed a masters degree, but in some cases students with a bachelors degree may apply directly to the PhD program.",
+      "url": "https://www.binghamton.edu/earth-sciences/graduate/requirements.html"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -36,6 +37,12 @@
       "value": "The page says students develop a topic with a primary advisor after admission; it does not say a supervisor must agree first.",
       "quote": "",
       "url": "https://www.binghamton.edu/earth-sciences/graduate/index.html"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "GRE scores are not required for the Geological Sciences PhD.",
+      "quote": "Test / Score Requirements GPA 3.0 GRE Not required",
+      "url": "https://www.binghamton.edu/apps/catalog/application-requirement/view/C26"
     }
   },
   "notes": "The department page gives no deadline, GRE rule or entry route; the catalog table is not quoted."

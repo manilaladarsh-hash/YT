@@ -5,13 +5,19 @@
   "also_fields": [],
   "department": "UCD School of Electrical and Electronic Engineering",
   "program_page": "https://www.ucd.ie/eleceng/research/researchvacancies/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The School's PhD pages give no closing date.",
-      "quote": "",
-      "url": "https://www.ucd.ie/eleceng/research/researchvacancies/"
+      "code": "Per position",
+      "value": "No single annual School deadline; funded PhD positions are advertised individually on the Research Vacancies page with project-specific closing dates (for example, Research Ireland Innovate for Ireland 2027 PhD positions close 31 December 2026).",
+      "quote": "Research Vacancies | PhD Funded Position: Supporting Technologies for Wearables and Implantable Healthcare Devices",
+      "url": "https://www.ucd.ie/eleceng/research/researchvacancies/",
+      "also": [
+        {
+          "quote": "looking to recruit three PhD positions commencing in 2027. | Closing Date for Applications: 31 December 2026",
+          "url": "https://www.ucd.ie/eleceng/t4media/Innovate-for-Ireland-Joint-Advertisment.pdf"
+        }
+      ]
     },
     "gre_subject": {
       "code": "No subject test",
@@ -20,22 +26,44 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The School pages checked do not say whether a supervisor must agree before applying.",
-      "quote": "",
-      "url": "https://www.ucd.ie/eleceng/research/researchvacancies/"
+      "code": "Required",
+      "value": "UCD's central graduate research application process requires contacting potential supervisors and securing agreement from an academic member of staff to support your application before submitting the formal application.",
+      "quote": "Once you have the agreement of an academic member of staff to support your application to take a place on the School's Research Master's or PhD programme, in some schools you will apply via the UCD online applications system; in others, there will be a paper-based application process.",
+      "url": "https://www.ucd.ie/graduatestudies/studywithus/applicationprocess/",
+      "also": [
+        {
+          "quote": "Identify one or two potential supervisors and contact them by email.",
+          "url": "https://www.ucd.ie/graduateadmissions/admissions/howtoapply/"
+        }
+      ]
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The School lists funded PhD positions, but the pages checked do not describe a competition or typical funding.",
-      "quote": "",
-      "url": "https://www.ucd.ie/eleceng/research/researchvacancies/"
+      "code": "Competitive",
+      "value": "Funded PhD positions in the School of Electrical & Electronic Engineering are offered competitively through advertised project grants (e.g., Research Ireland Innovate for Ireland / industry co-funded projects, or School-funded 4-year TA-supported scholarships at ~€25,000/yr tax-free plus full tuition coverage).",
+      "quote": "looking to recruit three PhD positions commencing in 2027. The positions are funded under the Research Ireland Innovate for Ireland Industry Partnership Stream",
+      "url": "https://www.ucd.ie/eleceng/t4media/Innovate-for-Ireland-Joint-Advertisment.pdf",
+      "also": [
+        {
+          "quote": "UCD School of Electrical & Electronic Engineering will provide four-year funding, including a tax- | free stipend of approximately €25,000 per annum, full tuition fee coverage",
+          "url": "https://www.ucd.ie/eleceng/t4media/PhD-Funded-Position-Supporting-Technologies-for-Wearables-and-Implantable-Healthcare-Devices.pdf"
+        },
+        {
+          "quote": "Below is a non-exhaustive list of available funding opportunities. Students are also advised to contact the UCD School in which they are interested in studying to ask about current funding possibilities.",
+          "url": "https://www.ucd.ie/graduatestudies/studywithus/feesfundingandscholarships/"
+        }
+      ]
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "Not stated on the School of Electrical and Electronic Engineering or course catalogue pages.",
-      "quote": "",
-      "url": "https://www.ucd.ie/eleceng/research/researchvacancies/"
+      "code": "Either",
+      "value": "UCD's central graduate research minimum is an upper second-class (2:1) honours bachelor's degree or equivalent in a relevant field (some PhD projects may also require or prefer an MSc).",
+      "quote": "To be eligible to enter a research master’s degree or PhD programme an applicant must have obtained a minimum of an upper second-class degree or equivalent in a relevant bachelor degree. For a significant number of PhD programmes a master’s degree may also be required.",
+      "url": "https://www.ucd.ie/graduateadmissions/admissions/entryrequirements/",
+      "also": [
+        {
+          "quote": "Primary degree (BSc or equivalent) with a minimum grade of 2.1 (or international | equivalent)",
+          "url": "https://www.ucd.ie/eleceng/t4media/PhD-Funded-Position-Supporting-Technologies-for-Wearables-and-Implantable-Healthcare-Devices.pdf"
+        }
+      ]
     }
   },
   "notes": "The course catalogue pages are official but the other UCD course catalogue pages were not fetched. Other fields were checked on the School's research vacancies page."

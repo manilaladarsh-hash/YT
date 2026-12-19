@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Chemical and Biomolecular Engineering",
   "program_page": "https://bulletin.vcu.edu/graduate/school-engineering/chemical-biomolecular-engineering/clse-phd/",
-  "checked": "2026-10-27",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-15",
@@ -27,21 +27,27 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The catalog does not say whether a supervisor must agree before admission.",
-      "quote": "",
-      "url": "https://bulletin.vcu.edu/graduate/school-engineering/chemical-biomolecular-engineering/clse-phd/"
+      "code": "Recommended",
+      "value": "Engineering PhD admission is typically contingent on identifying a faculty advisor; applicants are encouraged to contact faculty and the graduate program director.",
+      "quote": "Applicants should be aware that admission is highly competitive and is typically contingent upon first identifying a faculty advisor. | The timing to identify an advisor varies by program, and applicants are encouraged to contact their respective graduate program director for assistance during any stage of the application process.",
+      "url": "https://egr.vcu.edu/future-students/graduate/faq/",
+      "also": [
+        {
+          "quote": "To identify a potential advisor, explore college research areas and the faculty directory. Contact faculty with expertise related to your interests and ask about research assistantship opportunities.",
+          "url": "https://egr.vcu.edu/future-students/graduate/"
+        }
+      ]
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The catalog does not say how many students are funded.",
-      "quote": "",
-      "url": "https://bulletin.vcu.edu/graduate/school-engineering/chemical-biomolecular-engineering/clse-phd/"
+      "code": "Typical",
+      "value": "All Engineering PhD applicants are automatically considered for funding; if admitted full-time, a faculty advisor or program funds studies through a Graduate Assistantship.",
+      "quote": "All Ph.D. applicants are automatically considered for funding based on their overall application. | If admitted, a faculty advisor or program would fund your studies by way of a Graduate Assistantship (full-time status required).",
+      "url": "https://egr.vcu.edu/future-students/graduate/faq/"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The catalog does not say whether a bachelor's or master's is required.",
-      "quote": "",
+      "code": "Direct from bachelor's",
+      "value": "Students may enter directly with a BS (minimum 68 credit hours) or with an MS (minimum 45 credit hours).",
+      "quote": "The Chemical and Life Science Engineering Ph.D. program requires a minimum of 68 credit hours for students entering with a B.S. and a minimum of 45 credit hours for students entering with a M.S. degree.",
       "url": "https://bulletin.vcu.edu/graduate/school-engineering/chemical-biomolecular-engineering/clse-phd/"
     }
   },

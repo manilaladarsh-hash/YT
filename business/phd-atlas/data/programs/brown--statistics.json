@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Biostatistics (School of Public Health)",
   "program_page": "https://graduateprograms.brown.edu/graduate-program/biostatistics-phd",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -26,10 +26,16 @@
       "url": "https://graduateprograms.brown.edu/graduate-program/biostatistics-phd"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated on the pages checked",
-      "quote": "",
-      "url": "https://graduateprograms.brown.edu/graduate-program/biostatistics-phd"
+      "code": "Not required",
+      "value": "Faculty academic advisor assigned upon admission; doctoral thesis advisor selected later with academic advisor's guidance",
+      "quote": "At the time of admission into the program, each student is assigned a faculty academic advisor. During the first two years of study, the academic advisor assists the student in planning for meeting degree requirements and objectives and in the process of course selection.",
+      "url": "https://biostatistics.sph.brown.edu/sites/default/files/Biostatistics%20Handbook%20w%20Appendices%20v.2024%202_1.pdf",
+      "also": [
+        {
+          "quote": "Your initial academic advisor may assist you in the process of doctoral advisor selection.",
+          "url": "https://biostatistics.sph.brown.edu/sites/default/files/Biostatistics%20Handbook%20w%20Appendices%20v.2024%202_1.pdf"
+        }
+      ]
     },
     "funding": {
       "code": "Guaranteed",
@@ -44,16 +50,16 @@
       "url": "https://graduateschool.brown.edu/apply/international-applicants"
     },
     "app_fee": {
-      "code": "Not stated",
-      "value": "The School of Public Health application (SOPHAS) sets the fee; not checked here.",
-      "quote": "",
-      "url": "https://graduateprograms.brown.edu/graduate-program/biostatistics-phd"
+      "code": "155 USD",
+      "value": "$155 USD initial SOPHAS application fee (School of Public Health)",
+      "quote": "A limited number of fee waivers in the form of coupon codes are provided to qualified applicants on a first-come, first-served basis. Each coupon code covers only the initial application fee ($155)",
+      "url": "https://sph.brown.edu/admission-aid/apply/application-fee-assistance"
     },
     "fee_waiver": {
-      "code": "Not stated",
-      "value": "The School of Public Health application (SOPHAS) sets waiver rules; not checked here.",
-      "quote": "",
-      "url": "https://graduateprograms.brown.edu/graduate-program/biostatistics-phd"
+      "code": "Available",
+      "value": "Limited SOPHAS fee waivers available including financial-based, service-based, and international waivers, plus Brown SPH service-based coupon codes",
+      "quote": "A limited number of fee waivers (financial-based, service organization participation-based, and international) are available through the SOPHAS’ Fee Assistance Program.",
+      "url": "https://sph.brown.edu/admission-aid/apply/application-fee-assistance"
     }
   },
   "notes": "Applied through SOPHAS; the page says TOEFL/IELTS scores go to both the Graduate School and SOPHAS."

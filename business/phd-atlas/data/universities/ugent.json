@@ -4,19 +4,25 @@
   "country": "Belgium",
   "region": "East Flanders",
   "grad_page": "https://www.ugent.be/en/research/doctoralresearch/enrolment-doctorate",
-  "checked": "2026-11-12",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
-      "code": "Not stated",
-      "value": "Not stated on the page checked",
-      "quote": "",
-      "url": "https://www.ugent.be/prospect/en/administration/application/requirement/phd.htm"
+      "code": "0 (no fee)",
+      "value": "Ghent University does not charge an application fee for doctoral admission (tuition is charged only at first enrolment and doctoral examination).",
+      "quote": "There is no application deadline, and Ghent | University does not charge an application fee.",
+      "url": "https://www.ugent.be/en/research/doctoralresearch/leaflet-phd.pdf",
+      "also": [
+        {
+          "quote": "There is no application fee, but there may be fees for legalisation, language test, GRE, GMAT, ...",
+          "url": "https://www.ugent.be/prospect/en/administration/application/application-degree/apply.htm"
+        }
+      ]
     },
     "fee_waiver": {
-      "code": "Not stated",
-      "value": "Not stated on the page checked",
-      "quote": "",
-      "url": "https://www.ugent.be/prospect/en/administration/application/requirement/phd.htm"
+      "code": "No fee",
+      "value": "No fee waiver is needed because Ghent University does not charge a PhD application fee.",
+      "quote": "There is no application deadline, and Ghent | University does not charge an application fee.",
+      "url": "https://www.ugent.be/en/research/doctoralresearch/leaflet-phd.pdf"
     },
     "gre_general": {
       "code": "Not required",
@@ -25,16 +31,28 @@
       "url": "https://www.ugent.be/prospect/en/administration/application/requirement/phd.htm"
     },
     "toefl_min": {
-      "code": "Not stated",
-      "value": "No TOEFL minimum is published for PhD applicants. The faculty sets the English level, and B2 applies when it does not.",
-      "quote": "",
-      "url": "https://www.ugent.be/ea/en/research/PhD/regulations"
+      "code": "4 (new scale)",
+      "value": "CEFR B2 is the default doctoral English level (unless a faculty specifies another level): TOEFL iBT 4 (new 1–6 scale; previously 72 on the 0–120 scale).",
+      "quote": "If the language requirements are not specified, a B2 level of English is the required proficiency level for the doctoral training programme and the doctorate. | A TOEFL TEST, with a score of 4-4,5 or above.",
+      "url": "https://www.ugent.be/student/en/class-exam-exchange-intern/class-exam/education-examination-code/oer-doctoreren-en-20262027.pdf",
+      "also": [
+        {
+          "quote": "TOEFL test with a score of at least 4 through 4.5 or higher.",
+          "url": "https://www.ugent.be/prospect/en/administration/application/requirement/languagerequirements/proficiency"
+        }
+      ]
     },
     "ielts_min": {
-      "code": "Not stated",
-      "value": "No IELTS minimum is published for PhD applicants. The faculty sets the English level, and B2 applies when it does not.",
-      "quote": "",
-      "url": "https://www.ugent.be/ea/en/research/PhD/regulations"
+      "code": "6.0",
+      "value": "CEFR B2 is the default doctoral English level (unless a faculty specifies another level): IELTS Academic 6.0 overall.",
+      "quote": "If the language requirements are not specified, a B2 level of English is the required proficiency level for the doctoral training programme and the doctorate. | An original Academic Test Report Form (TRF) from IELTS, with a score of at least 6.0",
+      "url": "https://www.ugent.be/student/en/class-exam-exchange-intern/class-exam/education-examination-code/oer-doctoreren-en-20262027.pdf",
+      "also": [
+        {
+          "quote": "Original ‘Academic Test Report Form’ (TRF) from IELTS, with an overall score of at least 6.0",
+          "url": "https://www.ugent.be/prospect/en/administration/application/requirement/languagerequirements/proficiency"
+        }
+      ]
     },
     "english_waiver": {
       "code": "Conditional",

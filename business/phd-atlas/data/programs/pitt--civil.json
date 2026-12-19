@@ -7,7 +7,7 @@
   ],
   "department": "Department of Civil and Environmental Engineering",
   "program_page": "https://www.engineering.pitt.edu/departments/civil-environmental/admissions/civil--environmental-graduate-admissions/",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-15",
@@ -46,10 +46,20 @@
       "url": "https://www.engineering.pitt.edu/academics/graduateadmissions/admissions/english-language-proficiency-exam/"
     },
     "english_waiver": {
-      "code": "Not stated",
-      "value": "Swanson waives the test only for a degree from an institution in an English-speaking country; India is not named and the Dietrich School country list does not apply, so confirm with the school.",
-      "quote": "International applicants must submit scores from an English language proficiency exam unless they have earned a degree from an institution in an English-speaking country.",
-      "url": "https://www.engr.pitt.edu/graduate/graduate-admissions/admissions-process"
+      "code": "No",
+      "value": "Waived only for degrees from U.S. or Pitt exempt English-speaking countries (India not on exempt list; English-medium instruction alone does not exempt)",
+      "quote": "International applicants must submit valid English language proficiency test scores with their application, except for those who have recently received a degree from a regionally accredited institution in the United States or any other English-speaking country.",
+      "url": "https://www.engineering.pitt.edu/academics/graduateadmissions/admissions/english-language-proficiency-exam/",
+      "also": [
+        {
+          "quote": "International applicants who completed a degree at a regionally accredited college or university in the United States are not required to submit a TOEFL/IELTS/Duolingo score. Students from certain English-speaking countries are also exempt (see https://admissions.pitt.edu/international/toefl-ielts-duolingo/ for a list of exempt countries).",
+          "url": "https://www.engineering.pitt.edu/academics/online-programs/admissions-process/"
+        },
+        {
+          "quote": "English Language Proficiency—Exempt Countries Antigua and Barbuda Australia Bahamas Barbados Belize Bermuda Botswana",
+          "url": "https://admissions.pitt.edu/international/toefl-ielts-duolingo/"
+        }
+      ]
     },
     "funding": {
       "code": "Competitive",

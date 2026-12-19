@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Faculty of Computer Science",
   "program_page": "https://www.dal.ca/study/programs/graduate-professional/computer-science-phd.html",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-04-01",
@@ -37,6 +37,13 @@
       "value": "A master's in CS or a related field with an A- average is normally required; an exceptional post-bachelor route may be considered.",
       "quote": "A Master’s degree in Computer Science or a related technical field is normally required with a minimum A ... an exceptional post bachelor pathway may be considered.",
       "url": "https://www.dal.ca/study/programs/graduate-professional/computer-science-phd.html"
+    },
+    "gre_general": {
+      "code": "Recommended",
+      "value": "GRE is recommended for international PhD applicants in Computer Science, but not required.",
+      "quote": "GRE is recommended for international PhD applicants but not required.",
+      "url": "https://www.dal.ca/faculty/computerscience/graduate-programs/grad-handbook/admission-requirements.html",
+      "scope": "international applicants"
     }
   },
   "notes": "Needs a 700-word research proposal, CV and two references."

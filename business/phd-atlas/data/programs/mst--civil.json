@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Civil, Architectural and Environmental Engineering",
   "program_page": "https://catalog.mst.edu/graduate/graduatedegreeprograms/civilarchitecturalandenvironmentalengineering/",
-  "checked": "2026-10-29",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-02-15",
@@ -33,16 +33,22 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The catalog does not say a supervisor must agree before admission.",
-      "quote": "",
-      "url": "https://catalog.mst.edu/graduate/graduatedegreeprograms/civilarchitecturalandenvironmentalengineering/"
+      "code": "Recommended",
+      "value": "Missouri S&T Graduate School encourages prospective Civil, Architectural and Environmental Engineering students to reach out to faculty who share their research interests to find a graduate advisor.",
+      "quote": "Finding a Graduate Advisor | We encourage you to reach out to faculty who share your research interests. | Civil, Architectural and Environmental Engineering",
+      "url": "https://grad.mst.edu/funding/findinganadvisor/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The catalog says funded research exists but not that most students are funded.",
-      "quote": "",
-      "url": "https://catalog.mst.edu/graduate/graduatedegreeprograms/civilarchitecturalandenvironmentalengineering/"
+      "code": "Competitive",
+      "value": "Graduate assistantships (GRA/GTA) are provided by departments or individual faculty and are not guaranteed with admission.",
+      "quote": "Graduate assistantships are provided by academic departments or individual faculty members. | Funding and assistantship opportunities are determined by each department, and receiving an assistantship is not guaranteed with admission.",
+      "url": "https://sfs.mst.edu/financialaid/typesofaid/graduateassistantships/"
+    },
+    "gre_general": {
+      "code": "Required",
+      "value": "GRE is required for direct-doctorate Civil Engineering PhD applicants without a master's degree.",
+      "quote": "The GRE is required for the following programs: | Civil Engineering, PhD and DE (direct doctorate students without a master's degree only)",
+      "url": "https://futurestudents.mst.edu/admissions/graduate/"
     }
   },
   "notes": "The catalog page lists MSCE, MSEnvE, DE and PhD and has no GRE or English rule."

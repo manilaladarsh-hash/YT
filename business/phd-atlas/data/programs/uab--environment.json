@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Department of Environmental Health Sciences, School of Public Health",
   "program_page": "https://catalog.uab.edu/graduate/schoolofpublichealth/environmentalhealthsciences/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The PhD deadline is shown only as a link to a uab.edu page that could not be fetched.",
-      "quote": "",
-      "url": "https://catalog.uab.edu/graduate/schoolofpublichealth/environmentalhealthsciences/"
+      "code": "2027-02-15",
+      "value": "Fall application and funding consideration deadline for the PhD in Environmental Health Sciences is February 15 for both international and domestic applicants.",
+      "quote": "PhD in Environmental Health Sciences 2 | Fall: February 15 | Deadline to apply for funding consideration: | 2 February 15",
+      "url": "https://www.uab.edu/soph/home/apply/graduate",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -38,10 +39,10 @@
       "url": "https://catalog.uab.edu/graduate/schoolofpublichealth/environmentalhealthsciences/"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The catalog page does not state the entry degree.",
-      "quote": "",
-      "url": "https://catalog.uab.edu/graduate/schoolofpublichealth/environmentalhealthsciences/"
+      "code": "Either",
+      "value": "General departmental requirements apply and a previous master's degree is preferred (curriculum planning sheets exist both with and without a relevant graduate degree).",
+      "quote": "The general departmental admission requirements apply to applicants; however, a previous master's degree is preferred.",
+      "url": "https://www.uab.edu/soph/home/graduate/programs/phd-ehs"
     }
   },
   "notes": "Public-health PhD mapped to the environment field. Its catalog page is the source for the GRE rule; the TOEFL rule is 'TOEFL is required for international applicants whose native language is not English', with no minimum on the page.",

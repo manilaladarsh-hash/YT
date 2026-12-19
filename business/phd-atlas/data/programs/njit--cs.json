@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Department of Computer Science, Ying Wu College of Computing",
   "program_page": "https://cs.njit.edu/admission-requirements-and-financial-support-phd-computer-science-program",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The page gives December 15 (Fall) and October 15 (Spring) with no year.",
-      "quote": "",
-      "url": "https://cs.njit.edu/admission-requirements-and-financial-support-phd-computer-science-program"
+      "code": "2026-12-15",
+      "value": "Fall PhD deadline for financial support consideration is December 15 (year inferred for Fall 2027; Spring is October 15, with qualified late applications accepted).",
+      "quote": "To be considered for financial support, application deadlines are December 15 for Fall admissions and October 15 for Spring admissions.",
+      "url": "https://cs.njit.edu/admission-requirements-and-financial-support-phd-computer-science-program",
+      "inferred": "year"
     },
     "gre_general": {
       "code": "Required",

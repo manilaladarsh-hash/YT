@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Neuroscience Program",
   "program_page": "https://neuroscience.natsci.msu.edu/prospective-phd/become-a-spartan.aspx",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "Page still shows the Fall 2026 deadline (December 5, 2025); no Fall 2027 date yet",
-      "quote": "",
-      "url": "https://neuroscience.natsci.msu.edu/prospective-phd/become-a-spartan.aspx"
+      "code": "2026-12-05",
+      "value": "Fall-only admission deadline for the Neuroscience PhD program is December 5 each year.",
+      "quote": "Admission to the Neuroscience Program is made only for Fall Semester. The deadline for receipt of applications is December 5th of each year.",
+      "url": "https://neuroscience.natsci.msu.edu/prospective-phd/graduate-program-application-faq.aspx",
+      "inferred": "year"
     },
     "gre_general": {
       "code": "Not required",
@@ -38,10 +39,10 @@
       "url": "https://neuroscience.natsci.msu.edu/academics/current-phd/graduate_student_financial_support%20.aspx"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "Not stated on the page checked",
-      "quote": "",
-      "url": "https://neuroscience.natsci.msu.edu/prospective-phd/become-a-spartan.aspx"
+      "code": "Direct from bachelor's",
+      "value": "Applicants with any undergraduate major are considered directly for the Neuroscience PhD program (recommended undergraduate coursework in biology, chemistry/biochemistry, and math).",
+      "quote": "What undergraduate major should I have? | We will consider applicants with any undergraduate major, as many provide appropriate background for graduate training in neuroscience.",
+      "url": "https://neuroscience.natsci.msu.edu/prospective-phd/graduate-program-application-faq.aspx"
     }
   },
   "notes": "Stipend figure on the support page is for 2021-22 entrants. Past cycles used an early-December deadline."

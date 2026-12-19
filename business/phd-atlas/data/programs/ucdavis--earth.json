@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Earth and Planetary Sciences Graduate Program",
   "program_page": "https://eps.ucdavis.edu/students/grad/apply",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-05",
@@ -38,16 +38,28 @@
       "url": "https://eps.ucdavis.edu/students/grad/apply"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The page says admitted students need funding secured by the program or advisor, which is not a stated guarantee for all admitted students.",
-      "quote": "",
-      "url": "https://eps.ucdavis.edu/students/grad/apply"
+      "code": "Guaranteed",
+      "value": "Admitted PhD students are offered a graduate support package and are guaranteed five years of support (TA, GSR, or fellowship); the program only accepts students for whom academic-year funding can be provided.",
+      "quote": "Graduate students admitted to the Earth and Planetary Sciences Graduate Program are offered a graduate support package. | Ph.D. students are guaranteed five years of support",
+      "url": "https://eps.ucdavis.edu/sites/g/files/dgvnsk2851/files/inline-files/EPSstudenthandbook2023_v1.pdf",
+      "also": [
+        {
+          "quote": "Please note that the Earth and Planetary Sciences Graduate Program only accepts students for whom the program and/or faculty advisor can provide academic year funding in the form of a Teaching Assistant (TA), Reader, and/or Graduate Student Researcher (GSR) stipend or other fellowship.",
+          "url": "https://eps.ucdavis.edu/students/grad/apply"
+        }
+      ]
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "No entry-route statement on the fetched pages.",
-      "quote": "",
-      "url": "https://eps.ucdavis.edu/students/grad/apply"
+      "code": "Direct from bachelor's",
+      "value": "UC Davis Graduate Studies requires a 4-year bachelor's degree (or international equivalent) for admission; applicants may apply while completing their undergraduate degree.",
+      "quote": "Applicants must either 1) complete a bachelor’s degree from a regionally accredited US college or university, or 2) complete a bachelor's degree or equivalent from an accredited international higher education institution | Applicants may apply and be admitted while still enrolled in and completing their undergraduate degree program",
+      "url": "https://grad.ucdavis.edu/minimum-requirements",
+      "also": [
+        {
+          "quote": "UC Davis General Admission Requirements",
+          "url": "https://grad.ucdavis.edu/programs/geps"
+        }
+      ]
     }
   },
   "notes": "The apply page shows the 2026-27 cycle (General Jan 5, 2026; Space Available May 1, 2026), so its dates are not used."

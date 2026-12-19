@@ -5,13 +5,13 @@
   "also_fields": [],
   "department": "Department of Computational and Data Sciences",
   "program_page": "https://catalog.gmu.edu/colleges-schools/science/computational-data-sciences/computational-sciences-informatics-phd/index.html",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The catalog and department pages give no application deadline.",
-      "quote": "",
-      "url": "https://catalog.gmu.edu/colleges-schools/science/computational-data-sciences/computational-sciences-informatics-phd/index.html"
+      "code": "2027-02-01",
+      "value": "Fall 2027 Funding deadline is February 1, 2027; Priority and Standard deadlines are April 15, 2027.",
+      "quote": "Fall Deadlines | Priority Deadline: April 15, 2027 | Funding Deadline: February 01, 2027 | Standard Deadline: April 15, 2027",
+      "url": "https://itsapps.gmu.edu/graduate-deadlines-and-requirements/Programs/Details/0u2Kb000000oMZqIAM"
     },
     "gre_general": {
       "code": "Not required",
@@ -26,16 +26,28 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The catalog does not say whether a supervisor must agree before admission.",
-      "quote": "",
-      "url": "https://catalog.gmu.edu/colleges-schools/science/computational-data-sciences/computational-sciences-informatics-phd/index.html"
+      "code": "Not required",
+      "value": "Entering students work with the Director of Graduate Studies or an assigned academic advisor and are expected to find a research advisor ideally by the end of their first year.",
+      "quote": "Students, part-time or full-time, should seek a research advisor promptly. Ideally, by the end of the first year after the start of their PhD | To organize the candidacy exam, a student must have identified a research advisor and formed a dissertation committee with the help of the advisor.",
+      "url": "https://science.gmu.edu/media/csi-phd-guide-2-6-22-toc",
+      "also": [
+        {
+          "quote": "Initially, program administration may assign advisors based on students' interests and on the need to balance the advising load among the faculty.",
+          "url": "https://science.gmu.edu/media/2020-21-cos-phd-handbook"
+        }
+      ]
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The pages reviewed do not describe PhD funding for this program.",
-      "quote": "",
-      "url": "https://catalog.gmu.edu/colleges-schools/science/computational-data-sciences/computational-sciences-informatics-phd/index.html"
+      "code": "Competitive",
+      "value": "Limited Presidential Fellowships, departmental GTAs (requiring a prior MS or 18 graduate credits), and faculty grant-based GRAs are awarded competitively.",
+      "quote": "The university assigns each PhD program a limited number of these fellowships and, consequently, they are not always available to new students in a given admissions cycle. | The department is currently able to support a number of PhD students simultaneously via teaching assistantships (GTA), distributed equitably between the CSI and CSS PhD degrees | Departmental faculty holding grants can support graduate research assistants, as allowable per grant, for varying periods.",
+      "url": "https://science.gmu.edu/media/csi-phd-guide-2-6-22-toc",
+      "also": [
+        {
+          "quote": "Each year, the COS provides a limited number of funded positions to full-time doctoral students. Typically, this takes the form of a Graduate Research Assistantship (GRA) or Graduate Teaching Assistantship (GTA).",
+          "url": "https://science.gmu.edu/media/2020-21-cos-phd-handbook"
+        }
+      ]
     },
     "entry_route": {
       "code": "Direct from bachelor's",

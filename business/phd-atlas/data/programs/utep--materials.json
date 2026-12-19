@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Metallurgical and Materials Engineering",
   "program_page": "https://catalog.utep.edu/grad/college-of-engineering/metallurgical-materials-engineering/materials-science-engineering-phd/",
-  "checked": "2026-10-27",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-03-01",
@@ -27,10 +27,16 @@
       "url": "https://catalog.utep.edu/grad/college-of-engineering/metallurgical-materials-engineering/materials-science-engineering-phd/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The fetched pages do not describe PhD funding.",
-      "quote": "",
-      "url": "https://catalog.utep.edu/grad/college-of-engineering/metallurgical-materials-engineering/materials-science-engineering-phd/"
+      "code": "Competitive",
+      "value": "PhD students may be appointed to departmental TA/RA/GA/AI assistantships (with stipend and health insurance access); qualified doctoral student employees working 20 hours/week receive automatic Graduate School tuition remission for up to 5 years.",
+      "quote": "UTEP invests in your doctoral education by providing tuition remission to eligible students. This benefit covers tuition costs for qualified doctoral students who work as graduate assistants",
+      "url": "https://www.utep.edu/graduate/funding/doctoral-tuition-remission.html",
+      "also": [
+        {
+          "quote": "In addition to receiving income to offset living expenses, graduate student employees (GSEs) are eligible for certain benefits like assistantship opportunities, tuition waivers, and access to UTEP’s student health insurance plan (SHIP).",
+          "url": "https://www.utep.edu/graduate/funding/paying.html"
+        }
+      ]
     },
     "entry_route": {
       "code": "Either",

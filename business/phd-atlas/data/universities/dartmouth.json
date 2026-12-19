@@ -4,44 +4,50 @@
   "country": "USA",
   "region": "New Hampshire",
   "grad_page": "https://graduate.dartmouth.edu/admissions/applying-dartmouth/admissions-information",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
-      "code": "Not stated",
-      "value": "The Guarini School page that sets this was not reachable, so no application fee is recorded.",
-      "quote": "",
+      "code": "150 USD",
+      "value": "The Guarini School application fee is $150 (non-refundable). Thayer School of Engineering uses a separate application with a $75 fee.",
+      "quote": "The application fee is $150. Application fees are non-refundable.",
       "url": "https://graduate.dartmouth.edu/admissions/applying-dartmouth/admissions-information"
     },
     "fee_waiver": {
-      "code": "Not stated",
-      "value": "The Guarini School fee-waiver page that sets this was not reachable.",
-      "quote": "",
-      "url": "https://graduate.dartmouth.edu/admissions/applying-dartmouth/admissions-information"
+      "code": "Limited",
+      "value": "Non-U.S. citizens are eligible, but only under narrow criteria (attending a Guarini recruiting event or being a current Dartmouth student; GRE fee reduction vouchers and VA criteria are U.S.-only).",
+      "quote": "US citizens, permanent residents, and non-US citizens are all eligible for our fee waiver criteria. | Attendance at a Guarini School Graduate Recruiting Event",
+      "url": "https://graduate.dartmouth.edu/admissions/applying-dartmouth/fee-waiver-criteria"
     },
     "gre_general": {
       "code": "Not stated",
-      "value": "The Guarini School page that sets the university-wide GRE rule was not reachable; the department rules are on the program records.",
-      "quote": "",
+      "value": "GRE requirements vary by program; see each program record.",
+      "quote": "GRE requirements vary by program. Please visit the individual program page for testing requirements.",
       "url": "https://graduate.dartmouth.edu/admissions/applying-dartmouth/admissions-information"
     },
     "toefl_min": {
-      "code": "Not stated",
-      "value": "The Guarini School page that sets the university-wide TOEFL rule was not reachable.",
-      "quote": "",
-      "url": "https://graduate.dartmouth.edu/admissions/applying-dartmouth/admissions-information"
+      "code": "5 (new scale)",
+      "value": "Guarini recommends a TOEFL iBT score of 5 or above for exams taken on or after January 21, 2026 (100 or above for exams taken before January 21, 2026); holistic review.",
+      "quote": "While all applications are looked at holistically, we recommend the following score ranges: | TOEFL (taken on or after January 21, 2026): 5 or above",
+      "url": "https://graduate.dartmouth.edu/admissions/applying-dartmouth/admissions-information",
+      "also": [
+        {
+          "quote": "TOEFL (taken before January 21, 2026): 100 or above",
+          "url": "https://graduate.dartmouth.edu/admissions/applying-dartmouth/admissions-information"
+        }
+      ]
     },
     "ielts_min": {
-      "code": "Not stated",
-      "value": "The Guarini School page that sets the university-wide IELTS rule was not reachable.",
-      "quote": "",
+      "code": "7",
+      "value": "Guarini recommends an IELTS score of 7 or above; applications are reviewed holistically.",
+      "quote": "While all applications are looked at holistically, we recommend the following score ranges: | IELTS 7 or above",
       "url": "https://graduate.dartmouth.edu/admissions/applying-dartmouth/admissions-information"
     },
     "english_waiver": {
-      "code": "Not stated",
-      "value": "The Guarini School page that sets the university-wide English rule was not reachable.",
-      "quote": "",
+      "code": "Yes",
+      "value": "Non-U.S. citizens are exempt from English testing if they earned (or are earning) a bachelor's or higher degree from a non-U.S. institution where English was the sole primary language of instruction. Mathematics and MET have different requirements (see program records).",
+      "quote": "Non-U.S. citizens are required to submit language proficiency test scores, unless one of the following applies: | They have earned, or are currently earning, a bachelor's degree (or equivalent) or higher degree from a non-U.S. institution where English was the sole primary language of instruction.",
       "url": "https://graduate.dartmouth.edu/admissions/applying-dartmouth/admissions-information"
     }
   },
-  "notes": "All graduate.dartmouth.edu pages returned 502 'upstream request failed' from the agent proxy (admissions information, fee-waiver criteria, programs list, Mathematics and Physics program pages, Psychological and Brain Sciences). Rules are Not stated until those pages can be fetched. The Guarini application portal (https://apply.gs.dartmouth.edu/portal/guarini_apply) states: 'Engineering programs use a separate application: Thayer School of Engineering application.' Thayer's own rules are on the engineering program record."
+  "notes": "Guarini School admissions pages fetched 2026-12-17. Engineering programs use a separate Thayer School of Engineering application (Thayer rules are recorded as overrides on dartmouth--ece). Guarini notes that Mathematics and Master of Energy Transition have different English proficiency waiver rules."
 }

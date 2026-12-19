@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Faculty of Mathematics (Bereich Mathematik und Naturwissenschaften)",
   "program_page": "https://tu-dresden.de/mn/math/postgraduales/promotion",
-  "checked": "2026-10-29",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "Not stated",
@@ -26,10 +26,16 @@
       "url": "https://tu-dresden.de/mn/postgraduales/promotion?set_language=en"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "No funding statement is stated on the page checked.",
-      "quote": "",
-      "url": "https://tu-dresden.de/mn/math/postgraduales/promotion"
+      "code": "Competitive",
+      "value": "Doctoral acceptance at TU Dresden is separate from funding: candidates finance their PhD through university or third-party research associate positions (TV-L), structured doctoral programs, external scholarships, or self-financing.",
+      "quote": "First, as an individual doctoral candidate, funded through employment in a university-funded or third-party-funded training position at a university or a non-university research institution, through a fellowship, or with personal funds.",
+      "url": "https://tu-dresden.de/forschung-transfer/wissenschaftlicher-nachwuchs/promotion?set_language=en",
+      "also": [
+        {
+          "quote": "Universities can employ doctoral candidates as research associates either in a position at a chair or financed by third-party funds through a project. | Doctoral candidates can apply for a wide range of scholarships in Germany if they have been accepted as doctoral students by a supervisor and the respective faculty.",
+          "url": "https://tu-dresden.de/ga/finanzierung/Finanzierung-Promotion?set_language=en"
+        }
+      ]
     },
     "entry_route": {
       "code": "Master's usually required",

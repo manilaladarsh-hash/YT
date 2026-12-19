@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Civil and Environmental Engineering",
   "program_page": "https://ccee.udel.edu/graduate/faqs/",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-02-01",
@@ -51,16 +51,22 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The department pages do not say whether a supervisor must agree before admission.",
-      "quote": "",
-      "url": "https://ccee.udel.edu/graduate/faqs/"
+      "code": "Recommended",
+      "value": "Advisor selected upon admission; prospective students encouraged to contact faculty prior to admission",
+      "quote": "Upon admission to the CCEE Department, each graduate student is required to choose an advisor who is close to his/her field of interest. However, the process of matching students with advisors often begins before an application is even submitted and continues throughout the admission cycle.",
+      "url": "https://ccee.udel.edu/graduate/faqs/",
+      "also": [
+        {
+          "quote": "Students with well-defined interests may also take the initiative by researching prospective advisors and contacting them prior to admission.",
+          "url": "https://ccee.udel.edu/graduate/faqs/"
+        }
+      ]
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The department pages do not say how PhD students are funded.",
-      "quote": "",
-      "url": "https://ccee.udel.edu/graduate/faqs/"
+      "code": "Typical",
+      "value": "Majority of College of Engineering PhD students offered 100% tuition waiver and full stipend upon admission",
+      "quote": "The majority of PhD students in the College of Engineering are offered a 100% tuition waiver and a 100% stipend through their academic department as part of the admission process.",
+      "url": "https://engr.udel.edu/graduate-programs/graduate-funding-financial-aid/"
     }
   },
   "notes": "Ocean Engineering applicants have a 308 combined GRE minimum (see the mech record note)."

@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Chemistry (College of Science)",
   "program_page": "https://chemistry.oregonstate.edu/graduate/graduate-school-application-information",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-05",
@@ -50,15 +50,15 @@
       "url": "https://chemistry.oregonstate.edu/graduate/graduate-school-application-information"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The department offers assistantships for PhD students, but the page does not say that all or most admitted students are funded.",
-      "quote": "The chemistry department offers graduate assistantships for Ph.D. students, which provide monthly stipends and waive tuition expenses",
+      "code": "Typical",
+      "value": "First-year Chemistry PhD students are generally supported as GTAs (monthly stipend and full tuition waiver), transitioning to grant-funded RAs depending on research funding.",
+      "quote": "The chemistry department offers graduate assistantships for Ph.D. students, which provide monthly stipends and waive tuition expenses. | First-year Ph.D. graduate students are generally supported as teaching assistants.",
       "url": "https://chemistry.oregonstate.edu/graduate/funding-options-for-graduate-students"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The page's answer on whether an M.S. is needed for the PhD is missing from the fetched text.",
-      "quote": "",
+      "code": "Direct from bachelor's",
+      "value": "An M.S. degree is not required for admission into the Chemistry Ph.D. program.",
+      "quote": "Is an M.S. degree required for admission into the chemistry Ph.D. program? | No.",
       "url": "https://chemistry.oregonstate.edu/graduate/graduate-school-application-information"
     }
   },

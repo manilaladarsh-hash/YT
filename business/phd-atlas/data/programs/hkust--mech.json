@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "School of Engineering — Department of Mechanical and Aerospace Engineering",
   "program_page": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-mech",
-  "checked": "2026-11-14",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "Regular Fall 2027-28 application deadline is omitted from the Mechanical Engineering 2027-28 catalog page (unlike other HKUST School of Engineering PhD catalog pages which list June 1, 2027 non-local rolling); FYTGS Admissions Timeline lists applications opening September 1, 2026, HKPFS deadline December 1, 2026, and individual program deadlines December 2026 onwards.",
-      "quote": "The application deadline for individual program vary, please visit here (\"Application\" tab of individual program page) for details | December 2026 onwards | 1 December 2026 (11:59pm, GMT+8)",
-      "url": "https://fytgs.hkust.edu.hk/timeline"
+      "code": "2027-06-01",
+      "value": "Fall 2027-28 non-local full-time deadline is June 1, 2027 (rolling admissions; HKPFS Step 1/2 deadline December 1, 2026).",
+      "quote": "For Hong Kong PhD Fellowship (HKPFS) Application (for PhD studies only): | 1 Dec 2026 (12noon, GMT+8) | 1 Dec 2026 (11:59pm, GMT+8) | Non-local Applicants* | Full-time: 1 Jun 2027 | Admissions is on rolling basis.",
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-mech",
+      "time_sensitive": "2026-12-01"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -20,10 +21,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Department of Mechanical and Aerospace Engineering admission and 2027-28 catalog pages do not state a pre-application supervisor contact requirement.",
-      "quote": "",
-      "url": "https://mae.hkust.edu.hk/en/academics/research-postgraduate-programs/overview"
+      "code": "Recommended",
+      "value": "School of Engineering FAQ states prior verbal supervisor approval is not necessary before applying, but advises applicants to communicate with potential supervisors after submitting the online application.",
+      "quote": "10. Is it a must that I connect with a potential supervisor and gain his / her verbal approval before submitting my application? | Not necessary but it depends on the requirements of individual departments. | You are advised to communicate with your potential supervisor after submitting the online application.",
+      "url": "https://seng.hkust.edu.hk/academics/research-postgraduate/mphil-phd-programs/faq"
     },
     "funding": {
       "code": "Typical",

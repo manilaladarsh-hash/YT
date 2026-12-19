@@ -1,48 +1,48 @@
 {
- "id": "virginiatech--earth",
- "university": "virginiatech",
- "field": "earth",
- "also_fields": [],
- "department": "Department of Geosciences",
- "program_page": "https://catalog.vt.edu/graduate/degree-programs/geosciences/geosciences-phd/",
- "checked": "2026-10-30",
- "notes": "Geosciences, PhD.",
- "fields": {
-  "deadline": {
-   "code": "2027-01-05",
-   "value": "January 5 application deadline for Fall admission.",
-   "quote": "Admission application deadlines: Jan 5 for Fall; Sep 1 for Spring",
-   "url": "https://catalog.vt.edu/graduate/degree-programs/geosciences/geosciences-phd/"
-  },
-  "gre_general": {
-   "code": "Not required",
-   "value": "GRE is not needed for Geosciences PhD.",
-   "quote": "GRE: not needed",
-   "url": "https://catalog.vt.edu/graduate/degree-programs/geosciences/geosciences-phd/"
-  },
-  "gre_subject": {
-   "code": "No subject test",
-   "value": "ETS offers no GRE Subject Test in this field.",
-   "quote": "The GRE Subject Tests in Mathematics, Physics and Psychology measure undergraduate achievement in a particular field of study and help departments evaluate applicants' readiness for graduate school.",
-   "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
-  },
-  "supervisor": {
-   "code": "Not stated",
-   "value": "Not stated on program admission pages.",
-   "quote": "",
-   "url": "https://catalog.vt.edu/graduate/graduate-policies/"
-  },
-  "funding": {
-   "code": "Not stated",
-   "value": "Not stated on program admission pages.",
-   "quote": "",
-   "url": "https://catalog.vt.edu/graduate/graduate-policies/"
-  },
-  "entry_route": {
-   "code": "Direct from bachelor's",
-   "value": "Regular admission requires an earned bachelor's degree with a minimum 3.0 GPA.",
-   "quote": "Regular admission to a graduate degree is open to applicants whose grade point average (GPA) meets or exceeds the 3.00 required by the Graduate School for the last half of the credits earned for the undergraduate (bachelor\u2019s) degree, and whose academic background meets the requirements of the admitting academic unit.",
-   "url": "https://catalog.vt.edu/graduate/graduate-policies/"
+  "id": "virginiatech--earth",
+  "university": "virginiatech",
+  "field": "earth",
+  "also_fields": [],
+  "department": "Department of Geosciences",
+  "program_page": "https://catalog.vt.edu/graduate/degree-programs/geosciences/geosciences-phd/",
+  "checked": "2026-12-17",
+  "notes": "Geosciences, PhD.",
+  "fields": {
+    "deadline": {
+      "code": "2027-01-05",
+      "value": "January 5 application deadline for Fall admission.",
+      "quote": "Admission application deadlines: Jan 5 for Fall; Sep 1 for Spring",
+      "url": "https://catalog.vt.edu/graduate/degree-programs/geosciences/geosciences-phd/"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "GRE is not needed for Geosciences PhD.",
+      "quote": "GRE: not needed",
+      "url": "https://catalog.vt.edu/graduate/degree-programs/geosciences/geosciences-phd/"
+    },
+    "gre_subject": {
+      "code": "No subject test",
+      "value": "ETS offers no GRE Subject Test in this field.",
+      "quote": "The GRE Subject Tests in Mathematics, Physics and Psychology measure undergraduate achievement in a particular field of study and help departments evaluate applicants' readiness for graduate school.",
+      "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
+    },
+    "supervisor": {
+      "code": "Required",
+      "value": "Admission is contingent on a faculty member agreeing to serve as advisor and mentor; applicants are strongly recommended to contact faculty well before the deadline.",
+      "quote": "Admission into the program is contingent on a faculty member agreeing to serve as your advisor and mentor. We strongly recommend that you contact the faculty in your area of interest to inquire about opportunities in their research group well in advance of the application deadline.",
+      "url": "https://geos.vt.edu/study-geosciences-here/apply-grad.html"
+    },
+    "funding": {
+      "code": "Typical",
+      "value": "The department intends to provide stipend and tuition support for all active graduate students (standard 10 semesters post-BS or 8 semesters post-MS), subject to resource availability and satisfactory progress.",
+      "quote": "It is the Department's intent to provide adequate financial support (semester stipend and tuition) for all graduate students actively pursuing a degree, but limited and changing resources sometimes necessitate adjustments in the number of students supported, the level of support and the duration | PhD students without prior MS degree - 10 semesters of support.",
+      "url": "https://geos.vt.edu/content/dam/geos_vt_edu/documents/Graduate%20Handbook%2023-24.docx.pdf"
+    },
+    "entry_route": {
+      "code": "Direct from bachelor's",
+      "value": "Regular admission requires an earned bachelor's degree with a minimum 3.0 GPA.",
+      "quote": "Regular admission to a graduate degree is open to applicants whose grade point average (GPA) meets or exceeds the 3.00 required by the Graduate School for the last half of the credits earned for the undergraduate (bachelor’s) degree, and whose academic background meets the requirements of the admitting academic unit.",
+      "url": "https://catalog.vt.edu/graduate/graduate-policies/"
+    }
   }
- }
 }

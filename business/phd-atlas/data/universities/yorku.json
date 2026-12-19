@@ -4,13 +4,19 @@
   "country": "Canada",
   "region": "Ontario",
   "grad_page": "https://futurestudents.yorku.ca/graduate/apply-now/entry-requirements",
-  "checked": "2026-10-24",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
-      "code": "Not stated",
-      "value": "No university-wide fee on the graduate pages checked; departments state their own (CAD 140 for Physics and Biology).",
-      "quote": "",
-      "url": "https://futurestudents.yorku.ca/graduate/apply-now/entry-requirements"
+      "code": "140 CAD",
+      "value": "CAD 140 non-refundable application fee payable online after submitting the initial application form.",
+      "quote": "After submitting your application form, you will need to make a non-refundable payment of $140 CDN",
+      "url": "https://futurestudents.yorku.ca/graduate/apply-now",
+      "also": [
+        {
+          "quote": "An application fee of $140.00 (Canadian) is required. Admission files will not be considered without an application fee.",
+          "url": "https://www.yorku.ca/gradstudies/physics-astronomy/future-students/how-to-apply/"
+        }
+      ]
     },
     "fee_waiver": {
       "code": "Not stated",

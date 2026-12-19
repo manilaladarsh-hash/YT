@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Civil & Environmental Engineering, FAMU-FSU College of Engineering",
   "program_page": "https://eng.famu.fsu.edu/cee/graduate/admission-requirements",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The 15 January assistantship priority and the April 1 PhD date appear without a year.",
-      "quote": "Note: Completed Ph.D. applications submitted by the April 1st deadline will still be considered for available assistantships",
-      "url": "https://eng.famu.fsu.edu/cee/graduate/admission-requirements"
+      "code": "2027-01-15",
+      "value": "Priority assistantship deadline and recommended Fall deadline for international applicants outside the U.S. is January 15 (year inferred for Fall 2027); PhD applications by April 1 are still considered for available assistantships, with a May 1 final deadline.",
+      "quote": "International applicants living outside of the United States are highly encouraged to apply by January 15 for the fall semester. | Priority Deadline for Assistantship | 15 January",
+      "url": "https://eng.famu.fsu.edu/cee/graduate/admission-requirements",
+      "inferred": "year"
     },
     "gre_general": {
       "code": "Recommended",

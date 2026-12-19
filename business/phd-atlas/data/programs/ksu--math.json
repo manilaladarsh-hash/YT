@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Mathematics",
   "program_page": "https://www.math.ksu.edu/academics/graduate/admission/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-08",
@@ -33,16 +33,28 @@
       ]
     },
     "gre_subject": {
-      "code": "Not stated",
-      "value": "The GRE Subject test is not mentioned on the pages fetched.",
-      "quote": "",
-      "url": "https://www.math.ksu.edu/academics/graduate/admission/"
+      "code": "Optional",
+      "value": "The Mathematics department lists GRE scores generally as optional and does not require the Mathematics Subject Test.",
+      "quote": "OPTIONAL: Graduate Record Exam (GRE) scores.",
+      "url": "https://www.math.ksu.edu/academics/graduate/admission/application.html"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The pages fetched do not state a funding rule.",
-      "quote": "",
-      "url": "https://www.math.ksu.edu/academics/graduate/admission/"
+      "code": "Typical",
+      "value": "Most Mathematics PhD students are supported by a salaried Graduate Teaching Assistantship with full tuition waiver and optional subsidized health insurance; fellowships and stipend supplements are also available.",
+      "quote": "Most students in the Ph.D. or Masters Programs will have a Graduate Teaching Assitantship (GTA) during their studies. The Department also offers EGFP Fellowships.",
+      "url": "https://www.math.ksu.edu/academics/graduate/financial/",
+      "also": [
+        {
+          "quote": "Graduate Teaching Assistantship: this salaried position provides a tuition waiver to support a full-time course load, as well as an optional subsidized health insurance policy.",
+          "url": "https://www.math.ksu.edu/academics/graduate/"
+        }
+      ]
+    },
+    "gre_general": {
+      "code": "Optional",
+      "value": "GRE scores are optional for admission to the Mathematics PhD program.",
+      "quote": "OPTIONAL: Graduate Record Exam (GRE) scores.",
+      "url": "https://www.math.ksu.edu/academics/graduate/admission/application.html"
     }
   },
   "notes": "Department's January 8 date differs from the Graduate School's Feb. 1 and is used. Funding and GRE subject not stated on the pages fetched."

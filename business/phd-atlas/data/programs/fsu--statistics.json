@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Department of Statistics",
   "program_page": "https://stat.fsu.edu/graduate-program/admissions",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The priority date is December 1 and the international priority date January 15, both without a year.",
-      "quote": "Priority deadline for admission consideration for University fellowships, departmental assistantships, and other awards: Dec.1",
-      "url": "https://stat.fsu.edu/graduate-program/admissions"
+      "code": "2026-12-01",
+      "value": "Priority Fall deadline for University fellowships and departmental assistantships is December 1 (year inferred for Fall 2027); international priority deadline is January 15, final assistantship deadline is February 1, and general Fall deadline is July 1.",
+      "quote": "Priority deadline for admission consideration for University fellowships, departmental assistantships, and other awards: Dec.1 | Priority deadline for international students: Jan. 15.",
+      "url": "https://stat.fsu.edu/graduate-program/admissions",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "Not required",

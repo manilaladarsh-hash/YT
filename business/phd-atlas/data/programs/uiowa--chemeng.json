@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Chemical and Biochemical Engineering",
   "program_page": "https://grad.admissions.uiowa.edu/academics/chemical-and-biochemical-engineering-ms-or-phd",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "notes": "Chemical and Biochemical Engineering (MS, PhD)",
   "fields": {
     "deadline": {
@@ -21,22 +21,34 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Advisor contact prior to admission not specified.",
-      "quote": "",
-      "url": "https://grad.admissions.uiowa.edu/academics/chemical-and-biochemical-engineering-ms-or-phd"
+      "code": "Not required",
+      "value": "The Director of Graduate Studies advises incoming students and coordinates the research advisor selection process after admission.",
+      "quote": "The DGS advises incoming students, coordinates the research advisor selection process, monitors and tracks student progress",
+      "url": "https://engineering.uiowa.edu/cbe/cbe-graduate-program/cbe-graduate-student-handbook"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Funding details not stated on academics profile.",
-      "quote": "",
-      "url": "https://grad.admissions.uiowa.edu/academics/chemical-and-biochemical-engineering-ms-or-phd"
+      "code": "Guaranteed",
+      "value": "All Chemical and Biochemical Engineering PhD students receive full financial support (RA/TA stipend, full-tuition scholarship, health and dental benefits) ensured for five years with satisfactory progress.",
+      "quote": "All PhD students receive full financial support in the form of research and teaching assistantship stipends, in addition to a full-tuition scholarship (worth approximately $13,000/year) and benefits, including health and dental care.",
+      "url": "https://engineering.uiowa.edu/chemical-and-biochemical-engineering/cbe-graduate-program/CBE-Graduate-Admissions",
+      "also": [
+        {
+          "quote": "The department ensures five years of support for all full-time Ph.D.",
+          "url": "https://engineering.uiowa.edu/cbe/cbe-graduate-program/cbe-graduate-student-handbook"
+        }
+      ]
     },
     "entry_route": {
       "code": "Direct from bachelor's",
       "value": "Four-year baccalaureate degree in chemical engineering or related science/engineering required; MS is not a prerequisite for PhD admission.",
       "quote": "Applicants must have earned a four-year baccalaureate degree (Bachelor of Science or Bachelor of Science in Engineering) in chemical engineering or a related science or engineering discipline, such as chemistry, biochemistry, biological engineering, environmental science, atmospheric science, materials science, mathematics, and physics. An MS is not a prerequisite for admission to the PhD program.",
       "url": "https://catalog.registrar.uiowa.edu/engineering/chemical-biochemical-engineering/chemical-biochemical-engineering-phd/"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "The GRE is not required to apply to Chemical and Biochemical Engineering.",
+      "quote": "The GRE is not required to apply.",
+      "url": "https://engineering.uiowa.edu/chemical-and-biochemical-engineering/cbe-graduate-program/CBE-Graduate-Admissions"
     }
   }
 }

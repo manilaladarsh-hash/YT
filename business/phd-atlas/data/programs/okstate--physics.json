@@ -5,19 +5,20 @@
   "also_fields": [],
   "department": "Department of Physics",
   "program_page": "https://catalog.okstate.edu/graduate-college/doctoral/physics-phd/",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "No application deadline appears on any official page we could read.",
-      "quote": "",
-      "url": "https://catalog.okstate.edu/graduate-college/doctoral/physics-phd/"
+      "code": "2027-02-01",
+      "value": "Fall PhD application deadline is February 1 (year inferred for Fall 2027).",
+      "quote": "Application Deadline: | Feb. 1 (fall admission)",
+      "url": "https://go.okstate.edu/graduate-academics/programs/doctoral/physics-phd",
+      "inferred": "year"
     },
     "gre_subject": {
-      "code": "Not stated",
-      "value": "The catalog and department graduate page do not state a Physics GRE rule.",
-      "quote": "",
-      "url": "https://catalog.okstate.edu/graduate-college/doctoral/physics-phd/"
+      "code": "Recommended",
+      "value": "GRE Physics Subject Test is strongly recommended.",
+      "quote": "GRE Physics test strongly recommended",
+      "url": "https://go.okstate.edu/graduate-academics/programs/doctoral/physics-phd"
     },
     "supervisor": {
       "code": "Not stated",
@@ -26,10 +27,10 @@
       "url": "https://catalog.okstate.edu/graduate-college/doctoral/physics-phd/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "No funding rule appears on any official page we could read.",
-      "quote": "",
-      "url": "https://catalog.okstate.edu/graduate-college/doctoral/physics-phd/"
+      "code": "Typical",
+      "value": "Most incoming PhD students receive a teaching assistantship (and often move to an RA in year two), with competitive stipends and tuition waivers.",
+      "quote": "Most students enter the graduate program with a teaching assistantship (TA), but often accept a research assistantship (RA) in one of the research groups during their second year. Current TA and RA stipends are competitive, and tuition waivers are available.",
+      "url": "https://go.okstate.edu/graduate-academics/programs/doctoral/physics-phd"
     },
     "entry_route": {
       "code": "Either",
@@ -42,6 +43,12 @@
           "url": "https://catalog.okstate.edu/graduate-college/doctoral/physics-phd/"
         }
       ]
+    },
+    "gre_general": {
+      "code": "Recommended",
+      "value": "General GRE is recommended with no minimum score.",
+      "quote": "GRE recommended with no minimum score",
+      "url": "https://go.okstate.edu/graduate-academics/programs/doctoral/physics-phd"
     }
   },
   "notes": "Department admissions and deadline pages on the OSU domain returned 403 or 502, so only the university catalog was read. The department graduate page (cas.okstate.edu/physics/graduate_studies) gives the 72 hours beyond the B.S. but no admission rules."

@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Department of Biochemistry and Biophysics (College of Science)",
   "program_page": "https://biochem.oregonstate.edu/graduate/applying",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The annual deadline is December 1st but the page gives no year.",
+      "code": "2026-12-01",
+      "value": "Annual Fall application deadline for the Biochemistry & Biophysics PhD program is December 1.",
       "quote": "The annual application deadline is December 1st.",
-      "url": "https://biochem.oregonstate.edu/graduate/applying"
+      "url": "https://biochem.oregonstate.edu/graduate/applying",
+      "inferred": "year"
     },
     "gre_general": {
       "code": "Optional",
@@ -44,10 +45,16 @@
       "url": "https://biochem.oregonstate.edu/graduate/applying"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The page does not describe PhD funding.",
-      "quote": "",
-      "url": "https://biochem.oregonstate.edu/graduate/applying"
+      "code": "Typical",
+      "value": "In general, all accepted Biochemistry & Biophysics PhD students receive full support (12-month $30,000 stipend, full tuition waiver, and medical/dental/vision insurance via TA/RA/fellowships).",
+      "quote": "In general, all graduate students accepted into the Ph.D program are offered financial support.",
+      "url": "https://biochem.oregonstate.edu/graduate/applying",
+      "also": [
+        {
+          "quote": "Graduate students pursuing doctoral degrees in biochemistry and biophysics are fully supported as graduate teaching assistants, graduate research assistants, fellows or a combination during their graduate studies. | These graduate students receive a twelve-month stipend of $30,000, a full tuition waiver, and a medical insurance plan that also includes dental and vision coverage.",
+          "url": "https://biochem.oregonstate.edu/graduate/funding"
+        }
+      ]
     },
     "entry_route": {
       "code": "Direct from bachelor's",

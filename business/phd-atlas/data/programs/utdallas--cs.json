@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Computer Science",
   "program_page": "https://catalog.utdallas.edu/2026/graduate/programs/ecs/computer-science",
-  "checked": "2026-11-12",
+  "checked": "2026-12-17",
   "notes": "Computer Science PhD.",
   "fields": {
     "deadline": {
@@ -27,10 +27,16 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Prior supervisor contact not specified.",
-      "quote": "",
-      "url": "https://catalog.utdallas.edu/2026/graduate/programs/ecs/computer-science"
+      "code": "Not required",
+      "value": "No supervisor is needed prior to admission; CS PhD students typically find their faculty advisor during their first year (strongly recommended by the time they pass the qualifying exam).",
+      "quote": "Students typically find their PhD advisor in their first year and start on a program of study.",
+      "url": "https://cs.utdallas.edu/education/graduate-studies/why-enroll-in-a-phd/",
+      "also": [
+        {
+          "quote": "It is strongly recommended that a student has a PhD advisor by the time they pass their PhD qualifying exam.",
+          "url": "https://cs.utdallas.edu/education/graduate-studies/phd-faqs/"
+        }
+      ]
     },
     "funding": {
       "code": "Typical",

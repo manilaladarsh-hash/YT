@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Chemistry and Biochemistry",
   "program_page": "https://catalog.uta.edu/science/chemistry/graduate/chem-phd/",
-  "checked": "2026-11-12",
+  "checked": "2026-12-17",
   "fields": {
     "entry_route": {
       "code": "Direct from bachelor's",
@@ -56,10 +56,10 @@
       ]
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Faculty recommendations matter, but the page sets no supervisor rule for admission.",
-      "quote": "",
-      "url": "https://catalog.uta.edu/science/chemistry/graduate/chem-phd/"
+      "code": "Not required",
+      "value": "Selecting a research advisor prior to enrollment is not required; research advisors are typically chosen at the end of the first semester.",
+      "quote": "Selecting a research advisor prior to enrollment is not required, though applicants may do so if they wish. Research advisors are typically selected at the end of the first semester, after grades have been received.",
+      "url": "https://www.uta.edu/academics/schools-colleges/science/departments/chemistry/degree-programs/graduate/faqs"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -68,10 +68,11 @@
       "url": "https://www.ets.org/gre/test-takers/subject-tests/scores.html"
     },
     "deadline": {
-      "code": "Not stated",
-      "value": "The page gives no application deadline.",
-      "quote": "",
-      "url": "https://catalog.uta.edu/science/chemistry/graduate/chem-phd/"
+      "code": "2027-02-01",
+      "value": "UTA Graduate Admissions lists February 1 as the Doctoral Application Priority Date for Fall (some departments set earlier dates for funding or admission).",
+      "quote": "Doctoral Application Priority Dates | Fall: February 1",
+      "url": "https://www.uta.edu/admissions/apply/graduate",
+      "inferred": "year"
     }
   },
   "notes": "The language section gives only old-scale TOEFL minimums (paper 550, computer 213) and no iBT figure, so the university iBT 79 is not overridden. Scholarship eligibility also requires a 3.0 GPA in the last 60 undergraduate hours (catalog).",

@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Department of Computer Science and Software Engineering",
   "program_page": "https://eng.auburn.edu/csse/academics/graduate/",
-  "checked": "2026-10-29",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The department page could not be fetched, so this is not stated here.",
-      "quote": "",
-      "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
+      "code": "2027-01-10",
+      "value": "Complete application packets by January 10 for priority Fall funding consideration; June 15 is the latest date for Fall processing.",
+      "quote": "Application packets must be completed by January 10 to receive priority consideration for funding for the fall semester. June 15 is the latest an application can be accepted and still provide enough time for processing at the university level.",
+      "url": "https://eng.auburn.edu/files/acad_depts/csse/faqs-graduate-admissions.pdf",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -20,22 +21,28 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The department page could not be fetched, so this is not stated here.",
-      "quote": "",
-      "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
+      "code": "Recommended",
+      "value": "Prior to applying, prospective PhD applicants are strongly recommended to contact a CSSE professor willing to serve as major professor.",
+      "quote": "Prior to your application, you are strongly recommended to contact a CSSE professor who is willing to be your major professor (i.e., advisor or chair of your supervisory committee).",
+      "url": "https://eng.auburn.edu/files/acad_depts/csse/faqs-graduate-admissions.pdf"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The department page could not be fetched, so this is not stated here.",
-      "quote": "",
-      "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
+      "code": "Competitive",
+      "value": "All new domestic and international students are automatically considered for limited GTA positions (with full tuition fellowship); PhD admits with a thesis MS have highest priority.",
+      "quote": "All new students, both domestic and international, are automatically considered to be candidates for graduate teaching assistant (GTA) positions. ... a large number of students with excellent qualifications apply each year for a limited number of positions.",
+      "url": "https://eng.auburn.edu/files/acad_depts/csse/faqs-graduate-admissions.pdf"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The department page could not be fetched, so this is not stated here.",
-      "quote": "",
-      "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
+      "code": "Either",
+      "value": "A master's degree is not mandatory; applicants with either a 4-year bachelor's degree or a master's degree in CS/SE or equivalent may apply directly to the PhD.",
+      "quote": "No. It is not mandatory to have an MSc. Degree prior to your application to the Ph.D. program. You may apply to the Ph.D. program without a Master's degree in computer science.",
+      "url": "https://eng.auburn.edu/files/acad_depts/csse/faqs-graduate-admissions.pdf",
+      "also": [
+        {
+          "quote": "You hold a Bachelor's degree or a master's degree in Computer Science, Software Engineering, Cybersecurity Engineering or equivalent from an institution of recognized standing",
+          "url": "https://eng.auburn.edu/program/phd-computer-science-software-engineering.html"
+        }
+      ]
     },
     "gre_general": {
       "code": "Optional",
@@ -44,5 +51,5 @@
       "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
     }
   },
-  "notes": "Department pages (cosam.auburn.edu, eng.auburn.edu) fail TLS verification through the proxy, so deadline, subject GRE, supervisor, funding and entry route are not stated. The GRE rule is from the Graduate School waiver list."
+  "notes": "GRE is Optional per the current Auburn Graduate School test-score waiver list (older CSSE FAQ/program pages still quote legacy GRE minimums of 300 V+Q). CSSE FAQ notes a 3-year bachelor's degree is not considered equivalent to a U.S. BS."
 }

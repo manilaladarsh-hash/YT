@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Physics",
   "program_page": "https://www.phys.ksu.edu/academics/graduate/admissions.html",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-08",
@@ -39,10 +39,16 @@
       "url": "https://www.phys.ksu.edu/academics/graduate/financial-information.html"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The physics pages do not say whether a bachelor's or master's is required.",
-      "quote": "",
-      "url": "https://www.phys.ksu.edu/academics/graduate/admissions.html"
+      "code": "Either",
+      "value": "The PhD requires 90 credit hours beyond a bachelor's degree, and students entering with an applicable master's degree may transfer up to 30 credit hours toward the 90-hour requirement.",
+      "quote": "The Ph.D. requires at least three years of full-time study beyond the bachelor's degree, equivalent to at least 90 semester hours of course work and research credits. | Students who hold a master's degree or a professional doctoral degree may request transfer of up to 30 hours of that degree toward either a doctoral degree",
+      "url": "https://www.k-state.edu/grad/student-success/graduate-handbook/chapter3.html",
+      "also": [
+        {
+          "quote": "Total credit hours (classes and research) must add up to 90 hours for a Ph.D or 30 hours for an MS. | If you are transferring credit from an awarded degree, you can list the course number as “degree”, the course title as “name of degree awarded” (ex. master of science)",
+          "url": "https://www.phys.k-state.edu/student-success/graduate/program-of-study-guidelines.html"
+        }
+      ]
     }
   },
   "notes": "Department deadline (Jan 8) is earlier than the Graduate School's Feb. 1, so the department date is used. Physics GRE not considered."

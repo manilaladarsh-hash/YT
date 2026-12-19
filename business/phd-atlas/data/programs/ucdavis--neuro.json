@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Neuroscience Graduate Group",
   "program_page": "https://grad.neuroscience.ucdavis.edu/apply",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -20,34 +20,40 @@
       ]
     },
     "gre_general": {
-      "code": "Not stated",
-      "value": "No GRE statement in the cached apply page.",
-      "quote": "",
-      "url": "https://grad.neuroscience.ucdavis.edu/apply"
+      "code": "Not considered",
+      "value": "For 2027-28 admissions, GRE is not required or accepted for the Neuroscience PhD.",
+      "quote": "Neuroscience | Ph.D. Not Available December 1* June 1 GRE not required or accepted",
+      "url": "https://grad.ucdavis.edu/program-application-deadlines"
     },
     "gre_subject": {
-      "code": "Not stated",
-      "value": "No GRE or Psychology subject statement in the cached apply page.",
-      "quote": "",
-      "url": "https://grad.neuroscience.ucdavis.edu/apply"
+      "code": "Not considered",
+      "value": "For 2027-28 admissions, GRE (including Subject Tests) is not required or accepted for the Neuroscience PhD.",
+      "quote": "Neuroscience | Ph.D. Not Available December 1* June 1 GRE not required or accepted",
+      "url": "https://grad.ucdavis.edu/program-application-deadlines"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "No supervisor rule on the fetched pages.",
-      "quote": "",
-      "url": "https://grad.neuroscience.ucdavis.edu/apply"
+      "code": "Not required",
+      "value": "All first-year PhD students complete three laboratory rotations and choose a Major Professor (PI) after the third rotation in Spring.",
+      "quote": "All students in the program are required to complete three laboratory rotations during their first year. | Once you pick a lab to work in (decision after your third lab rotation in Spring), you will be picked-up by your Major Professor or Principal Investigator (PI)",
+      "url": "https://grad.neuroscience.ucdavis.edu/sites/g/files/dgvnsk4796/files/media/documents/Graduate%20Student%20Handbook%202021-2022-%20Final_0.pdf"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "No funding statement on the fetched pages.",
-      "quote": "",
-      "url": "https://grad.neuroscience.ucdavis.edu/apply"
+      "code": "Guaranteed",
+      "value": "The Neuroscience Graduate Group funds first-year PhD students (stipend, full fee remission, and non-resident tuition as necessary), and after joining a lab following spring rotations the Major Professor supports the student as a GSR.",
+      "quote": "The Neuroscience Graduate Group offers financial support for its first-year students with a yearly stipend of $35,967.00, full fee remission, and as necessary, full non-resident tuition. | Once you pick a lab to work in (decision after your third lab rotation in Spring), you will be picked-up by your Major Professor or Principal Investigator (PI) and hired as a Graduate Student Researcher (GSR) in that lab.",
+      "url": "https://grad.neuroscience.ucdavis.edu/sites/g/files/dgvnsk4796/files/media/documents/Graduate%20Student%20Handbook%202021-2022-%20Final_0.pdf"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The apply page says Ph.D. only but gives no entry-route rule.",
-      "quote": "",
-      "url": "https://grad.neuroscience.ucdavis.edu/apply"
+      "code": "Direct from bachelor's",
+      "value": "UC Davis Graduate Studies requires a 4-year bachelor's degree (or international equivalent) for admission; applicants may apply while completing their undergraduate degree.",
+      "quote": "Applicants must either 1) complete a bachelor’s degree from a regionally accredited US college or university, or 2) complete a bachelor's degree or equivalent from an accredited international higher education institution | Applicants may apply and be admitted while still enrolled in and completing their undergraduate degree program",
+      "url": "https://grad.ucdavis.edu/minimum-requirements",
+      "also": [
+        {
+          "quote": "UC Davis General Admission Requirements",
+          "url": "https://grad.ucdavis.edu/programs/gnes"
+        }
+      ]
     }
   },
   "notes": "The apply page has no year on its deadline; the year comes from the Graduate Studies program page. The group admits fall entry only."

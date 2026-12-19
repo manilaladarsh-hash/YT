@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Civil, Environmental and Infrastructure Engineering",
   "program_page": "https://catalog.gmu.edu/colleges-schools/engineering-computing/engineering/civil-environmental-infrastructure/civil-infrastructure-engineering-phd/index.html",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -27,16 +27,26 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The catalog does not say whether a supervisor must agree before admission.",
-      "quote": "",
+      "code": "Required",
+      "value": "Admission depends on the availability and approval of a faculty advisor in the proposed research area; the statement of interest should detail contacts made with potential advisors.",
+      "quote": "Admission decisions will be based on the student's qualifications, the availability of a faculty advisor, and the faculty advisor's approval in their proposed area of research. | Substantial statement of interest that includes a description of the specific area of proposed dissertation research, contacts the student has made with potential faculty advisors, and an explanation of career and research goals",
       "url": "https://catalog.gmu.edu/colleges-schools/engineering-computing/engineering/civil-environmental-infrastructure/civil-infrastructure-engineering-phd/index.html"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The catalog does not describe PhD funding.",
-      "quote": "",
-      "url": "https://catalog.gmu.edu/colleges-schools/engineering-computing/engineering/civil-environmental-infrastructure/civil-infrastructure-engineering-phd/index.html"
+      "code": "Competitive",
+      "value": "Competitive funding is available via Presidential Scholarships (2 fully funded per doctoral program by the Graduate Division) and departmental teaching or research assistantships for Fall applicants by the December 1 funding deadline.",
+      "quote": "The Presidential Scholarship is a program of support for incoming Doctoral students. | The Graduate Division will fully fund two presidential scholarships per doctoral program.",
+      "url": "https://graduate.gmu.edu/faculty-staff/presidential-scholarship",
+      "also": [
+        {
+          "quote": "We also offer research assistantships and teaching assistantships, available within specific departments of the school.",
+          "url": "https://cec.gmu.edu/admissions/financial-aid"
+        },
+        {
+          "quote": "Funding Deadline: December 01, 2026",
+          "url": "https://itsapps.gmu.edu/graduate-deadlines-and-requirements/Programs/Details/0u2Kb000000oMh6IAE"
+        }
+      ]
     },
     "entry_route": {
       "code": "Either",

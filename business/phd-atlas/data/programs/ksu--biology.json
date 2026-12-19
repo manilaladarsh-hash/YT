@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Division of Biology",
   "program_page": "https://www.k-state.edu/biology/academics/graduate-programs/admission.html",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-15",
@@ -33,15 +33,21 @@
       "url": "https://www.ets.org/gre/test-takers/subject-tests/scores.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The pages fetched do not say whether a supervisor's agreement is needed.",
-      "quote": "",
-      "url": "https://www.k-state.edu/biology/academics/graduate-programs/admission.html"
+      "code": "Recommended",
+      "value": "Prospective students are highly encouraged to contact faculty about research opportunities and mention matching faculty (or rotation interests) in their statement, though final admission is decided by the Graduate Affairs Committee rather than individual faculty.",
+      "quote": "while we highly encourage prospective students to contact faculty to find out about research opportunities, it is important to understand that final decisions for admission are made by the GAC, not by individual faculty members.",
+      "url": "https://www.k-state.edu/biology/academics/graduate-programs/faq.html",
+      "also": [
+        {
+          "quote": "Even if you have not been in contact with anyone, be sure to mention at least one faculty member with matching research interests. And if-you are interested in doing lab rotations with multiple faculty, please list faculty with whom you might want to rotate.",
+          "url": "https://www.k-state.edu/biology/academics/graduate-programs/admission.html"
+        }
+      ]
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The pages fetched do not say whether a bachelor's or master's is required.",
-      "quote": "",
+      "code": "Direct from bachelor's",
+      "value": "Applicants must hold a BS or equivalent four-year undergraduate degree before beginning graduate study.",
+      "quote": "Applicants must have a BS or equivalent 4-year undergraduate degree completed by the time they begin graduate studies.",
       "url": "https://www.k-state.edu/biology/academics/graduate-programs/admission.html"
     }
   },

@@ -4,19 +4,35 @@
   "country": "USA",
   "region": "Wyoming",
   "grad_page": "https://uwyo.catalog.acalog.com/content.php?catoid=19&navoid=2018",
-  "checked": "2026-10-29",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
-      "code": "Not stated",
-      "value": "Applicants must submit the required nonrefundable application fee; fee amount is not stated in the catalog admissions section.",
-      "quote": "Applicants must complete the UW graduate application and submit the required nonrefundable application fee.",
-      "url": "https://uwyo.catalog.acalog.com/content.php?catoid=19&navoid=2018"
+      "code": "50 USD",
+      "value": "University of Wyoming graduate applications require a non-refundable $50 application fee.",
+      "quote": "In addition, payment of a $50.00 application fee is required.",
+      "url": "https://www.uwyo.edu/civil/grad/index.html",
+      "also": [
+        {
+          "quote": "Pay a $50 application fee",
+          "url": "https://www.uwyo.edu/uwgrad/interdisciplinary-programs/pie/admissions.html"
+        },
+        {
+          "quote": "In addition, payment of a $50.00 application fee is required.",
+          "url": "https://www.uwyo.edu/eecs/graduate/admissions.html"
+        }
+      ]
     },
     "fee_waiver": {
-      "code": "Not stated",
-      "value": "No application fee waiver policy was found on the official catalog admissions pages.",
-      "quote": "",
-      "url": "https://uwyo.catalog.acalog.com/content.php?catoid=19&navoid=2018"
+      "code": "None",
+      "value": "University of Wyoming does not waive graduate application fees (departments state fees are university requirements and cannot be waived).",
+      "quote": "We cannot waive application fees, those are university requirements.",
+      "url": "https://www.uwyo.edu/mathstats/academics/graduate/applying.html",
+      "also": [
+        {
+          "quote": "In addition, payment of a $50.00 application fee is required. This fee cannot be waived.",
+          "url": "https://www.uwyo.edu/civil/grad/index.html"
+        }
+      ]
     },
     "gre_general": {
       "code": "Not stated",

@@ -4,19 +4,25 @@
   "country": "USA",
   "region": "Illinois",
   "grad_page": "https://www.iit.edu/admissions-aid/graduate-admission",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
-      "code": "Not stated",
-      "value": "The catalog says a non-refundable application fee is required, but no official page fetched gives the amount.",
-      "quote": "A non-refundable application fee is also required.",
-      "url": "https://catalog.iit.edu/graduate/graduate-admission/"
+      "code": "100 USD",
+      "value": "The non-refundable graduate application fee is $100 across all STEM graduate programs (only Institute of Design, Chicago-Kent College of Law, and IELP are excepted).",
+      "quote": "The fee for graduate students is $100, | except the Institute of Design, Chicago-Kent College of Law, and the Intensive English Language Program.",
+      "url": "https://www.iit.edu/admissions-aid/graduate-admission/domestic-students/admission-requirements-and-checklist"
     },
     "fee_waiver": {
-      "code": "Not stated",
-      "value": "No official fee waiver for international applicants is stated; the catalog only exempts current or former Illinois Tech students.",
-      "quote": "Any current or former Illinois Tech student is not required to submit an application fee",
-      "url": "https://catalog.iit.edu/graduate/graduate-admission/"
+      "code": "Limited",
+      "value": "Application fee waivers are limited to current Illinois Tech students, alumni, and applicants referred by an alum through the Friends and Family Referral Program.",
+      "quote": "Current Illinois Tech students or alumni are eligible for application fee waivers",
+      "url": "https://www.iit.edu/admissions-aid/graduate-admission/domestic-students/admission-requirements-and-checklist",
+      "also": [
+        {
+          "quote": "For students who choose to apply to Illinois Tech after being referred by an alum, they may receive: An application fee waiver",
+          "url": "https://www.iit.edu/admissions-aid/alumni-academic-opportunities"
+        }
+      ]
     },
     "gre_general": {
       "code": "Required",

@@ -4,14 +4,15 @@
   "field": "physics",
   "also_fields": [],
   "department": "Department of Physics",
-  "program_page": "https://catalog.uab.edu/graduate/collegeofartsciences/physics/",
-  "checked": "2026-10-26",
+  "program_page": "https://www.uab.edu/cas/physics/graduate/admissions",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The catalog gives entry each Fall and a deadline six weeks before term starts, not a date.",
-      "quote": "Each Fall semester | Six weeks before term begins",
-      "url": "https://catalog.uab.edu/graduate/collegeofartsciences/physics/"
+      "code": "2027-07-01",
+      "value": "Submit completed applications by July 1 for Fall admission (November 1 for Spring); applicants seeking teaching assistantships or Blazer fellowships are encouraged to apply by early March (assistantships are typically distributed by late April).",
+      "quote": "Students are strongly encouraged to submit their completed application materials to the Graduate School no later than July 1 for Fall admission and November 1 for Spring admission. If you are interested in obtaining financial assistance in the form of, for example, a teaching assistantship or a Blazer fellowship, you are encouraged to apply by early March.",
+      "url": "https://www.uab.edu/cas/physics/graduate/admissions",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "Not stated",
@@ -38,10 +39,10 @@
       "url": "https://catalog.uab.edu/graduate/collegeofartsciences/physics/"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The catalog page does not state whether a master's is needed.",
-      "quote": "",
-      "url": "https://catalog.uab.edu/graduate/collegeofartsciences/physics/"
+      "code": "Direct from bachelor's",
+      "value": "The Physics admissions committee considers applicants with an undergraduate degree in physics or a related field.",
+      "quote": "Admission into the physics graduate program is by recommendation of the graduate admission committee of the Department of Physics. The committee takes into consideration the following: | an undergraduate degree in physics or a related field",
+      "url": "https://www.uab.edu/cas/physics/graduate/admissions"
     }
   },
   "notes": "Physics department page on uab.edu (named in the catalog) could not be fetched. Catalog says TOEFL and TWE are required for international applicants whose native language is not English; no minimum score is given."

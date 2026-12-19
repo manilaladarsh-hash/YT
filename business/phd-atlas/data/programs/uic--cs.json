@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Computer Science",
   "program_page": "https://cs.uic.edu/graduate/admissions/",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "notes": "Computer Science Ph.D.",
   "fields": {
     "deadline": {
@@ -21,10 +21,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Supervisor contact prior to admission not specified.",
-      "quote": "",
-      "url": "https://cs.uic.edu/graduate/admissions/"
+      "code": "Recommended",
+      "value": "Applicants encouraged to contact faculty members with aligned research interests before applying",
+      "quote": "Connect With Faculty Applicants are encouraged to contact faculty members whose research interests align with their own before submitting an application.",
+      "url": "https://cs.uic.edu/graduate/admissions/phd/"
     },
     "funding": {
       "code": "Guaranteed",
@@ -37,6 +37,12 @@
       "value": "PhD applicants typically hold a bachelor's degree and/or an MS degree in computer science or a related field.",
       "quote": "PhD program applicants typically have earned a bachelor’s degree and/or an MS degree in computer science or a related field.",
       "url": "https://cs.uic.edu/graduate/admissions/"
+    },
+    "gre_general": {
+      "code": "Optional",
+      "value": "GRE not required; scores considered if provided",
+      "quote": "Applicants to the Computer Science PhD program are not required to submit GRE scores. GRE scores will be considered if provided, but they are not required for admission review.",
+      "url": "https://cs.uic.edu/graduate/admissions/phd/"
     }
   }
 }

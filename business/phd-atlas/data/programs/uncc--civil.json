@@ -5,13 +5,15 @@
   "also_fields": [],
   "department": "Infrastructure and Environmental Systems (INES) PhD program",
   "program_page": "https://ines.charlotte.edu/admission-degree-requirements/admission-requirements/",
-  "checked": "2026-10-27",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The INES pages give no application deadline; the Graduate School's dates apply.",
-      "quote": "",
-      "url": "https://ines.charlotte.edu/admission-degree-requirements/admission-requirements/"
+      "code": "2027-03-01",
+      "value": "INES follows UNC Charlotte Graduate School Fall deadlines: March 1, 2027 priority and August 1, 2027 final.",
+      "quote": "Submit your application by the deadline below unless your program has an earlier deadline. | Fall Semester (August) | Priority Application Submission: March 1st | Final Application Submission: August 1st",
+      "url": "https://gradadmissions.charlotte.edu/apply-now/application-deadlines/",
+      "inferred": "year",
+      "time_sensitive": "2027-03-01"
     },
     "gre_general": {
       "code": "Required",
@@ -32,10 +34,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The admission pages do not say whether a faculty agreement is needed before admission.",
-      "quote": "",
-      "url": "https://ines.charlotte.edu/admission-degree-requirements/admission-requirements/"
+      "code": "Not required",
+      "value": "Admitted INES PhD students are assigned an initial advisor by the Program Director and select a permanent doctoral advisor within their first year.",
+      "quote": "Upon acceptance into the Ph.D. Program, a student will be assigned an advisor by the Program Director. Within the first year in the Program, each student will confirm or select a permanent doctoral research adviser.",
+      "url": "https://ines.charlotte.edu/admission-degree-requirements/degree-requirements/"
     },
     "funding": {
       "code": "Guaranteed",

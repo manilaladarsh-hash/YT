@@ -5,13 +5,20 @@
   "also_fields": [],
   "department": "Department of Chemistry & Biochemistry",
   "program_page": "https://www.chem.fsu.edu/admissions/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The priority deadline is December 1 and the final deadline February 1, but the page gives no year.",
-      "quote": "December 1st: Priority deadline for admission into the Department of Chemistry & Biochemistry",
-      "url": "https://www.chem.fsu.edu/admissions/"
+      "code": "2026-12-01",
+      "value": "Priority Fall deadline for University Fellowships and Chemistry TA/RA awards is December 1 (year inferred for Fall 2027); applications by December 15 are guaranteed review and the closing date is February 1.",
+      "quote": "December 1st: Priority deadline for admission into the Department of Chemistry & Biochemistry. Students with complete applications by this date will be considered for the University’s Graduate School Fellowships",
+      "url": "https://www.chem.fsu.edu/admissions/",
+      "inferred": "year",
+      "also": [
+        {
+          "quote": "Applications submitted by December 15th are guaranteed review. Applications submitted after this deadline but before the closing date of February 1st will be reviewed based upon availability of space.",
+          "url": "https://www.chem.fsu.edu/prospective-faqs/"
+        }
+      ]
     },
     "gre_subject": {
       "code": "Not required",

@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Epidemiology & Biostatistics (College of Integrated Health Sciences)",
   "program_page": "https://www.albany.edu/cihs/programs/phd-biostatistics",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-15",
@@ -39,10 +39,10 @@
       "url": "https://www.albany.edu/graduate/admissions/apply-degree-or-certificate-program"
     },
     "gre_general": {
-      "code": "Not stated",
-      "value": "The Biostatistics section names no GRE rule.",
-      "quote": "",
-      "url": "https://www.albany.edu/graduate/admissions/apply-degree-or-certificate-program"
+      "code": "Not required",
+      "value": "The GRE is not required for any College of Integrated Health Sciences (CIHS) graduate program, including the PhD in Biostatistics.",
+      "quote": "Is a GRE required? | No. The GRE is not required for any CIHS graduate program.",
+      "url": "https://www.albany.edu/cihs/frequently-asked-questions"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -51,16 +51,22 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The Biostatistics section does not say whether a supervisor's agreement is needed.",
-      "quote": "",
-      "url": "https://www.albany.edu/graduate/admissions/apply-degree-or-certificate-program"
+      "code": "Not required",
+      "value": "Students complete two years of general coursework and the preliminary exam before beginning specialization under a faculty advisor.",
+      "quote": "During the first two years of study the student obtains a general education in statistical theory and methodology. | After successfully passing the preliminary examination, the student begins the process of specialization under the guidance of a faculty advisor.",
+      "url": "https://www.albany.edu/graduate-bulletin/biostatistics-phd.php"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The Biostatistics section gives assistantship consideration only.",
-      "quote": "",
-      "url": "https://www.albany.edu/graduate/admissions/apply-degree-or-certificate-program"
+      "code": "Competitive",
+      "value": "Competitive departmental doctoral graduate assistantships (eligible to international PhD students) and CIHS scholarships/fellowships are available to applicants meeting the December 15 deadline.",
+      "quote": "PhD - Biostatistics | Applicants who wish to be considered for a departmental doctoral graduate assistantship must submit their application by the published deadline.",
+      "url": "https://www.albany.edu/graduate/admissions/apply-degree-or-certificate-program",
+      "also": [
+        {
+          "quote": "International PhD students may be eligible for teaching or graduate assistantships provided by their department.",
+          "url": "https://www.albany.edu/cihs/frequently-asked-questions"
+        }
+      ]
     },
     "entry_route": {
       "code": "Direct from bachelor's",

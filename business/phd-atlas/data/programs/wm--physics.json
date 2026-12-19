@@ -5,13 +5,15 @@
   "also_fields": [],
   "department": "Department of Physics (School of Computing, Data Sciences & Physics)",
   "program_page": "https://catalog.wm.edu/graduate/school-computing-data-sciences-physics/departments/phys/",
-  "checked": "2026-10-27",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "No deadline could be verified: the physics admissions page on cdsp.wm.edu returned errors, and the catalog defers to each program's own deadline.",
-      "quote": "",
-      "url": "https://catalog.wm.edu/graduate/school-computing-data-sciences-physics/departments/phys/"
+      "code": "2026-12-15",
+      "value": "Fall admission deadline for Physics PhD is December 15, 2026 (late applications considered if space permits).",
+      "quote": "For Fall admission: December 15",
+      "url": "https://cdsp.wm.edu/admissions/graduate/physics/",
+      "inferred": "year",
+      "time_sensitive": "2026-12-15"
     },
     "gre_general": {
       "code": "Optional",
@@ -26,16 +28,16 @@
       "url": "https://catalog.wm.edu/graduate/school-computing-data-sciences-physics/departments/phys/"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The physics page does not say whether a faculty supervisor must agree before admission.",
-      "quote": "",
-      "url": "https://catalog.wm.edu/graduate/school-computing-data-sciences-physics/departments/phys/"
+      "code": "Not required",
+      "value": "Admission and financial aid are recommended by the Physics Graduate Admissions Committee rather than requiring prior advisor sponsorship.",
+      "quote": "The Graduate Admissions Committee, comprised of physics faculty, recommends admission and financial aid.",
+      "url": "https://cdsp.wm.edu/admissions/graduate/physics/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The department will try to fund PhD students who make satisfactory progress, but the page does not say what share is funded.",
-      "quote": "",
-      "url": "https://catalog.wm.edu/graduate/school-computing-data-sciences-physics/departments/phys/"
+      "code": "Guaranteed",
+      "value": "All resident Physics PhD students making satisfactory progress receive full financial support covering tuition, fees, health insurance, and a 12-month stipend.",
+      "quote": "There are usually about 55 resident students in the program, all of whom currently receive full financial support. Full support includes tuition and other fees, student health insurance, and a twelve-month stipend. | Adequate resources have enabled us to offer full financial support to all students making satisfactory progress toward their degrees.",
+      "url": "https://cdsp.wm.edu/admissions/graduate/physics/"
     },
     "entry_route": {
       "code": "Either",
@@ -48,6 +50,30 @@
       "value": "The physics program can recommend a waiver of TOEFL or IELTS for applicants whose degree was taught in English; an Indian degree needs that recommendation.",
       "quote": "Upon the recommendation of the physics program the TOEFL/IELTS requirement can be waived for applicants who will have received a degree from a college or university in which English is the primary language of instruction",
       "url": "https://catalog.wm.edu/graduate/school-computing-data-sciences-physics/departments/phys/"
+    },
+    "toefl_min": {
+      "code": "4.5 (new scale)",
+      "value": "School of Computing, Data Sciences & Physics requires TOEFL iBT 4.5 overall on the new scale (90 overall for tests taken before January 21, 2026).",
+      "quote": "TOEFL iBT Score Requirements | 4.5 overall",
+      "url": "https://cdsp.wm.edu/admissions/graduate/physics/",
+      "also": [
+        {
+          "quote": "TOEFL iBT Score Requirements | 4.5 overall",
+          "url": "https://cdsp.wm.edu/admissions/graduate/international-applicants/"
+        }
+      ]
+    },
+    "ielts_min": {
+      "code": "6.5",
+      "value": "School of Computing, Data Sciences & Physics requires IELTS Academic 6.5 overall.",
+      "quote": "IELTS Score Requirements | 6.5 overall",
+      "url": "https://cdsp.wm.edu/admissions/graduate/physics/",
+      "also": [
+        {
+          "quote": "IELTS Score Requirements | 6.5 overall",
+          "url": "https://cdsp.wm.edu/admissions/graduate/international-applicants/"
+        }
+      ]
     }
   },
   "notes": "Physics PhD in the CDSP catalog. Deadline page cdsp.wm.edu/admissions/graduate/physics/ is blocked (502), so the deadline is Not stated. Application fee is the CDSP $50, same as the university record.",

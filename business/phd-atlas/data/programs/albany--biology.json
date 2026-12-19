@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Biological Sciences",
   "program_page": "https://www.albany.edu/biology/programs/phd-biology",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-15",
@@ -33,10 +33,16 @@
       "url": "https://www.albany.edu/graduate/admissions/apply-degree-or-certificate-program"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The biology section gives assistantship consideration only.",
-      "quote": "",
-      "url": "https://www.albany.edu/graduate/admissions/apply-degree-or-certificate-program"
+      "code": "Competitive",
+      "value": "Departmental graduate assistantships (stipend and tuition scholarship) are offered competitively by the Department of Biological Sciences to applicants meeting the December 15 Departmental Assistantship Consideration deadline.",
+      "quote": "PhD - Biology | Departmental Assistantship Consideration | Fall: December 15 | No Departmental Assistantship Consideration | Fall: June 15",
+      "url": "https://www.albany.edu/graduate/admissions/apply-degree-or-certificate-program",
+      "also": [
+        {
+          "quote": "Most tuition scholarships, assistantships and fellowships are offered and administered by academic departments. | Graduate Assistantships provide practical teaching, research or administrative experience, often related to your academic program, as well as a stipend to compensate you for your work.",
+          "url": "https://www.albany.edu/graduate/funding-graduate-studies"
+        }
+      ]
     },
     "entry_route": {
       "code": "Direct from bachelor's",

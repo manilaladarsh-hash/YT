@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Biomedical Engineering",
   "program_page": "https://grad.admissions.uiowa.edu/academics/biomedical-engineering-ms-or-phd",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "notes": "Biomedical Engineering (MS, PhD)",
   "fields": {
     "deadline": {
@@ -27,16 +27,22 @@
       "url": "https://grad.admissions.uiowa.edu/academics/biomedical-engineering-ms-or-phd"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Funding details not stated on academics profile.",
-      "quote": "",
-      "url": "https://grad.admissions.uiowa.edu/academics/biomedical-engineering-ms-or-phd"
+      "code": "Typical",
+      "value": "Most BME PhD students receive financial support through faculty-funded GRAs, with a limited number of competitive first-year rotation assistantships available.",
+      "quote": "Most Biomedical Engineering PhD students receive financial support through graduate research assistantships, supported by individual faculty members. | A limited number of teaching assistantships and research assistantships are available for BME PhD students to spend the first year of their PhD program doing two-three research rotations",
+      "url": "https://engineering.uiowa.edu/bme/graduate/bme-admissions-overview"
     },
     "entry_route": {
       "code": "Direct from bachelor's",
       "value": "U.S. bachelor's degree (or foreign equivalent) required by the Graduate College for departmental admission.",
       "quote": "For admission to the University of Iowa Graduate College (necessary for departmental admission) applicants must have: | a U.S. bachelor's degree from a regionally accredited college or university, or an equivalent degree from another country as determined by the Office of Admissions",
       "url": "https://grad.uiowa.edu/admissions"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "The Department of Biomedical Engineering removed the GRE requirement for all graduate program applications.",
+      "quote": "The Roy J. Carver Department of Biomedical Engineering has removed the GRE as a requirement for all graduate program applications.",
+      "url": "https://engineering.uiowa.edu/bme/graduate/bme-admissions-overview"
     }
   }
 }

@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Geology & Geophysics",
   "program_page": "https://www.lsu.edu/science/geology/student-resources/grad-students/application-process.php",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-01",
@@ -27,16 +27,22 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The department page does not address this.",
-      "quote": "",
-      "url": "https://www.lsu.edu/science/geology/student-resources/grad-students/application-process.php"
+      "code": "Competitive",
+      "value": "Admission and funding offers are awarded competitively by the Admissions Committee after the deadline; incomplete applications miss the first round of funding offers.",
+      "quote": "The application process is considered competitive. The Admissions Committee meets after the deadline to review applications so in order for you to be considered for the first round of admission, which includes funding offers",
+      "url": "https://www.lsu.edu/science/geology/student-resources/grad-students/faq-grad-school.php"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The department page does not address this.",
-      "quote": "",
-      "url": "https://www.lsu.edu/science/geology/student-resources/grad-students/application-process.php"
+      "code": "Direct from bachelor's",
+      "value": "PhD requirements are structured beyond the B.S. degree (24 credit hours of graded coursework beyond the B.S.); the Graduate School requires a conferred bachelor's degree.",
+      "quote": "The Doctoral student must take a minimum of 24 hours of graded course work and seminars beyond the B.S. degree",
+      "url": "https://catalog.lsu.edu/preview_program.php?catoid=35&poid=14345&print",
+      "also": [
+        {
+          "quote": "Admission to the Pinkie Gordon Lane Graduate School requires all applicants to possess a conferred bachelor’s degree from a regionally accredited institution, or a comparable degree from a foreign academic institution",
+          "url": "https://www.lsu.edu/graduateschool/admissions/before_you_apply.php"
+        }
+      ]
     }
   },
   "notes": "The department's admissions pages (graduate_admissions/index.php and faqs.php) return 404 on the official site, so the application-process page is used. Funding and PhD entry route are not stated on the degree page. Admission is competitive: 'meeting the minimum requirements does not guarantee admission'."

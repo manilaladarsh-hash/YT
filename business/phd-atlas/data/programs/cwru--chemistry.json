@@ -5,13 +5,19 @@
   "also_fields": [],
   "department": "Department of Chemistry",
   "program_page": "https://chemistry.case.edu/grad/phd/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The apply page says Fall 2027 applications are open but gives no date, and the School's table is not quoted.",
-      "quote": "",
-      "url": "https://chemistry.case.edu/grad/apply/"
+      "code": "2026-12-01",
+      "value": "Fall 2027 PhD priority deadline is December 1, 2026 (final deadline April 15, 2027; fee waiver requests for priority review due November 13, 2026).",
+      "quote": "The priority deadline for admission to the Fall 2027 Ph.D. in Chemistry program is December 1, 2026.",
+      "url": "https://chemistry.case.edu/grad/apply/chemistry-graduate-admissions-faq/",
+      "also": [
+        {
+          "quote": "Chemistry (MS) (PhD) | PhD Priority - December 1, 2026. PhD Final - April 15, 2027",
+          "url": "https://case.edu/gradstudies/prospective-students/admissions-information/application-deadlines"
+        }
+      ]
     },
     "gre_general": {
       "code": "Not required",

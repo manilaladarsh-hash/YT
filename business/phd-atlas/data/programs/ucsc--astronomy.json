@@ -7,7 +7,7 @@
   ],
   "department": "Department of Astronomy & Astrophysics",
   "program_page": "https://astronomy.ucsc.edu/",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "notes": "Astronomy & Astrophysics Ph.D.",
   "fields": {
     "deadline": {
@@ -17,10 +17,10 @@
       "url": "https://graduateadmissions.ucsc.edu/application-deadlines/"
     },
     "gre_subject": {
-      "code": "Not stated",
-      "value": "Subject test requirement is program-dependent and not stated on central test scores page.",
-      "quote": "GRE requirements vary by program; applicants whose native language is not English may be required to take the TOEFL iBT (including the Home Edition) or IELTS Academic exam.",
-      "url": "https://graduateadmissions.ucsc.edu/help-for-applicants/"
+      "code": "Not considered",
+      "value": "Astronomy & Astrophysics does not accept Physics GRE Subject Test scores in application reviews.",
+      "quote": "We will not accept scores from the GRE General or Physics Tests in our reviews during the application process.",
+      "url": "https://astronomy.ucsc.edu/academics/graduate/"
     },
     "supervisor": {
       "code": "Not stated",
@@ -39,6 +39,12 @@
       "value": "Awarding of a bachelor's degree or equivalent prior to enrollment.",
       "quote": "Awarding of a bachelor’s degree or its equivalent from an accredited university prior to the quarter for which admission is sought",
       "url": "https://graduateadmissions.ucsc.edu/help-for-applicants/"
+    },
+    "gre_general": {
+      "code": "Not considered",
+      "value": "Astronomy & Astrophysics does not accept GRE General Test scores in application reviews.",
+      "quote": "We will not accept scores from the GRE General or Physics Tests in our reviews during the application process.",
+      "url": "https://astronomy.ucsc.edu/academics/graduate/"
     }
   }
 }

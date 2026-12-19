@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Civil Engineering",
   "program_page": "https://ce.k-state.edu/academics/graduate/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-08",
@@ -51,16 +51,28 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The pages fetched do not say whether a supervisor's agreement is needed.",
-      "quote": "",
-      "url": "https://ce.k-state.edu/academics/graduate/"
+      "code": "Not required",
+      "value": "Under K-State Graduate School doctoral policy, admitted students confer with the program head after admission to select a major professor and form a supervisory committee (CE arrival guidelines note an advisor may or may not yet be assigned upon arrival).",
+      "quote": "Upon admission to a doctoral program, the student confers with the head of the academic program and selects an advisor or major professor pro tem from among the graduate faculty who are certified to direct dissertations and who are willing to assume the responsibility.",
+      "url": "https://www.k-state.edu/grad/student-success/graduate-handbook/chapter3.html",
+      "also": [
+        {
+          "quote": "If a faculty advisor has already been assigned to you, check in with her or him.",
+          "url": "https://ce.k-state.edu/docs/handbooks/graduate-student-handbook.pdf"
+        }
+      ]
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The pages fetched do not state a funding rule.",
-      "quote": "",
-      "url": "https://ce.k-state.edu/academics/graduate/"
+      "code": "Competitive",
+      "value": "Engineering departments generally support graduate students through GRAs (funded by faculty grants, providing resident tuition rates), GTAs, and fellowships, varying by department and funding availability.",
+      "quote": "Departments in the college generally provide financial support through assistantships for graduate students. These include graduate research assistantships, graduate teaching assistantships and fellowships. Responsibilities of each of these may vary by department, source and amount of funding available.",
+      "url": "https://engg.k-state.edu/academics/graduate/opportunities/",
+      "also": [
+        {
+          "quote": "If you were offered a research assistantship by the CE department, you should have signed and returned the offer letter to the department prior to your arrival.",
+          "url": "https://ce.k-state.edu/docs/handbooks/graduate-student-handbook.pdf"
+        }
+      ]
     }
   },
   "notes": "Civil handbook is dated 8/21, so its fee, GRE and TOEFL rules may be older than the Graduate School's; they are used because the department rule wins. Check with the department."

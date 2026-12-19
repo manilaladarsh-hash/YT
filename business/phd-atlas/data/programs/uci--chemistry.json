@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Chemistry",
   "program_page": "https://www.chem.uci.edu/graduate/prospective-students",
-  "checked": "2026-10-24",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -51,16 +51,22 @@
       "url": "https://www.chem.uci.edu/grad/prospective-students/faq"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated on the pages checked",
-      "quote": "",
-      "url": "https://www.chem.uci.edu/graduate/prospective-students"
+      "code": "Not required",
+      "value": "First-year Chemistry PhD students complete three three-week lab rotations in Fall Quarter before matching with a research advisor.",
+      "quote": "First-year graduate students are required to complete 3 three-week rotations in different research groups during Fall Quarter.",
+      "url": "https://www.chem.uci.edu/graduate/current-students/first-year-advising/rotations",
+      "also": [
+        {
+          "quote": "Students will typically match with an advisor during the Fall quarter of their first year.",
+          "url": "https://www.chem.uci.edu/graduate/current-students/phd-requirements"
+        }
+      ]
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "Not stated on the pages checked",
-      "quote": "",
-      "url": "https://www.chem.uci.edu/graduate/prospective-students"
+      "code": "Direct from bachelor's",
+      "value": "UCI Graduate Division requires a bachelor's degree (or equivalent) as the minimum academic requirement for graduate admission.",
+      "quote": "Minimum Academic Requirements | Hold a bachelor’s degree (or equivalent) from a recognized academic institution with degree standards equivalent to those of the University of California.",
+      "url": "https://grad.uci.edu/admissions/applying-to-uci/"
     }
   },
   "notes": "Applicants choose an area of interest; the ChAMP-Chemistry route is a separate application. Supervisor and entry route are not stated on the pages checked."

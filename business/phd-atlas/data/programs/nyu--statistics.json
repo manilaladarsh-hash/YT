@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "PhD in Statistics and Computational Social Science (Steinhardt School)",
   "program_page": "https://steinhardt.nyu.edu/degree/phd-statistics-and-computational-social-science/how-apply",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The page gives a Fall start of December 1 with no year, so it is not used.",
-      "quote": "",
-      "url": "https://steinhardt.nyu.edu/degree/phd-statistics-and-computational-social-science/how-apply"
+      "code": "2026-12-01",
+      "value": "Fall admission deadline is December 1 (year inferred for Fall 2027).",
+      "quote": "Application Deadline | December 1",
+      "url": "https://steinhardt.nyu.edu/degree/phd-statistics-and-computational-social-science/how-apply",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -26,21 +27,21 @@
       "url": "https://steinhardt.nyu.edu/degree/phd-statistics-and-computational-social-science/how-apply"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The page links to PhD funding packages without stating a rule.",
-      "quote": "",
-      "url": "https://steinhardt.nyu.edu/degree/phd-statistics-and-computational-social-science/how-apply"
+      "code": "Typical",
+      "value": "Full-time NYU Steinhardt PhD students (U.S. and international considered equally) are eligible for a five-year Steinhardt Fellowship package with an annual stipend ($35,930 in 2026-27), tuition remission, and health insurance.",
+      "quote": "If you are accepted as a full-time NYU Steinhardt PhD student, you are eligible for our generous funding package, which includes a stipend, scholarship, and healthcare coverage. | U.S. and international applicants are considered equally for this funding.",
+      "url": "https://steinhardt.nyu.edu/admissions/paying-your-education/doctoral/funding-packages-full-time-phd-students"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The fetched application page does not say whether a bachelor's or master's is required.",
-      "quote": "",
+      "code": "Either",
+      "value": "Minimum requirement is a four-year undergraduate degree (or equivalent) with calculus, probability, and linear algebra; a master's degree is preferred but not required.",
+      "quote": "Minimum: A four-year undergraduate degree or equivalent; no specific major or work experience. | Preferred: M.S./M.A. degree in statistics or computer science",
       "url": "https://steinhardt.nyu.edu/degree/phd-statistics-and-computational-social-science/how-apply"
     },
     "app_fee": {
       "code": "75 USD",
       "value": "The Steinhardt application fee is $75, paid by major credit card only.",
-      "quote": "You will be prompted to pay a $75 application fee, payable by major credit card only.",
+      "quote": "You will be prompted to pay a $75 non-refundable application fee, payable by major credit card only.",
       "url": "https://steinhardt.nyu.edu/degree/phd-statistics-and-computational-social-science/how-apply"
     },
     "gre_general": {
@@ -72,6 +73,12 @@
           "url": "https://steinhardt.nyu.edu/admissions/how-apply/graduate-students/testing-requirements"
         }
       ]
+    },
+    "fee_waiver": {
+      "code": "Available",
+      "value": "NYU Steinhardt provides graduate application fee waivers to candidates for whom the fee poses a financial hardship (as well as Fulbright and other listed groups).",
+      "quote": "Graduate application fee waivers are provided for the following groups of candidates: | Those for whom the application fee poses a financial hardship",
+      "url": "https://steinhardt.nyu.edu/admissions/how-apply/graduate-students/application-fee-waivers"
     }
   },
   "notes": "Steinhardt is a separate school with its own application, so its fee and English rules are overrides. Field mapped to statistics by its title; the program is in a social-science school."

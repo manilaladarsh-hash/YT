@@ -5,12 +5,12 @@
   "also_fields": [],
   "department": "Department of Physics",
   "program_page": "https://cosam.auburn.edu/physics/students/grad/how-to-apply.php",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The department page could not be fetched, so this is not stated here.",
-      "quote": "",
+      "code": "2027-01-15",
+      "value": "Full application deadline for full consideration is January 15, 2027 (an optional free pre-application was due December 1, 2026).",
+      "quote": "Full application deadline for full consideration: Jan. 15, 2027",
       "url": "https://cosam.auburn.edu/physics/students/grad/how-to-apply.php"
     },
     "gre_subject": {
@@ -20,21 +20,21 @@
       "url": "https://cosam.auburn.edu/physics/students/grad/how-to-apply.php"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The department page could not be fetched, so this is not stated here.",
-      "quote": "",
+      "code": "Not required",
+      "value": "No prior supervisor agreement is required; admission is by formal committee review, and applicants may identify faculty of interest in their statement if relevant.",
+      "quote": "A full application and formal review are required for an admission decision. | Should I identify potential research advisors? | Explore the department's research areas and faculty before applying. Describe your research interests in your statement and identify faculty whose work interests you, if relevant.",
       "url": "https://cosam.auburn.edu/physics/students/grad/how-to-apply.php"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The department page could not be fetched, so this is not stated here.",
-      "quote": "",
+      "code": "Guaranteed",
+      "value": "All physics graduate students receive financial support through teaching or research assistantships including a stipend and tuition support.",
+      "quote": "All physics graduate students receive support through either teaching or research assistantships. These appointments include a stipend and tuition support.",
       "url": "https://cosam.auburn.edu/physics/students/grad/how-to-apply.php"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The department page could not be fetched, so this is not stated here.",
-      "quote": "",
+      "code": "Direct from bachelor's",
+      "value": "Applicants with a bachelor's degree (or equivalent) in physics or a closely related field may apply directly to the PhD program.",
+      "quote": "The Department of Physics welcomes applications from students with a bachelor's degree, or its equivalent, in physics or a closely related field and a strong foundation in physics and mathematics.",
       "url": "https://cosam.auburn.edu/physics/students/grad/how-to-apply.php"
     },
     "gre_general": {
@@ -44,5 +44,5 @@
       "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
     }
   },
-  "notes": "Department page blocked (TLS verification fails through the proxy), so deadline, subject GRE, supervisor, funding and entry route are not stated. The GRE value is from the Graduate School waiver list."
+  "notes": "International applicants must submit GRE General Test scores (waived for domestic applicants). The Physics GRE Subject Test is not mentioned on the department pages, so gre_subject remains Not stated."
 }

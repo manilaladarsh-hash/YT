@@ -4,14 +4,15 @@
   "field": "biology",
   "also_fields": [],
   "department": "Department of Biological Sciences",
-  "program_page": "https://cosam.auburn.edu/biology/index.php",
-  "checked": "2026-10-29",
+  "program_page": "https://cosam.auburn.edu/biology/students/grad/how-to-apply.php",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The department page could not be fetched, so this is not stated here.",
-      "quote": "",
-      "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
+      "code": "2027-02-01",
+      "value": "Apply by February 1 for Fall admission with a guaranteed Graduate Teaching Assistantship offer; international applicants may apply up to 90 days before term start, but GTA support is not guaranteed after February 1.",
+      "quote": "The application deadline for fall semester admission with a guaranteed Graduate Teaching Assistantship offer is Feb. 1. | International students may apply up to 90 days before the start of the semester; however, Graduate Teaching Assistantship support is not guaranteed after the Feb. 1 deadline.",
+      "url": "https://cosam.auburn.edu/biology/students/grad/how-to-apply.php",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -20,22 +21,28 @@
       "url": "https://www.ets.org/gre/test-takers/subject-tests/scores.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The department page could not be fetched, so this is not stated here.",
-      "quote": "",
-      "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
+      "code": "Recommended",
+      "value": "Prospective students are encouraged to review faculty research areas and contact potential faculty advisors before applying.",
+      "quote": "Before applying, prospective students are encouraged to review faculty research areas and contact potential faculty advisors whose work aligns with their interests.",
+      "url": "https://cosam.auburn.edu/biology/students/grad/how-to-apply.php"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The department page could not be fetched, so this is not stated here.",
-      "quote": "",
-      "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
+      "code": "Guaranteed",
+      "value": "Fall applicants admitted by the February 1 deadline receive a guaranteed Graduate Teaching Assistantship offer; assistantships typically provide a stipend and tuition assistance.",
+      "quote": "The application deadline for fall semester admission with a guaranteed Graduate Teaching Assistantship offer is Feb. 1.",
+      "url": "https://cosam.auburn.edu/biology/students/grad/how-to-apply.php",
+      "also": [
+        {
+          "quote": "Many graduate students in the department receive financial support through teaching assistantships or research assistantships. These appointments typically provide stipend support and tuition assistance",
+          "url": "https://cosam.auburn.edu/biology/students/grad/index.php"
+        }
+      ]
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The department page could not be fetched, so this is not stated here.",
-      "quote": "",
-      "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
+      "code": "Direct from bachelor's",
+      "value": "Candidates for MS and PhD degrees enter with an undergraduate degree in an appropriate area with adequate training in biology, chemistry, physics and mathematics.",
+      "quote": "The Department of Biological Sciences offers graduate training leading to the MS and PhD degrees in biological sciences | Candidates for advanced degrees should have an undergraduate degree in an appropriate area from an accredited institution, with adequate training in biology, chemistry, physics and mathematics.",
+      "url": "https://bulletin.auburn.edu/thegraduateschool/graduatedegreesoffered/biologicalsciencesmsphd_major/biologicalsciencesmsphd_major.pdf"
     },
     "gre_general": {
       "code": "Not required",
@@ -44,5 +51,5 @@
       "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
     }
   },
-  "notes": "Department pages (cosam.auburn.edu, eng.auburn.edu) fail TLS verification through the proxy, so deadline, subject GRE, supervisor, funding and entry route are not stated. The GRE rule is from the Graduate School waiver list."
+  "notes": "Department how-to-apply page also states Biological Sciences does not require or accept GRE scores."
 }

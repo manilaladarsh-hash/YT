@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Biostatistics (School of Public Health)",
   "program_page": "https://catalog.uab.edu/graduate/schoolofpublichealth/biostatistics/",
-  "checked": "2026-10-29",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -21,16 +21,16 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "gre_general": {
-      "code": "Not stated",
-      "value": "The School's table lists GRE under entrance tests but gives no rule for it; its only link goes to the School's application page.",
-      "quote": "",
-      "url": "https://catalog.uab.edu/graduate/schoolofpublichealth/biostatistics/"
+      "code": "Not required",
+      "value": "Within the School of Public Health, the GRE is required only for four DrPH programs and is not required for the PhD in Biostatistics.",
+      "quote": "Applying to a Doctoral degree? | The GRE: The GRE is required for only the following doctoral programs: | DrPH in Health Policy and Organization | DrPH in Maternal and Child Health Policy | DrPH in Outcomes Research | DrPH in Preparedness Leadership",
+      "url": "https://www.uab.edu/soph/home/apply/graduate"
     },
     "toefl_min": {
-      "code": "Not stated",
-      "value": "The School requires TOEFL from international applicants whose native language is not English, but the page gives no minimum score.",
-      "quote": "TOEFL is required for international applicants whose native language is not English.",
-      "url": "https://catalog.uab.edu/graduate/schoolofpublichealth/biostatistics/"
+      "code": "80",
+      "value": "The School of Public Health requires a minimum TOEFL score of 80 (or IELTS 6.5 / Duolingo 120) for international applicants.",
+      "quote": "English proficiency test score: International applicants must submit an English proficiency test score, with a minimum score of 80 for TOEFL, 6.5 for IELTS, or 120 for Duolingo.",
+      "url": "https://www.uab.edu/soph/home/apply/graduate"
     },
     "supervisor": {
       "code": "Not stated",
@@ -51,6 +51,6 @@
       "url": "https://catalog.uab.edu/graduate/schoolofpublichealth/biostatistics/"
     }
   },
-  "notes": "Admission runs through the School of Public Health's own application (www.uab.edu/soph/home/apply/graduate, not fetched), so the School's TOEFL rule is an override. The entry term is not labelled in the deadline table; December 1 is the doctoral priority date.",
+  "notes": "School of Public Health PhD applications are submitted via the UAB Graduate School. SOPH graduate admissions page specifies TOEFL 80 / IELTS 6.5 / Duolingo 120 and lists GRE as required only for four DrPH tracks.",
   "name": "PhD in Biostatistics"
 }

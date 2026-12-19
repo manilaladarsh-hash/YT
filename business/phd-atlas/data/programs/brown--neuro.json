@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Neuroscience",
   "program_page": "https://graduateprograms.brown.edu/graduate-program/biomed-neuroscience-phd",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -26,10 +26,16 @@
       "url": "https://graduateprograms.brown.edu/graduate-program/biomed-neuroscience-phd"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated on the pages checked",
-      "quote": "",
-      "url": "https://graduateprograms.brown.edu/graduate-program/biomed-neuroscience-phd"
+      "code": "Not required",
+      "value": "Two first-year lab rotations required; thesis advisor selected prior to second year",
+      "quote": "Students are usually required to complete two lab rotations in their first year.",
+      "url": "https://neuroscience-gp.brown.edu/prospective-students/frequently-asked-questions",
+      "also": [
+        {
+          "quote": "Typically, graduate students select their Thesis Advisor prior to the start of their second year of study.",
+          "url": "https://neuroscience-gp.brown.edu/prospective-students/frequently-asked-questions"
+        }
+      ]
     },
     "funding": {
       "code": "Guaranteed",

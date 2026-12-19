@@ -8,7 +8,7 @@
   ],
   "department": "Graduate Division of Biological and Biomedical Sciences (GDBBS)",
   "program_page": "https://biomed.emory.edu/admissions/apply.html",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -35,10 +35,10 @@
       "url": "https://biomed.emory.edu/admissions/apply.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The GDBBS apply page does not say whether a supervisor must agree before admission.",
-      "quote": "",
-      "url": "https://biomed.emory.edu/admissions/apply.html"
+      "code": "Not required",
+      "value": "Applicants do not need to contact or secure a faculty advisor before applying; all GDBBS students complete three laboratory rotations before affiliating with a faculty mentor.",
+      "quote": "You do not need to contact faculty since all students perform three rotations prior to affiliating with a faculty member. You do not need to know whom you want to work with prior to applying, but if you are interested in certain professors you can list that information in your statement of purpose.",
+      "url": "https://biomed.emory.edu/admissions/factsfaq.html"
     },
     "funding": {
       "code": "Guaranteed",
@@ -47,10 +47,16 @@
       "url": "https://biomed.emory.edu/admissions/apply.html"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The GDBBS page does not say whether a bachelor's or master's is needed.",
-      "quote": "",
-      "url": "https://biomed.emory.edu/admissions/apply.html"
+      "code": "Direct from bachelor's",
+      "value": "A bachelor's degree is the minimum degree required to enroll; a master's degree is not required.",
+      "quote": "The minimum requirement to enroll is receipt of a bachelor's degree.",
+      "url": "https://biomed.emory.edu/admissions/factsfaq.html"
+    },
+    "english_waiver": {
+      "code": "Conditional",
+      "value": "GDBBS waives the TOEFL/IELTS for degrees from institutions outside the U.S. where English is the language of instruction, provided the applicant emails the program confirming English-medium instruction.",
+      "quote": "If you received your education outside of the US but from an institution where English is the language of instruction, we will waive the TOEFL requirement. In such cases, the applicant has to send Kathy Smith (Kathy.Smith@emory.edu) an email stating that their school's language of instruction is English.",
+      "url": "https://biomed.emory.edu/admissions/factsfaq.html"
     }
   },
   "notes": "Umbrella for eight PhD programmes (Biochemistry Cell and Developmental Biology, Cancer Biology, Genetics and Molecular Biology, Immunology and Molecular Pathogenesis, Microbiology and Molecular Genetics, Molecular and Systems Pharmacology, Neuroscience, Population Biology Ecology and Evolution). Neuroscience program page has no admissions rules; it is covered here as also_fields. The page warns that some programmes add their own requirements."

@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Statistics",
   "program_page": "https://stat.as.uky.edu/ms-phd/admissions",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-02-01",
@@ -21,22 +21,28 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The admissions page does not state whether a faculty agreement is needed before admission.",
-      "quote": "",
-      "url": "https://stat.as.uky.edu/ms-phd/admissions"
+      "code": "Not required",
+      "value": "No advisor agreement is required prior to admission; enrolled students may choose their advisor at any time.",
+      "quote": "A student can choose their advisor at any time.",
+      "url": "https://stat.as.uky.edu/ms-phd/program-descriptions"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The page lists stipends and fellowships but does not say all admitted students are funded.",
-      "quote": "",
-      "url": "https://stat.as.uky.edu/ms-phd/admissions"
+      "code": "Typical",
+      "value": "Almost all MS and PhD students in Statistics are supported as teaching or research assistants with full resident/non-resident tuition scholarship, living stipend, and health insurance (5 years for PhD).",
+      "quote": "Almost all M.S. and Ph.D. students are supported as teaching or research assistants by the Dr. Bing Zhang Department of Statistics. These assistantships include a full (in-state and out-of-state) tuition scholarship and provide a living stipend as well as health insurance.",
+      "url": "https://stat.as.uky.edu/scholarships"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The page does not say whether a master's degree is needed.",
-      "quote": "",
-      "url": "https://stat.as.uky.edu/ms-phd/admissions"
+      "code": "Direct from bachelor's",
+      "value": "Students enter directly from a bachelor's degree under the Graduate School's bachelor's requirement and complete two MS years as part of the five-year PhD path.",
+      "quote": "Five years of funding includes two years for the M.S. degree before fully entering the Ph.D. program",
+      "url": "https://stat.as.uky.edu/scholarships",
+      "also": [
+        {
+          "quote": "Awarded Bachelor's degree from a fully accredited U.S. institution or recognized foreign institution.",
+          "url": "https://gradschool.uky.edu/admissions"
+        }
+      ]
     },
     "gre_general": {
       "code": "Optional",

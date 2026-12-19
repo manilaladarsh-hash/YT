@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Ecology and Environmental Sciences Program",
   "program_page": "https://gradcatalog.umaine.edu/preview_program.php?catoid=41&poid=5248&returnto=1015",
-  "checked": "2026-10-29",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-15",
@@ -21,10 +21,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated on catalog program page.",
-      "quote": "",
-      "url": "https://gradcatalog.umaine.edu/preview_program.php?catoid=41&poid=5248&returnto=1015"
+      "code": "Required",
+      "value": "No students are admitted to the Ecology and Environmental Sciences PhD without the prior commitment of a faculty mentor.",
+      "quote": "This is a critical step in the admissions process because no students are admitted to the program without the prior commitment of a faculty mentor. | We will verify that an EES faculty has agreed to be your advisor.",
+      "url": "https://umaine.edu/ecologyandenvironmentalsciences/academics/graduate/application-process/"
     },
     "funding": {
       "code": "Typical",
@@ -37,6 +37,12 @@
       "value": "Consideration for admission to the Graduate School will be given to applicants holding a bachelor’s degree from an accredited institution, or the equivalent.",
       "quote": "Consideration for admission to the Graduate School will be given to applicants holding a bachelor’s degree from an accredited institution, or the equivalent.",
       "url": "https://gradcatalog.umaine.edu/content.php?catoid=41&navoid=1009"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "Applicants to the Ecology and Environmental Sciences PhD are not required to submit GRE scores.",
+      "quote": "Applicants are not required to submit GRE scores.",
+      "url": "https://umaine.edu/ecologyandenvironmentalsciences/academics/graduate/application-process/"
     }
   },
   "notes": ""

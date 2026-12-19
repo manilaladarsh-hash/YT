@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "School of Earth and Climate Sciences",
   "program_page": "https://gradcatalog.umaine.edu/preview_program.php?catoid=41&poid=5247&returnto=1015",
-  "checked": "2026-10-29",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-15",
@@ -22,10 +22,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated on catalog program page.",
-      "quote": "",
-      "url": "https://gradcatalog.umaine.edu/preview_program.php?catoid=41&poid=5247&returnto=1015"
+      "code": "Required",
+      "value": "Admission to the Earth and Climate Sciences PhD is contingent on identifying a faculty advisor and funding plan; contacting potential advisors before applying is critical.",
+      "quote": "Admission to our program is contingent upon identifying an advisor and having a financial plan in place to fund the student and the research. Therefore, it is critical that prospective students contact potential advisors before submitting an application.",
+      "url": "https://umaine.edu/earthclimate/academics/graduate/"
     },
     "funding": {
       "code": "Typical",
@@ -38,6 +38,12 @@
       "value": "The PhD requires the completion of at least 15 credits of coursework beyond a master’s degree, and 33 credits if entering with a bachelor’s degree.",
       "quote": "The PhD requires the completion of at least 15 credits of coursework beyond a master’s degree, and 33 credits if entering with a bachelor’s degree; all PhD students must take at least 9 thesis credits.",
       "url": "https://gradcatalog.umaine.edu/preview_program.php?catoid=41&poid=5247&returnto=1015"
+    },
+    "gre_general": {
+      "code": "Not considered",
+      "value": "The School of Earth and Climate Sciences does not consider GRE scores in admissions decisions.",
+      "quote": "The School has no formal minimum GPA requirement, nor do we consider the GRE in our admissions decisions.",
+      "url": "https://umaine.edu/earthclimate/graduate-program-requirements/"
     }
   },
   "notes": ""

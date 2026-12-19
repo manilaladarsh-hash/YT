@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Mechanical Engineering",
   "program_page": "https://me.stonybrook.edu/admissions/graduate.php",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-02-15",
@@ -20,22 +20,28 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated; the department admissions page could not be fetched",
-      "quote": "",
-      "url": "https://graduateadmissions.stonybrook.edu/portal/deadline_dates"
+      "code": "Not required",
+      "value": "Securing a faculty advisor prior to admission is not mandatory, though applicants are encouraged to review faculty labs aligning with their interests.",
+      "quote": "It is not mandatory to secure a faculty advisor prior to admission; however, students are encouraged to review faculty and labs whose research interests align with their",
+      "url": "https://www.stonybrook.edu/mechanical-engineering/academics/Graduate/prospective-graduate-students.html"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Not stated; the department admissions page could not be fetched",
-      "quote": "",
-      "url": "https://graduateadmissions.stonybrook.edu/portal/deadline_dates"
+      "code": "Competitive",
+      "value": "Full-time PhD students are considered for TA/RA/GA appointments and fellowships covering stipend, full tuition, and fees (priority deadline January 1).",
+      "quote": "Funding is provided for full-time PhD students on TA/RA/GA appointments or fellowships, which may cover a stipend, full tuition, and additional university fees.",
+      "url": "https://www.stonybrook.edu/mechanical-engineering/academics/Graduate/prospective-graduate-students.html"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "Not stated; the department admissions page could not be fetched",
-      "quote": "",
-      "url": "https://graduateadmissions.stonybrook.edu/portal/deadline_dates"
+      "code": "Direct from bachelor's",
+      "value": "Requires a bachelor's degree in mechanical engineering or a closely related field; PhD students may earn an MS along the way.",
+      "quote": "For admission to the M.S. and Ph.D. programs in Mechanical Engineering the following are required: A bachelor’s degree in mechanical engineering, or a closely related field.",
+      "url": "https://catalog.stonybrook.edu/preview_program.php?catoid=12&poid=1722&print"
+    },
+    "gre_general": {
+      "code": "Required",
+      "value": "Required for applicants from a foreign country (not required for applicants who hold or will earn a bachelor's degree from a U.S. college or university; case-by-case waivers may be approved).",
+      "quote": "Applicants who will or have earned a bachelor's degree from a U.S. college or university are not required to take the GRE. However, applicants from a foreign country must submit their GRE scores. Waivers for the GRE can be approved on a case by case basis.",
+      "url": "https://www.stonybrook.edu/mechanical-engineering/academics/Graduate/prospective-graduate-students.html"
     }
   },
   "notes": "Department site me.stonybrook.edu returned 502; only the Graduate School deadline table was available."

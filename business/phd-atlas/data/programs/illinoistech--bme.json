@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Biomedical Engineering",
   "program_page": "https://catalog.iit.edu/graduate/colleges/engineering/bme/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-31",
@@ -39,10 +39,16 @@
       "url": "https://www.iit.edu/admissions-aid/graduate-admission/admission-dates-and-deadlines"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The BME catalog does not say whether a bachelor's or master's is needed for the PhD.",
-      "quote": "",
-      "url": "https://catalog.iit.edu/graduate/colleges/engineering/bme/"
+      "code": "Direct from bachelor's",
+      "value": "Illinois Tech degree-seeking graduate admission requires an undergraduate degree from an accredited institution; the BME PhD requires 72 credits and allows students with an M.S. to petition to transfer up to 32 credits.",
+      "quote": "A degree-seeking student holds an undergraduate degree from an accredited institution, has applied for admission to a degree-granting program (master or doctoral level), has been admitted by an academic unit in a specific degree program",
+      "url": "https://catalog.iit.edu/graduate/graduate-admission/",
+      "also": [
+        {
+          "quote": "A minimum of 72 credit hours is required for the Ph.D. in Biomedical Engineering. Students who have received an M.S. degree from another university may petition for transfer of up to 32 credit hours applicable toward the Ph.D. degree.",
+          "url": "https://catalog.iit.edu/graduate/colleges/engineering/bme/phd-biomedical-engineering/"
+        }
+      ]
     }
   },
   "notes": "The department catalog states no TOEFL or IELTS rule, so the university's English minimums apply."

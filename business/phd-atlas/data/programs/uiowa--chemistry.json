@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Chemistry",
   "program_page": "https://grad.admissions.uiowa.edu/academics/chemistry-ms-or-phd",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "notes": "Chemistry (MS, PhD)",
   "fields": {
     "deadline": {
@@ -21,22 +21,34 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Advisor contact prior to admission not specified.",
-      "quote": "",
-      "url": "https://grad.admissions.uiowa.edu/academics/chemistry-ms-or-phd"
+      "code": "Not required",
+      "value": "Each Chemistry graduate student chooses a research advisor during their first semester in residence after interviewing faculty.",
+      "quote": "Each graduate student must choose a research advisor during the first semester in residence and students typically begin research before the second semester.",
+      "url": "https://chem.uiowa.edu/graduate"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Funding details not stated on academics profile.",
-      "quote": "",
-      "url": "https://grad.admissions.uiowa.edu/academics/chemistry-ms-or-phd"
+      "code": "Guaranteed",
+      "value": "The Department of Chemistry offers TA, RA, or fellowship support to all qualified graduate students for their full tenure in the program (with TA stipend supporting I-20 issuance for admitted international applicants).",
+      "quote": "The Department of Chemistry offers teaching assistantships, research assistantships, fellowships, or a combination of these to all qualified graduate students for their full tenure in the program.",
+      "url": "https://chem.uiowa.edu/graduate/funding",
+      "also": [
+        {
+          "quote": "If you are offered admission to our graduate program, the Department of Chemistry will provide the Office of Admissions with your teaching assistantship stipend which will be sufficient for issuance of the Certificate of Eligibility (I-20).",
+          "url": "https://chem.uiowa.edu/graduate"
+        }
+      ]
     },
     "entry_route": {
       "code": "Direct from bachelor's",
       "value": "Bachelor's degree with a major in chemistry or a related field.",
       "quote": "Applicants for graduate admission should have a bachelor's degree with a major in chemistry or a related field, preferably with a grade-point average of 3.00 or higher.",
       "url": "https://catalog.registrar.uiowa.edu/liberal-arts-sciences/chemistry/chemistry-phd/"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "The Department of Chemistry does not require the GRE General or Subject test for admission.",
+      "quote": "Is the GRE required for admission? | No. The Department of Chemistry does not require the GRE or the GRE subject test for admission.",
+      "url": "https://chem.uiowa.edu/graduate"
     }
   }
 }

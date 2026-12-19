@@ -5,13 +5,19 @@
   "also_fields": [],
   "department": "Debye Institute for Nanomaterials Science (Graduate School of Natural Sciences)",
   "program_page": "https://www.uu.nl/en/organisation/graduate-school-of-natural-sciences",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The Debye nanomaterials vacancy page was unreachable (404), so no deadline is quoted.",
-      "quote": "",
-      "url": "https://www.uu.nl/en/organisation/phd-programmes/starting-a-phd-track/phd-vacancies"
+      "code": "Per position",
+      "value": "No central deadline: apply to open salaried PhD vacancies posted on Utrecht University's PhD vacancies page, or contact the Graduate School for scholarship/external opportunities.",
+      "quote": "You can apply for one of our vacancies, or contact the Graduate School to inquire about other opportunities.",
+      "url": "https://www.uu.nl/en/organisation/phd-programmes/starting-a-phd-track/types-of-phd-positions",
+      "also": [
+        {
+          "quote": "Here you can find all listings of available PhD positions at Utrecht University.",
+          "url": "https://www.uu.nl/en/organisation/phd-programmes/starting-a-phd-track/phd-vacancies"
+        }
+      ]
     },
     "gre_subject": {
       "code": "No subject test",
@@ -26,10 +32,16 @@
       "url": "https://www.uu.nl/en/organisation/graduate-school-of-natural-sciences"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "No funding statement for nanomaterials PhD candidates is on the pages fetched.",
-      "quote": "",
-      "url": "https://www.uu.nl/en/organisation/graduate-school-of-natural-sciences"
+      "code": "Typical",
+      "value": "Regular PhD candidates in Utrecht University's Graduate School of Natural Sciences are employed by the university on four-year salaried tracks under the Dutch Universities collective labour agreement (scholarship and external tracks also exist).",
+      "quote": "The information on this website applies to regular PhD candidates, with a four-year track, who are employed by the university.",
+      "url": "https://www.uu.nl/en/organisation/graduate-school-of-natural-sciences/phd/phd-candidates",
+      "also": [
+        {
+          "quote": "At Utrecht University, PhDs do not pay an admission fee and are often appointed as employees.",
+          "url": "https://www.uu.nl/en/organisation/cultural-anthropology/research/admission-as-phd"
+        }
+      ]
     },
     "entry_route": {
       "code": "Master's usually required",

@@ -4,7 +4,7 @@
   "country": "Switzerland",
   "region": "Basel",
   "grad_page": "https://www.unibas.ch/en/Studies/Before-My-Studies/Application-Admission/Application/Doctoral-Studies.html",
-  "checked": "2026-10-29",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
       "code": "100 CHF",
@@ -19,10 +19,16 @@
       ]
     },
     "fee_waiver": {
-      "code": "Not stated",
-      "value": "No application-fee waiver appears on the doctoral application pages checked.",
-      "quote": "",
-      "url": "https://www.unibas.ch/en/Studies/Before-My-Studies/Application-Admission/Application/Doctoral-Studies.html"
+      "code": "None",
+      "value": "The CHF 100 application fee is mandatory for every online doctorate application (including co-tutelle candidates) and cannot be submitted unpaid, reimbursed, or credited; statutory fee waivers apply only to semester tuition fees.",
+      "quote": "Prospective students cannot submit their ap- plication until the application fee has been paid. The application fee will not be reimbursed or credited.",
+      "url": "https://www.unibas.ch/dam/jcr:5691df3b-d909-41c7-a0e3-be583a68f883/Information_sheet_Cashless_fee_payment.2018-10-12-10-27-35.pdf",
+      "also": [
+        {
+          "quote": "At present the application fee amounts to CHF 100.-. This fee must be paid to the University of Basel in any case.",
+          "url": "https://www.unibas.ch/dam/jcr:a3ad0751-af08-4c4a-942b-9f686cdc7e48/Doctoral_Studies_at_the_Faculties_FS27.289227038ce2f687daa49678b39ca819.pdf"
+        }
+      ]
     },
     "gre_general": {
       "code": "Not stated",

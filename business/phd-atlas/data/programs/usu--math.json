@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Mathematics and Statistics",
   "program_page": "https://artsci.usu.edu/math-stats/graduates/apply",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-15",
@@ -33,16 +33,22 @@
       "url": "https://artsci.usu.edu/math-stats/graduates/apply"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The page asks for three recommendation letters but does not say a faculty member must agree before admission.",
-      "quote": "",
-      "url": "https://artsci.usu.edu/math-stats/graduates/apply"
+      "code": "Not required",
+      "value": "No research advisor is required before admission; each newly accepted student is automatically assigned a course advisor until they select a permanent research advisor.",
+      "quote": "Each new graduate student is automatically assigned a course advisor upon acceptance into the program, who is the graduate committee member in the student’s field of study. The course advisor will advise the student on the coursework and other program related issues until the student finds the permanent research advisor.",
+      "url": "https://artsci.usu.edu/math-stats/files/graduate-handbook.pdf"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Offers of financial support are made in March, but the page does not say most or all admitted students are funded.",
-      "quote": "",
-      "url": "https://artsci.usu.edu/math-stats/graduates/apply"
+      "code": "Typical",
+      "value": "Most qualified MS and PhD students in Mathematics and Statistics receive teaching or research assistantships providing a 9-month stipend ($21,500 for incoming PhD TAs), full tuition waiver, and subsidized health insurance.",
+      "quote": "Most qualified MS and PhD students receive assistantships.",
+      "url": "https://artsci.usu.edu/math-stats/graduates/financial-aid",
+      "also": [
+        {
+          "quote": "Most Math & Stat students are supported by Teaching Assistantships (TAs).",
+          "url": "https://artsci.usu.edu/math-stats/files/graduate-handbook.pdf"
+        }
+      ]
     },
     "entry_route": {
       "code": "Either",

@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Chemistry",
   "program_page": "https://chem.uic.edu/graduate-studies/",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "notes": "Chemistry Ph.D.",
   "fields": {
     "deadline": {
@@ -15,10 +15,10 @@
       "url": "https://chem.uic.edu/graduate-studies/"
     },
     "gre_subject": {
-      "code": "Not stated",
-      "value": "GRE Subject requirement not stated on graduate studies page.",
-      "quote": "",
-      "url": "https://chem.uic.edu/graduate-studies/"
+      "code": "No subject test",
+      "value": "ETS discontinued the GRE Chemistry Subject Test in May 2023",
+      "quote": "The GRE Chemistry Test was discontinued in May 2023.",
+      "url": "https://www.ets.org/gre/test-takers/subject-tests/scores.html"
     },
     "supervisor": {
       "code": "Not stated",
@@ -37,6 +37,18 @@
       "value": "An MS degree is not a prerequisite; students are encouraged to enter immediately after their undergraduate studies.",
       "quote": "Students seeking a PhD degree are encouraged to enter this program immediately after completion of their undergraduate studies. The MS degree is not a prerequisite to the PhD degree in Chemistry.",
       "url": "https://catalog.uic.edu/gcat/colleges-schools/liberal-arts-sciences/chem/phd/"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "No standardized tests (GRE) required (UIC Graduate Catalog)",
+      "quote": "Tests Required None.",
+      "url": "https://catalog.uic.edu/gcat/colleges-schools/liberal-arts-sciences/chem/phd/",
+      "also": [
+        {
+          "quote": "Program requirements may include (but are not limited to) items such as: GRE scores - use our Institutional Code 1851 to report your results",
+          "url": "https://admissions.uic.edu/graduate-professional/requirements-deadlines/international-requirements"
+        }
+      ]
     }
   }
 }

@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Biomedical Engineering",
   "program_page": "https://e-catalogue.jhu.edu/engineering/full-time-residential-programs/degree-programs/biomedical-engineering/biomedical-engineering-phd/",
-  "checked": "2026-10-24",
+  "checked": "2026-12-17",
   "fields": {
     "funding": {
       "code": "Guaranteed",
@@ -26,9 +26,9 @@
       "url": "https://e-catalogue.jhu.edu/engineering/full-time-residential-programs/degree-programs/biomedical-engineering/biomedical-engineering-phd/"
     },
     "gre_general": {
-      "code": "Not stated",
-      "value": "Set by the School of Medicine and BME; the BME application page was blocked, so the Krieger GRE rule is not shown.",
-      "quote": "",
+      "code": "Optional",
+      "value": "GRE scores are optional",
+      "quote": "GRE scores (optional) — Read more about our application requirements and GRE policy on our application page.",
       "url": "https://e-catalogue.jhu.edu/engineering/full-time-residential-programs/degree-programs/biomedical-engineering/biomedical-engineering-phd/"
     },
     "toefl_min": {
@@ -44,9 +44,9 @@
       "url": "https://e-catalogue.jhu.edu/engineering/full-time-residential-programs/degree-programs/biomedical-engineering/biomedical-engineering-phd/"
     },
     "english_waiver": {
-      "code": "Not stated",
-      "value": "Set by the School of Medicine and BME; the BME application page was blocked, so the Krieger English waiver rule is not shown.",
-      "quote": "",
+      "code": "Yes",
+      "value": "TOEFL waived for applicants who completed their degree at an institution where English is the primary language of instruction",
+      "quote": "TOEFL scores — Required for international students only. The TOEFL requirement is waived for applicants who completed their degree at an institution where English is the primary language of instruction.",
       "url": "https://e-catalogue.jhu.edu/engineering/full-time-residential-programs/degree-programs/biomedical-engineering/biomedical-engineering-phd/"
     },
     "gre_subject": {
@@ -56,22 +56,28 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The pages checked do not state the supervisor rule.",
-      "quote": "",
-      "url": "https://e-catalogue.jhu.edu/engineering/full-time-residential-programs/degree-programs/biomedical-engineering/biomedical-engineering-phd/"
+      "code": "Not required",
+      "value": "Committee review by focus area; offers both rotation track (up to 3 Year 1 rotations) and direct-match track",
+      "quote": "The BME Ph.D. program extends two types of offers: rotation offers and direct-match offers.",
+      "url": "https://e-catalogue.jhu.edu/engineering/full-time-residential-programs/degree-programs/biomedical-engineering/biomedical-engineering-phd/",
+      "also": [
+        {
+          "quote": "Students who enter the program with a rotation offer may complete up to three lab rotations during Year 1.",
+          "url": "https://e-catalogue.jhu.edu/engineering/full-time-residential-programs/degree-programs/biomedical-engineering/biomedical-engineering-phd/"
+        }
+      ]
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The pages checked do not state the entry route.",
-      "quote": "",
+      "code": "Direct from bachelor's",
+      "value": "B.A. or B.S. degree required; master's degree not required",
+      "quote": "Each applicant must have received a B.A. or B.S. degree (or equivalent) prior to matriculation. A Master's degree is not required for admission to this program.",
       "url": "https://e-catalogue.jhu.edu/engineering/full-time-residential-programs/degree-programs/biomedical-engineering/biomedical-engineering-phd/"
     },
     "deadline": {
-      "code": "Not stated",
-      "value": "The pages checked do not state the deadline.",
-      "quote": "",
-      "url": "https://e-catalogue.jhu.edu/engineering/full-time-residential-programs/degree-programs/biomedical-engineering/biomedical-engineering-phd/"
+      "code": "2026-12-03",
+      "value": "December 3, 2026 (Fall 2027, JHU School of Medicine)",
+      "quote": "Biomedical Engineering (PhD) Pathobiology (PhD) September 8, 2026 December 3, 2026",
+      "url": "https://www.hopkinsmedicine.org/som/education-programs/graduate-programs/admissions/on-campus-programs"
     }
   },
   "notes": "BME application page (bme.jhu.edu) returned 403, so deadline and tests are Not stated."

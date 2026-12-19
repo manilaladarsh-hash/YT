@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Physics",
   "program_page": "https://catalog.uta.edu/science/physics/graduate/applied-physics-phd/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "entry_route": {
       "code": "Direct from bachelor's",
@@ -38,16 +38,17 @@
       ]
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The page gives no supervisor rule for admission.",
-      "quote": "",
-      "url": "https://catalog.uta.edu/science/physics/graduate/applied-physics-phd/"
+      "code": "Recommended",
+      "value": "Advisable to contact professors in areas of interest beforehand; final Ph.D. admission decisions are made by the Physics Graduate Admissions Committee.",
+      "quote": "all admission decisions for the Ph.D. in Physics are made by the Physics Graduate Admissions Committee | It is also advisable to contact professors in areas of interest to find out if they expect to have an opening for a graduate student",
+      "url": "https://www.uta.edu/academics/schools-colleges/science/departments/physics/degree-programs/graduate"
     },
     "deadline": {
-      "code": "Not stated",
-      "value": "The page gives no application deadline.",
-      "quote": "",
-      "url": "https://catalog.uta.edu/science/physics/graduate/applied-physics-phd/"
+      "code": "2027-02-01",
+      "value": "UTA Graduate Admissions lists February 1 as the Doctoral Application Priority Date for Fall (some departments set earlier dates for funding or admission).",
+      "quote": "Doctoral Application Priority Dates | Fall: February 1",
+      "url": "https://www.uta.edu/admissions/apply/graduate",
+      "inferred": "year"
     }
   },
   "notes": "The catalog lists no astronomy PhD, so astronomy has no record. The physics PhD is titled 'Physics and Applied Physics'.",

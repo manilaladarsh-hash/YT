@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Statistics & Data Science, Dietrich College",
   "program_page": "https://www.cmu.edu/dietrich/statistics-datascience/academics/phd/application-process.html",
-  "checked": "2026-10-29",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -57,10 +57,10 @@
       "url": "https://www.cmu.edu/dietrich/statistics-datascience/academics/phd/application-process.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The page does not say when or whether an advisor must be agreed.",
-      "quote": "",
-      "url": "https://www.cmu.edu/dietrich/statistics-datascience/academics/phd/application-process.html"
+      "code": "Not required",
+      "value": "First-year PhD students are advised by the PhD Program Director(s) and select a dissertation advisor by Spring of the second year.",
+      "quote": "New graduate students will be advised by the Director(s) of the Ph.D. Program | Reading and research leading toward the selection of a Ph.D. dissertation advisor and the development of a dissertation topic begins in the Spring of the second year at the latest",
+      "url": "https://www.cmu.edu/dietrich/statistics-datascience/resources/docs/phd-grad-handbook.pdf"
     },
     "funding": {
       "code": "Guaranteed",
@@ -69,10 +69,22 @@
       "url": "https://www.cmu.edu/dietrich/statistics-datascience/academics/phd/application-process.html"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The page does not say whether a bachelor's or master's is required.",
-      "quote": "",
-      "url": "https://www.cmu.edu/dietrich/statistics-datascience/academics/phd/application-process.html"
+      "code": "Direct from bachelor's",
+      "value": "Applicants can enter directly from a bachelor's degree; many PhD students earn an M.S. in Statistics en route to the PhD.",
+      "quote": "Many of our Ph.D. students earn a Master of Science (M.S.) in Statistics on the way to achieving their ultimate degree.",
+      "url": "https://www.cmu.edu/dietrich/statistics-datascience/resources/docs/phd-grad-handbook.pdf"
+    },
+    "app_fee": {
+      "code": "90 USD",
+      "value": "The Statistics PhD application fee is $90 (plus $10 per optional joint program); need-based fee waivers are available.",
+      "quote": "Application Fees | Graduate Program in Statistics",
+      "url": "https://www.cmu.edu/dietrich/statistics-datascience/graduate/phd/application-process.html",
+      "also": [
+        {
+          "quote": "$90 | Note: Need-based fee waivers are available if these fees pose a financial hardship.",
+          "url": "https://www.cmu.edu/dietrich/statistics-datascience/graduate/phd/application-process.html"
+        }
+      ]
     }
   },
   "notes": "Joint PhD programs (Statistics/Machine Learning, Statistics/Public Policy, Statistics/EPP, Statistics/Neural Computation) are on the same page and are not separate records. The fee table is not quoted."

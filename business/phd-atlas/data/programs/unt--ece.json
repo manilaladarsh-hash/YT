@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Department of Electrical Engineering",
   "program_page": "https://catalog.unt.edu/preview_program.php?catoid=36&poid=17212",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The fetched catalog gives no electrical engineering deadline.",
-      "quote": "",
-      "url": "https://catalog.unt.edu/preview_program.php?catoid=36&poid=17212"
+      "code": "2027-03-01",
+      "value": "Apply by March 1 for full consideration for departmental fellowships and teaching assistantships for Fall; the international admission priority date is April 1 (rolling afterward).",
+      "quote": "The application deadlines for full consideration for all departmental fellowships and assistantships are: | March 1 for Fall semester. | The application priority dates for international students are April 1 for Fall semester",
+      "url": "https://engineering.unt.edu/ee/graduate/admissions.html",
+      "inferred": "year"
     },
     "gre_general": {
       "code": "Required",
@@ -32,10 +33,10 @@
       "url": "https://catalog.unt.edu/preview_program.php?catoid=36&poid=17212"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "No funding rule was on the fetched catalog page.",
-      "quote": "",
-      "url": "https://catalog.unt.edu/preview_program.php?catoid=36&poid=17212"
+      "code": "Competitive",
+      "value": "PhD students may apply separately for departmental Teaching Assistantships/Teaching Fellowships (due March 1 for Fall) or contact individual faculty regarding Research Assistantship openings.",
+      "quote": "To apply for the TA positions, please submit the TA application form | by the deadlines of March 1st for Fall semester | Teaching Fellowship is available for Ph.D. students. | You are encouraged to contact individual faculty member on the openings of research assistantships.",
+      "url": "https://engineering.unt.edu/ee/students/scholarships.html"
     },
     "entry_route": {
       "code": "Either",

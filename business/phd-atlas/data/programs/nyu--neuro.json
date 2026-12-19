@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "PhD in Neuroscience (joint NYU program: Center for Neural Science and Neuroscience Institute, Vilcek Institute)",
   "program_page": "https://med.nyu.edu/research/vilcek-institute-graduate-biomedical-sciences/phd-program/phd-neuroscience/admissions",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The page gives December 1 for admission the following Fall with no year, so it is not used.",
-      "quote": "",
-      "url": "https://med.nyu.edu/research/vilcek-institute-graduate-biomedical-sciences/phd-program/phd-neuroscience/admissions"
+      "code": "2026-12-01",
+      "value": "Application deadline is December 1 for admission the following fall (year inferred for Fall 2027).",
+      "quote": "Application Deadline: December 1 (for admission the next fall)",
+      "url": "https://med.nyu.edu/research/vilcek-institute-graduate-biomedical-sciences/phd-program/phd-neuroscience/admissions",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "Not considered",
@@ -27,8 +28,8 @@
     },
     "funding": {
       "code": "Guaranteed",
-      "value": "Every admitted student gets a competitive stipend, tuition coverage and full benefits.",
-      "quote": "Upon acceptance into the joint program in neuroscience, each student will receive a competitive stipend, tuition coverage, and full benefits.",
+      "value": "Students in the joint Neural Science PhD program receive a stipend and benefits matching NYU Grossman School of Medicine rates.",
+      "quote": "Students receive a stipend and benefits that match NYU Grossman School of Medicine rates.",
       "url": "https://med.nyu.edu/research/vilcek-institute-graduate-biomedical-sciences/phd-program/phd-neuroscience/admissions"
     },
     "entry_route": {
@@ -42,7 +43,13 @@
       "value": "GRE scores are not required and are not reviewed.",
       "quote": "GRE tests are not required. | the scores will not be reviewed or considered by the Admissions Committee.",
       "url": "https://med.nyu.edu/research/vilcek-institute-graduate-biomedical-sciences/phd-program/phd-neuroscience/admissions"
+    },
+    "fee_waiver": {
+      "code": "Limited",
+      "value": "A small number of application fee waivers are available through the Neuroscience program for international applicants who do not qualify for a GSAS fee waiver.",
+      "quote": "A small number of application fee waivers are available through our program for international applicants who do not qualify for a GSAS fee waiver.",
+      "url": "https://med.nyu.edu/research/vilcek-institute-graduate-biomedical-sciences/phd-program/phd-neuroscience/admissions"
     }
   },
-  "notes": "Shanghai track exists (not a New York program). The page lists the application deadline as December 1 with no year."
+  "notes": "Shanghai track exists (not a New York program). The page lists the application deadline as December 1 with no year. Update 2026-12-17: Neural Science states the department itself sets no minimum TOEFL or IELTS score; GSAS recommended minimums (TOEFL 100 / IELTS 7) appear as university defaults."
 }

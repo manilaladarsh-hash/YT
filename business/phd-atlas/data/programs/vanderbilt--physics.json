@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Physics and Astronomy",
   "program_page": "https://as.vanderbilt.edu/physics-astronomy/phd-physics-admissions/",
-  "checked": "2026-10-21",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -20,10 +20,10 @@
       "url": "https://as.vanderbilt.edu/physics-astronomy/phd-physics-admissions/"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated on the page checked",
-      "quote": "",
-      "url": "https://as.vanderbilt.edu/physics-astronomy/phd-physics-admissions/"
+      "code": "Not required",
+      "value": "No pre-admission advisor is required; first-year Physics PhD students explore research groups and are expected to identify a primary research advisor by the end of summer after Year 1 (formally by end of semester 3).",
+      "quote": "By the end of your third semester in the program (before the start of the Spring semester in the second | year), a student must formally establish an association with a dissertation adviser, following the | completion of most required coursework. | Students are expected to identify a primary research advisor who will supervise their thesis research no | later than the end of the summer semester following their entry into the graduate program.",
+      "url": "https://cdn.vanderbilt.edu/t2-main/as-prd/wp-content/uploads/sites/2/2026/09/PhD_Handbook_Physics-2026.pdf"
     },
     "funding": {
       "code": "Guaranteed",
@@ -32,10 +32,16 @@
       "url": "https://as.vanderbilt.edu/physics-astronomy/phd-physics-admissions/"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "Not stated on the page checked",
-      "quote": "",
-      "url": "https://as.vanderbilt.edu/physics-astronomy/phd-physics-admissions/"
+      "code": "Direct from bachelor's",
+      "value": "Applicants enter with a 4-year bachelor's degree or equivalent; the Department of Physics & Astronomy does not admit terminal master's students (an MS can be earned en route).",
+      "quote": "The Department of Physics & Astronomy does not admit students seeking a terminal master's degree, but one can be earned en route to the Ph.D.",
+      "url": "https://as.vanderbilt.edu/physics-astronomy/graduate/phd-physics/",
+      "also": [
+        {
+          "quote": "Applicants must hold either a US bachelor's degree or its equivalent from a regionally accredited institution.",
+          "url": "https://gradschool.vanderbilt.edu/how-to-apply/"
+        }
+      ]
     },
     "gre_general": {
       "code": "Not considered",

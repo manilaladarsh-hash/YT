@@ -5,13 +5,20 @@
   "also_fields": [],
   "department": "School of Biomedical Engineering, Science & Health Systems",
   "program_page": "https://drexel.edu/biomed/academics/graduate-programs/biomedical-engineering-phd-degree/",
-  "checked": "2026-10-29",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The school admits rolling by term; no PhD deadline date is stated.",
-      "quote": "",
-      "url": "https://drexel.edu/biomed/admissions/graduate/"
+      "code": "2027-02-01",
+      "value": "Applicants must complete their applications by February 1 to be considered for the School's Calhoun Fellowship; the final Fall international deadline is June 13.",
+      "quote": "To be considered for a Calhoun Fellowship, students must complete their applications by February 1st.",
+      "url": "https://drexel.edu/biomed/admissions/graduate/",
+      "inferred": "year",
+      "also": [
+        {
+          "quote": "International Applicants June 13",
+          "url": "https://drexel.edu/academics/grad-professional-programs/biomed/biomedical-engineering"
+        }
+      ]
     },
     "gre_subject": {
       "code": "No subject test",
@@ -20,10 +27,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The page does not state a supervisor agreement before admission.",
-      "quote": "",
-      "url": "https://drexel.edu/biomed/academics/graduate-programs/biomedical-engineering-phd-degree/"
+      "code": "Not required",
+      "value": "Students do not need a faculty supervisor agreement before admission; full-time PhD students identify a thesis advisor by the third term after enrolling.",
+      "quote": "Every full-time PhD student should identify a thesis advisor no later than the third term in school. Post-master's students are expected to identify an advisor as soon as possible after joining the program.",
+      "url": "https://drexel.edu/biomed/resources/current-graduate/phd-program-guidelines/"
     },
     "funding": {
       "code": "Competitive",

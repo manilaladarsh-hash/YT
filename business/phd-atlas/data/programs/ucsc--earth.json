@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Earth & Planetary Sciences",
   "program_page": "https://eps.ucsc.edu/",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "notes": "Earth & Planetary Sciences M.S./Ph.D.",
   "fields": {
     "deadline": {
@@ -21,10 +21,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Pre-application supervisor contact is not stated as required.",
-      "quote": "",
-      "url": "https://graduateadmissions.ucsc.edu/help-for-applicants/"
+      "code": "Recommended",
+      "value": "Prospective applicants should explore Earth & Planetary Sciences faculty interests and directly contact potential academic and research mentors.",
+      "quote": "Identifying a Faculty Advisor | Prospective applicants should explore the interests of Earth & Planetary Sciences faculty and researchers and contact directly those who might serve as academic and research mentors.",
+      "url": "https://eps.ucsc.edu/academics/graduate/prospective-students/"
     },
     "funding": {
       "code": "Guaranteed",
@@ -37,6 +37,12 @@
       "value": "Awarding of a bachelor's degree or equivalent prior to enrollment.",
       "quote": "Awarding of a bachelor’s degree or its equivalent from an accredited university prior to the quarter for which admission is sought",
       "url": "https://graduateadmissions.ucsc.edu/help-for-applicants/"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "Applicants are not required to take the GRE General Test or Subject Test for Earth & Planetary Sciences.",
+      "quote": "Applicants are not required to take the Graduate Record Examination (GRE) General Test or the subject test.",
+      "url": "https://eps.ucsc.edu/academics/graduate/prospective-students/"
     }
   }
 }

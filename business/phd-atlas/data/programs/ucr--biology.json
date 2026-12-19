@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Evolution, Ecology, and Organismal Biology",
   "program_page": "https://eeob.ucr.edu/",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "notes": "PhD in Evolution, Ecology, and Organismal Biology offered by the Department of Biology / EEOB at UC Riverside.",
   "fields": {
     "deadline": {
@@ -21,10 +21,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Pre-application supervisor agreement is not stated as required.",
-      "quote": "",
-      "url": "https://graduate.ucr.edu/programs"
+      "code": "Recommended",
+      "value": "Applicants should contact prospective faculty advisors early; admission is unlikely without identifying and communicating with a prospective major advisor beforehand.",
+      "quote": "Prospective graduate students should contact faculty members with interests similar to their own early in the application process. Admission is unlikely without identification of, and prior communication with, a faculty member participating in the EEOB graduate program who can act as a prospective major advisor.",
+      "url": "https://eeob.ucr.edu/graduate-program/apply"
     },
     "funding": {
       "code": "Competitive",
@@ -37,6 +37,12 @@
       "value": "Direct admission from a bachelor's degree or recognized international equivalent.",
       "quote": "A bachelor's degree from a regionally accredited institution, or a recognized international equivalent. The degree must represent the completion of a program equivalent in subject matter and scholarship to that offered by the University of California.",
       "url": "https://graduate.ucr.edu/admission-requirements"
+    },
+    "gre_general": {
+      "code": "Not considered",
+      "value": "GRE is not required and GRE scores are not taken into account for admission decisions.",
+      "quote": "The EEOB program is no longer requiring the GRE for admission into either the MS or PhD. | GRE scores will not be taken into account for admission decisions.",
+      "url": "https://eeob.ucr.edu/graduate-program/apply"
     }
   }
 }

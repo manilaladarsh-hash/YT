@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Mechanical Engineering",
   "program_page": "https://www.uvic.ca/graduate/programs/graduate-programs/credential-pages/mechanical-engineering-cred/mechanical-engineering-phd.php",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-06-01",
@@ -27,16 +27,22 @@
       "url": "https://www.uvic.ca/graduate/programs/graduate-programs/credential-pages/mechanical-engineering-cred/mechanical-engineering-phd.php"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The pages checked do not say whether mechanical engineering PhD students are funded.",
-      "quote": "",
-      "url": "https://www.uvic.ca/graduate/finances/funding-employment/index.php"
+      "code": "Typical",
+      "value": "Consideration for funding is automatic and a funding offer (TAs, awards and/or fellowships) is normally included with an offer of admission.",
+      "quote": "Consideration for funding is automatic. A funding offer is normally included with an offer of admission.",
+      "url": "https://www.uvic.ca/ecs/mechanical/programs/phd/index.php"
     },
     "entry_route": {
       "code": "Master's usually required",
       "value": "Doctoral admission needs a completed master's degree (or equivalent) from a recognized institution.",
       "quote": "Completion of an acceptable master’s degree (or equivalent) from an institution recognized by UVic",
       "url": "https://www.uvic.ca/graduate/admissions/admission-requirements/index.php"
+    },
+    "gre_general": {
+      "code": "Optional",
+      "value": "GRE scores are not required, but applicants may submit them and a high score may improve chances of acceptance.",
+      "quote": "Do I need to submit GRE scores? | No. We do not require GRE scores. However, you can submit your score if you have one. A high GRE score may improve your chance of acceptance.",
+      "url": "https://www.uvic.ca/ecs/mechanical/programs/grad-admissions-faq/index.php"
     }
   },
   "notes": "Entry rule taken from the university-wide doctoral requirement; the program page states none."

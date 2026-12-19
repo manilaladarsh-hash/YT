@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Plants, Soils, and Climate",
   "program_page": "https://www.usu.edu/degrees-majors/climate-science_ms_phd",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "Rolling",
@@ -26,10 +26,10 @@
       "url": "https://www.usu.edu/degrees-majors/climate-science_ms_phd"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The page does not say whether a faculty agreement is needed before admission.",
-      "quote": "",
-      "url": "https://www.usu.edu/degrees-majors/climate-science_ms_phd"
+      "code": "Required",
+      "value": "Applicants must secure a Plants, Soils, and Climate faculty member who agrees to accept them into their lab as major professor before applying.",
+      "quote": "Prior to applying, the potential applicant must have a qualified PSC faculty member agree to accept them into their laboratory and be their major (supervisory) professor.",
+      "url": "https://catalog.usu.edu/programs/CSCI-CSCI_PHD-MAJOR"
     },
     "funding": {
       "code": "Typical",
@@ -38,10 +38,16 @@
       "url": "https://www.usu.edu/degrees-majors/climate-science_ms_phd"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The page does not state whether a master's is needed.",
-      "quote": "",
-      "url": "https://www.usu.edu/degrees-majors/climate-science_ms_phd"
+      "code": "Either",
+      "value": "Accepts applicants entering either post-baccalaureate (bachelor's degree, minimum 18 dissertation credits) or post-master's (minimum 12 dissertation credits).",
+      "quote": "If student has a master's degree | If student has a bachelor's degree",
+      "url": "https://catalog.usu.edu/programs/CSCI-CSCI_PHD-MAJOR/program-requirements-3JzXU",
+      "also": [
+        {
+          "quote": "A bachelor’s degree from an accredited college",
+          "url": "https://catalog.usu.edu/programs/CSCI-CSCI_PHD-MAJOR"
+        }
+      ]
     }
   },
   "notes": "Climate Science PhD (atmosphere and land surface focus). The Ecology PhD, Watershed Science and Soil Science PhDs are not saved as separate records, since only one program per field is kept; the Ecology page shares the Biology deadline list.",

@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Biological Sciences",
   "program_page": "https://as.vanderbilt.edu/biological-sciences/graduate-admissions/",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -39,10 +39,16 @@
       "url": "https://www.ets.org/gre/test-takers/subject-tests/scores.html"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "Not stated on the page checked",
-      "quote": "",
-      "url": "https://as.vanderbilt.edu/biological-sciences/graduate-admissions/"
+      "code": "Direct from bachelor's",
+      "value": "Applicants enter directly with a 4-year bachelor's degree or equivalent; no master's degree is required.",
+      "quote": "Applications may be made directly to the Department of Biological Sciences; here students enter the program at the beginning of their first year (direct entry).",
+      "url": "https://as.vanderbilt.edu/biological-sciences/graduate-admissions/",
+      "also": [
+        {
+          "quote": "Applicants must hold either a US bachelor's degree or its equivalent from a regionally accredited institution.",
+          "url": "https://gradschool.vanderbilt.edu/how-to-apply/"
+        }
+      ]
     }
   },
   "notes": "Students can also enter this department through the IGP or QCB pathways."

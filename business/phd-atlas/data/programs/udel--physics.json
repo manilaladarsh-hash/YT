@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Physics and Astronomy",
   "program_page": "https://www.udel.edu/academics/colleges/cas/units/departments/physics-astronomy/graduate-programs/",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-15",
@@ -15,10 +15,10 @@
       "inferred": "year"
     },
     "gre_subject": {
-      "code": "Not stated",
-      "value": "The physics pages do not mention a GRE Subject test.",
-      "quote": "",
-      "url": "https://www.udel.edu/academics/colleges/cas/units/departments/physics-astronomy/graduate-programs/"
+      "code": "Optional",
+      "value": "GRE Physics Subject test optional",
+      "quote": "GRE general test is not required and GRE physics subject test is optional.",
+      "url": "https://catalog.udel.edu/preview_entity.php?catoid=93&ent_oid=11708"
     },
     "supervisor": {
       "code": "Not stated",
@@ -37,6 +37,12 @@
       "value": "A PhD may be entered directly after a bachelor's degree or after an M.S.",
       "quote": "Students may enter the Ph.D. program directly after a bachelor’s degree, or after successfully completing an M.S. degree program",
       "url": "https://www.udel.edu/academics/colleges/grad/prospective-students/programs/physics/"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "GRE General test not required",
+      "quote": "GRE general test is not required and GRE physics subject test is optional.",
+      "url": "https://catalog.udel.edu/preview_entity.php?catoid=93&ent_oid=11708"
     }
   },
   "notes": "Department of Physics and Astronomy. Quantum Science and Engineering PhD (Graduate College, deadline December 1) is an interdisciplinary program and is not saved as its own record. The Graduate College listing gives the deadline."

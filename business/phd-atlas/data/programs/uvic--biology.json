@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Biology",
   "program_page": "https://www.uvic.ca/graduate/programs/graduate-programs/credential-pages/biology-cred/biology-phd.php",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-03-15",
@@ -27,16 +27,22 @@
       "url": "https://www.uvic.ca/graduate/programs/graduate-programs/credential-pages/biology-cred/biology-phd.php"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The pages checked do not say whether biology PhD students are funded.",
-      "quote": "",
-      "url": "https://www.uvic.ca/graduate/finances/funding-employment/index.php"
+      "code": "Guaranteed",
+      "value": "All admitted Biology PhD students are guaranteed a minimum annual stipend of CAD 26,000/year for four years (from research grants, TAs and awards), subject to satisfactory progress.",
+      "quote": "All students accepted into the Biology graduate program are guaranteed a minimum annual stipend of $26,000/year as of September 01, 2024, for two years for M.Sc. students, and four years for Ph.D. students, provided that students are making satisfactory progress as determined by their supervisory committee.",
+      "url": "https://www.uvic.ca/science/biology/graduate/finances/index.php"
     },
     "entry_route": {
       "code": "Master's usually required",
       "value": "You may be considered with a UVic first-class master's or a 7.0/9.0 GPA equivalent in a master's degree.",
       "quote": "You may be considered if you have an equivalent GPA of 7.0 / 9.0 or UVic first class standing in a master’s degree.",
       "url": "https://www.uvic.ca/graduate/programs/graduate-programs/credential-pages/biology-cred/biology-phd.php"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "The GRE is not required to apply to the Biology graduate program.",
+      "quote": "Is the GRE required to apply to the Biology Graduate Program? | No, the GRE is not required to apply to the Biology Graduate Program.",
+      "url": "https://www.uvic.ca/science/biology/graduate/faq/index.php"
     }
   },
   "notes": "Entry is in January, September and May."

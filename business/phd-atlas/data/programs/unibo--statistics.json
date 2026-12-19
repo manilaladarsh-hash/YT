@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Statistical Sciences \"Paolo Fortunati\" (STAT)",
   "program_page": "https://www.unibo.it/en/study/phd-professional-masters-specialisation-schools-and-other-programmes/phd/2026-2027/statistical-sciences",
-  "checked": "2026-10-29",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "Not stated",
@@ -48,16 +48,50 @@
       "url": "https://www.unibo.it/en/study/phd-professional-masters-specialisation-schools-and-other-programmes/phd/2026-2027/attachments/42-second-round-call-for-applications/@@download/file/42%20cycle_CallforApplications_SecondRound_ENG.pdf"
     },
     "english_waiver": {
-      "code": "Not stated",
-      "value": "English is assessed at the oral exam. No exemption for an Indian degree is stated, so the department rule applies only to the exam.",
-      "quote": "The oral examination is carried out in English.",
-      "url": "https://www.unibo.it/en/study/phd-professional-masters-specialisation-schools-and-other-programmes/phd/2026-2027/attachments/42-phd-programme-table-second-round-statistical-sciences/@@download/file/42_2_PhD%20Programme%20Table_StatisticalSciences.pdf"
+      "code": "Yes",
+      "value": "No English test certificate is mandatory (TOEFL/IELTS are optional supporting documents reviewed 'if available'); English is assessed during the oral examination.",
+      "quote": "GRE and TOEFL (if available)",
+      "url": "https://phd.unibo.it/statistics/en/admissions",
+      "also": [
+        {
+          "quote": "- TOEFL/CAE/CPE/IELTS or other language proficiency certificate",
+          "url": "https://www.unibo.it/en/study/phd-professional-masters-specialisation-schools-and-other-programmes/phd/2026-2027/attachments/42-phd-programme-table-second-round-statistical-sciences/@@download/file/42_2_PhD%20Programme%20Table_StatisticalSciences.pdf"
+        },
+        {
+          "quote": "The oral examination is carried out in English.",
+          "url": "https://www.unibo.it/en/study/phd-professional-masters-specialisation-schools-and-other-programmes/phd/2026-2027/attachments/42-phd-programme-table-second-round-statistical-sciences/@@download/file/42_2_PhD%20Programme%20Table_StatisticalSciences.pdf"
+        }
+      ]
     },
     "gre_general": {
       "code": "Optional",
       "value": "The department lists GRE and TOEFL among the qualifications it reviews 'if available', so a GRE is optional.",
       "quote": "GRE and TOEFL (if available)",
       "url": "https://phd.unibo.it/statistics/en/admissions"
+    },
+    "toefl_min": {
+      "code": "Not required",
+      "value": "TOEFL is optional ('if available', up to 2 points as a supporting document); English is assessed during the oral examination.",
+      "quote": "GRE and TOEFL (if available)",
+      "url": "https://phd.unibo.it/statistics/en/admissions",
+      "also": [
+        {
+          "quote": "- TOEFL/CAE/CPE/IELTS or other language proficiency certificate",
+          "url": "https://www.unibo.it/en/study/phd-professional-masters-specialisation-schools-and-other-programmes/phd/2026-2027/attachments/42-phd-programme-table-second-round-statistical-sciences/@@download/file/42_2_PhD%20Programme%20Table_StatisticalSciences.pdf"
+        }
+      ]
+    },
+    "ielts_min": {
+      "code": "Not required",
+      "value": "IELTS is listed only as an optional supporting document (up to 2 points; TOEFL/language certificates are 'if available'); English is assessed during the oral examination.",
+      "quote": "- TOEFL/CAE/CPE/IELTS or other language proficiency certificate",
+      "url": "https://www.unibo.it/en/study/phd-professional-masters-specialisation-schools-and-other-programmes/phd/2026-2027/attachments/42-phd-programme-table-second-round-statistical-sciences/@@download/file/42_2_PhD%20Programme%20Table_StatisticalSciences.pdf",
+      "also": [
+        {
+          "quote": "GRE and TOEFL (if available)",
+          "url": "https://phd.unibo.it/statistics/en/admissions"
+        }
+      ]
     }
   },
   "notes": "Admission is by qualifications and an interview in English; a TOEFL, IELTS or CAE certificate can earn up to 2 points but is not a set minimum. The department says all available positions carry a scholarship.",

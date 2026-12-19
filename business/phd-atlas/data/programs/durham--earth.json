@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Earth Sciences",
   "program_page": "https://www.durham.ac.uk/departments/academic/earth-sciences/postgraduate-study/research-degrees/",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "supervisor": {
       "code": "Required",
@@ -44,10 +44,20 @@
       "url": "https://www.durham.ac.uk/departments/academic/earth-sciences/postgraduate-study/research-degrees/"
     },
     "deadline": {
-      "code": "Not stated",
-      "value": "Not stated on the official pages checked.",
-      "quote": "",
-      "url": "https://www.durham.ac.uk/departments/academic/earth-sciences/postgraduate-study/research-degrees/"
+      "code": "2027-02-08",
+      "value": "Durham Global Grand Challenges Studentships for October 2027 entry (open to international doctoral applicants across all Durham programmes) close 8 February 2027 (17:00 GMT). EPSRC-aligned Faculty of Science projects use the 1 January 2027 advised admission / 19 January 2027 SCOPE funding deadline; general PGR admission has no fixed deadline.",
+      "quote": "Global Grand Challenges Studentships 2027 Entry | 1 Studentship for a Home Fees scholar and 1 Studentship for an International Fees scholar | Application deadline: | 8 February 2027 by 17:00 GMT",
+      "url": "https://www.durham.ac.uk/study/scholarships/postgraduate/global-grand-challenges-studentships-/",
+      "also": [
+        {
+          "quote": "01 January 2027 Latest advised date for students to have applied for a place to study via the University Central Admissions System | 19 January 2027 3pm Deadline for students and supervisors to submit Faculty SCOPE studentship funding application forms",
+          "url": "https://www.durham.ac.uk/media/durham-university/departments-/faculty-of-science-/pdfs/SCOPE_Student_Guidance_Oct2027Entry.pdf"
+        },
+        {
+          "quote": "Most programmes have no official application deadlines | will be clearly stated on relevant academic department web pages",
+          "url": "https://www.durham.ac.uk/media/durham-university/visit-us/postgraduate/Applying-to-Durham-for-Postgraduates-PDF.pdf"
+        }
+      ]
     },
     "gre_subject": {
       "code": "No subject test",

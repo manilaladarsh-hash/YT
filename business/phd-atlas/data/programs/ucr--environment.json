@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Environmental Sciences",
   "program_page": "https://envisci.ucr.edu/",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "notes": "PhD in Environmental Sciences offered by the Department of Environmental Sciences at UC Riverside.",
   "fields": {
     "deadline": {
@@ -21,10 +21,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Pre-application supervisor agreement is not stated as required.",
-      "quote": "",
-      "url": "https://graduate.ucr.edu/programs"
+      "code": "Required",
+      "value": "A Graduate Faculty sponsor (Major Professor) is required for admission; applicants will not be admitted without one.",
+      "quote": "Each student must be sponsored by a Graduate Faculty member who agrees to serve as the student’s Major Professor. A student will not be admitted to the program without a Major Professor.",
+      "url": "https://envisci.ucr.edu/graduate/prospective-students/admissions-criteria"
     },
     "funding": {
       "code": "Competitive",
@@ -37,6 +37,12 @@
       "value": "Direct admission from a bachelor's degree or recognized international equivalent.",
       "quote": "A bachelor's degree from a regionally accredited institution, or a recognized international equivalent. The degree must represent the completion of a program equivalent in subject matter and scholarship to that offered by the University of California.",
       "url": "https://graduate.ucr.edu/admission-requirements"
+    },
+    "gre_general": {
+      "code": "Optional",
+      "value": "GRE General test is optional.",
+      "quote": "The GRE will be optional for Fall 2026",
+      "url": "https://envisci.ucr.edu/graduate/prospective-students/admissions-criteria"
     }
   }
 }

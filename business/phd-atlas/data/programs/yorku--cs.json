@@ -7,7 +7,7 @@
   ],
   "department": "Electrical Engineering & Computer Science (Lassonde)",
   "program_page": "https://futurestudents.yorku.ca/graduate/programs/electrical-engineering-and-computer-science",
-  "checked": "2026-10-24",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -34,10 +34,16 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Supervisor requirement not stated on the pages checked.",
-      "quote": "",
-      "url": "https://lassonde.yorku.ca/academics/graduate-program-in-electrical-engineering-computer-science"
+      "code": "Required",
+      "value": "A dissertation supervisor must be established before admission to the EECS PhD program.",
+      "quote": "A supervisor is established before admission.",
+      "url": "https://lassonde.yorku.ca/eecs/academics/graduate-student-resources/",
+      "also": [
+        {
+          "quote": "The Candidate must identify a member of the graduate program who is willing to act as the Candidate’s Dissertation Supervisor.",
+          "url": "https://lassonde.yorku.ca/eecs/academics/graduate/electrical-engineering-computer-science-phd/"
+        }
+      ]
     },
     "funding": {
       "code": "Guaranteed",

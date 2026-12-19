@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "School of Computing",
   "program_page": "https://gradcatalog.siu.edu/programs/cs/",
-  "checked": "2026-10-28",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The catalog gives no application deadline for the PhD, and the department's admissions page no longer loads.",
-      "quote": "",
-      "url": "https://gradcatalog.siu.edu/programs/cs/"
+      "code": "2026-12-31",
+      "value": "Computer Science PhD admissions are rolling with priority given to complete applications received by December 31.",
+      "quote": "Students are considered for admission on a rolling admission basis, and priority will be given to the applications which are received and fully completed by December 31.",
+      "url": "https://academics.siu.edu/programs/computer-science/doctoral/",
+      "inferred": "year"
     },
     "gre_general": {
       "code": "Required",
@@ -32,10 +33,10 @@
       "url": "https://gradcatalog.siu.edu/programs/cs/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The catalog does not say whether admitted PhD students are funded.",
-      "quote": "",
-      "url": "https://gradcatalog.siu.edu/programs/cs/"
+      "code": "Competitive",
+      "value": "Many qualified Computer Science graduate students receive financial support through competitive teaching or research assistantships (plus limited university fellowships).",
+      "quote": "Many qualified graduate students in Computer Science receive financial support in the form of teaching or research assistantships.",
+      "url": "https://academics.siu.edu/programs/computer-science/doctoral/"
     },
     "entry_route": {
       "code": "Master's usually required",

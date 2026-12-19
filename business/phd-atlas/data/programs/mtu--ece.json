@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Electrical and Computer Engineering",
   "program_page": "https://www.mtu.edu/gradschool/programs/degrees/electrical-engineering/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-02-15",
@@ -27,16 +27,22 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The page does not say whether a supervisor must agree before admission.",
-      "quote": "",
-      "url": "https://www.mtu.edu/gradschool/programs/degrees/electrical-engineering/"
+      "code": "Not required",
+      "value": "Students may enroll without an assigned advisor (selecting initial courses from the catalog) and must select a faculty advisor before the end of their second academic-year semester under Graduate School policy.",
+      "quote": "Your first semester schedule should be determined in consultation with your advisor. If you do not have an advisor, you may choose courses by consulting the graduate course catalog in your area of interest.",
+      "url": "https://www.mtu.edu/ece/graduate/handbook/",
+      "also": [
+        {
+          "quote": "Students must have an advisor prior to the end of the second academic-year semester in residence or a registration hold will be placed on their account.",
+          "url": "https://www.mtu.edu/gradschool/policies-procedures/requirements/advisor/"
+        }
+      ]
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The page gives no funding rule.",
-      "quote": "",
-      "url": "https://www.mtu.edu/gradschool/programs/degrees/electrical-engineering/"
+      "code": "Competitive",
+      "value": "All admitted students are automatically considered for teaching and research assistantships, but competition is very keen and financial support cannot be guaranteed.",
+      "quote": "Competition for teaching and research assistantships is always very keen and admitted students are always encouraged to find other sources of support including personal/family funds. Several students start their graduate education based on personal funds and later find some form of financial support including assistantships and on-campus employment though clearly, it can not be guaranteed.",
+      "url": "https://www.mtu.edu/ece/graduate/advising/"
     },
     "entry_route": {
       "code": "Either",

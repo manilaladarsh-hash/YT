@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Civil and Environmental Engineering",
   "program_page": "https://ecs.syracuse.edu/academics/civil-and-environmental-engineering/programs/civil-engineering-doctoral-program",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-15",
@@ -39,10 +39,16 @@
       "url": "https://ecs.syracuse.edu/admissions/graduate/application-requirements"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "",
-      "quote": "",
-      "url": "https://ecs.syracuse.edu/admissions/graduate/application-requirements"
+      "code": "Either",
+      "value": "Applicants may enter with a B.S. in Civil or Environmental Engineering (42 credits required beyond B.S.) or with an M.S. degree (at least 12 credits required beyond M.S.).",
+      "quote": "B.S. in Civil Engineering or B.S. in Environmental Engineering or other acceptable field from an accredited institution, or | M.S. degree from an accredited institution, and | Ph.D. students are required to take a minimum of 42 credit hours of coursework beyond the B.S. level, or at least 12 credit hours of coursework beyond the M.S. level.",
+      "url": "https://coursecatalog.syracuse.edu/graduate/engineering-computer-science/civil-environmental-engineering-phd/"
+    },
+    "toefl_min": {
+      "code": "80",
+      "value": "International applicants to the Civil and Environmental Engineering PhD must achieve a TOEFL score of 80 or higher.",
+      "quote": "A TOEFL score of 80 or higher is required for international students",
+      "url": "https://coursecatalog.syracuse.edu/graduate/engineering-computer-science/civil-environmental-engineering-phd/"
     }
   },
   "notes": "Deadline, GRE, funding and committee admission come from the engineering school's pages (shared by all its PhDs); the department page itself gives no admissions rules. Entry route is not stated.",

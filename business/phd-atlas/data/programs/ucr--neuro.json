@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Interdepartmental Graduate Program in Neuroscience",
   "program_page": "https://neuro.ucr.edu/",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "notes": "PhD in Neuroscience offered by the Interdepartmental Graduate Program in Neuroscience at UC Riverside.",
   "fields": {
     "deadline": {
@@ -21,10 +21,16 @@
       "url": "https://graduate.ucr.edu/admission-requirements"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Pre-application supervisor agreement is not stated as required.",
-      "quote": "",
-      "url": "https://graduate.ucr.edu/programs"
+      "code": "Recommended",
+      "value": "Applicants are encouraged to contact faculty members of interest; incoming students complete 2-3 lab rotations in their first three quarters before choosing a PhD mentor by the end of Spring quarter.",
+      "quote": "Applicants are encouraged to make contact with faculty members whose work may correspond closely to their own individual interests.",
+      "url": "https://neuro.ucr.edu/",
+      "also": [
+        {
+          "quote": "Incoming students are strongly encouraged to participate in 2-3 laboratory rotations during the first 3 quarters of residence with the objective of choosing a Ph.D mentor by end of the Spring",
+          "url": "https://neuro.ucr.edu/media/1/download?attachment"
+        }
+      ]
     },
     "funding": {
       "code": "Competitive",
@@ -37,6 +43,12 @@
       "value": "Direct admission from a bachelor's degree or recognized international equivalent.",
       "quote": "A bachelor's degree from a regionally accredited institution, or a recognized international equivalent. The degree must represent the completion of a program equivalent in subject matter and scholarship to that offered by the University of California.",
       "url": "https://graduate.ucr.edu/admission-requirements"
+    },
+    "gre_general": {
+      "code": "Optional",
+      "value": "GRE General exam is optional for PhD admission.",
+      "quote": "The general GRE exam is optional to apply for the Ph.D. program.",
+      "url": "https://neuro.ucr.edu/about/apply"
     }
   }
 }

@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Chemistry",
   "program_page": "https://grad.uwo.ca/admissions/program.cfm?p=2",
-  "checked": "2026-11-12",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-04-30",
@@ -21,10 +21,10 @@
       "url": "https://www.ets.org/gre/test-takers/subject-tests/scores.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated on the official pages checked",
-      "quote": "",
-      "url": "https://grad.uwo.ca/admissions/program.cfm?p=2"
+      "code": "Required",
+      "value": "You do not need a supervisor before applying, but an offer of admission is generated only if a faculty supervisor agrees to accept you into their group.",
+      "quote": "It is not necessary to secure a supervisor before applying, however, once you have applied, you may wish to make contact with faculty you are interested in working with. | If there is a supervisor that wishes to accept you as part of their group, an offer letter will be generated through the student center.",
+      "url": "https://www.uwo.ca/chem/graduate/future_students/International%20Applicants.html"
     },
     "funding": {
       "code": "Guaranteed",
@@ -43,6 +43,12 @@
       "value": "Chemistry asks for IELTS 7 in each category, higher than the graduate-school 6.5.",
       "quote": "The International English Language Testing Service(IELTS)of the British Council. The minimum acceptable score for Chemistry is 7 in each category out of 9.",
       "url": "https://grad.uwo.ca/admissions/program.cfm?p=2"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "GRE is not required for admission to Chemistry.",
+      "quote": "GRE is not required.",
+      "url": "https://www.uwo.ca/chem/graduate/future_students/International%20Applicants.html"
     }
   },
   "notes": "TOEFL and English-waiver rules follow the graduate school."

@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Interdisciplinary Health Sciences PhD Program",
   "program_page": "https://www.utep.edu/chs/ihs/academic-programs/prospective-students/application-process.html",
-  "checked": "2026-10-27",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-31",
@@ -27,16 +27,22 @@
       "url": "https://www.utep.edu/chs/ihs/academic-programs/prospective-students/application-process.html"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The page describes a separate process for research assistant openings but gives no funding rule.",
-      "quote": "A separate process is followed for applications for open spots as graduate research assistants",
-      "url": "https://www.utep.edu/chs/ihs/academic-programs/prospective-students/application-process.html"
+      "code": "Competitive",
+      "value": "Open graduate research assistantship spots are awarded via a separate competitive process after admission decisions; applicants are not automatically offered funding.",
+      "quote": "A separate process is followed for applications for open spots as graduate research assistants, shortly after admission decisions are made. | Please note that applicants are not automatically offered this opportunity.",
+      "url": "https://www.utep.edu/chs/ihs/academic-programs/prospective-students/application-process.html",
+      "also": [
+        {
+          "quote": "UTEP invests in your doctoral education by providing tuition remission to eligible students. This benefit covers tuition costs for qualified doctoral students who work as graduate assistants",
+          "url": "https://www.utep.edu/graduate/funding/doctoral-tuition-remission.html"
+        }
+      ]
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The page does not state a bachelor's or master's entry rule.",
-      "quote": "",
-      "url": "https://www.utep.edu/chs/ihs/academic-programs/prospective-students/application-process.html"
+      "code": "Master's usually required",
+      "value": "UTEP's Interdisciplinary Studies in Health Sciences PhD requires a master's degree in a health-related field.",
+      "quote": "Interdisciplinary Studies in Health Sciences requires a master’s degree in a health-related field.",
+      "url": "https://www.utep.edu/graduate/future-students/degrees-and-programs.html"
     },
     "english_waiver": {
       "code": "Yes",

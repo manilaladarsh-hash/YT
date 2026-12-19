@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Mechanical and Aerospace Engineering",
   "program_page": "https://catalogue.uci.edu/thehenrysamuelischoolofengineering/departmentofmechanicalandaerospaceengineering/mechanicalandaerospaceengineering_phd/",
-  "checked": "2026-10-24",
+  "checked": "2026-12-17",
   "fields": {
     "supervisor": {
       "code": "Recommended",
@@ -20,10 +20,16 @@
       "url": "https://catalogue.uci.edu/thehenrysamuelischoolofengineering/departmentofmechanicalandaerospaceengineering/mechanicalandaerospaceengineering_phd/"
     },
     "deadline": {
-      "code": "Not stated",
-      "value": "Not stated on the pages checked",
-      "quote": "",
-      "url": "https://catalogue.uci.edu/thehenrysamuelischoolofengineering/departmentofmechanicalandaerospaceengineering/mechanicalandaerospaceengineering_phd/"
+      "code": "2027-01-15",
+      "value": "Fall 2027 Mechanical and Aerospace Engineering PhD deadline is January 15, 2027 (supporting materials accepted through January 31 for first consideration).",
+      "quote": "Mechanical and Aerospace Engineering | Application Deadline: January 15, 2027",
+      "url": "https://apply.grad.uci.edu/portal/degree_program?cmd=getresults&school=&degree=",
+      "also": [
+        {
+          "quote": "To be fully considered for admission and financial support, applicants need to complete their application by the deadline of January 15th for Fall admission.",
+          "url": "https://engineering.uci.edu/dept/mae/graduate/frequently-asked-questions.php"
+        }
+      ]
     },
     "gre_subject": {
       "code": "No subject test",
@@ -32,10 +38,16 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "Not stated on the pages checked",
-      "quote": "",
-      "url": "https://catalogue.uci.edu/thehenrysamuelischoolofengineering/departmentofmechanicalandaerospaceengineering/mechanicalandaerospaceengineering_phd/"
+      "code": "Direct from bachelor's",
+      "value": "Applicants with a bachelor's degree whose goal is a PhD are advised to apply directly to the PhD program (earning the MS along the way).",
+      "quote": "My career goal is to pursue a Ph.D., but I will only have a Bachelor's degree when I start graduate school. Should I apply directly to the Ph.D. program, or do I have to apply to the M.S. program? | In this case, you should apply directly to the Ph.D. program.",
+      "url": "https://engineering.uci.edu/dept/mae/graduate/frequently-asked-questions.php"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "GRE is not required for Mechanical and Aerospace Engineering PhD admission.",
+      "quote": "Mechanical and Aerospace Engineering | Application Deadline: January 15, 2027 | GRE Requirement: Not Required",
+      "url": "https://apply.grad.uci.edu/portal/degree_program?cmd=getresults&school=&degree="
     }
   },
   "notes": "Only the catalogue page could be fetched; the department admissions pages (deadline, GRE) are Not stated."

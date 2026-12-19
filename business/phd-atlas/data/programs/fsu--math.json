@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Department of Mathematics",
   "program_page": "https://www.math.fsu.edu/apply/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The December 15 and April 30 dates are given without a year.",
-      "quote": "December 15: Students with complete applications by this date will be considered for the university's Graduate School fellowships",
-      "url": "https://www.math.fsu.edu/apply/"
+      "code": "2026-12-15",
+      "value": "Priority Fall deadline for Graduate School fellowships and departmental TA/RA/tuition-waiver awards is December 15 (year inferred for Fall 2027); general Fall admission deadline is April 30.",
+      "quote": "Fall Admission Deadlines | December 15: Students with complete applications by this date will be considered for the university's Graduate School fellowships and the Mathematics Department's TA/RA/Tuition waiver awards.",
+      "url": "https://www.math.fsu.edu/apply/",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "Not required",

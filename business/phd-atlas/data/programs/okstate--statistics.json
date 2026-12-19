@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Department of Statistics",
   "program_page": "https://catalog.okstate.edu/arts-sciences/statistics/",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "No deadline on the catalog page; the Statistics program pages returned 403.",
-      "quote": "",
-      "url": "https://catalog.okstate.edu/arts-sciences/statistics/"
+      "code": "2027-02-15",
+      "value": "Fall deadline for admission with a TA/RA assistantship is February 15 (year inferred for Fall 2027; international admission-only deadline is May 1; Spring is October 1).",
+      "quote": "For admission with a teaching or research assistantship, applications are due February 15 (Fall entry) or October 1 (Spring entry)",
+      "url": "https://go.okstate.edu/graduate-academics/programs/doctoral/statistics-phd",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -26,16 +27,22 @@
       "url": "https://catalog.okstate.edu/arts-sciences/statistics/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "No funding rule appears on any official page we could read.",
-      "quote": "",
-      "url": "https://catalog.okstate.edu/arts-sciences/statistics/"
+      "code": "Competitive",
+      "value": "Teaching and research assistantships and departmental fellowships are available for Statistics PhD students.",
+      "quote": "Teaching and research assistantships are available for both M.S. and Ph.D. statistics students.",
+      "url": "https://go.okstate.edu/graduate-academics/programs/doctoral/statistics-phd"
     },
     "entry_route": {
       "code": "Direct from bachelor's",
       "value": "The PhD requires 90 hours beyond the B.S. degree.",
       "quote": "The PhD requires the completion of 90 hours beyond the BS degree.",
       "url": "https://catalog.okstate.edu/arts-sciences/statistics/"
+    },
+    "gre_general": {
+      "code": "Required",
+      "value": "GRE is listed under required Test Scores for admission.",
+      "quote": "Admissions Requirements | Test Scores: | GRE | TOEFL or IELTS English proficiency scores required for international applicants who are not native English speakers",
+      "url": "https://go.okstate.edu/graduate-academics/programs/doctoral/statistics-phd"
     }
   },
   "notes": "Department admissions and deadline pages on the OSU domain returned 403 or 502, so only the university catalog was read."

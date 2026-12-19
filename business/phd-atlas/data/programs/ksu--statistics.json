@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Statistics",
   "program_page": "https://www.k-state.edu/stats/academics/gradstudents/AdmitInternational.html",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-08",
@@ -27,22 +27,28 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The pages fetched do not say whether a supervisor's agreement is needed.",
-      "quote": "",
-      "url": "https://www.k-state.edu/stats/academics/gradstudents/AdmitInternational.html"
+      "code": "Not required",
+      "value": "Incoming students are assigned a provisional advisor at orientation and select a permanent major professor within two semesters of passing the PhD qualifying exam.",
+      "quote": "New students will be assigned a provisional advisor during the orientation period prior to the first week of classes. | within two semesters of passing the qualifying exam for Ph.D. students, the student should select a major professor",
+      "url": "https://www.k-state.edu/stats/STATDepartmentHandbook2025-2026.pdf"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The pages fetched do not state a funding rule.",
-      "quote": "",
-      "url": "https://www.k-state.edu/stats/academics/gradstudents/AdmitInternational.html"
+      "code": "Competitive",
+      "value": "Graduate Teaching Assistantships (the most common support, ~0.5 FTE with stipend and tuition waiver) and limited GRAs are awarded on a competitive basis.",
+      "quote": "The most common form of support in the Department is a graduate teaching assistantship (GTA). These are awarded on a competitive basis. | First semester teaching assistants are appointed for five-tenths time (16-20 hours/week) with a stipend of approximately $19,000 for nine months (i.e., the academic year)",
+      "url": "https://www.k-state.edu/stats/academics/gradstudents/finance.html"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The pages fetched do not say whether a bachelor's or master's is required.",
-      "quote": "",
-      "url": "https://www.k-state.edu/stats/academics/gradstudents/AdmitInternational.html"
+      "code": "Either",
+      "value": "The PhD requires 90 semester hours beyond a bachelor's degree, and students entering with a master's degree may apply up to 30 hours toward the 90-hour total.",
+      "quote": "The Ph.D. requires at least three years of full-time study beyond the bachelor's degree, equivalent to at least 90 semester hours of course work and research credits. | Students who hold a master's degree or a professional doctoral degree may request transfer of up to 30 hours of that degree toward either a doctoral degree",
+      "url": "https://www.k-state.edu/grad/student-success/graduate-handbook/chapter3.html",
+      "also": [
+        {
+          "quote": "Students are required to have 90 semester hours of course work and research credit. | Up to thirty hours from a master’s degree program may be applied toward the 90 hours.",
+          "url": "https://www.k-state.edu/stats/academics/gradstudents/DegreePhD.html"
+        }
+      ]
     }
   },
   "notes": "The statistics PhD pages fetched do not say whether a master's is required, nor give supervisor or funding rules, so those stay Not stated."

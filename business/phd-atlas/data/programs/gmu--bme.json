@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Bioengineering",
   "program_page": "https://catalog.gmu.edu/colleges-schools/engineering-computing/engineering/bioengineering/bioengineering-phd/index.html",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -40,10 +40,16 @@
       "url": "https://catalog.gmu.edu/colleges-schools/engineering-computing/engineering/bioengineering/bioengineering-phd/index.html"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The department page describes fellowships and funding timing but not how many students are funded.",
-      "quote": "",
-      "url": "https://bioengineering.gmu.edu/academics/phd-bioengineering"
+      "code": "Competitive",
+      "value": "Departmental and university fellowships (including 2 Graduate Division Presidential Scholarships per doctoral program) are available competitively for Fall applicants applying by December 1; Spring funding is limited to faculty GRAs.",
+      "quote": "Please note that departmental and university fellowships are available only in the Fall admission cycle. Students applying to Spring admission should be aware that funding options in that cycle are limited to GRAs from faculty only. | For full consideration for all departmental funding opportunities, completed applications for Fall enrollment into Mason-Bioengineering PhD program must be received by December 1 of the preceding year.",
+      "url": "https://bioengineering.gmu.edu/academics/phd-bioengineering",
+      "also": [
+        {
+          "quote": "The Graduate Division will fully fund two presidential scholarships per doctoral program.",
+          "url": "https://graduate.gmu.edu/faculty-staff/presidential-scholarship"
+        }
+      ]
     },
     "entry_route": {
       "code": "Either",

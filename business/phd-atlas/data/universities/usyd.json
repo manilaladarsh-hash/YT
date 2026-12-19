@@ -4,7 +4,7 @@
   "country": "Australia",
   "region": "New South Wales",
   "grad_page": "https://www.sydney.edu.au/study/applying/how-to-apply/postgraduate-research.html",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
       "code": "150 AUD",
@@ -31,10 +31,16 @@
       "url": "https://www.sydney.edu.au/study/applying/how-to-apply/postgraduate-research.html"
     },
     "toefl_min": {
-      "code": "Not stated",
-      "value": "The University accepts TOEFL iBT (TOEFL Australia version only, 0-120 scale), but the minimum is set in a concordance table not read here.",
-      "quote": "",
-      "url": "https://www.sydney.edu.au/study/applying/how-to-apply/international-students/english-language-requirements.html"
+      "code": "85",
+      "value": "Standard PhD minimum (equivalent to IELTS 6.5 overall / 6.0 each band) is TOEFL iBT 85 overall, with at least 17 in Reading, Listening and Speaking and 19 in Writing (higher for Medicine and Health PhD: TOEFL iBT 96).",
+      "quote": "English language skills tests conversion table (overall scores) | 6.5 85 64 67 176 | 6 17 19 60 60 57 70 64 169",
+      "url": "https://www.sydney.edu.au/content/dam/corporate/documents/study/how-to-apply/english-language-concordance-table.pdf",
+      "also": [
+        {
+          "quote": "6.5, with at least 6.0 in each band in the case of other courses not listed in Table 2 or Table 3 of this document",
+          "url": "https://www.sydney.edu.au/content/dam/corporate/documents/about-us/governance-and-structure/university-calendar/admissions-standards-english-language-proficiency.pdf"
+        }
+      ]
     },
     "ielts_min": {
       "code": "6.5",
@@ -49,5 +55,5 @@
       "url": "https://www.sydney.edu.au/study/applying/how-to-apply/international-students/english-language-requirements.html"
     }
   },
-  "notes": "Graduate-school rules from the international how-to-apply, English requirements and fee pages. Faculties can set their own IELTS and course-page rules; the engineering course page could not be read."
+  "notes": "Graduate-school rules from the international how-to-apply, English requirements, fee pages, English language concordance table PDF, and Academic Board Admissions Standards - English Language Proficiency PDF. Standard STEM PhDs (Science and Engineering) require IELTS 6.5 (6.0 each) / TOEFL iBT 85 (17 R/L/S, 19 W); Doctor of Philosophy (Medicine and Health) sets a higher faculty override of IELTS 7.0 (7.0 each) / TOEFL iBT 96 (23 R/L/S, 25 W)."
 }

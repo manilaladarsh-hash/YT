@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Mechanical and Industrial Engineering",
   "program_page": "https://mie.uic.edu/graduate/admissions/",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "notes": "Mechanical Engineering Ph.D.",
   "fields": {
     "deadline": {
@@ -35,8 +35,20 @@
     "entry_route": {
       "code": "Master's usually required",
       "value": "Successful applicants should hold an MS degree in their field; direct admission considered for exceptional BS holders.",
-      "quote": "PhD Applicants: Successful applicants for doctoral study should have a master of science degree in their field from an accredited institution and should have completed substantial coursework in the chosen field of study. The department does consider outstanding PhD applicants who have only a bachelor\u2019s degree through a program called \u201cdirect admission.\u201d",
+      "quote": "PhD Applicants: Successful applicants for doctoral study should have a master of science degree in their field from an accredited institution and should have completed substantial coursework in the chosen field of study. The department does consider outstanding PhD applicants who have only a bachelor’s degree through a program called “direct admission.”",
       "url": "https://mie.uic.edu/graduate/admissions/"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "No standardized tests (GRE) required (UIC Graduate Catalog)",
+      "quote": "Tests Required None.",
+      "url": "https://catalog.uic.edu/gcat/colleges-schools/engineering/me/phd/",
+      "also": [
+        {
+          "quote": "Program requirements may include (but are not limited to) items such as: GRE scores - use our Institutional Code 1851 to report your results",
+          "url": "https://admissions.uic.edu/graduate-professional/requirements-deadlines/international-requirements"
+        }
+      ]
     }
   }
 }

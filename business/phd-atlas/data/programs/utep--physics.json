@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Physics",
   "program_page": "https://www.utep.edu/science/physics/academic-programs/graduate/phd-program-in-physics.html",
-  "checked": "2026-10-27",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -27,10 +27,10 @@
       "url": "https://www.utep.edu/science/physics/academic-programs/graduate/phd-program-in-physics.html"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The physics page does not describe assistantships or stipends.",
-      "quote": "",
-      "url": "https://www.utep.edu/science/physics/academic-programs/graduate/phd-program-in-physics.html"
+      "code": "Typical",
+      "value": "The Physics Department recommends all successful PhD applicants for College of Science Teaching Assistantships, and faculty also offer Research Assistantships from research grants (apply by March 15 for Fall financial aid).",
+      "quote": "The Physics Department recommends all successful applicants for Teaching Assistantships. Research Assistantships are offered by Physics faculty members from their research funds.",
+      "url": "https://www.utep.edu/science/physics/academic-programs/prospective%20students/financial-aid.html"
     },
     "entry_route": {
       "code": "Either",
@@ -44,12 +44,6 @@
         }
       ]
     },
-    "toefl_min": {
-      "code": "Not stated",
-      "value": "The physics page gives only the old internet-based 79 (550 paper-based) minimum, which is not recorded; the Graduate School's 4.5 (new scale) applies.",
-      "quote": "A minimum internet-based iBT of 79 (same as 550 for previous paper-based or 217 computer-based test scores)",
-      "url": "https://www.utep.edu/science/physics/academic-programs/graduate/phd-program-in-physics.html"
-    },
     "ielts_min": {
       "code": "6.5",
       "value": "The physics department states IELTS 6.5 for some international applicants.",
@@ -57,6 +51,6 @@
       "url": "https://www.utep.edu/science/physics/academic-programs/graduate/phd-program-in-physics.html"
     }
   },
-  "notes": "Entering students need a minimum 3.3 GPA. The qualifying exam is due by the fourth semester.",
+  "notes": "Entering students need a minimum 3.3 GPA. The qualifying exam is due by the fourth semester. Department page prints legacy TOEFL 79 iBT / 550 PBT; UTEP Graduate School's 4.5 (new scale) applies.",
   "name": "Ph.D. in Physics"
 }

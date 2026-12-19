@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Civil and Environmental Engineering, Clarence M. Mitchell, Jr. School of Engineering",
   "program_page": "https://www.morgan.edu/school-of-engineering/departments-and-programs/doctoral-programs/phd-sustainable-and-resilient-infrastructure-engineering",
-  "checked": "2026-11-13",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-04-01",
@@ -28,10 +28,16 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Students form a doctoral advisory committee by the end of the first or second year; no pre-admission advisor commitment is stated.",
-      "quote": "",
-      "url": "https://www.morgan.edu/school-of-engineering/departments-and-programs/doctoral-programs/phd-sustainable-and-resilient-infrastructure-engineering"
+      "code": "Not required",
+      "value": "Admission is decided by the Program Admissions Committee; PhD students assemble their own Advisory Committee and select their major advisor between the end of the first and third years.",
+      "quote": "Form a doctoral advsiory committee of four members, among whom at least three of them should be tenured or tenure-track faculty members. | the committee should be formed no sooner than the end of the first year, and no later than the end of the third year of enrollment | the Program Admissions Committee will conduct a review of the required elements of the application",
+      "url": "https://catalog.morgan.edu/preview_program.php?catoid=29&poid=6945",
+      "also": [
+        {
+          "quote": "The Ph.D. student has the right to assemble his/her own Advisory Committee as well as selecting the major advisor.",
+          "url": "https://www.morgan.edu/Documents/ACADEMIA/DEPTS/ce/handbooks/CEE_GRAD%20HNBK_Jan_2024.pdf"
+        }
+      ]
     },
     "funding": {
       "code": "Competitive",

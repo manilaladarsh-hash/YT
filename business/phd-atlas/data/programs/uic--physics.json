@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Physics",
   "program_page": "https://phys.uic.edu/academics/graduate-studies/graduate/",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "notes": "Physics Ph.D.",
   "fields": {
     "deadline": {
@@ -15,10 +15,10 @@
       "url": "https://phys.uic.edu/academics/graduate-studies/graduate/"
     },
     "gre_subject": {
-      "code": "Not stated",
-      "value": "GRE Subject test score requirement not stated on prospective graduate page.",
-      "quote": "",
-      "url": "https://phys.uic.edu/academics/graduate-studies/graduate/"
+      "code": "Recommended",
+      "value": "GRE Physics Subject exam highly recommended, not required",
+      "quote": "GRE General exam and GRE Physics subject exam are both highly recommended, but not required.",
+      "url": "https://catalog.uic.edu/gcat/colleges-schools/liberal-arts-sciences/phys/phd/"
     },
     "supervisor": {
       "code": "Not stated",
@@ -36,6 +36,12 @@
       "code": "Direct from bachelor's",
       "value": "Direct from bachelor's (96 semester hours from the baccalaureate, with at least 20 semester hours of undergraduate physics).",
       "quote": "Baccalaureate Field No restrictions. Prior academic work must include at least 20 semester hours of physics, including upper-level undergraduate electrodynamics, quantum mechanics, and classical mechanics. | Minimum Semester Hours Required 96 from the baccalaureate.",
+      "url": "https://catalog.uic.edu/gcat/colleges-schools/liberal-arts-sciences/phys/phd/"
+    },
+    "gre_general": {
+      "code": "Recommended",
+      "value": "GRE General highly recommended, not required",
+      "quote": "GRE General exam and GRE Physics subject exam are both highly recommended, but not required.",
       "url": "https://catalog.uic.edu/gcat/colleges-schools/liberal-arts-sciences/phys/phd/"
     }
   }

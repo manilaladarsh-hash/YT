@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Electrical and Computer Engineering (NYU Tandon)",
   "program_page": "https://engineering.nyu.edu/academics/programs/electrical-engineering-phd",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
       "code": "90 USD",
@@ -38,10 +38,11 @@
       "url": "https://engineering.nyu.edu/admissions/graduate/apply/admissions-requirements"
     },
     "deadline": {
-      "code": "Not stated",
-      "value": "The Tandon deadline page gives December 1 with no year, so it is not used.",
-      "quote": "",
-      "url": "https://engineering.nyu.edu/academics/programs/electrical-engineering-phd"
+      "code": "2026-12-01",
+      "value": "Fall PhD application deadline is December 1 (year inferred for Fall 2027).",
+      "quote": "December 1: All Ph.D. applications and supporting materials, including test scores, must be submitted or postmarked by this date for Fall semester admission.",
+      "url": "https://engineering.nyu.edu/academics/programs/electrical-engineering-phd",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -56,16 +57,22 @@
       "url": "https://engineering.nyu.edu/academics/programs/electrical-engineering-phd"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The Tandon funding page says students may receive funding but states no code-level rule for this program.",
-      "quote": "",
+      "code": "Typical",
+      "value": "Full-time admitted Electrical Engineering PhD students receive financial packages that typically include tuition remission, a stipend, and health insurance via fellowships, TAs, or RAs.",
+      "quote": "NYU Tandon funds full-time admitted doctoral students through fellowships, teaching assistantships, or research assistantships tied to funded research projects. Admitted Ph.D. students receive financial packages that typically include tuition remission, a stipend, and health insurance coverage.",
       "url": "https://engineering.nyu.edu/academics/programs/electrical-engineering-phd"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The program page does not state a bachelor's or master's requirement for entry.",
-      "quote": "",
+      "code": "Either",
+      "value": "Doctoral applicants may enter with either a bachelor's or a master's degree in electrical engineering, computer engineering, or a closely related discipline.",
+      "quote": "Applicants entering at the doctoral level are typically expected to hold a bachelor's or master's degree in electrical engineering, computer engineering, or a closely related discipline from an accredited institution.",
       "url": "https://engineering.nyu.edu/academics/programs/electrical-engineering-phd"
+    },
+    "fee_waiver": {
+      "code": "Available",
+      "value": "NYU Tandon offers application fee waivers by email request for applicants for whom the $90 fee poses a financial hardship (no citizenship restriction stated).",
+      "quote": "If paying the application fee poses a financial hardship for you, we don't want that to stop you from applying. You may request an application fee waiver via email.",
+      "url": "https://engineering.nyu.edu/admissions/graduate/admissions-requirements"
     }
   },
   "notes": "The ECE page has no admission rules; Tandon school rules apply. The ECE admissions link points to a bulletin page that returned 502 to the fetcher (https://bulletins.nyu.edu/graduate/engineering/programs/electrical-engineering-phd/). The ECE page also links a dual PhD with IIT Kanpur (not fetched)."

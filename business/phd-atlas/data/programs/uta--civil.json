@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Civil and Environmental Engineering",
   "program_page": "https://catalog.uta.edu/engineering/civil/graduate/civil-engr-structures-phd/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "entry_route": {
       "code": "Either",
@@ -32,10 +32,10 @@
       ]
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Faculty supervisor is named for coursework after admission, not as an admission rule.",
-      "quote": "",
-      "url": "https://catalog.uta.edu/engineering/civil/graduate/civil-engr-structures-phd/"
+      "code": "Required",
+      "value": "Ph.D. students are admitted to work with a particular faculty member; applicants should contact faculty to find one willing to work with them.",
+      "quote": "NOTE: Ph.D. students are admitted to work with a particular faculty member. Contact faculty members in your area of interest to find one willing to work with you.",
+      "url": "https://www.uta.edu/academics/schools-colleges/engineering/academics/phd/civil"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -44,16 +44,17 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The page gives no funding rule for admitted students.",
-      "quote": "",
-      "url": "https://catalog.uta.edu/engineering/civil/graduate/civil-engr-structures-phd/"
+      "code": "Competitive",
+      "value": "All Ph.D. applications are considered for assistantships, fellowships, and scholarships; limited scholarships and faculty-funded RAs are available.",
+      "quote": "All applications for admission will also be considered for assistantships, fellowships, and scholarships. | Students may contact faculty members in their area of interest about research assistantships.",
+      "url": "https://www.uta.edu/academics/schools-colleges/engineering/academics/phd/civil"
     },
     "deadline": {
-      "code": "Not stated",
-      "value": "The page gives no application deadline.",
-      "quote": "",
-      "url": "https://catalog.uta.edu/engineering/civil/graduate/civil-engr-structures-phd/"
+      "code": "2027-02-01",
+      "value": "UTA Graduate Admissions lists February 1 as the Doctoral Application Priority Date for Fall (some departments set earlier dates for funding or admission).",
+      "quote": "Doctoral Application Priority Dates | Fall: February 1",
+      "url": "https://www.uta.edu/admissions/apply/graduate",
+      "inferred": "year"
     }
   },
   "notes": "Covers all civil PhD tracks (BS-entry tracks and the masters-entry track). The Structures and Masters-Entry pages carry the same GRE and English wording; the English rule matches the university minimums.",

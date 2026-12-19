@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Geological Sciences",
   "program_page": "https://www.utep.edu/science/geology/programs/graduate.html",
-  "checked": "2026-10-27",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -21,10 +21,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The page does not say a supervisor must agree before admission.",
-      "quote": "",
-      "url": "https://www.utep.edu/science/geology/programs/graduate.html"
+      "code": "Recommended",
+      "value": "The catalog strongly encourages applicants to contact Geological Sciences faculty regarding research opportunities.",
+      "quote": "We strongly encourage applicants to contact the Geological Science faculty for research opportunities.",
+      "url": "https://catalog.utep.edu/grad/college-of-science/earth-environmental-and-resource-sciences/geological-sciences-phd/"
     },
     "funding": {
       "code": "Competitive",
@@ -33,16 +33,10 @@
       "url": "https://www.utep.edu/science/geology/programs/graduate.html"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The page does not state a bachelor's or master's entry rule.",
-      "quote": "",
-      "url": "https://www.utep.edu/science/geology/programs/graduate.html"
-    },
-    "toefl_min": {
-      "code": "Not stated",
-      "value": "The page gives only the old 550 paper-based and 79 internet-based scores, which are not recorded; the Graduate School's 4.5 (new scale) applies.",
-      "quote": "minimum score of 79 on the IBT - Internet Based - TOEFL",
-      "url": "https://www.utep.edu/science/geology/programs/graduate.html"
+      "code": "Either",
+      "value": "Students may enter with a bachelor's degree (minimum 60 graduate credits) or a master's degree (minimum 30 graduate credits).",
+      "quote": "Minimum of 60 semester hours of graduate study beyond the baccalaureate degree or minimum of 30 semester hours of graduate study beyond the Master's degree.",
+      "url": "https://catalog.utep.edu/grad/college-of-science/earth-environmental-and-resource-sciences/geological-sciences-phd/"
     },
     "ielts_min": {
       "code": "6.5",
@@ -57,6 +51,6 @@
       "url": "https://www.utep.edu/science/geology/programs/graduate.html"
     }
   },
-  "notes": "The page is the department's general graduate guidelines and covers the PhD.",
+  "notes": "The page is the department's general graduate guidelines and covers the PhD. Department page prints legacy TOEFL 79 iBT / 550 PBT; UTEP Graduate School's 4.5 (new scale) applies.",
   "name": "Ph.D. in Geological Sciences"
 }

@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Faculty of Medicine and Health",
   "program_page": "https://www.sydney.edu.au/courses/courses/pr/doctor-of-philosophy-medicine-and-health0.html",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "Rolling",
@@ -50,18 +50,24 @@
       "url": "https://www.sydney.edu.au/study/applying/how-to-apply/postgraduate-research.html"
     },
     "ielts_min": {
-      "code": "Not stated",
-      "value": "The faculty sets its own English rule on its PhD course page, which could not be read; check it before applying.",
-      "quote": "",
-      "url": "https://www.sydney.edu.au/courses/courses/pr/doctor-of-philosophy-engineering.html"
+      "code": "7.0",
+      "value": "Faculty of Medicine and Health sets a higher PhD English requirement: IELTS Academic 7.0 overall with no band below 7.0.",
+      "quote": "Faculty of Medicine and Health | Doctor of Philosophy (Medicine and IELTS 7.0 with no band below 7.0 Health)",
+      "url": "https://www.sydney.edu.au/content/dam/corporate/documents/about-us/governance-and-structure/university-calendar/admissions-standards-english-language-proficiency.pdf"
     },
-    "english_waiver": {
-      "code": "Not stated",
-      "value": "The faculty sets its own English rule on its PhD course page, which could not be read; check it before applying.",
-      "quote": "",
-      "url": "https://www.sydney.edu.au/courses/courses/pr/doctor-of-philosophy-engineering.html"
+    "toefl_min": {
+      "code": "96",
+      "value": "Equivalent to Faculty of Medicine and Health's IELTS 7.0 (no band below 7.0) requirement on USyd's official English language concordance table: TOEFL iBT 96 overall with at least 23 in Reading, Listening and Speaking and 25 in Writing.",
+      "quote": "English language skills tests conversion table (overall scores) | 7 96 72 73 185 | 7 23 25 72 71 67 82 78 185",
+      "url": "https://www.sydney.edu.au/content/dam/corporate/documents/study/how-to-apply/english-language-concordance-table.pdf",
+      "also": [
+        {
+          "quote": "Faculty of Medicine and Health | Doctor of Philosophy (Medicine and IELTS 7.0 with no band below 7.0 Health)",
+          "url": "https://www.sydney.edu.au/content/dam/corporate/documents/about-us/governance-and-structure/university-calendar/admissions-standards-english-language-proficiency.pdf"
+        }
+      ]
     }
   },
-  "notes": "The course page does not name biomedical sciences; the field is inferred from the faculty's PhD in medical and health research. English rules are Not stated overrides because the course entry tab was not read.",
+  "notes": "The course page covers PhD research across the Faculty of Medicine and Health (including biomedical sciences). Table 3 of the Academic Board Admissions Standards sets IELTS 7.0 (no band below 7.0; concordant TOEFL iBT 96) for Doctor of Philosophy (Medicine and Health); Clause 13(2) sets no separate prior-study waiver exception for this PhD, so it inherits the University's central Conditional waiver rule.",
   "name": "Doctor of Philosophy (Medicine and Health)"
 }

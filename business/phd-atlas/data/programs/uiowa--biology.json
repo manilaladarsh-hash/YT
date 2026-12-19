@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Biology",
   "program_page": "https://grad.admissions.uiowa.edu/academics/integrated-biology-phd",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "notes": "Integrated Biology (PhD)",
   "fields": {
     "deadline": {
@@ -21,10 +21,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Advisor contact prior to admission not specified.",
-      "quote": "",
-      "url": "https://grad.admissions.uiowa.edu/academics/integrated-biology-phd"
+      "code": "Not required",
+      "value": "PhD students complete three first-semester lab rotations before choosing a research advisor (unlike MS applicants, who must secure a mentor before applying).",
+      "quote": "During the fall semester of their first year, PhD students do short (six to seven week) research rotations in three laboratories of their choosing. | After completing all three rotations, the student chooses a research adviser",
+      "url": "https://biology.uiowa.edu/graduate"
     },
     "funding": {
       "code": "Typical",
@@ -37,6 +37,12 @@
       "value": "Applicants must hold a valid BA or BS from an accredited institution.",
       "quote": "Applicants must hold a valid BA or BS from an accredited institution. They should supply official transcripts from each undergraduate and graduate institution they have attended.",
       "url": "https://catalog.registrar.uiowa.edu/liberal-arts-sciences/biology/integrated-biology-phd/"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "GRE scores are no longer required for Integrated Biology (iBio) PhD admission (may be provided if available).",
+      "quote": "Please note that GRE scores are no longer required. | Note: Submission of GRE scores is not required, although these can be provided if available.",
+      "url": "https://biology.uiowa.edu/graduate/admissions"
     }
   }
 }

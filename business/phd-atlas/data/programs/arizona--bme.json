@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Biomedical Engineering",
   "program_page": "https://bme.engineering.arizona.edu/grad-programs/admissions",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-06",
@@ -27,16 +27,22 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated on the pages checked.",
-      "quote": "",
-      "url": "https://bme.engineering.arizona.edu/grad-programs/admissions"
+      "code": "Not required",
+      "value": "No advisor is required before admission; PhD students complete two units of laboratory rotations (BME 592) to identify a permanent lab and advisor.",
+      "quote": "Ph.D. students must complete two units of laboratory rotations (BME 592). In the event that the student has not identified an advisor after completing two rotations, every effort will be made to secure a third rotation.",
+      "url": "https://www.bme.engineering.arizona.edu/sites/default/files/2024-12/BME-Graduate-Handbook.pdf"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "Not stated on the pages checked.",
-      "quote": "",
-      "url": "https://bme.engineering.arizona.edu/grad-programs/admissions"
+      "code": "Direct from bachelor's",
+      "value": "Admission is available directly after a bachelor's or master's degree in engineering, mathematics, physical sciences, or quantitative life sciences.",
+      "quote": "Admission directly after bachelor’s or master’s degree",
+      "url": "https://bme.engineering.arizona.edu/grad-programs/degrees",
+      "also": [
+        {
+          "quote": "Bachelor's degree in engineering, mathematics, physical sciences or quantitative life sciences with a minimum GPA of 3.0 (GPA of 3.3 recommended for PhD admission).",
+          "url": "https://bme.engineering.arizona.edu/grad-programs/admissions"
+        }
+      ]
     }
   },
   "notes": ""

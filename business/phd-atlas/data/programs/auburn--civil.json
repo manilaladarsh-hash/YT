@@ -4,14 +4,15 @@
   "field": "civil",
   "also_fields": [],
   "department": "Department of Civil and Environmental Engineering",
-  "program_page": "https://eng.auburn.edu/cee/academics/graduate/",
-  "checked": "2026-10-29",
+  "program_page": "https://eng.auburn.edu/cee/academics/graduate/how-to-apply.html",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The department page could not be fetched, so this is not stated here.",
-      "quote": "",
-      "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
+      "code": "2027-01-15",
+      "value": "Apply before January 15 to be considered for college/university fellowships if nominated by a professor with a GRA/GTA; the general Fall cutoff date is March 31 (applications are reviewed year-round).",
+      "quote": "March 31- for the following fall semester | If a student has an assistantship (GRA/GTA) provided by a professor and is nominated by the professor for a college or university fellowship, the student must apply for graduate admission before January 15 to be considered.",
+      "url": "https://eng.auburn.edu/cee/academics/graduate/how-to-apply.html",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -20,22 +21,22 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The department page could not be fetched, so this is not stated here.",
-      "quote": "",
-      "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
+      "code": "Recommended",
+      "value": "Prospective students are encouraged to directly contact faculty about research interests; finding a major advisor willing to provide GRA/GTA support is essential for funding.",
+      "quote": "As a future graduate student, it is very important to identify your major advisor; therefore, you are encouraged to directly contact the faculty and discuss your research interests. It is essential to find a major advisor who plans to support your graduate study financially through GRA/GTA positions.",
+      "url": "https://eng.auburn.edu/cee/academics/graduate/how-to-apply.html"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The department page could not be fetched, so this is not stated here.",
-      "quote": "",
-      "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
+      "code": "Competitive",
+      "value": "Financial support (GRAs, GTAs, and fellowships with tuition waivers) is available year-round on a competitive basis at the discretion of individual professors.",
+      "quote": "Financial support is available year-round on a competitive basis, and at the discretion and support of a professor.",
+      "url": "https://eng.auburn.edu/cee/academics/graduate/financial-support.html"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The department page could not be fetched, so this is not stated here.",
-      "quote": "",
-      "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
+      "code": "Either",
+      "value": "Applicants with a bachelor's degree in civil engineering or a closely related field can apply with or without a master's degree.",
+      "quote": "You have a bachelors degree in civil engineering or a closely related field from an institute of recognized standing. Students can apply with or without a masters degree in civil engineering of a closely related field.",
+      "url": "https://eng.auburn.edu/program/phd-civil-engineering.html"
     },
     "gre_general": {
       "code": "Recommended",
@@ -44,5 +45,5 @@
       "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
     }
   },
-  "notes": "Department pages (cosam.auburn.edu, eng.auburn.edu) fail TLS verification through the proxy, so deadline, subject GRE, supervisor, funding and entry route are not stated. The GRE rule is from the Graduate School waiver list."
+  "notes": "GRE is not required for admission, though the department strongly encourages submitting GRE scores for assistantship/fellowship consideration."
 }

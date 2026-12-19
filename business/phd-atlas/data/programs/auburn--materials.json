@@ -4,14 +4,14 @@
   "field": "materials",
   "also_fields": [],
   "department": "Materials Engineering",
-  "program_page": "https://eng.auburn.edu/matl/academics/graduate/",
-  "checked": "2026-10-29",
+  "program_page": "https://eng.auburn.edu/matl/academics/graduate/admissions.html",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The department page could not be fetched, so this is not stated here.",
-      "quote": "",
-      "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
+      "code": "Rolling",
+      "value": "Materials Engineering observes rolling admissions without a fixed application deadline.",
+      "quote": "The Auburn University Materials Engineering Program observes a rolling admission process without a deadline to apply.",
+      "url": "https://eng.auburn.edu/matl/academics/graduate/admissions.html"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -20,10 +20,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The department page could not be fetched, so this is not stated here.",
-      "quote": "",
-      "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
+      "code": "Recommended",
+      "value": "All applicants are considered for financial assistance, and prospective students are encouraged to contact faculty members based on mutual research interests.",
+      "quote": "All applicants are considered for financial assistance, but prospective students are also encouraged to contact faculty members based on mutual research interests.",
+      "url": "https://eng.auburn.edu/matl/academics/graduate/assistantships.html"
     },
     "funding": {
       "code": "Not stated",
@@ -44,5 +44,5 @@
       "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
     }
   },
-  "notes": "Department pages (cosam.auburn.edu, eng.auburn.edu) fail TLS verification through the proxy, so deadline, subject GRE, supervisor, funding and entry route are not stated. The GRE rule is from the Graduate School waiver list."
+  "notes": "GRE is Not required per the current Graduate School waiver list (older Bulletin page still mentions GRE). Financial assistance is available via RAs, TAs, and fellowships and all applicants are considered, but no guarantee/proportion or competitiveness level is explicitly stated. Entry route for the PhD (bachelor's vs master's) is not explicitly specified separately from the MS on the department/Bulletin pages."
 }

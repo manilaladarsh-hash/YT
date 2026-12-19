@@ -7,7 +7,7 @@
   ],
   "department": "Natural Sciences Ph.D. Program (School of Graduate Studies): Geosciences",
   "program_page": "https://sgs.umkc.edu/academics/natural-sciences-phd/geosciences-phd.php",
-  "checked": "2026-10-28",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-15",
@@ -29,16 +29,22 @@
       "url": "https://catalog.umkc.edu/colleges-schools/graduate-studies/geosciences/phd/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The page points to assistantships and other funding without saying most students are funded.",
-      "quote": "",
-      "url": "https://sgs.umkc.edu/academics/natural-sciences-phd/geosciences-phd.php"
+      "code": "Competitive",
+      "value": "Graduate teaching and research assistantships are available through academic departments; minimum 0.50 FTE stipend is $20/hour ($14,400/9 months) and typically includes at least 6 credits of resident/non-resident tuition remission.",
+      "quote": "Graduate Assistantships are designed to provide academic and professional work experience for graduate students in exchange for compensation and tuition remission based on campus standards. | The minimum assistantship stipend is $20/hour ($14,400 for a .50 FTE nine-month assistantship). | A 0.5 FTE level graduate assistant typically receives a minimum of 6 credits tuition remission (resident and non-resident, if applicable).",
+      "url": "https://sgs.umkc.edu/current-students/assistantships/",
+      "also": [
+        {
+          "quote": "Graduate Research Assistants (GRAs) may receive a stipend and/or credit waiver for fulfillment of a certain number of hours assisting with research.",
+          "url": "https://catalog.umkc.edu/general-graduate-academic-regulations-information/graduate-teaching-research-assistantships/"
+        }
+      ]
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The page does not say whether applicants come directly from a bachelor's degree.",
-      "quote": "",
-      "url": "https://sgs.umkc.edu/academics/natural-sciences-phd/geosciences-phd.php"
+      "code": "Master's usually required",
+      "value": "Applicants are typically expected to hold a master's degree in environmental sciences, geology, geography, or a closely related field; undergraduates are considered only in exceptional cases.",
+      "quote": "Typically, a student would be expected to hold a master's degree in environmental sciences, geology, geography or a closely-related field. In exceptional cases, an undergraduate student may be considered by the Geosciences faculty for admission.",
+      "url": "https://catalog.umkc.edu/colleges-schools/graduate-studies/geosciences/phd/"
     }
   },
   "notes": "Faculty research includes atmospheric sciences and climate variability, so the environment field is listed in also_fields. Quote: 'applied geophysics, atmospheric sciences, climate variability and change, environmental geology'.",

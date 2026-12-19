@@ -7,7 +7,7 @@
   ],
   "department": "Integrated Biomedical Sciences (IBS)",
   "program_page": "https://medicine.uky.edu/sites/graduate/applying-ibs",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "Rolling",
@@ -22,22 +22,34 @@
       "url": "https://medicine.uky.edu/sites/graduate/applying-ibs"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The IBS page does not state whether a faculty agreement is needed before admission.",
-      "quote": "",
-      "url": "https://medicine.uky.edu/sites/graduate/applying-ibs"
+      "code": "Not required",
+      "value": "No faculty agreement is required before admission; IBS is an undifferentiated first-year curriculum with lab rotations across departments to select a dissertation mentor.",
+      "quote": "IBS Orientation is also time to interview with faculty prior to selecting the first rotation lab.",
+      "url": "https://medicine.uky.edu/sites/graduate/ibs-orientation",
+      "also": [
+        {
+          "quote": "engage in biomedical research through laboratory rotations that facilitate selection of a dissertation mentor",
+          "url": "https://academics.uky.edu/programs/doctoral/integrated-biomedical-sciences"
+        }
+      ]
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The IBS page does not state funding terms.",
-      "quote": "",
-      "url": "https://medicine.uky.edu/sites/graduate/applying-ibs"
+      "code": "Typical",
+      "value": "Accepted IBS PhD students are typically awarded full tuition assistance, student health insurance, and a 12-month stipend (listed as $30,500) via fellowships and research assistantships.",
+      "quote": "Students accepted into the Biomedical Sciences PhD program are typically awarded full-tuition assistance, student health insurance, and a yearly stipend as part of the Research Assistant position.",
+      "url": "https://academics.uky.edu/programs/doctoral/integrated-biomedical-sciences",
+      "also": [
+        {
+          "quote": "The current IBS stipend is $30,500 for 12 months.",
+          "url": "https://medicine.uky.edu/sites/graduate/ibs-faqs"
+        }
+      ]
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The IBS page does not state whether a master's degree is needed.",
-      "quote": "",
-      "url": "https://medicine.uky.edu/sites/graduate/applying-ibs"
+      "code": "Direct from bachelor's",
+      "value": "Applicants may enter directly with a four-year bachelor's degree from a fully accredited institution.",
+      "quote": "Students must also meet the requirements set by the Graduate School, including a bachelor’s degree from a four-year, fully accredited, institution of higher learning.",
+      "url": "https://medicine.uky.edu/sites/graduate/ibs-faqs"
     },
     "gre_general": {
       "code": "Not required",

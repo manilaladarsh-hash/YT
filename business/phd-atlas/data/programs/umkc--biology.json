@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Natural Sciences Ph.D. Program (School of Graduate Studies): Cell Biology and Biophysics",
   "program_page": "https://sgs.umkc.edu/academics/natural-sciences-phd/cell-biology-biophysics-phd.php",
-  "checked": "2026-10-28",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-15",
@@ -27,16 +27,22 @@
       "url": "https://catalog.umkc.edu/colleges-schools/graduate-studies/cell-biology-biophysics/phd/"
     },
     "funding": {
-      "code": "Guaranteed",
-      "value": "PhD students receive tuition remission and a $26,000 stipend, rising to $27,000 after the qualifying exam.",
-      "quote": "Our Ph.D. students are given tuition remission and a $26,000 stipend ($27,000 after they pass their qualifying exam).",
-      "url": "https://sgs.umkc.edu/academics/natural-sciences-phd/cell-biology-biophysics-phd.php"
+      "code": "Competitive",
+      "value": "Graduate teaching and research assistantships are available through academic departments; minimum 0.50 FTE stipend is $20/hour ($14,400/9 months) and typically includes at least 6 credits of resident/non-resident tuition remission.",
+      "quote": "Graduate Assistantships are designed to provide academic and professional work experience for graduate students in exchange for compensation and tuition remission based on campus standards. | The minimum assistantship stipend is $20/hour ($14,400 for a .50 FTE nine-month assistantship). | A 0.5 FTE level graduate assistant typically receives a minimum of 6 credits tuition remission (resident and non-resident, if applicable).",
+      "url": "https://sgs.umkc.edu/current-students/assistantships/",
+      "also": [
+        {
+          "quote": "Graduate Research Assistants (GRAs) may receive a stipend and/or credit waiver for fulfillment of a certain number of hours assisting with research.",
+          "url": "https://catalog.umkc.edu/general-graduate-academic-regulations-information/graduate-teaching-research-assistantships/"
+        }
+      ]
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The page does not say whether applicants come directly from a bachelor's degree.",
-      "quote": "",
-      "url": "https://sgs.umkc.edu/academics/natural-sciences-phd/cell-biology-biophysics-phd.php"
+      "code": "Either",
+      "value": "Requires a 3.0 GPA across all undergraduate work for a bachelor's degree or post-baccalaureate work.",
+      "quote": "A cumulative GPA of at least 3.0 (on a 4.0 scale) is required on all college work for bachelor's degree or post-baccalaureate work.",
+      "url": "https://catalog.umkc.edu/colleges-schools/graduate-studies/cell-biology-biophysics/phd/"
     },
     "toefl_min": {
       "code": "90",

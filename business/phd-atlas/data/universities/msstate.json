@@ -4,7 +4,7 @@
   "country": "USA",
   "region": "Mississippi",
   "grad_page": "https://www.grad.msstate.edu/students/admissions/international-studies",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
       "code": "80 USD",
@@ -13,10 +13,10 @@
       "url": "https://www.grad.msstate.edu/students/admissions"
     },
     "fee_waiver": {
-      "code": "Not stated",
-      "value": "No international graduate application-fee waiver was found on the official pages checked.",
-      "quote": "",
-      "url": "https://www.grad.msstate.edu/students/admissions/international-studies"
+      "code": "Domestic only",
+      "value": "The Graduate School waives the application fee only for MSU full-time benefit-eligible employees, US military/veterans, and McNair Scholars; external applicants seeking a waiver must inquire with their target department.",
+      "quote": "The Graduate School only waives the application fee for full-time benefit eligible employees, veterans or active US military personnel, and McNair Scholars. If you are seeking an application fee waiver, you may contact the program in which you are interested and inquire.",
+      "url": "https://www.grad.msstate.edu/prospective-students/explore/graduate-school-faq"
     },
     "gre_general": {
       "code": "Not required",
@@ -61,5 +61,5 @@
       ]
     }
   },
-  "notes": "Sources: the Graduate School international and test-scores pages (current, with the new TOEFL scale) and the 2026-27 catalog international page (exempt-country list). The catalog's own English table (477 PBT, 53 iBT, IELTS 4.5) is older and was not used. The Graduate School's separate exempt-country list was not on the fetched pages. An older Graduate School FAQ says the international fee 'will increase to $80.00'; the admissions page now gives $80."
+  "notes": "Sources: the Graduate School international and test-scores pages (current, with the new TOEFL scale) and the 2026-27 catalog international page (exempt-country list). The catalog's own English table (477 PBT, 53 iBT, IELTS 4.5) is older and was not used. The Graduate School's separate exempt-country list was not on the fetched pages. An older Graduate School FAQ says the international fee 'will increase to $80.00'; the admissions page now gives $80. 2026-12-17 gap-fill: added Graduate School FAQ fee-waiver rule and department funding/advisor/deadline rules."
 }

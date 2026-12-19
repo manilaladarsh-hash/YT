@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Electrical and Computer Engineering",
   "program_page": "https://grad.ucla.edu/requirements/?app=admission&major=0333",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-15",
@@ -32,10 +32,16 @@
       "url": "https://grad.ucla.edu/requirements/?app=admission&major=0333"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated on the official pages checked.",
-      "quote": "",
-      "url": "https://grad.ucla.edu/requirements/?app=admission&major=0333"
+      "code": "Not required",
+      "value": "Students are assigned a faculty adviser upon admission to the School (and may change advisers later); admissions committees review all complete applications and faculty recommendations, while emailing faculty beforehand is optional.",
+      "quote": "Students are assigned a faculty adviser upon admission to the School. Advisers may be changed upon written request from the student.",
+      "url": "https://grad.ucla.edu/graduate-program-requirements/program-requirements-for-electrical-engineering-7-2-2-2-2-2-2/",
+      "also": [
+        {
+          "quote": "However, all faculty have access to review files and make recommendations for admission decisions. The admissions committees then review the recommendations and all complete files.",
+          "url": "https://www.ee.ucla.edu/grad-admission-faq/"
+        }
+      ]
     },
     "funding": {
       "code": "Competitive",

@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Atmospheric & Environmental Sciences",
   "program_page": "https://www.albany.edu/daes/programs/phd-atmospheric-science",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-05",
@@ -33,10 +33,16 @@
       "url": "https://www.albany.edu/graduate/admissions/apply-degree-or-certificate-program"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The page gives no funding guarantee; funding is offered separately after admission.",
-      "quote": "",
-      "url": "https://www.albany.edu/daes/programs/phd-atmospheric-science"
+      "code": "Competitive",
+      "value": "Competitive RAs, TAs, and merit-based ASRC Graduate Fellowships (full tuition waiver and 12-month RA stipend) are offered to admitted Atmospheric Science doctoral students.",
+      "quote": "All incoming ASRC-advised doctoral students are eligible to compete for one-year merit-based ASRC Graduate Fellowships that carry a full tuition waiver and stipend. | Eligible students can apply for a teaching assistantship.",
+      "url": "https://www.albany.edu/asrc/graduate-research",
+      "also": [
+        {
+          "quote": "PhD - Atmospheric Science | Beginning February 1: Offers for RA / TA / ASRC fellowships are sent out to admitted applicants",
+          "url": "https://www.albany.edu/graduate/admissions/apply-degree-or-certificate-program"
+        }
+      ]
     },
     "entry_route": {
       "code": "Direct from bachelor's",

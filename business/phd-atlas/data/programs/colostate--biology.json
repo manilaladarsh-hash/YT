@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Biology",
   "program_page": "https://www.biology.colostate.edu/apply-to-biology-graduate-program/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-01",
@@ -33,16 +33,22 @@
       "url": "https://www.biology.colostate.edu/apply-to-biology-graduate-program/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The page mentions fellowships held by students but gives no funding rule for admitted PhD students.",
-      "quote": "",
-      "url": "https://www.biology.colostate.edu/apply-to-biology-graduate-program/"
+      "code": "Typical",
+      "value": "The majority of Biology graduate students are supported on GTA positions (covering stipend, tuition, and health insurance) at some point during their graduate career, alongside advisor-funded GRAs and fellowships.",
+      "quote": "The majority of our graduate students serve as GTAs at some point during their graduate career | Stipends for Department of Biology graduate students serving as fall and spring GTAs are $2,262/month. The Graduate School covers the cost of the CSU health insurance plan for all GTAs. In addition, a GTA appointment in the fall and spring semesters covers tuition expenses.",
+      "url": "https://www.biology.colostate.edu/financial-support/"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The page does not state the degree needed before a PhD.",
-      "quote": "",
-      "url": "https://www.biology.colostate.edu/apply-to-biology-graduate-program/"
+      "code": "Either",
+      "value": "Requires a bachelor's degree under Graduate School admission rules; PhD students entering with a master's degree may transfer up to 30 credits.",
+      "quote": "Remember that PhD students who come in with a Master’s degree can get up to 30 credits accepted from their Master’s.",
+      "url": "https://www.biology.colostate.edu/financial-support/",
+      "also": [
+        {
+          "quote": "Completion of a bachelor’s degree",
+          "url": "https://graduateschool.colostate.edu/apply/"
+        }
+      ]
     }
   },
   "notes": "Cell and Molecular Biology (Ph.D.), a separate university-wide PhD, is not saved (one record per field). Its published dates are December 2, 2026 (Channel 1 and international Channel 2) and January 15, 2027 (US Channel 2), and it says all incoming students are supported. Department states its own GRE rule; the Graduate School's English rules apply.",

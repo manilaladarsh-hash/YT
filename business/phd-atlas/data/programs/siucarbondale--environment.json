@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "School of Earth Systems and Sustainability",
   "program_page": "https://gradcatalog.siu.edu/programs/erp/",
-  "checked": "2026-10-28",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "Not stated",
@@ -14,10 +14,16 @@
       "url": "https://gradcatalog.siu.edu/programs/erp/"
     },
     "gre_general": {
-      "code": "Not stated",
-      "value": "GRE scores are weighed with other factors, but the page does not say whether they are required.",
-      "quote": "Admission and financial aid are competitive on the basis of Master’s-level GPA, professional work experience, and GRE scores",
-      "url": "https://gradcatalog.siu.edu/programs/erp/"
+      "code": "Required",
+      "value": "The SIU Graduate School lists GRE as required for Environmental Resources and Policy PhD (the catalog requires a 50th-percentile combined V+Q GRE score unless the applicant has 3+ years of relevant professional experience).",
+      "quote": "Environmental Resources and Policy | Tests Required - GRE",
+      "url": "https://siu.edu/admissions/graduate/academics/",
+      "also": [
+        {
+          "quote": "Applicants must have a Master’s-level GPA of at least 3.25, and meet one of the following: | a combined verbal and quantitative GRE score of at least the 50th percentile. | three years of successful professional experience in the environmental/natural resources field.",
+          "url": "https://gradcatalog.siu.edu/programs/erp/"
+        }
+      ]
     },
     "gre_subject": {
       "code": "No subject test",

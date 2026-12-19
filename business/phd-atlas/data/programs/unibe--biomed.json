@@ -7,7 +7,7 @@
   ],
   "department": "Graduate School for Cellular and Biomedical Sciences (GCB)",
   "program_page": "https://www.gcb.unibe.ch/application_and__admission/application/index_eng.html",
-  "checked": "2026-10-29",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-15",
@@ -28,10 +28,16 @@
       "url": "https://www.gcb.unibe.ch/application_and__admission/application/index_eng.html"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The supervisor pays the salary under SNSF guidelines, but no guaranteed funding for all students is stated.",
-      "quote": "The supervisor is responsible for the research project, the laboratory infrastructure, adequate supervision and the salary of the student according to SNSF guidelines",
-      "url": "https://www.gcb.unibe.ch/phd_program/index_eng.html"
+      "code": "Typical",
+      "value": "Most GCB doctoral candidates are employed at the University of Bern, with the supervisor responsible for paying a salary according to SNSF guidelines.",
+      "quote": "Doctoral candidates are matriculated at the University and most GCB doctoral candidates are also employed at the University of Bern.",
+      "url": "https://www.gcb.unibe.ch/phd_program/gcb_doctoral_agreement/index_eng.html",
+      "also": [
+        {
+          "quote": "The supervisor is responsible for the research project, the laboratory infrastructure, adequate supervision and the salary of the student according to SNSF guidelines.",
+          "url": "https://www.gcb.unibe.ch/phd_program/index_eng.html"
+        }
+      ]
     },
     "entry_route": {
       "code": "Master's usually required",

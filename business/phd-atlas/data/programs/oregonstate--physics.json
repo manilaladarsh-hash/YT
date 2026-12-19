@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Department of Physics (College of Science)",
   "program_page": "https://physics.oregonstate.edu/graduate/prospective-students/how-to-apply",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "Physics gives a fall deadline of January 15 but no year, so no Fall 2027 date is shown.",
-      "quote": "The deadline for applications for fall admission is January 15",
-      "url": "https://physics.oregonstate.edu/graduate/prospective-students/how-to-apply"
+      "code": "2027-01-15",
+      "value": "Fall application deadline for the Physics graduate program is January 15.",
+      "quote": "The deadline for applications for fall admission is January 15, to be considered for admission for the fall term.",
+      "url": "https://physics.oregonstate.edu/graduate/prospective-students/how-to-apply",
+      "inferred": "year"
     },
     "gre_general": {
       "code": "Optional",
@@ -38,10 +39,10 @@
       "url": "https://physics.oregonstate.edu/graduate/prospective-students/how-to-apply"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The page does not say whether a faculty supervisor must agree before admission.",
-      "quote": "",
-      "url": "https://physics.oregonstate.edu/graduate/prospective-students/how-to-apply"
+      "code": "Not required",
+      "value": "Incoming Physics graduate students are advised by the Core Advising Committee until they select a research home and major advisor by their fifth quarter.",
+      "quote": "The incoming graduate students are mentored by the Core Advising Committee (CAC) comprised of five graduate faculty members until they find their research home and major advisor. | By the fifth quarter, students will have identified and reached an agreement with a faculty mentor",
+      "url": "https://physics.oregonstate.edu/graduate/advising"
     },
     "funding": {
       "code": "Guaranteed",

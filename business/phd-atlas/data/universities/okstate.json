@@ -4,7 +4,7 @@
   "country": "USA",
   "region": "Oklahoma",
   "grad_page": "https://gradcollege.okstate.edu/prospective-students/international-students/international-students-admissions-requirements.html",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
       "code": "75 USD",
@@ -43,11 +43,11 @@
       "url": "https://gradcollege.okstate.edu/prospective-students/international-students/international-students-admissions-requirements.html"
     },
     "english_waiver": {
-      "code": "Conditional",
-      "value": "A degree taught in English waives the test only if the institution is in a country where English is a recognized primary language. The page does not name India, and the approved-country list was blocked, so an Indian degree is unconfirmed.",
-      "quote": "A waiver of this requirement can be obtained for students who have completed a baccalaureate or graduate degree from an accredited institution of higher learning, at which English is the primary language of instruction, located in a country in which English is a recognized primary language.",
-      "url": "https://catalog.okstate.edu/graduate-college/"
+      "code": "Yes",
+      "value": "India is explicitly listed on OSU Graduate College's English Proficiency Country Exceptions list, so applicants with a completed degree from India do not need English test scores for Graduate College admission (individual programs may set additional requirements, and TAs still need speaking clearance/ITA exam).",
+      "quote": "The Graduate College does not require applicants with one or more completed degrees from the countries listed below to provide English proficiency exam scores for application consideration. Note that graduate programs may have additional requirements. | Guyana | India | Ireland",
+      "url": "https://gradcollege.okstate.edu/admissions/international-students/english-proficiency-employment/english-proficiency-country"
     }
   },
-  "notes": "Approved English-speaking country list (go.okstate.edu/admissions/international/eng-country) is behind Cloudflare, so India is unconfirmed. Graduate Application Process and English Proficiency pages returned 403. Fee waiver text is from the international admissions page."
+  "notes": "Updated 2026-12-17: go.okstate.edu doctoral pages, gradcollege.okstate.edu English Country Exceptions (India listed), and CEAT department pages fetched via Chromium. Day-and-month deadlines without a printed year are recorded for the Fall 2027 cycle with inferred year."
 }

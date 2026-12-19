@@ -5,13 +5,19 @@
   "also_fields": [],
   "department": "UCD School of Chemistry",
   "program_page": "https://www.ucd.ie/chem/study/graduateresearchprogrammes/howtoapply/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The How to Apply page gives no closing date.",
-      "quote": "",
-      "url": "https://www.ucd.ie/chem/study/graduateresearchprogrammes/howtoapply/"
+      "code": "Per position",
+      "value": "No single annual closing date; funded PhD opportunities are advertised individually on the School of Chemistry Vacancies page as posts open.",
+      "quote": "Funded PhD Scholarship opportunities in the School of Chemistry are placed online at https://www.ucd.ie/chem/vacancies/",
+      "url": "https://www.ucd.ie/chem/study/graduateresearchprogrammes/howtoapply/",
+      "also": [
+        {
+          "quote": "Current posts which are open for applications will be listed here. | Funded PhD Opportunities",
+          "url": "https://www.ucd.ie/chem/vacancies/"
+        }
+      ]
     },
     "gre_subject": {
       "code": "No subject test",
@@ -20,16 +26,28 @@
       "url": "https://www.ets.org/gre/test-takers/subject-tests/scores.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The page does not say whether a supervisor's agreement is needed before applying.",
-      "quote": "",
-      "url": "https://www.ucd.ie/chem/study/graduateresearchprogrammes/howtoapply/"
+      "code": "Required",
+      "value": "UCD's central graduate research application process requires contacting potential supervisors and securing agreement from an academic member of staff to support your application before submitting the formal application.",
+      "quote": "Once you have the agreement of an academic member of staff to support your application to take a place on the School's Research Master's or PhD programme, in some schools you will apply via the UCD online applications system; in others, there will be a paper-based application process.",
+      "url": "https://www.ucd.ie/graduatestudies/studywithus/applicationprocess/",
+      "also": [
+        {
+          "quote": "Identify one or two potential supervisors and contact them by email.",
+          "url": "https://www.ucd.ie/graduateadmissions/admissions/howtoapply/"
+        }
+      ]
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The page does not describe funding for PhD students.",
-      "quote": "",
-      "url": "https://www.ucd.ie/chem/study/graduateresearchprogrammes/howtoapply/"
+      "code": "Competitive",
+      "value": "Funded PhD scholarship opportunities in the School of Chemistry are advertised on the School Vacancies page alongside competitive national and university scholarship schemes (e.g., Government of Ireland Scholarships).",
+      "quote": "Funded PhD Scholarship opportunities in the School of Chemistry are placed online at https://www.ucd.ie/chem/vacancies/",
+      "url": "https://www.ucd.ie/chem/study/graduateresearchprogrammes/howtoapply/",
+      "also": [
+        {
+          "quote": "Below is a non-exhaustive list of available funding opportunities. Students are also advised to contact the UCD School in which they are interested in studying to ask about current funding possibilities.",
+          "url": "https://www.ucd.ie/graduatestudies/studywithus/feesfundingandscholarships/"
+        }
+      ]
     },
     "entry_route": {
       "code": "Direct from bachelor's",

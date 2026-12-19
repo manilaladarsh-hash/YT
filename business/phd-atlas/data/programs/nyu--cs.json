@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Computer Science (Courant Institute; newly merged PhD with NYU Tandon)",
   "program_page": "https://cs.nyu.edu/home/phd/admission.html",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The page gives December 12 with no year, so it is not used as a Fall 2027 date.",
-      "quote": "",
-      "url": "https://cs.nyu.edu/home/phd/admission.html"
+      "code": "2026-12-12",
+      "value": "PhD application deadline is December 12 (year inferred for Fall 2027).",
+      "quote": "The deadline for applications is December 12.",
+      "url": "https://cs.nyu.edu/home/phd/admission.html",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -61,18 +62,6 @@
       "code": "Yes",
       "value": "A bachelor's or master's taught in English needs no TOEFL or IELTS; other applicants need one.",
       "quote": "TOEFL or IELTS scores, unless the student's native language is English or they completed (or will complete) a baccalaureate or master's degree at an institution where the language of instruction is English.",
-      "url": "https://cs.nyu.edu/home/phd/admission.html"
-    },
-    "toefl_min": {
-      "code": "Not stated",
-      "value": "The page requires TOEFL or IELTS but gives no minimum score.",
-      "quote": "",
-      "url": "https://cs.nyu.edu/home/phd/admission.html"
-    },
-    "ielts_min": {
-      "code": "Not stated",
-      "value": "The page requires TOEFL or IELTS but gives no minimum score.",
-      "quote": "",
       "url": "https://cs.nyu.edu/home/phd/admission.html"
     }
   },

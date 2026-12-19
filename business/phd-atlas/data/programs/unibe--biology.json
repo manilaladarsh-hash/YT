@@ -5,12 +5,12 @@
   "also_fields": [],
   "department": "Institutes of Cell Biology and Plant Sciences; Department of Chemistry, Biochemistry and Pharmaceutical Sciences",
   "program_page": "https://www.philnat.unibe.ch/studies/study_programs/index_eng.html",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "No Molecular Life Sciences PhD admission page was reachable; the central fall receipt date of 15 October has no year and closed for 2026.",
-      "quote": "",
+      "code": "Rolling",
+      "value": "Doctoral applications at the University of Bern are accepted throughout the year once a thesis supervisor agrees (fall semester registration runs September 1 to October 15).",
+      "quote": "You can apply to do a doctorate throughout the year.",
       "url": "https://www.unibe.ch/studies/dates/phd_candidates/index_eng.html"
     },
     "gre_subject": {
@@ -26,10 +26,16 @@
       "url": "https://www.unibe.ch/studies/programs/doctorate/application/index_eng.html"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "No funding rule is stated for the Molecular Life Sciences doctorate.",
-      "quote": "",
-      "url": "https://www.philnat.unibe.ch/studies/study_programs/index_eng.html"
+      "code": "Competitive",
+      "value": "Doctoral funding at the University of Bern is arranged per position (as a salaried doctoral candidate or assistant at SNSF rates, funded by external or state funds) or through independent fellowships.",
+      "quote": "A doctorate can be financed through a position as a doctoral candidate, an assistant, or a combination of both positions. It is also possible to complete a doctorate without being employed – in this case, the doctoral candidate is independently responsible for its funding.",
+      "url": "https://junioracademics.unibe.ch/advice/faq/index_eng.html",
+      "also": [
+        {
+          "quote": "They will receive compensation in accordance with the rates of the Swiss National Science Foundation (SNSF).",
+          "url": "https://junioracademics.unibe.ch/advice/faq/index_eng.html"
+        }
+      ]
     },
     "entry_route": {
       "code": "Master's usually required",

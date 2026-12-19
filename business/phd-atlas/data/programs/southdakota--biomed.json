@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Biomedical and Translational Sciences, Sanford School of Medicine",
   "program_page": "https://www.usd.edu/Academics/Graduate-Programs/Biomedical-and-Translational-Sciences",
-  "checked": "2026-10-29",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-04-01",
@@ -27,10 +27,16 @@
       "url": "https://catalog.usd.edu/preview_entity.php?catoid=41&ent_oid=2377"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Admitted research-track students are eligible for a fellowship stipend, but the page does not say most or all PhD students are funded.",
-      "quote": "",
-      "url": "https://www.usd.edu/Academics/Graduate-Programs/Biomedical-and-Translational-Sciences"
+      "code": "Competitive",
+      "value": "Research-track Biomedical and Translational Sciences PhD students are eligible for a fellowship stipend ($31,500/year) and reduced tuition, though departmental assistantships are competitive and not guaranteed.",
+      "quote": "In the biomedical and translational sciences program, admitted students in research track programs are eligible to receive a fellowship stipend and reduced tuition. | If you do not receive an assistantship within the department, you may apply for an assistantship outside of your academic program or within support offices at USD.",
+      "url": "https://www.usd.edu/Academics/Graduate-Programs/Biomedical-and-Translational-Sciences",
+      "also": [
+        {
+          "quote": "Graduate assistantships are competitive and limited in number.",
+          "url": "https://www.usd.edu/Admissions-and-Aid/International-Admissions/Applying-for-International-Graduate-Admission"
+        }
+      ]
     },
     "entry_route": {
       "code": "Direct from bachelor's",

@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "School of Mechanical, Industrial and Manufacturing Engineering (MIME)",
   "program_page": "https://engineering.oregonstate.edu/academics/programs/mechanical-engineering/graduate",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "Priority deadline is December 15 and the final is January 31, but the page gives no year.",
-      "quote": "M.S. / Ph.D. Priority Application Deadline: December 15",
-      "url": "https://engineering.oregonstate.edu/academics/programs/mechanical-engineering/graduate"
+      "code": "2026-12-15",
+      "value": "Mechanical Engineering M.S./Ph.D. priority Fall deadline (for assistantship consideration) is December 15; final Fall deadline is January 31.",
+      "quote": "M.S. / Ph.D. Priority Application Deadline: December 15 | M.S. / Ph.D. Final Application Deadline: January 31",
+      "url": "https://engineering.oregonstate.edu/academics/programs/mechanical-engineering/graduate",
+      "inferred": "year"
     },
     "gre_general": {
       "code": "Not required",
@@ -32,15 +33,15 @@
       "url": "https://engineering.oregonstate.edu/MIME/academics/graduate-admissions/graduate-school-admissions-faq"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The page does not say whether a faculty supervisor must agree before admission.",
-      "quote": "",
-      "url": "https://engineering.oregonstate.edu/academics/programs/mechanical-engineering/graduate"
+      "code": "Not required",
+      "value": "Applicants do not need to secure an advisor before applying; MIME advises contacting faculty matching your research interests after being accepted into the graduate program to inquire about funding.",
+      "quote": "After being accepted into the graduate program, it would be appropriate to contact faculty members whose research matches you interests to inquire whether they have funding available.",
+      "url": "https://engineering.oregonstate.edu/MIME/academics/graduate-admissions/graduate-school-admissions-faq"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The page does not say whether most or all students are funded.",
-      "quote": "MIME offers graduate research assistantships (GRA) and graduate teaching assistantships (GTA) to highly qualified applicants.",
+      "code": "Competitive",
+      "value": "MIME offers competitive GRAs and GTAs allocated by individual faculty to highly qualified applicants who meet the December 15 priority deadline (funding decisions are separate from admission).",
+      "quote": "MIME offers graduate research assistantships (GRA) and graduate teaching assistantships (GTA) to highly qualified applicants. It is important to note that all GRA and GTA positions are allocated by individual faculty members, and are therefore dependent on individual faculty members’ funded research activities. | Decisions on GRA and GTA positions are separate from admissions decisions.",
       "url": "https://engineering.oregonstate.edu/MIME/academics/graduate-admissions/graduate-school-admissions-faq"
     },
     "entry_route": {

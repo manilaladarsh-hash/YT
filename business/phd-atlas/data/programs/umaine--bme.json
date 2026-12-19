@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Graduate School of Biomedical Science and Engineering",
   "program_page": "https://gradcatalog.umaine.edu/preview_program.php?catoid=41&poid=5235&returnto=1015",
-  "checked": "2026-10-29",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -21,10 +21,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated on catalog program page.",
-      "quote": "",
-      "url": "https://gradcatalog.umaine.edu/preview_program.php?catoid=41&poid=5235&returnto=1015"
+      "code": "Not required",
+      "value": "GSBSE PhD students normally enter a first-year laboratory rotation track advised by the First Year Advisory Committee before selecting a dissertation mentor (an optional direct-admission track with a faculty sponsor is also offered).",
+      "quote": "Once accepted into either the Ph.D. in Biomedical Science or the Ph.D. in Biomedical Engineering program, and prior to the identification of a dissertation mentor, students will be advised by the First Year Advisory Committee (FYA). | By the time the student has completed three or four rotations, the student will have chosen a home laboratory",
+      "url": "https://gsbse.umaine.edu/prospective/"
     },
     "funding": {
       "code": "Typical",
@@ -37,6 +37,12 @@
       "value": "Consideration for admission to the Graduate School will be given to applicants holding a bachelor’s degree from an accredited institution, or the equivalent.",
       "quote": "Consideration for admission to the Graduate School will be given to applicants holding a bachelor’s degree from an accredited institution, or the equivalent.",
       "url": "https://gradcatalog.umaine.edu/content.php?catoid=41&navoid=1009"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "Neither the general GRE nor GRE subject tests are required for GSBSE Biomedical Engineering PhD admission.",
+      "quote": "The general GRE and the subject examination are not required.",
+      "url": "https://gsbse.umaine.edu/programs/admissions/"
     }
   },
   "notes": ""

@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Biomedical Engineering (Department of Medical Engineering)",
   "program_page": "https://usf.edu/engineering/bme/graduate/doctoral-program-resources.aspx",
-  "checked": "2026-10-27",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "No application deadline appears on the doctoral pages checked.",
-      "quote": "",
-      "url": "https://usf.edu/engineering/bme/graduate/doctoral-program-resources.aspx"
+      "code": "2027-02-15",
+      "value": "USF Graduate Catalog sets February 15 as the Final University Deadline for domestic and international doctoral applicants for Fall (individual programs may set earlier priority deadlines).",
+      "quote": "Doctorate Degrees | Final University Deadline Domestic and International Applicants | February 15",
+      "url": "https://catalog.usf.edu/content.php?catoid=28&navoid=5297",
+      "inferred": "year"
     },
     "gre_general": {
       "code": "Required",
@@ -32,10 +33,10 @@
       "url": "https://usf.edu/engineering/bme/graduate/doctoral-program-resources.aspx"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The doctoral page does not state a funding rule.",
-      "quote": "",
-      "url": "https://usf.edu/engineering/bme/graduate/doctoral-program-resources.aspx"
+      "code": "Competitive",
+      "value": "Competitive USF doctoral fellowships (e.g., Presidential Doctoral Fellowship $37,000/yr up to 5 years + tuition/fees; Signature Research Doctoral Fellowship $22,000/yr + tuition/fees) and assistantships are available, with limited funding and substantial competition.",
+      "quote": "Presidential Doctoral Fellowship | Doctoral; $37,000 per year, for up to five (5) years, plus tuition & fees. | NOTE: Funding is limited and the competition for the awards is substantial.",
+      "url": "https://www.usf.edu/graduate-studies/funding/fellowships-scholarships/index.aspx"
     },
     "entry_route": {
       "code": "Master's usually required",

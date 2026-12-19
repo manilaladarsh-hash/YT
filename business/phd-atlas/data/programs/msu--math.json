@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Mathematics",
   "program_page": "https://math.msu.edu/graduate/apply.aspx",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -52,10 +52,16 @@
       "url": "https://math.msu.edu/Graduate/fellowships.aspx"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "Not stated on the page checked",
-      "quote": "",
-      "url": "https://math.msu.edu/graduate/apply.aspx"
+      "code": "Direct from bachelor's",
+      "value": "MSU Mathematics accepts external graduate applications for the PhD program only (not terminal Master's), admitting bachelor's holders directly to the PhD.",
+      "quote": "Applications are accepted for the PhD program only. We do not accept applications for the Masters program in mathematics or applied mathematics.",
+      "url": "https://math.msu.edu/graduate/apply.aspx",
+      "also": [
+        {
+          "quote": "A senior in or a graduate of this university or of another institution having substantially the same requirements for an academically-oriented, U.S. bachelor's degree may apply for admission to a graduate program.",
+          "url": "https://reg.msu.edu/AcademicPrograms/Text.aspx?Section=111"
+        }
+      ]
     }
   },
   "notes": "Fall only, PhD only. University and some other fellowships are for US citizens/permanent residents."

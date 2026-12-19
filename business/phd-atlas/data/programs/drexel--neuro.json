@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Department of Psychology (Applied Cognitive & Brain Sciences)",
   "program_page": "https://drexel.edu/academics/grad-professional-programs/coas/applied-cognitive-and-brain-sciences-phd",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The page lists Winter (Jan) as the entry term, and the deadline is in a split table, so none is recorded.",
-      "quote": "",
-      "url": "https://drexel.edu/academics/grad-professional-programs/coas/applied-cognitive-and-brain-sciences-phd"
+      "code": "2026-12-01",
+      "value": "Fall admission deadline for domestic and international PhD applicants is December 1 (no Spring or Summer intake).",
+      "quote": "Program Deadlines ... Fall (Domestic/International) – December 1",
+      "url": "https://drexel.edu/coas/academics/graduate-programs/psychology/doctorate-applied-cognitive-brain-science/",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "Not stated",
@@ -20,16 +21,28 @@
       "url": "https://drexel.edu/academics/grad-professional-programs/coas/applied-cognitive-and-brain-sciences-phd"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The page describes mentorship but does not state a supervisor agreement before admission.",
-      "quote": "",
-      "url": "https://drexel.edu/academics/grad-professional-programs/coas/applied-cognitive-and-brain-sciences-phd"
+      "code": "Required",
+      "value": "Applicants apply to work with specific faculty mentors accepting students and interview with them as part of admission; each student is placed directly in one or two faculty mentors' labs.",
+      "quote": "Dedicated mentorship model places each student in a faculty member’s lab. | Students work under the mentorship of one or two faculty members who serve as the incoming student’s advisors.",
+      "url": "https://drexel.edu/coas/academics/graduate-programs/psychology/doctorate-applied-cognitive-brain-science/",
+      "also": [
+        {
+          "quote": "Prospective students apply to work ... with mentors best suited to their interests and interview ... with them as part of the application process.",
+          "url": "https://drexel.edu/~/media/Files/coas2/academics/graduate-programs-factsheets/drexel-applied-cognitive-and-brain-sciences-factsheet.ashx?la=en"
+        }
+      ]
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The page does not describe PhD funding.",
-      "quote": "",
-      "url": "https://drexel.edu/academics/grad-professional-programs/coas/applied-cognitive-and-brain-sciences-phd"
+      "code": "Guaranteed",
+      "value": "PhD students receive five years of full funding (tuition remission and stipends) through teaching assistantships, research assistantships, and/or fellowships.",
+      "quote": "PhD students are fully funded with teaching assistantships, research assistantships, and/or fellowships. | These funding options also include tuition remission and ... stipends to support students throughout their studies.",
+      "url": "https://drexel.edu/~/media/Files/coas2/academics/graduate-programs-factsheets/drexel-applied-cognitive-and-brain-sciences-factsheet.ashx?la=en",
+      "also": [
+        {
+          "quote": "Five years of funding for doctoral students.",
+          "url": "https://drexel.edu/coas/academics/graduate-programs/psychology/doctorate-applied-cognitive-brain-science/"
+        }
+      ]
     },
     "entry_route": {
       "code": "Either",

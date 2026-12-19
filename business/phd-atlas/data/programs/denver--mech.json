@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Mechanical Engineering",
   "program_page": "https://www.du.edu/academics/admission-steps/mechanical-engineering-phd-2027-2028",
-  "checked": "2026-10-28",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-02-15",
@@ -32,10 +32,20 @@
       "url": "https://www.du.edu/academics/admission-steps/mechanical-engineering-phd-2027-2028"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The fetched official pages do not describe PhD funding.",
-      "quote": "",
-      "url": "https://www.du.edu/academics/admission-steps/mechanical-engineering-phd-2027-2028"
+      "code": "Competitive",
+      "value": "Competitive merit scholarships, fellowships, and departmental graduate assistantships (tuition waiver + monthly stipend)",
+      "quote": "The majority of graduate assistant positions are awarded by particular graduate programs at the time of admission as part of recruitment packages and are reserved for students in those programs.",
+      "url": "https://bulletin.du.edu/graduate/tuition-fees-and-financial-aid-policies-and-procedures/financial-aid/graduate-assistantships/",
+      "also": [
+        {
+          "quote": "Assistantship offers must include both a tuition waiver and monthly stipend unless the student has completed all coursework and is registered for Continuous Enrollment.",
+          "url": "https://bulletin.du.edu/graduate/tuition-fees-and-financial-aid-policies-and-procedures/financial-aid/graduate-assistantships/"
+        },
+        {
+          "quote": "Most funding from scholarships, grants and fellowships is offered on the basis of academic merit and awarded by a college, department or program, while others are awarded by external agencies.",
+          "url": "https://www.du.edu/graduate-education/current-student-resources/funding-opportunities"
+        }
+      ]
     },
     "entry_route": {
       "code": "Either",

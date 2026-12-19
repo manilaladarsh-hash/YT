@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Economics, Applied Statistics & International Business Department (College of Business)",
   "program_page": "https://business.nmsu.edu/phd-appliedstatistics/index.html",
-  "checked": "2026-10-27",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The program page says it is accepting Fall 2027 applications but gives no date.",
-      "quote": "We are currently accepting applications for Fall 2027 admission.",
-      "url": "https://business.nmsu.edu/phd-appliedstatistics/index.html"
+      "code": "2027-02-15",
+      "value": "Fall admission deadline is February 15 (year inferred for Fall 2027).",
+      "quote": "Admission Deadlines | Fall Admission: February 15",
+      "url": "https://nmsu.edu/degree-programs/graduate/doctoral/applied-statistics.html",
+      "inferred": "year"
     },
     "entry_route": {
       "code": "Either",
@@ -36,6 +37,12 @@
       "value": "No GRE Subject Test exists for this field; ETS offers Subject Tests only in Mathematics, Physics and Psychology.",
       "quote": "The GRE Subject Tests in Mathematics, Physics and Psychology measure undergraduate achievement in a particular field of study",
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
+    },
+    "gre_general": {
+      "code": "Required",
+      "value": "GRE or GMAT scores must be submitted for the Applied Statistics PhD.",
+      "quote": "Scores from the Graduate Record Examination (GRE) or Graduate Management Admission Test (GMAT) must also be submitted.",
+      "url": "https://nmsu.edu/degree-programs/graduate/doctoral/applied-statistics.html"
     }
   },
   "notes": "PhD sits in the College of Business. Catalog PDF is on the nmsu-preview courseleaf domain. No GRE, funding or supervisor rule found.",

@@ -5,13 +5,19 @@
   "also_fields": [],
   "department": "School of Biomedical Engineering & Imaging Sciences",
   "program_page": "https://www.kcl.ac.uk/bmeis/postgraduate/postgraduate-research",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "Per position",
       "value": "Individually funded PhD studentships are advertised with their own application steps and dates.",
       "quote": "Please note application instructions for individual programmes prior to applying: | We recruit excellent students for a wide range of studentships. Applications are invited for a range of individually funded PhD studentships offered by our interdisciplinary research groups and centres",
-      "url": "https://www.kcl.ac.uk/bmeis/postgraduate/postgraduate-research"
+      "url": "https://www.kcl.ac.uk/bmeis/postgraduate/postgraduate-research",
+      "also": [
+        {
+          "quote": "Application opening/closing dates and intakes are specific to each particular PhD programme. Please check this information carefully on your PhD programme webpage.",
+          "url": "https://www.kcl.ac.uk/study/postgraduate-research/how-to-apply"
+        }
+      ]
     },
     "gre_subject": {
       "code": "Not considered",
@@ -26,16 +32,22 @@
       "url": "https://www.kcl.ac.uk/study/postgraduate-research/how-to-apply"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The school page states no funding rule beyond listing individually funded studentships.",
-      "quote": "",
-      "url": "https://www.kcl.ac.uk/bmeis/postgraduate/postgraduate-research"
+      "code": "Competitive",
+      "value": "Funding is competitive through individually funded PhD studentships offered by BMEIS research groups and centres as well as College-wide international studentship programmes.",
+      "quote": "We recruit excellent students for a wide range of studentships. Applications are invited for a range of individually funded PhD studentships offered by our interdisciplinary research groups and centres",
+      "url": "https://www.kcl.ac.uk/bmeis/postgraduate/postgraduate-research",
+      "also": [
+        {
+          "quote": "Please visit the BMEIS PGR webpage for funded postgraduate research opportunities managed both within the School of Biomedical Engineering & Imaging Sciences and College-Wide.",
+          "url": "https://www.kcl.ac.uk/study/postgraduate-research/areas/biomedical-engineering-imaging-sciences-mphil-phd/funding-fees-and-costs"
+        }
+      ]
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The school page gives no degree requirement.",
-      "quote": "",
-      "url": "https://www.kcl.ac.uk/bmeis/postgraduate/postgraduate-research"
+      "code": "Direct from bachelor's",
+      "value": "Requires a 2:1 honours bachelor's degree (or international equivalent) in biomedical engineering, engineering, maths, physics, CS, chemistry, biology, biomedical sciences, or medicine; a 2:2 is considered only with a Merit master's.",
+      "quote": "A minimum 2:1 undergraduate Bachelor’s (honours) degree | Bachelor's degree with 2:1 honours in Applied Mathematics / Mathematics, Biochemistry, Biology, Biomedical Engineering or another engineering-related discipline, Biomedical Sciences, Chemistry, Computer Science, Medicine, Physics.",
+      "url": "https://www.kcl.ac.uk/study/postgraduate-research/areas/biomedical-engineering-imaging-sciences-mphil-phd/how-to-apply"
     }
   },
   "notes": "The school page does not state funding or eligibility rules for its PhDs. Its English rules come from the central Band D."

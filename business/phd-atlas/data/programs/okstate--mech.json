@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "School of Mechanical and Aerospace Engineering",
   "program_page": "https://catalog.okstate.edu/engineering-architecture-technology/mechanical-aerospace-engineering/",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "No deadline on the catalog page.",
-      "quote": "",
-      "url": "https://catalog.okstate.edu/engineering-architecture-technology/mechanical-aerospace-engineering/"
+      "code": "2027-02-01",
+      "value": "Recommended priority Fall deadline for admission, assistantships, and fellowships is February 1 (year inferred for Fall 2027; Spring is July 1; later applications still considered).",
+      "quote": "MAE's recommended deadlines for priority consideration for admission, assistantships, and fellowships are February 1st for Fall admission and July 1st for Spring admission.",
+      "url": "https://go.okstate.edu/graduate-academics/programs/doctoral/mechanical-and-aerospace-engineering-phd",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -20,22 +21,46 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "No supervisor rule appears on the catalog page.",
-      "quote": "",
-      "url": "https://catalog.okstate.edu/engineering-architecture-technology/mechanical-aerospace-engineering/"
+      "code": "Required",
+      "value": "Doctoral applicants must have a faculty advisor before being fully admitted; applications are circulated to MAE faculty in the chosen research area, and prospective PhD applicants are encouraged to contact MAE faculty directly.",
+      "quote": "Doctoral applicants must have an advisor before being fully admitted. Applications will be distributed among MAE Faculty in specified area(s) of interest and if an appropriate Faculty member needs a Ph.D. student, he or she might choose to be the advisor.",
+      "url": "https://ceat.okstate.edu/mae/students/graduate",
+      "also": [
+        {
+          "quote": "Prospective doctoral students are encouraged to connect with MAE faculty.",
+          "url": "https://go.okstate.edu/graduate-academics/programs/doctoral/mechanical-and-aerospace-engineering-phd"
+        }
+      ]
     },
     "funding": {
-      "code": "Not stated",
-      "value": "No funding rule appears on the catalog page.",
-      "quote": "",
-      "url": "https://catalog.okstate.edu/engineering-architecture-technology/mechanical-aerospace-engineering/"
+      "code": "Typical",
+      "value": "Doctoral applicants are usually offered a research and/or teaching assistantship at admission (automatic consideration; contacting faculty is required for RA funding).",
+      "quote": "Doctoral applicants are usually offered assistantships at the same time the applicant is admitted to the MAE Graduate Program.",
+      "url": "https://ceat.okstate.edu/mae/students/graduate",
+      "also": [
+        {
+          "quote": "Students with an excellent academic background usually receive support in the form of a research and/or teaching assistantship(s).",
+          "url": "https://go.okstate.edu/graduate-academics/programs/doctoral/mechanical-and-aerospace-engineering-phd"
+        }
+      ]
     },
     "entry_route": {
       "code": "Either",
       "value": "Qualified students may enter the PhD directly with a bachelor's degree, as well as through the master's route.",
       "quote": "Qualified students may also enter the Ph.D. program directly with a Bachelor of Science degree.",
       "url": "https://catalog.okstate.edu/engineering-architecture-technology/mechanical-aerospace-engineering/"
+    },
+    "gre_general": {
+      "code": "Required",
+      "value": "GRE scores are required for non-OSU graduates (only OSU graduates are exempt; the temporary waiver applied only to Spring 2026).",
+      "quote": "GRE scores [Not required for OSU Graduates] – The GRE score requirement is waived for Spring 2026 | Scores must be received from the test provider",
+      "url": "https://ceat.okstate.edu/mae/students/graduate"
+    },
+    "fee_waiver": {
+      "code": "Available",
+      "value": "MAE offers application fee waivers for highly qualified PhD candidates.",
+      "quote": "MAE offers application fee waivers for highly qualified Ph.D. candidates.",
+      "url": "https://go.okstate.edu/graduate-academics/programs/doctoral/mechanical-and-aerospace-engineering-phd"
     }
   },
   "notes": "Department admissions and deadline pages on the OSU domain returned 403 or 502, so only the university catalog was read."

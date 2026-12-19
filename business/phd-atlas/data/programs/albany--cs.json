@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Computer Science (College of Nanotechnology, Science, and Engineering)",
   "program_page": "https://www.albany.edu/computer-science/programs/phd-computer-science",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-03-15",
@@ -21,16 +21,22 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The CS page does not say whether a supervisor's agreement is needed.",
-      "quote": "",
-      "url": "https://www.albany.edu/computer-science/programs/phd-computer-science"
+      "code": "Not required",
+      "value": "Incoming CS PhD students are assigned an initial academic advisor upon joining the program to help plan their studies before they declare a Research Advisor.",
+      "quote": "Upon joining the program, each student is assigned an academic advisor who helps the students plan their programs before they declare their Research Advisor.",
+      "url": "https://www.albany.edu/graduate-bulletin/computer-science-phd.php"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The CS page gives assistantship consideration dates but no funding rule.",
-      "quote": "",
-      "url": "https://www.albany.edu/computer-science/programs/phd-computer-science"
+      "code": "Competitive",
+      "value": "Departmental graduate assistantships are awarded competitively by the Department of Computer Science to applicants meeting the March 15 Departmental Assistantship Consideration deadline.",
+      "quote": "PhD - Computer Science | Departmental Assistantship Consideration | Fall: March 15 | No Departmental Assistantship Consideration | Fall: Rolling",
+      "url": "https://www.albany.edu/graduate/admissions/apply-degree-or-certificate-program",
+      "also": [
+        {
+          "quote": "Most tuition scholarships, assistantships and fellowships are offered and administered by academic departments. | Graduate Assistantships provide practical teaching, research or administrative experience, often related to your academic program, as well as a stipend to compensate you for your work.",
+          "url": "https://www.albany.edu/graduate/funding-graduate-studies"
+        }
+      ]
     },
     "entry_route": {
       "code": "Direct from bachelor's",

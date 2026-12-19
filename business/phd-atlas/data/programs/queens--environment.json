@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "School of Environmental Studies",
   "program_page": "https://www.queensu.ca/ensc/graduate/how-apply",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "No deadline on the School's application page.",
-      "quote": "",
-      "url": "https://www.queensu.ca/ensc/graduate/how-apply"
+      "code": "2027-02-01",
+      "value": "Apply by February 1, 2027 for internal fellowships and bursaries for September entry (decisions begin early March). Year inferred.",
+      "quote": "To be considered for internal fellowships and bursaries, the application deadline is February 1 (for the academic term starting in September).",
+      "url": "https://www.queensu.ca/ensc/graduate/faqs",
+      "inferred": "year"
     },
     "gre_general": {
       "code": "Not considered",
@@ -44,10 +45,16 @@
       ]
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "PhD-specific entry requirements are not given on the pages fetched.",
-      "quote": "",
-      "url": "https://www.queensu.ca/ensc/graduate/how-apply"
+      "code": "Master's usually required",
+      "value": "Follows Queen's SGSPA doctoral regulations: normally requires completion of a master's degree, with direct entry possible for students with unquestionably superior honours bachelor's standing (or promotion from Queen's MES).",
+      "quote": "The minimum qualification for admission to a doctoral program is one of the following: | successful completion of a master's degree. | direct entry: students with unquestionably superior standing in their honours bachelor's degree, or equivalent, may be considered for direct admission to a doctoral program.",
+      "url": "https://www.queensu.ca/academic-calendar/graduate-studies/admission-registration/",
+      "also": [
+        {
+          "quote": "The programs offered conform to the regulations set out by the School of Graduate Studies.",
+          "url": "https://www.queensu.ca/academic-calendar/graduate-studies/programs-study/environmental-studies/"
+        }
+      ]
     }
   },
   "notes": ""

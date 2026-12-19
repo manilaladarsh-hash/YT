@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Brain and Mind Centre (HDR opportunities)",
   "program_page": "https://www.sydney.edu.au/brain-mind/study/hdr-opportunities.html",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "Rolling",
@@ -32,10 +32,20 @@
       ]
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The Brain and Mind PhD listings say applicants must support themselves through a scholarship or personal funding; no competitive stipend is stated on this page.",
-      "quote": "",
-      "url": "https://www.sydney.edu.au/brain-mind/study/hdr-opportunities.html"
+      "code": "Competitive",
+      "value": "Stipends and international tuition scholarships (RTP / University of Sydney International Scholarship and neuroscience awards such as the R A Money Postgraduate Research Scholarship) are competitive and awarded on merit; otherwise Brain and Mind Centre applicants must self-fund.",
+      "quote": "These competitive stipends are awarded based on academic merit and research potential.",
+      "url": "https://www.sydney.edu.au/study/applying/how-to-apply/postgraduate-research.html",
+      "also": [
+        {
+          "quote": "Applicants must be able to support themselves financially (scholarship or personal funding) for the duration of the degree including university fees.",
+          "url": "https://www.sydney.edu.au/brain-mind/study/hdr-opportunities.html"
+        },
+        {
+          "quote": "The Scholarship will provide a stipend allowance equivalent to the University of Sydney Research Training Program (RTP) Stipend rate (indexed on 1 January each year) for up to 3.5 years",
+          "url": "https://www.sydney.edu.au/scholarships/c/r-a-money-postgraduate-research-scholarship-in-neuroscience.html"
+        }
+      ]
     },
     "entry_route": {
       "code": "Either",
@@ -44,6 +54,6 @@
       "url": "https://www.sydney.edu.au/brain-mind/study/hdr-opportunities.html"
     }
   },
-  "notes": "Neurodegeneration PhD projects are listed under the Brain and Mind Centre; the page shows no subject GRE and no English rule.",
+  "notes": "Neurodegeneration and neuroscience PhD projects at the multidisciplinary Brain and Mind Centre (enrolling across Science or Medicine and Health depending on supervisor; note Medicine and Health PhD enrolment requires IELTS 7.0 / TOEFL iBT 96 whereas Science requires IELTS 6.5 / TOEFL iBT 85).",
   "name": "PhD projects, Brain and Mind Centre"
 }

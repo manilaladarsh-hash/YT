@@ -4,7 +4,7 @@
   "country": "Canada",
   "region": "British Columbia",
   "grad_page": "https://www.uvic.ca/graduate/admissions/admission-requirements/index.php",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
       "code": "187 CAD",
@@ -13,10 +13,16 @@
       "url": "https://www.uvic.ca/graduate/admissions/how-to-apply/index.php"
     },
     "fee_waiver": {
-      "code": "Not stated",
-      "value": "No international fee waiver is stated on the graduate admissions pages checked.",
-      "quote": "",
-      "url": "https://www.uvic.ca/graduate/admissions/how-to-apply/index.php"
+      "code": "None",
+      "value": "The application fee is required by the Faculty of Graduate Studies and departments state they do not offer application-fee waivers.",
+      "quote": "This fee is a requirement of the Faculty of Graduate Studies and as such, our department cannot waive it.",
+      "url": "https://www.uvic.ca/socialsciences/economics/info-for/prospective-students/prospective-graduate-students/index.php",
+      "also": [
+        {
+          "quote": "Can I apply for an application fee waiver? | No, we do not offer application fee waivers.",
+          "url": "https://www.uvic.ca/humanities/english/programs/graduate/index.php"
+        }
+      ]
     },
     "gre_general": {
       "code": "Not stated",

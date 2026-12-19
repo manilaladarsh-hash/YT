@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Physics",
   "program_page": "https://www.sfu.ca/physics/graduate/prospective/applying.html",
-  "checked": "2026-10-24",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-15",
@@ -22,10 +22,10 @@
       ]
     },
     "gre_subject": {
-      "code": "Not stated",
-      "value": "The physics pages checked do not mention the GRE.",
-      "quote": "",
-      "url": "https://www.sfu.ca/physics/graduate/prospective/applying.html"
+      "code": "Optional",
+      "value": "SFU Physics does not require GRE results, but applicants who have taken the test may include scores in their application.",
+      "quote": "Do I have to write the GRE (Graduate Records Examination)? | SFU Physics does not require GRE results. Applicants who have written the test may include results in their application packages if they wish.",
+      "url": "https://www.sfu.ca/physics/graduate/prospective/faq.html"
     },
     "supervisor": {
       "code": "Recommended",
@@ -56,6 +56,12 @@
       "value": "Exempt only if BOTH: degree taught and examined in English AND institution in an English-primary country (list linked); otherwise submit scores",
       "quote": "International applicants are exempt from providing English test scores if both of the following conditions are met: They have completed a post-secondary degree at an institution where the language of instruction and examination was in English. That the institution was located in a country where English is the primary language (including Canada).",
       "url": "https://www.sfu.ca/physics/graduate/prospective/admission-requirements.html"
+    },
+    "gre_general": {
+      "code": "Optional",
+      "value": "SFU Physics does not require GRE results, but applicants who have taken the test may include scores in their application.",
+      "quote": "Do I have to write the GRE (Graduate Records Examination)? | SFU Physics does not require GRE results. Applicants who have written the test may include results in their application packages if they wish.",
+      "url": "https://www.sfu.ca/physics/graduate/prospective/faq.html"
     }
   },
   "notes": "PhD starts possible in September, January or May."

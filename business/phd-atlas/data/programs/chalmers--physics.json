@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Graduate School in Physics, Department of Physics and Astronomy",
   "program_page": "https://www.chalmers.se/en/research/doctoral-studies/graduate-schools/physics/",
-  "checked": "2026-10-21",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "Per position",
@@ -20,10 +20,16 @@
       "url": "https://www.chalmers.se/en/research/doctoral-studies/about-doctoral-studies/"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated on the page checked",
-      "quote": "",
-      "url": "https://www.chalmers.se/en/research/doctoral-studies/about-doctoral-studies/"
+      "code": "Not required",
+      "value": "You do not need a pre-arranged supervisor: vacant doctoral positions are openly advertised for competitive recruitment, and the Vice Head of Department appoints your principal and assistant supervisors in connection with admission.",
+      "quote": "Vacant doctoral positions shall be openly advertised, and appointment to a position shall be subject to competition. | For each doctoral student, the Vice Head of Department shall appoint one principal supervisor and one or more assistant supervisors in connection with admission.",
+      "url": "https://webbpublicering360.portal.chalmers.se/Extern/Home/Download?recordnor=1038788%262025_05%261301989_1_1.PDF%26ex",
+      "also": [
+        {
+          "quote": "Doctoral student positions are publicly announced and listed under Vacant positions.",
+          "url": "https://www.chalmers.se/en/research/doctoral-studies/about-doctoral-studies/"
+        }
+      ]
     },
     "funding": {
       "code": "Guaranteed",
@@ -35,18 +41,6 @@
       "code": "Master's usually required",
       "value": "A completed master's degree (60 or 120 credits) with a specialisation close enough to the subject, plus the graduate school's subject-specific requirements",
       "quote": "To be admitted to doctoral programmes at Chalmers, you must have completed a degree at second-cycle level, i.e. a Master’s degree with 120 higher education credits or a Master’s degree with 60 higher education credits. | Your degree should also have a specialisation that is sufficiently related to the subject of the doctoral programme.",
-      "url": "https://www.chalmers.se/en/research/doctoral-studies/about-doctoral-studies/"
-    },
-    "app_fee": {
-      "code": "0 (no fee)",
-      "value": "No fees: Chalmers states that doctoral programmes incur no fees",
-      "quote": "Doctoral students are employed with a monthly salary, and doctoral programmes incur no fees.",
-      "url": "https://www.chalmers.se/en/research/doctoral-studies/about-doctoral-studies/"
-    },
-    "fee_waiver": {
-      "code": "No fee",
-      "value": "No fee to waive",
-      "quote": "doctoral programmes incur no fees",
       "url": "https://www.chalmers.se/en/research/doctoral-studies/about-doctoral-studies/"
     }
   },

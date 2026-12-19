@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Zurich Graduate School in Geography & Earth System Science",
   "program_page": "https://www.geo.uzh.ch/en/graduate-school/applying.html",
-  "checked": "2026-11-12",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "Per position",
@@ -32,10 +32,20 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Not stated on the pages checked",
-      "quote": "",
-      "url": "https://www.geo.uzh.ch/en/graduate-school/applying.html"
+      "code": "Competitive",
+      "value": "The Graduate School offers no central funding schemes; PhD candidates are recruited onto PI-funded research projects (at UZH/SNSF PhD salary scales, CHF 50,504–53,725/year) or funded via competitive fellowships.",
+      "quote": "The Graduate School in Geography and Earth System Science offer no funding schemes for PhD candidates and doesn't directly handle or forward applications. | PhD students are recruited by individual professors or project principal investigators (PI) of research projects",
+      "url": "https://www.geo.uzh.ch/en/graduate-school/applying.html",
+      "also": [
+        {
+          "quote": "The UZH salary for PhD students is CHF 50’504 in the first year, CHF 52’115 in the second year, and CHF 53’725 in the third | and fourth years.",
+          "url": "https://www.research.uzh.ch/dam/jcr:c7f1dfd6-67e4-4096-bb31-8aebfa95d70f/UZH_Factsheet_SNSF%20StG%202026.pdf"
+        },
+        {
+          "quote": "The following opportunities enable you to fully or partially finance your doctoral research at UZH. | UZH Candoc Grant",
+          "url": "https://www.research.uzh.ch/en/funding/phd.html"
+        }
+      ]
     }
   },
   "notes": "The graduate school itself offers no funding schemes."

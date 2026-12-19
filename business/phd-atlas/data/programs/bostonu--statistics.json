@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Mathematics & Statistics",
   "program_page": "https://www.bu.edu/math/phd-in-statistics/",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-11",
@@ -27,16 +27,22 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated on the pages checked",
-      "quote": "",
-      "url": "https://www.bu.edu/math/phd-in-statistics/"
+      "code": "Not required",
+      "value": "Associate Director serves as default initial advisor; research advisor selected later for dissertation research",
+      "quote": "Initially, the Associate Director of the Program in Statistics will serve as the default advisor to the student. Eventually the student’s advisor will be determined in conjunction with their dissertation research.",
+      "url": "https://www.bu.edu/stat/graduate-program-information/phd-in-statistics/"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "Not stated on the pages checked",
-      "quote": "",
-      "url": "https://www.bu.edu/math/phd-in-statistics/"
+      "code": "Direct from bachelor's",
+      "value": "Bachelor's degree in mathematics, statistics, or closely related discipline",
+      "quote": "To enter, students need a bachelor’s degree in mathematics, statistics, or a closely related discipline.",
+      "url": "https://www.bu.edu/stat/graduate-program-information/phd-in-statistics/"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "GRE General test not required (all GRE requirements lifted)",
+      "quote": "GRE General test is NOT required for applicants (no specific minimum score required) all GRE requirements have been lifted.",
+      "url": "https://www.bu.edu/stat/graduate-program-information/admissions/"
     }
   },
   "notes": ""

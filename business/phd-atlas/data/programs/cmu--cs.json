@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "School of Computer Science, Ph.D. in Computer Science",
   "program_page": "https://www.cs.cmu.edu/academics/phd/programs",
-  "checked": "2026-10-29",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-09",
@@ -63,10 +63,16 @@
       "url": "https://www.cs.cmu.edu/academics/phd/programs"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The pages reached do not say whether a bachelor's or master's is required.",
-      "quote": "",
-      "url": "https://www.cs.cmu.edu/academics/phd/programs"
+      "code": "Direct from bachelor's",
+      "value": "A master's degree is not required to apply to the PhD in Computer Science.",
+      "quote": "Note: A master's degree is not required to apply for the PhD in Computer Science.",
+      "url": "https://csd.cmu.edu/academics/doctoral/admissions"
+    },
+    "gre_general": {
+      "code": "Optional",
+      "value": "GRE scores are optional for the Computer Science PhD and applications without scores are not at a disadvantage (GRE at Home is not accepted).",
+      "quote": "GRE scores are optional. An application without GRE scores is not at a disadvantage; however, applicants who have taken the GRE are encouraged to submit their scores.",
+      "url": "https://csd.cmu.edu/academics/doctoral/admissions"
     }
   },
   "notes": "School-level rules from the SCS graduate admissions page (its own application). The CS PhD page (csd.cmu.edu) returned a 502 error, so its own GRE rule is Not stated."

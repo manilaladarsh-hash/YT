@@ -7,7 +7,7 @@
   ],
   "department": "Department of Biological Sciences",
   "program_page": "https://biology.umbc.edu/graduate-programs/biol/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-01",
@@ -47,10 +47,16 @@
       "url": "https://biology.umbc.edu/requirements/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Not stated on the department pages checked.",
-      "quote": "",
-      "url": "https://biology.umbc.edu/graduate-programs/biol/"
+      "code": "Guaranteed",
+      "value": "Accepted PhD students in good standing are fully supported financially through an RA, TA, or external fellowship; minimum Biological Sciences PhD stipend is $32,320.",
+      "quote": "Accepted Ph.D. students in good standing are fully supported financially with a Research Assistantship, a Teaching Assistantship, or an external fellowship. The exact amount paid to students vary accordingly to the source of funding, but the minimum stipend for Biological Sciences Ph.D. students is $32,320.",
+      "url": "https://biology.umbc.edu/support/",
+      "also": [
+        {
+          "quote": "All Ph.D. candidates are offered financial support until completion of their degree through teaching or research assistantships, contingent on available funds and on making satisfactory progress toward their degree.",
+          "url": "https://catalog.umbc.edu/preview_entity.php?catoid=43&ent_oid=2893&returnto=3183"
+        }
+      ]
     }
   },
   "notes": "Covers the PhD in Biological Sciences and the PhD in Molecular and Cell Biology (listed as biomed), which the department admits under the same rules. The Applied Molecular Biology master's is excluded. Funding is not stated on the department pages."

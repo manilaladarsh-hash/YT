@@ -4,14 +4,15 @@
   "field": "mech",
   "also_fields": [],
   "department": "Department of Mechanical Engineering",
-  "program_page": "https://eng.auburn.edu/mech/academics/graduate/",
-  "checked": "2026-10-29",
+  "program_page": "https://eng.auburn.edu/mech/academics/graduate/faq.html",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The department page could not be fetched, so this is not stated here.",
-      "quote": "",
-      "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
+      "code": "2027-01-15",
+      "value": "Auburn uses rolling admissions, but Fall applicants should submit all materials by January 15 for full GRA, GTA, and merit fellowship consideration.",
+      "quote": "For fall admission, application materials should be submitted by January 15. This date is for full GRA, GTA and fellowship consideration.",
+      "url": "https://eng.auburn.edu/mech/academics/graduate/faq.html",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -20,22 +21,34 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The department page could not be fetched, so this is not stated here.",
-      "quote": "",
-      "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
+      "code": "Recommended",
+      "value": "Most graduate assistantship offers come from individual faculty grants, so applicants are advised to match research interests and contact faculty directly about funding.",
+      "quote": "Most graduate assistantship offers are made by individual faculty members based on the availability of funds from their research grants. Hence, it is best to match your research interests with that of a faculty member and contact them directly regarding the availability of financial support.",
+      "url": "https://eng.auburn.edu/mech/academics/graduate/faq.html"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The department page could not be fetched, so this is not stated here.",
-      "quote": "",
-      "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
+      "code": "Competitive",
+      "value": "Qualifying graduate applicants (mostly PhD) receive GTA/GRA assistantships with monthly stipends and tuition exemption; most offers depend on individual faculty grant availability, and limited merit fellowships supplement assistantships.",
+      "quote": "Qualifying graduate applicants, mostly PhD and a few MS, are offered financial support in the form of graduate teaching and/or research assistantships (GTA and/or GRA). Those who receive these assistantships are exempt from paying tuition.",
+      "url": "https://eng.auburn.edu/mech/academics/graduate/faq.html",
+      "also": [
+        {
+          "quote": "The Department of Mechanical Engineering provides financial assistance to many of its graduate students.",
+          "url": "https://eng.auburn.edu/mech/academics/graduate/financial-support.html"
+        }
+      ]
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The department page could not be fetched, so this is not stated here.",
-      "quote": "",
-      "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
+      "code": "Either",
+      "value": "Applicants may enter with either a bachelor's degree (requiring superior academic qualifications and demonstrable research experience) or a master's degree in mechanical engineering or equivalent.",
+      "quote": "You hold a Bachelor's degree in mechanical engineering or equivalent from a recognized institution (minimum GPA 3.0 or above on a 4.0 scale and demonstrable research experience) OR you hold a Master's degree in mechanical engineering or equivalent",
+      "url": "https://eng.auburn.edu/program/phd-mechanical-engineering.html",
+      "also": [
+        {
+          "quote": "Direct admission to PhD program after BS is limited to candidates with superior academic qualifications, test scores and demonstrable research experience.",
+          "url": "https://eng.auburn.edu/mech/academics/graduate/faq.html"
+        }
+      ]
     },
     "gre_general": {
       "code": "Required",
@@ -44,5 +57,5 @@
       "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
     }
   },
-  "notes": "Department pages (cosam.auburn.edu, eng.auburn.edu) fail TLS verification through the proxy, so deadline, subject GRE, supervisor, funding and entry route are not stated. The GRE rule is from the Graduate School waiver list."
+  "notes": "GRE is preserved as Required per the Graduate School test-score waiver list (note: the Mechanical Engineering department FAQ and apply-admission page state GRE is optional for admission and used for fellowship nominations)."
 }

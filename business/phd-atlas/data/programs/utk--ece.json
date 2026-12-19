@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Min H. Kao Department of Electrical Engineering and Computer Science",
   "program_page": "https://catalog.utk.edu/preview_program.php?catoid=57&poid=36786",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "notes": "Electrical Engineering Major, PhD.",
   "fields": {
     "deadline": {
@@ -15,10 +15,10 @@
       "url": "https://gradschool.utk.edu/future-students/office-of-graduate-admissions/applying-to-graduate-school/admissions-for-international-students/"
     },
     "gre_general": {
-      "code": "Not stated",
-      "value": "General GRE requirement not specified in catalog program section.",
-      "quote": "",
-      "url": "https://catalog.utk.edu/preview_program.php?catoid=57&poid=36786"
+      "code": "Not required",
+      "value": "The Min H. Kao Department of EECS does not require the GRE for any of its degree programs.",
+      "quote": "We do not require the GRE for any of our degree programs.",
+      "url": "https://eecs.utk.edu/graduate/graduate-admissions/"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -27,21 +27,21 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Prior supervisor contact not specified.",
-      "quote": "",
-      "url": "https://catalog.utk.edu/preview_program.php?catoid=57&poid=36786"
+      "code": "Required",
+      "value": "EECS PhD applicants must establish a faculty advisor prior to admission (unlike MS applicants).",
+      "quote": "MS applicants need not establish an advisor prior to admission but PhD applicants must do so.",
+      "url": "https://eecs.utk.edu/graduate/graduate-admissions/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Funding package details not stated on catalog page.",
-      "quote": "",
-      "url": "https://catalog.utk.edu/preview_program.php?catoid=57&poid=36786"
+      "code": "Competitive",
+      "value": "Both departmental GTA positions (committee-selected; admitted students self-nominate) and faculty-funded GRA positions are competitive.",
+      "quote": "We offer GTA and GRA positions. GTA positions are handled by a committee. Admitted students can self-nominate. GRA positions are handled by the faculty. Reach out to those who work in your area of interest. Both positions are competitive.",
+      "url": "https://eecs.utk.edu/graduate/graduate-admissions/"
     },
     "entry_route": {
       "code": "Direct from bachelor's",
       "value": "Exceptional students holding a bachelor's degree may be admitted without first obtaining a master's degree.",
-      "quote": "Exceptional students holding the bachelor\u2019s degree may be admitted to the doctoral program without first obtaining a master\u2019s degree.",
+      "quote": "Exceptional students holding the bachelor’s degree may be admitted to the doctoral program without first obtaining a master’s degree.",
       "url": "https://catalog.utk.edu/preview_program.php?catoid=57&poid=36786"
     }
   }

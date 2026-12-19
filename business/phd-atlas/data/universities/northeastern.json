@@ -4,7 +4,7 @@
   "country": "USA",
   "region": "Massachusetts",
   "grad_page": "https://cos.northeastern.edu/admissions/graduate-programs/how-to-apply/",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
       "code": "100 USD",
@@ -13,10 +13,10 @@
       "url": "https://cos.northeastern.edu/admissions/graduate-programs/how-to-apply/"
     },
     "fee_waiver": {
-      "code": "Not stated",
-      "value": "No PhD application fee waiver is described on the pages checked.",
-      "quote": "",
-      "url": "https://cos.northeastern.edu/admissions/graduate-programs/how-to-apply/"
+      "code": "Limited",
+      "value": "Northeastern's Graduate Admissions FAQ states that the application fee generally cannot be waived or refunded unless an applicant has a waiver code issued by the college.",
+      "quote": "If you have an application fee waiver code at the time of applying, be sure to enter that before submitting your application. | The application fee generally cannot be waived or refunded. Please contact the college you are applying to for more details.",
+      "url": "https://northeastern.my.site.com/GraduateAdmissionsFAQ/s/article/Can-I-waive-my-application-fee"
     },
     "gre_general": {
       "code": "Not stated",
@@ -43,5 +43,5 @@
       "url": "https://graduate.northeastern.edu/international-students/apply-as-an-international-student/"
     }
   },
-  "notes": "Northeastern colleges admit separately. Rules here come from the College of Science application page (the Khoury College and College of Engineering sites returned 502 errors, so their fee, GRE and English rules are Not stated)."
+  "notes": "Northeastern colleges admit separately. Rules here come from the College of Science application page (the Khoury College and College of Engineering sites returned 502 errors, so their fee, GRE and English rules are Not stated). 2026-12-17 gap-fill: added Graduate Admissions FAQ fee-waiver policy and catalog supervisor/rotation rules for COS PhDs."
 }

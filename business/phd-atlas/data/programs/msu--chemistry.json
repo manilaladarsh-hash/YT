@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Chemistry",
   "program_page": "https://www.chemistry.msu.edu/graduate-program/prospective-students/how-to-apply/index.aspx",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -38,9 +38,9 @@
       "url": "https://www.chemistry.msu.edu/graduate-program/prospective-students/how-to-apply/index.aspx"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated on the page checked",
-      "quote": "",
+      "code": "Not required",
+      "value": "Prospective applicants may email faculty to establish contact, but the admissions committee reviews all applications and approves admittance into the program.",
+      "quote": "Can I contact a professor in the department prior to being admitted? | If you are interested in a particular professor’s research, you can email him or her directly to begin to establish contact. Nonetheless, the admissions committee reviews all applications and approves admittance into the program.",
       "url": "https://www.chemistry.msu.edu/graduate-program/prospective-students/how-to-apply/General-Admissions-FAQs.aspx"
     },
     "funding": {
@@ -50,10 +50,16 @@
       "url": "https://www.chemistry.msu.edu/graduate-program/prospective-students/how-to-apply/General-Admissions-FAQs.aspx"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "Not stated on the page checked",
-      "quote": "",
-      "url": "https://www.chemistry.msu.edu/graduate-program/prospective-students/how-to-apply/General-Admissions-FAQs.aspx"
+      "code": "Direct from bachelor's",
+      "value": "MSU Chemistry does not offer a Master's-only program; all graduate applicants (including bachelor's graduates) are considered directly for the PhD program.",
+      "quote": "We do not offer a Master’s only program. All applicants are considered for the Ph.D. program only.",
+      "url": "https://www.chemistry.msu.edu/graduate-program/prospective-students/how-to-apply/General-Admissions-FAQs.aspx",
+      "also": [
+        {
+          "quote": "A senior in or a graduate of this university or of another institution having substantially the same requirements for an academically-oriented, U.S. bachelor's degree may apply for admission to a graduate program.",
+          "url": "https://reg.msu.edu/AcademicPrograms/Text.aspx?Section=111"
+        }
+      ]
     }
   },
   "notes": "Fall admission only; no stand-alone master's. International admits attend the ACES English programme."

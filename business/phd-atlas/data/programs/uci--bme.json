@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Biomedical Engineering",
   "program_page": "https://catalogue.uci.edu/thehenrysamuelischoolofengineering/departmentofbiomedicalengineering/biomedicalengineering_phd/",
-  "checked": "2026-10-24",
+  "checked": "2026-12-17",
   "fields": {
     "gre_general": {
       "code": "Recommended",
@@ -20,10 +20,10 @@
       "url": "https://catalogue.uci.edu/thehenrysamuelischoolofengineering/departmentofbiomedicalengineering/biomedicalengineering_phd/"
     },
     "deadline": {
-      "code": "Not stated",
-      "value": "Not stated on the pages checked",
-      "quote": "",
-      "url": "https://catalogue.uci.edu/thehenrysamuelischoolofengineering/departmentofbiomedicalengineering/biomedicalengineering_phd/"
+      "code": "2026-12-01",
+      "value": "Fall 2027 doctoral applications must be submitted and paid by December 1, 2026 (letters and TOEFL scores accepted through December 15, 2026).",
+      "quote": "Admission is for the Fall 2027 quarter only. | Doctoral Applications: | Applications must be submitted and paid for (or have an approved fee waiver) by December 1, 2026.",
+      "url": "https://engineering.uci.edu/dept/bme/graduate/admission-requirements.php"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -32,16 +32,16 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated on the pages checked",
-      "quote": "",
-      "url": "https://catalogue.uci.edu/thehenrysamuelischoolofengineering/departmentofbiomedicalengineering/biomedicalengineering_phd/"
+      "code": "Not required",
+      "value": "No prior advisor match is required; BME PhD students rotate in at least two labs before matching with a research advisor.",
+      "quote": "Do I need to match with a research advisor before applying? | No. Our M.S. and Ph.D. programs are rotational, meaning that students have the opportunity to rotate in at least 2 labs before matching with their research advisor.",
+      "url": "https://engineering.uci.edu/dept/bme/graduate/faqs.php"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Not stated on the pages checked",
-      "quote": "",
-      "url": "https://catalogue.uci.edu/thehenrysamuelischoolofengineering/departmentofbiomedicalengineering/biomedicalengineering_phd/"
+      "code": "Guaranteed",
+      "value": "All admitted BME PhD students receive guaranteed funding (unless externally funded).",
+      "quote": "Our program offers guaranteed funding for all admitted Ph.D. students, unless they have external funding sources.",
+      "url": "https://engineering.uci.edu/dept/bme/graduate/faqs.php"
     }
   },
   "notes": "Only the catalogue page could be fetched; the BME admissions pages (deadline, current GRE rule, funding) are Not stated."

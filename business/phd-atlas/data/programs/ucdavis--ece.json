@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Electrical and Computer Engineering",
   "program_page": "https://ece.ucdavis.edu/graduate/frequently-asked-questions",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-15",
@@ -14,10 +14,10 @@
       "url": "https://grad.ucdavis.edu/programs/geec"
     },
     "gre_general": {
-      "code": "Not stated",
-      "value": "The GRE FAQ answer is collapsed in the cached page.",
-      "quote": "",
-      "url": "https://ece.ucdavis.edu/graduate/frequently-asked-questions"
+      "code": "Not considered",
+      "value": "For 2027-28 admissions, GRE is not required or accepted for the Electrical and Computer Engineering PhD.",
+      "quote": "Electrical and Computer Engineering | Ph.D. Not Available January 15* June 1 GRE not required or accepted",
+      "url": "https://grad.ucdavis.edu/program-application-deadlines"
     },
     "supervisor": {
       "code": "Not stated",
@@ -32,10 +32,16 @@
       "url": "https://ece.ucdavis.edu/graduate/frequently-asked-questions"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "No entry-route statement on the fetched pages.",
-      "quote": "",
-      "url": "https://ece.ucdavis.edu/graduate/frequently-asked-questions"
+      "code": "Direct from bachelor's",
+      "value": "UC Davis Graduate Studies requires a 4-year bachelor's degree (or international equivalent) for admission; applicants may apply while completing their undergraduate degree.",
+      "quote": "Applicants must either 1) complete a bachelor’s degree from a regionally accredited US college or university, or 2) complete a bachelor's degree or equivalent from an accredited international higher education institution | Applicants may apply and be admitted while still enrolled in and completing their undergraduate degree program",
+      "url": "https://grad.ucdavis.edu/minimum-requirements",
+      "also": [
+        {
+          "quote": "UC Davis General Admission Requirements",
+          "url": "https://grad.ucdavis.edu/programs/geec"
+        }
+      ]
     },
     "gre_subject": {
       "code": "No subject test",

@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Department of Computer Science",
   "program_page": "https://www.cs.fsu.edu/admissions/graduate-admissions/minimum-admissions-requirements-for-computer-science-ms-and-phd-programs/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "No PhD application deadline appears on the department pages checked.",
-      "quote": "",
-      "url": "https://www.cs.fsu.edu/admissions/graduate-admissions/minimum-admissions-requirements-for-computer-science-ms-and-phd-programs/"
+      "code": "2027-01-01",
+      "value": "Fall deadline for international applicants and students seeking assistantships is January 1 (year inferred for Fall 2027); domestic applicants not seeking assistantships have an April 1 deadline.",
+      "quote": "Students Seeking Assistantships & International Students | Fall Semester | January 1st | All students interested in support from the department should complete their applications before the deadline for assistantship consideration.",
+      "url": "https://www.cs.fsu.edu/admissions/graduate-admissions/fsu-computer-science-department-graduate-study-application-information/",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -39,10 +40,10 @@
       "url": "https://www.cs.fsu.edu/academics/graduate-programs/phd-degree-info/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The admissions pages state no stipend or funding guarantee. A one-year faculty funding offer is only a GRE-waiver criterion.",
-      "quote": "",
-      "url": "https://www.cs.fsu.edu/admissions/graduate-admissions/minimum-admissions-requirements-for-computer-science-ms-and-phd-programs/"
+      "code": "Competitive",
+      "value": "Teaching assistantships are awarded competitively by a faculty committee and research assistantships are funded by individual PIs; assistantships and fellowships generally provide a stipend and partial tuition waiver (excluding fees).",
+      "quote": "Teaching Assistantships: The department employs a large number of teaching assistants. Recipients are selected by a faculty committee from the general application pool. | Students on fellowships or graduate assistantships generally receive a partial waiver of tuition (excluding fees), in addition to a generous stipend.",
+      "url": "https://www.cs.fsu.edu/financial-aid/graduate-financial-aid/"
     },
     "entry_route": {
       "code": "Either",

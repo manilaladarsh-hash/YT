@@ -4,21 +4,21 @@
   "country": "Hong Kong",
   "region": "Hong Kong",
   "grad_page": "https://www.cityu.edu.hk/pg/research-degree-programmes/entrance-requirements",
-  "checked": "2026-11-18",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
-      "code": "Not stated",
-      "value": "The regular research-degree fee is HK$500 on the 2026/27 fee page. The 2027/28 HKPFS route also publishes HK$500 per programme, subject to revision. The regular 2027/28 amount is not confirmed.",
-      "quote": "The application fees for 2026-27 entry are as follows:",
-      "url": "https://www.cb.cityu.edu.hk/en/pg/research-degree-programmes/apply-now",
+      "code": "500 HKD",
+      "value": "Non-refundable HK$500 per online application for research degree programmes (published in the February 2026 SGS Admissions Handbook and on the 2027/28 HKPFS fee schedule, subject to revision).",
+      "url": "https://www.cityu.edu.hk/sgs/files/prospective/rpg/Admissions_Handbook.pdf",
+      "quote": "2.6.1 A non-refundable application fee of HK$500 will be charged for each online application.",
       "also": [
         {
-          "quote": "Online Application HK$500 HK$1,000",
-          "url": "https://www.cb.cityu.edu.hk/en/pg/research-degree-programmes/apply-now"
+          "url": "https://www.cb.cityu.edu.hk/en/pg/hong-kong-phd-fellowship-scheme/about-the-scheme",
+          "quote": "A non-refundable application fee of HK$500 (~US$64) (subject to revision) will be charged for each application for a programme."
         },
         {
-          "quote": "A non-refundable application fee of HK$500 (~US$64) (subject to revision) will be charged for each application for a programme.",
-          "url": "https://www.cb.cityu.edu.hk/en/pg/hong-kong-phd-fellowship-scheme/about-the-scheme"
+          "url": "https://www.cb.cityu.edu.hk/en/pg/research-degree-programmes/apply-now",
+          "quote": "Online Application HK$500 HK$1,000"
         }
       ]
     },
@@ -35,14 +35,14 @@
       "url": "https://www.cityu.edu.hk/sgs/files/prospective/rpg/Admissions_Handbook.pdf"
     },
     "toefl_min": {
-      "code": "Not stated",
-      "value": "The general TOEFL iBT floor is 4.5 from 21 January 2026, or 79 on the previous scale. The College of Science publishes separate score wording. See the programme record for the applicable assessment.",
-      "quote": "a score of 79 (for tests taken prior to 21 January 2026) or 4.5 (for tests taken from 21 January 2026 onwards) (Internet-based test) in the Test of English as a Foreign Language (TOEFL)",
+      "code": "4.5 (new scale)",
+      "value": "University minimum for research degree programmes is TOEFL iBT 4.5 for tests taken from 21 January 2026 onwards (79 for tests taken prior to 21 January 2026), valid for two years. Non-STEM colleges may set higher scores; College of Science publishes 4.5 (or 79 legacy) on its 2027/28 HKPFS page (confirm legacy 79 calculation with the department if submitting a pre-21 January 2026 score).",
       "url": "https://www.cityu.edu.hk/pg/research-degree-programmes/entrance-requirements",
+      "quote": "a score of 79 (for tests taken prior to 21 January 2026) or 4.5 (for tests taken from 21 January 2026 onwards) (Internet-based test) in the Test of English as a Foreign Language (TOEFL)",
       "also": [
         {
-          "quote": "TOEFL and IELTS scores are considered valid for two years from the test date and must be valid at the time of submission of application.",
-          "url": "https://www.cityu.edu.hk/pg/research-degree-programmes/entrance-requirements"
+          "url": "https://www.cityu.edu.hk/pg/research-degree-programmes/entrance-requirements",
+          "quote": "TOEFL and IELTS scores are considered valid for two years from the test date and must be valid at the time of submission of application."
         }
       ]
     },

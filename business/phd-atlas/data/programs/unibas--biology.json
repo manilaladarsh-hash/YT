@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Biozentrum",
   "program_page": "https://www.biozentrum.unibas.ch/phd/international-phd-program/phd-program",
-  "checked": "2026-10-29",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-07-31",
@@ -32,10 +32,20 @@
       ]
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The Biozentrum program page does not state a funding rule.",
-      "quote": "",
-      "url": "https://www.biozentrum.unibas.ch/phd/international-phd-program/phd-program"
+      "code": "Typical",
+      "value": "Biozentrum PhD students are paid according to SNSF standards (around CHF 3,500 net/month), and the Biozentrum PhD Fellowships program provides full funding for the entire PhD.",
+      "quote": "What is the salary? | Around CHF 3,500 net per month, according to the standards of the Swiss National Science Foundation.",
+      "url": "https://phdstudents.biozentrum.unibas.ch/faq-phd-at-the-biozentrum/",
+      "also": [
+        {
+          "quote": "PhD opportunities usually involve a paid position, e.g., as part of a project or assistant post.",
+          "url": "https://www.unibas.ch/en/Research/Individual-Funding/Doctoral-Candidates/PhD-Position.html"
+        },
+        {
+          "quote": "The fellowship provides full funding for the entire PhD.",
+          "url": "https://www.biozentrum.unibas.ch/phd/international-phd-program/phd-fellowships"
+        }
+      ]
     },
     "entry_route": {
       "code": "Master's usually required",

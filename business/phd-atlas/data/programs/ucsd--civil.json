@@ -5,20 +5,26 @@
   "also_fields": [],
   "department": "Department of Structural Engineering",
   "program_page": "https://catalog.ucsd.edu/curric/SE-gr.html",
-  "checked": "2026-10-29",
+  "checked": "2026-12-17",
   "notes": "",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "Department does not publish a separate date in catalog; follows central graduate admissions schedule.",
-      "quote": "While some departments require GRE scores, many have chosen to no longer require applicants to submit GRE scores for consideration.",
-      "url": "https://grad.ucsd.edu/admissions/requirements/exam-requirements.html"
+      "code": "2026-12-16",
+      "value": "Fall 2027 Structural Engineering PhD application opens September 9, 2026 and closes December 16, 2026 (SDSU Joint Doctoral Program closes December 1, 2026).",
+      "quote": "SE PhD Fall 2027 | Wednesday, September 9, 2026 | Wednesday, December 16, 2026",
+      "url": "https://se.ucsd.edu/academics/graduate-program/2019-applications"
     },
     "gre_general": {
-      "code": "Not stated",
-      "value": "GRE requirements vary as per central Graduate Division policy.",
-      "quote": "While some departments require GRE scores, many have chosen to no longer require applicants to submit GRE scores for consideration.",
-      "url": "https://grad.ucsd.edu/admissions/requirements/exam-requirements.html"
+      "code": "Recommended",
+      "value": "The 2027-2028 application page says the General GRE is not required for PhD applicants but is strongly recommended (the admissions FAQ notes the GRE requirement is permanently waived, with submitted scores considered in holistic review).",
+      "quote": "The GRE is not required for Doctor of Philosophy (Ph.D.) applicants, however it is strongly recommended.",
+      "url": "https://se.ucsd.edu/academics/graduate-program/2019-applications",
+      "also": [
+        {
+          "quote": "The GRE test requirement is permanently waived. With that said, because the Department of Structural Engineering reviews all application materials in its entirety, GRE scores will also be considered if submitted.",
+          "url": "https://se.ucsd.edu/academics/graduate-program/admissions-faqs"
+        }
+      ]
     },
     "gre_subject": {
       "code": "No subject test",
@@ -27,10 +33,16 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Pre-application supervisor requirement is not stated.",
-      "quote": "",
-      "url": "https://catalog.ucsd.edu/curric/SE-gr.html"
+      "code": "Not required",
+      "value": "Applicants do not need to secure an advisor before applying; the department places admitted PhD students with a faculty advisor/funding PI upon admission and notifies them before orientation.",
+      "quote": "PhD students are placed with a faculty adviser (also known as research adviser/faculty adviser/PI) when they are admitted into the PhD program.",
+      "url": "https://catalog.ucsd.edu/curric/SE-gr.html",
+      "also": [
+        {
+          "quote": "You will also receive information regarding your faculty mentor/advisor shortly before this orientation.",
+          "url": "https://se.ucsd.edu/academics/graduate-program/admissions-faqs"
+        }
+      ]
     },
     "funding": {
       "code": "Typical",

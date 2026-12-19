@@ -5,13 +5,20 @@
   "also_fields": [],
   "department": "Bioengineering (joint OSU-UO PhD, CBEE)",
   "program_page": "https://engineering.oregonstate.edu/academics/programs/bioengineering/graduate",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The final deadline is Dec 1 but the page gives no year.",
+      "code": "2026-12-01",
+      "value": "Final Fall deadline for the joint OSU–UO Bioengineering Ph.D. program is December 1.",
       "quote": "Final deadline for M.S. and Ph.D. applications: Dec 1",
-      "url": "https://engineering.oregonstate.edu/academics/programs/bioengineering/graduate"
+      "url": "https://engineering.oregonstate.edu/academics/programs/bioengineering/graduate",
+      "inferred": "year",
+      "also": [
+        {
+          "quote": "To receive full consideration, applications to the joint OSU-UO PhD and MS programs must be received by December 1 for matriculation the following fall.",
+          "url": "https://advanced.oregonstate.edu/portal/BioE"
+        }
+      ]
     },
     "gre_subject": {
       "code": "No subject test",

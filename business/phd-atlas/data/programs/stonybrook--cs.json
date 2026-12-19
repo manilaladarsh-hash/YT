@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Computer Science",
   "program_page": "https://www.cs.stonybrook.edu/admissions/Graduate-Program",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-15",
@@ -20,22 +20,40 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated; the department admissions page could not be fetched",
-      "quote": "",
-      "url": "https://graduateadmissions.stonybrook.edu/portal/deadline_dates"
+      "code": "Not required",
+      "value": "No pre-admission advisor agreement is required; each student is assigned an academic advisor upon entering, and students without a dissertation advisor are reviewed each semester until forming an RPE committee by the end of semester 3.",
+      "quote": "Upon entrance to the program, each student is assigned an academic advisor.",
+      "url": "https://catalog.stonybrook.edu/preview_program.php?catoid=16&poid=2561&print",
+      "also": [
+        {
+          "quote": "All Ph.D. students who have not yet met qualifier requirements and passed their RPEs, or who do not have an advisor, will be reviewed each semester",
+          "url": "https://www.cs.stonybrook.edu/academics/graduate/phd-programs/phd-cs-program.html"
+        }
+      ]
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Not stated; the department admissions page could not be fetched",
-      "quote": "",
-      "url": "https://graduateadmissions.stonybrook.edu/portal/deadline_dates"
+      "code": "Competitive",
+      "value": "All admitted PhD students who apply by the deadline are automatically considered for financial support and tuition waivers.",
+      "quote": "All students admitted to the PhD program will automatically be considered for financial support and tuition waiver if the application is submitted by the due date.",
+      "url": "https://www.cs.stonybrook.edu/academics/graduate/admissions.html"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "Not stated; the department admissions page could not be fetched",
-      "quote": "",
-      "url": "https://graduateadmissions.stonybrook.edu/portal/deadline_dates"
+      "code": "Direct from bachelor's",
+      "value": "Requires a bachelor's degree (usually in a science, engineering, or mathematics discipline) with at least a 3.0 GPA.",
+      "quote": "A.Bachelor’s Degree: A bachelor’s degree, usually in a science or engineering discipline or in mathematics, is required.",
+      "url": "https://catalog.stonybrook.edu/preview_program.php?catoid=16&poid=2561&print"
+    },
+    "gre_general": {
+      "code": "Optional",
+      "value": "GRE scores are not required (optional) for all Computer Science PhD applicants.",
+      "quote": "GRE is optional for all Ph.D. applicants and domestic M.S. applicants",
+      "url": "https://catalog.stonybrook.edu/preview_program.php?catoid=16&poid=2561&print",
+      "also": [
+        {
+          "quote": "GRE is not required for all Ph.D. applicants",
+          "url": "https://www.cs.stonybrook.edu/academics/graduate/admissions.html"
+        }
+      ]
     }
   },
   "notes": "Department site cs.stonybrook.edu was unreachable (self-signed certificate error / 502); only the Graduate School deadline table was available."

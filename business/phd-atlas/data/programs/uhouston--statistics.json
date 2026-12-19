@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Mathematics",
   "program_page": "https://www.uh.edu/nsm/math/graduate/admissions/",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "notes": "Statistics and Data Science Ph.D.",
   "fields": {
     "deadline": {
@@ -21,10 +21,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Advisor contact requirements prior to admission not stated.",
-      "quote": "",
-      "url": "https://www.uh.edu/nsm/math/graduate/admissions/"
+      "code": "Not required",
+      "value": "Applicants do not need an advisor before applying and identify a dissertation advisor after admission.",
+      "quote": "Do I need to have an advisor before applying, or would having one increase my chances | Absolutely not. You must first be admitted to the program, and admission does not require you to have an advisor in advance.",
+      "url": "https://www.uh.edu/nsm/math/graduate/phd-datascience/"
     },
     "funding": {
       "code": "Typical",
@@ -37,6 +37,12 @@
       "value": "Undergraduate degree and demonstrated competence in mathematics required.",
       "quote": "To be admitted to any of the graduate programs in mathematics, a student must have an undergraduate degree and demonstrate competence in mathematics.",
       "url": "https://www.uh.edu/nsm/math/graduate/admissions/"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "The GRE is waived for all graduate programs in the Department of Mathematics, including the PhD in Statistics and Data Science.",
+      "quote": "Is the GRE required? | No. The GRE is waived for all of our graduate programs, and scores are unlikely to make a difference to your application.",
+      "url": "https://www.uh.edu/nsm/math/graduate/admissions/faqs/"
     }
   }
 }

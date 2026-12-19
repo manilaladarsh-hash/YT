@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Computer Science",
   "program_page": "https://catalog.gmu.edu/colleges-schools/engineering-computing/school-computing/computer-science/computer-science-phd/index.html",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -27,16 +27,22 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The catalog does not say whether a supervisor must agree before admission.",
-      "quote": "",
+      "code": "Not required",
+      "value": "Admission is decided by the PhD Admissions Committee; students must declare a PhD Research Advisor within their first 24 credits or three years.",
+      "quote": "Each application receives careful consideration from the PhD Admissions Committee. | Students are required to declare a PhD Research Advisor within the first 24 first credits in the program, or within three years, whichever comes first.",
       "url": "https://catalog.gmu.edu/colleges-schools/engineering-computing/school-computing/computer-science/computer-science-phd/index.html"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The catalog does not describe PhD funding.",
-      "quote": "",
-      "url": "https://catalog.gmu.edu/colleges-schools/engineering-computing/school-computing/computer-science/computer-science-phd/index.html"
+      "code": "Competitive",
+      "value": "GRA/GTA support and Presidential Scholarships (2 per doctoral program) are awarded competitively for Fall applicants; applicants seeking GRA/GTA funding must indicate it in their goals statement and apply by December 1.",
+      "quote": "Applicants requesting financial assistance through GRA or GTA should apply for the Fall semester. Current George Mason University students intending to apply to the PhD CS program and those who are not requesting financial assistance in the form of GRA or GTA may apply for Fall semester or Spring semester. | Applicants interested in receiving financial assistance in the form of a GRA or GTA should indicate that in their Goals Statement.",
+      "url": "https://itsapps.gmu.edu/graduate-deadlines-and-requirements/Programs/Details/0u2Kb000000oMh7IAE",
+      "also": [
+        {
+          "quote": "The Graduate Division will fully fund two presidential scholarships per doctoral program.",
+          "url": "https://graduate.gmu.edu/faculty-staff/presidential-scholarship"
+        }
+      ]
     },
     "entry_route": {
       "code": "Either",

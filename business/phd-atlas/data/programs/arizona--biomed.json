@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Arizona Biological and Biomedical Sciences (ABBS) Program",
   "program_page": "https://abbs.arizona.edu/how-apply",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -26,15 +26,21 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated on the pages checked.",
-      "quote": "",
-      "url": "https://abbs.arizona.edu/how-apply"
+      "code": "Not required",
+      "value": "No confirmed supervisor is needed before applying; admitted ABBS students complete first-year research rotations to choose a dissertation lab.",
+      "quote": "Do I need to contact a professor before applying? | No. Students admitted into the program complete research rotations to help them identify a project and lab that will be a good fit for their dissertation studies. Because of this, you do not need to have a confirmed supervisor prior to applying.",
+      "url": "https://abbs.arizona.edu/frequently-asked-questions"
     },
     "entry_route": {
       "code": "Not stated",
       "value": "Not stated on the pages checked.",
       "quote": "",
+      "url": "https://abbs.arizona.edu/how-apply"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "GRE is no longer required for ABBS PhD admission.",
+      "quote": "GRE is NO LONGER REQUIRED",
       "url": "https://abbs.arizona.edu/how-apply"
     }
   },

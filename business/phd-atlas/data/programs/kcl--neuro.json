@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Institute of Psychiatry, Psychology & Neuroscience",
   "program_page": "https://www.kcl.ac.uk/ioppn/study/apply-for-postgraduate-research-study",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-06-01",
@@ -27,16 +27,22 @@
       "url": "https://www.kcl.ac.uk/ioppn/study/apply-for-postgraduate-research-study"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The IoPPN page says you need funding before applying unless you have a studentship or can self-fund; no competitive rule is stated.",
-      "quote": "",
-      "url": "https://www.kcl.ac.uk/ioppn/study/apply-for-postgraduate-research-study"
+      "code": "Competitive",
+      "value": "Applicants must either apply for a competitive scholarship/studentship or arrange self-funding/external sponsorship before applying; King's Doctoral College and IoPPN advertise competitive scholarships and studentships.",
+      "quote": "Unless you are applying for a studentship or can self fund your studies, you will need to find funding before you make your application; our funded research opportunities webpage offers scholarships and studentships.",
+      "url": "https://www.kcl.ac.uk/ioppn/study/apply-for-postgraduate-research-study",
+      "also": [
+        {
+          "quote": "King's Doctoral College helps secure funding for students interested in postgraduate research by providing advice on and administering a range of funding opportunities, scholarships, and studentships.",
+          "url": "https://www.kcl.ac.uk/study/postgraduate-research/funding"
+        }
+      ]
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The IoPPN page lists the application items but gives no degree requirement.",
-      "quote": "",
-      "url": "https://www.kcl.ac.uk/ioppn/study/apply-for-postgraduate-research-study"
+      "code": "Direct from bachelor's",
+      "value": "Requires a minimum 2:1 undergraduate bachelor's (honours) degree or international equivalent; lower classification or unrelated degree may be considered with a related master's/PGDip or significant relevant work experience.",
+      "quote": "A minimum 2:1 undergraduate Bachelor’s (honours) degree",
+      "url": "https://www.kcl.ac.uk/study/postgraduate-research/areas/basic-and-clinical-neuroscience-mdres-mphil-phd/how-to-apply"
     }
   },
   "notes": "IoPPN runs its own application process via the Education Support Team; the King's Apply route still applies. Its English rules come from the central Band D."

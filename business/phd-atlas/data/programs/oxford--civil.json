@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Engineering Science",
   "program_page": "https://eng.ox.ac.uk/civil/graduate-study",
-  "checked": "2026-11-12",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-02",
@@ -36,6 +36,18 @@
       "value": "No GRE Subject Test exists for this field; ETS offers Subject Tests only in Mathematics, Physics and Psychology.",
       "quote": "The GRE Subject Tests in Mathematics, Physics and Psychology measure undergraduate achievement in a particular field of study",
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
+    },
+    "ielts_min": {
+      "code": "7.5",
+      "value": "Requires Oxford's Higher level: IELTS Academic 7.5 overall with a minimum of 7.0 in each component.",
+      "quote": "This course requires proficiency in English at the University's higher level. ... Minimum scores required to meet the University's higher level requirement | IELTS Academic (Institution code: 0713) 7.5 7.0",
+      "url": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-engineering-science"
+    },
+    "toefl_min": {
+      "code": "110",
+      "value": "Requires Oxford's Higher level: TOEFL iBT 110 overall (Listening 22, Reading 24, Speaking 25, Writing 24). Note: Oxford does not accept revised TOEFL iBT tests taken from 21 January 2026 until its review is completed.",
+      "quote": "Minimum scores required to meet the University's higher level requirement | TOEFL iBT* | (Institution code: 0490) 110 Listening: 22 | Reading: 24 | Speaking: 25 | Writing: 24 | *Changes to the TOEFL iBT test are being introduced on 21 January 2026. The University will not accept TOEFL tests taken from that date to meet the English language condition until a review of the revised test has been completed.",
+      "url": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-engineering-science"
     }
   },
   "notes": "DPhil in Engineering Science (Civil and Offshore Engineering Research Group) at the University of Oxford."

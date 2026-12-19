@@ -1,48 +1,48 @@
 {
- "id": "virginiatech--civil",
- "university": "virginiatech",
- "field": "civil",
- "also_fields": [],
- "department": "The Charles E. Via, Jr. Department of Civil and Environmental Engineering",
- "program_page": "https://catalog.vt.edu/graduate/degree-programs/civil-engineering/civil-engineering-phd/",
- "checked": "2026-10-30",
- "notes": "Civil Engineering, PhD.",
- "fields": {
-  "deadline": {
-   "code": "2027-08-01",
-   "value": "Graduate School default deadline of August 1 for Fall admission.",
-   "quote": "Admission application deadlines: Graduate School default of Aug 1 for Fall; Jan 5 for Spring",
-   "url": "https://catalog.vt.edu/graduate/degree-programs/civil-engineering/civil-engineering-phd/"
-  },
-  "gre_general": {
-   "code": "Optional",
-   "value": "GRE is optional for Civil Engineering PhD.",
-   "quote": "GRE: optional",
-   "url": "https://catalog.vt.edu/graduate/degree-programs/civil-engineering/civil-engineering-phd/"
-  },
-  "gre_subject": {
-   "code": "No subject test",
-   "value": "ETS offers no GRE Subject Test in this field.",
-   "quote": "The GRE Subject Tests in Mathematics, Physics and Psychology measure undergraduate achievement in a particular field of study and help departments evaluate applicants' readiness for graduate school.",
-   "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
-  },
-  "supervisor": {
-   "code": "Not stated",
-   "value": "Not stated on program admission pages.",
-   "quote": "",
-   "url": "https://catalog.vt.edu/graduate/graduate-policies/"
-  },
-  "funding": {
-   "code": "Not stated",
-   "value": "Not stated on program admission pages.",
-   "quote": "",
-   "url": "https://catalog.vt.edu/graduate/graduate-policies/"
-  },
-  "entry_route": {
-   "code": "Direct from bachelor's",
-   "value": "Regular admission requires an earned bachelor's degree with a minimum 3.0 GPA.",
-   "quote": "Regular admission to a graduate degree is open to applicants whose grade point average (GPA) meets or exceeds the 3.00 required by the Graduate School for the last half of the credits earned for the undergraduate (bachelor\u2019s) degree, and whose academic background meets the requirements of the admitting academic unit.",
-   "url": "https://catalog.vt.edu/graduate/graduate-policies/"
+  "id": "virginiatech--civil",
+  "university": "virginiatech",
+  "field": "civil",
+  "also_fields": [],
+  "department": "The Charles E. Via, Jr. Department of Civil and Environmental Engineering",
+  "program_page": "https://catalog.vt.edu/graduate/degree-programs/civil-engineering/civil-engineering-phd/",
+  "checked": "2026-12-17",
+  "notes": "Civil Engineering, PhD.",
+  "fields": {
+    "deadline": {
+      "code": "2027-08-01",
+      "value": "Graduate School default deadline of August 1 for Fall admission.",
+      "quote": "Admission application deadlines: Graduate School default of Aug 1 for Fall; Jan 5 for Spring",
+      "url": "https://catalog.vt.edu/graduate/degree-programs/civil-engineering/civil-engineering-phd/"
+    },
+    "gre_general": {
+      "code": "Optional",
+      "value": "GRE is optional for Civil Engineering PhD.",
+      "quote": "GRE: optional",
+      "url": "https://catalog.vt.edu/graduate/degree-programs/civil-engineering/civil-engineering-phd/"
+    },
+    "gre_subject": {
+      "code": "No subject test",
+      "value": "ETS offers no GRE Subject Test in this field.",
+      "quote": "The GRE Subject Tests in Mathematics, Physics and Psychology measure undergraduate achievement in a particular field of study and help departments evaluate applicants' readiness for graduate school.",
+      "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
+    },
+    "supervisor": {
+      "code": "Not required",
+      "value": "New graduate students are assigned an interim faculty advisor for the first semester who helps them explore research opportunities and select a permanent research Chair.",
+      "quote": "New graduate students will be assigned an interim or temporary faculty advisor for the first semester of coursework. | The interim/temporary advisor will also assist the student in becoming familiar with research or project opportunities, and may help the student in selecting a Chair who will direct the student's research, project or coursework only option.",
+      "url": "https://cee.vt.edu/content/dam/cee_vt_edu/files/Graduate-Policies-and-Procedures-Manual-Departmental.pdf"
+    },
+    "funding": {
+      "code": "Competitive",
+      "value": "Limited GTAs, faculty grant-funded GRAs, and competitive fellowships (such as Via Fellowships) are awarded to qualified graduate students based on faculty nomination and grant availability.",
+      "quote": "Graduate students pursuing an M.S. or Ph.D. degree in the CEE Department may have the opportunity to receive financial assistance in one of several forms. The CEE Department has a limited number of graduate teaching assistantship (GTA) positions that are awarded within the various graduate program areas. | Many students hold graduate research assistantship (GRA) positions. These positions provide financial support that is directly linked to a funded research grant or contract.",
+      "url": "https://cee.vt.edu/content/dam/cee_vt_edu/files/Graduate-Policies-and-Procedures-Manual-Departmental.pdf"
+    },
+    "entry_route": {
+      "code": "Direct from bachelor's",
+      "value": "Regular admission requires an earned bachelor's degree with a minimum 3.0 GPA.",
+      "quote": "Regular admission to a graduate degree is open to applicants whose grade point average (GPA) meets or exceeds the 3.00 required by the Graduate School for the last half of the credits earned for the undergraduate (bachelor’s) degree, and whose academic background meets the requirements of the admitting academic unit.",
+      "url": "https://catalog.vt.edu/graduate/graduate-policies/"
+    }
   }
- }
 }

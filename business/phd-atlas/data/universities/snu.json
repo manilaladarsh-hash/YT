@@ -4,7 +4,7 @@
   "country": "South Korea",
   "region": "Seoul",
   "grad_page": "https://en.snu.ac.kr/admission/graduate/application",
-  "checked": "2026-11-15",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
       "code": "90000 KRW",
@@ -25,10 +25,16 @@
       "url": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/2027Spring_graduate_eng.pdf"
     },
     "gre_general": {
-      "code": "Not stated",
-      "value": "Central SNU Graduate Admissions Guide does not state a GRE General requirement or exemption policy; Form 1 includes an optional 'Other (GRE, Etc.)' blank and the central FAQ treats standardized test score reports as optional supplementary material (SNU ETS institution code 7972).",
-      "quote": "",
-      "url": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/2027Spring_graduate_eng.pdf"
+      "code": "Optional",
+      "value": "Optional supplementary material: Form 1 of the SNU Graduate Admissions Guide includes an optional 'Other (GRE, Etc.)' box alongside 'Supplementary Material for Reference (Optional)', and SNU's central Admissions FAQ states applicants who choose to submit standardized test results as supplementary material upload a copy and request an official report from ETS. No STEM department requires GRE on the guide's department-specific additional-documents list.",
+      "quote": "14 Supplementary Material | for Reference (Optional) | □ Other (GRE, Etc.)",
+      "url": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/2027Spring_graduate_eng.pdf",
+      "also": [
+        {
+          "quote": "If you choose to submit standardized test results and other indicators of academic achievement as supplementary material, you should first upload a scanned version of the paper transcript or score report during the online application period and then request the corresponding educational organization (e.g., ETS, College Board, IBO, etc.) an online score report",
+          "url": "https://en.snu.ac.kr/admission/overview/faq/admission"
+        }
+      ]
     },
     "toefl_min": {
       "code": "4.0 (new scale)",

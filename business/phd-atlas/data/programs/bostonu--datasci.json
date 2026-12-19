@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Faculty of Computing & Data Sciences (PhD in Computing and Data Sciences)",
   "program_page": "https://www.bu.edu/cds-faculty/programs-admissions/phd-degree/",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-15",
@@ -21,10 +21,10 @@
       "url": "https://www.bu.edu/cds-faculty/programs-admissions/phd-degree/"
     },
     "english_waiver": {
-      "code": "Yes",
-      "value": "Applicants whose degree was taught primarily in English are exempt from proof of English proficiency.",
-      "quote": "Applicants who received their degree(s) from an institution(s) in which the primary instruction was English are exempt from this requirement.",
-      "url": "https://www.bu.edu/cds-faculty/programs-admissions/phd-degree/"
+      "code": "Conditional",
+      "value": "Waived if prior degree is from an institution where the official language of instruction is English (official letterhead required if not stated on transcript)",
+      "quote": "You have received, or expect to receive, an undergraduate or graduate degree from an institution where the official language of instruction is English. If your transcript does not clearly state that the language of instruction is English, then please upload supporting documentation on institutional letterhead along with your transcript.",
+      "url": "https://www.bu.edu/cds-faculty/programs-admissions/resources/prospective-phd-students/toefl-ielts/"
     },
     "supervisor": {
       "code": "Not required",
@@ -39,28 +39,28 @@
       "url": "https://www.bu.edu/cds-faculty/programs-admissions/phd-degree/"
     },
     "app_fee": {
-      "code": "Not stated",
-      "value": "CDS sets its own application rules; not checked.",
-      "quote": "",
-      "url": "https://www.bu.edu/cds-faculty/programs-admissions/phd-degree/"
+      "code": "95 USD",
+      "value": "$95 USD (Faculty of Computing & Data Sciences)",
+      "quote": "The deadline for the PhD in Data Science is December 15. The application fee is $95.",
+      "url": "https://www.bu.edu/cds-faculty/programs-admissions/graduate-admissions-requirements/"
     },
     "fee_waiver": {
-      "code": "Not stated",
-      "value": "CDS sets its own application rules; not checked.",
-      "quote": "",
-      "url": "https://www.bu.edu/cds-faculty/programs-admissions/phd-degree/"
+      "code": "Available",
+      "value": "Fee waiver coupon codes reviewed individually by emailing cds-admissions@bu.edu with justification and affiliation",
+      "quote": "A fee waiver, called “coupon codes” in our application system, can be obtained by reaching out to cds-admissions@bu.edu with justification and affiliation. The Faculty of Computing & Data Sciences (CDS) Admissions team reviews each request on an individual basis.",
+      "url": "https://www.bu.edu/cds-faculty/programs-admissions/phd-degree/faqs/"
     },
     "toefl_min": {
-      "code": "Not stated",
-      "value": "CDS sets its own English score minimums.",
-      "quote": "",
-      "url": "https://www.bu.edu/cds-faculty/programs-admissions/phd-degree/"
+      "code": "4.5 (new scale)",
+      "value": "4.5/6 on new TOEFL iBT scale after Jan 21, 2026 (90/120 before Jan 21, 2026)",
+      "quote": "In order to be admitted, students must achieve a TOEFL iBT score of 90/120 if the exam is taken before January 21 2026, or 4.5/6 if the exam is taken after January 21 2026.",
+      "url": "https://www.bu.edu/cds-faculty/programs-admissions/resources/prospective-phd-students/toefl-ielts/"
     },
     "ielts_min": {
-      "code": "Not stated",
-      "value": "CDS sets its own English score minimums.",
-      "quote": "",
-      "url": "https://www.bu.edu/cds-faculty/programs-admissions/phd-degree/"
+      "code": "7",
+      "value": "7.0 overall",
+      "quote": "Our IELTS overall minimum required score is 7.0.",
+      "url": "https://www.bu.edu/cds-faculty/programs-admissions/resources/prospective-phd-students/toefl-ielts/"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -69,10 +69,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Not stated on the pages checked",
-      "quote": "",
-      "url": "https://www.bu.edu/cds-faculty/programs-admissions/phd-degree/"
+      "code": "Guaranteed",
+      "value": "Guaranteed 5-year financial support for all admitted PhD students maintaining excellent standing",
+      "quote": "Yes, all students admitted are guaranteed financial support for five (5) years as long as they maintain excellent standing in the program.",
+      "url": "https://www.bu.edu/cds-faculty/programs-admissions/phd-degree/faqs/"
     }
   },
   "notes": "Admitted by the Faculty of Computing & Data Sciences, not GRS."

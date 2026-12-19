@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Mathematical Sciences, Schaefer School of Engineering and Science",
   "program_page": "https://www.stevens.edu/program/mathematics-phd",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-15",
@@ -33,10 +33,16 @@
       "url": "https://www.stevens.edu/program/mathematics-phd"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The Math page does not say whether a supervisor must agree before admission.",
-      "quote": "",
-      "url": "https://www.stevens.edu/program/physics-phd"
+      "code": "Not required",
+      "value": "Stevens doctoral students formally select a research advisor within six months of passing qualifying exams (Mathematics asks applicants to suggest one or two potential advisors in the Statement of Purpose).",
+      "quote": "Within six months of passing the department’s qualifying exams, the student needs to select a research advisor and agree upon a research topic.",
+      "url": "https://www.stevens.edu/graduate-study/doctoral-handbook",
+      "also": [
+        {
+          "quote": "Statement of Purpose describing reasons for pursuing a Ph.D. degree, research areas of interest, and prior classroom and research experience in mathematics and that suggests one/two potential advisors",
+          "url": "https://www.stevens.edu/program/mathematics-phd"
+        }
+      ]
     },
     "funding": {
       "code": "Competitive",

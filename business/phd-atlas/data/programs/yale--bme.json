@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Biomedical Engineering",
   "program_page": "https://engineering.yale.edu/academic-study/departments/biomedical-engineering/graduate-study",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-15",
@@ -39,10 +39,22 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated on the pages checked",
-      "quote": "",
-      "url": "https://engineering.yale.edu/academic-study/departments/biomedical-engineering/graduate-study"
+      "code": "Recommended",
+      "value": "Applicants should identify one or more faculty members in their application and are welcome to contact faculty directly via email to discuss potential lab positions.",
+      "quote": "When considering an application to our program, it is important that you identify one or more faculty members with whom you would like to work. | You are welcome to contact faculty directly via email to discuss potential positions in their lab.",
+      "url": "https://engineering.yale.edu/academic-study/departments/biomedical-engineering/graduate-study/phd-admissions-information"
+    },
+    "toefl_min": {
+      "code": "100",
+      "value": "Competitive Biomedical Engineering PhD applicants score at least 100 overall on the TOEFL iBT (with a minimum of 26 on Speaking).",
+      "quote": "Competitive applicants score at least 100 on the TOEFL test overall and a minimum of 26 on the TOEFL-Speaking test, or at least 7 on the IELTS.",
+      "url": "https://engineering.yale.edu/academic-study/departments/biomedical-engineering/graduate-study/phd-admissions-information"
+    },
+    "ielts_min": {
+      "code": "7",
+      "value": "Competitive Biomedical Engineering PhD applicants score at least 7 overall on the IELTS.",
+      "quote": "Competitive applicants score at least 100 on the TOEFL test overall and a minimum of 26 on the TOEFL-Speaking test, or at least 7 on the IELTS.",
+      "url": "https://engineering.yale.edu/academic-study/departments/biomedical-engineering/graduate-study/phd-admissions-information"
     }
   },
   "notes": ""

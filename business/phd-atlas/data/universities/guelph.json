@@ -4,7 +4,7 @@
   "country": "Canada",
   "region": "Ontario",
   "grad_page": "https://graduatestudies.uoguelph.ca/prospective-students/international-applicants",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
       "code": "125 CAD",
@@ -13,10 +13,16 @@
       "url": "https://graduatestudies.uoguelph.ca/future/applying-guelph"
     },
     "fee_waiver": {
-      "code": "Not stated",
-      "value": "The graduate school pages checked do not describe an application fee waiver.",
-      "quote": "",
-      "url": "https://graduatestudies.uoguelph.ca/future/applying-guelph"
+      "code": "None",
+      "value": "Graduate applications are processed through OUAC and Guelph graduate programs state they cannot waive the application fee.",
+      "quote": "Can you waive the application fee? | Applications for graduate studies at the University of Guelph are processed through the third-party Ontario Universities’ Application Centre (OUAC). As it is not our office that levies the fee, we are not able to offer a waiver for the application fee.",
+      "url": "https://www.uoguelph.ca/lang/how-apply-lang-graduate-programs",
+      "also": [
+        {
+          "quote": "Please note we cannot waive the application fee.",
+          "url": "https://www.uoguelph.ca/programs/master-of-data-science"
+        }
+      ]
     },
     "gre_general": {
       "code": "Not stated",

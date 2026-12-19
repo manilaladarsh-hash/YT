@@ -5,19 +5,20 @@
   "also_fields": [],
   "department": "Neuroengineering PhD, School of Engineering",
   "program_page": "https://catalog.uab.edu/graduate/schoolofengineering/neuroengineering/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The catalog page gives no deadline.",
-      "quote": "",
-      "url": "https://catalog.uab.edu/graduate/schoolofengineering/neuroengineering/"
+      "code": "2026-12-15",
+      "value": "Fall entry only; priority deadline is December 15 and final deadline is February 1 (rolled forward from prior cycle's Dec 15, 2025 / Feb 1, 2026 dates).",
+      "quote": "Neuroengineering students are admitted in the fall semester each year. | Priority Deadline | December 15, 2025 | Final Deadline | February 1, 2026",
+      "url": "https://www.uab.edu/engineering/home/?view=category&id=2&start=10",
+      "inferred": "year"
     },
     "gre_subject": {
-      "code": "Not stated",
-      "value": "No subject test applies to Neuroengineering.",
-      "quote": "",
-      "url": "https://catalog.uab.edu/graduate/schoolofengineering/neuroengineering/"
+      "code": "No subject test",
+      "value": "No GRE Subject Test exists for Neuroengineering; ETS offers Subject Tests only in Mathematics, Physics, and Psychology.",
+      "quote": "The GRE Subject Tests in Mathematics, Physics and Psychology measure undergraduate achievement in a particular field of study",
+      "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "gre_general": {
       "code": "Not required",
@@ -26,9 +27,9 @@
       "url": "https://catalog.uab.edu/graduate/schoolofengineering/neuroengineering/"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The catalog page does not state a supervisor rule.",
-      "quote": "",
+      "code": "Not required",
+      "value": "Students do not need direct lab admission before applying; those not admitted directly into a lab complete up to 4 laboratory rotations.",
+      "quote": "Students are expected to complete a rigorous course of study, lab rotations, ad original research leading to a dissertation. | Students who were not admitted directly into a lab may register for a lab may register for a maximum of 4 rotations.",
       "url": "https://catalog.uab.edu/graduate/schoolofengineering/neuroengineering/"
     },
     "funding": {
@@ -42,6 +43,12 @@
       "value": "Entry is open to students with a BS or MS, or current MD/PhD enrolment at UAB.",
       "quote": "Students entering the doctoral program will possess a BS, MS, or be currently enrolled in the MD/PhD program at UAB. PhD students normally have earned a bachelor's degree in Neuroscience, Neuroengineering, a relevant engineering discipline, or a closely-related field.",
       "url": "https://catalog.uab.edu/graduate/schoolofengineering/neuroengineering/"
+    },
+    "fee_waiver": {
+      "code": "Domestic only",
+      "value": "UAB School of Engineering waives the fee for domestic applicants completing applications before the priority deadline and notes some domestic applicants may qualify for a fee waiver; international applicants pay the Graduate School fee.",
+      "quote": "Domestic Applicants*: Free before priority application deadline; $50 after | Some domestic applicants may qualify for a fee waiver.",
+      "url": "https://www.uab.edu/engineering/home/?view=article&id=617:application-checklist&catid=76"
     }
   },
   "notes": "Admission is competitive: a 3.5 GPA and significant research experience are expected. Its neuroscience content is separate from the Graduate Biomedical Sciences program.",

@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Interdisciplinary Graduate Program in Biological and Biomedical Sciences (IGP)",
   "program_page": "https://medschool.vanderbilt.edu/igp/igp-admissions-overview/",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -46,10 +46,16 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated on the page checked",
-      "quote": "",
-      "url": "https://medschool.vanderbilt.edu/igp/igp-admissions-overview/"
+      "code": "Not required",
+      "value": "No pre-admission faculty sponsor is required; all IGP students complete four lab rotations before joining their thesis lab.",
+      "quote": "Do I need to find a faculty member to work with before applying? | No, you do not need a faculty sponsor to apply to the IGP. All students rotate through 4 labs before joining what will be their research thesis lab.",
+      "url": "https://medschool.vanderbilt.edu/igp/international-candidates/"
+    },
+    "ielts_min": {
+      "code": "7",
+      "value": "IGP requires an IELTS Academic overall score of at least 7.0.",
+      "quote": "For IELTS, the minimum acceptable score is at least 7.0.",
+      "url": "https://medschool.vanderbilt.edu/igp/international-candidates/"
     }
   },
   "notes": "Umbrella first-year pathway into Biochemistry, Cancer Biology, Cell and Developmental Biology, Chemical and Physical Biology, Human Genetics, Microbe-Host Interactions, Pathology, Molecular Physiology and Biophysics, Pharmacology, and the Biological Sciences department. Quantitative and Chemical Biology is a separate application."

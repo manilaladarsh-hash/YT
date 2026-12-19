@@ -4,7 +4,7 @@
   "country": "Canada",
   "region": "Ontario",
   "grad_page": "https://grad.uwo.ca/admissions/international/index.html",
-  "checked": "2026-11-12",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
       "code": "185 CAD",
@@ -13,10 +13,24 @@
       "url": "https://grad.uwo.ca/admissions/apply-for-admission/index.cfm"
     },
     "fee_waiver": {
-      "code": "Not stated",
-      "value": "Not stated on the page checked",
-      "quote": "",
-      "url": "https://grad.uwo.ca/admissions/apply-for-admission/index.cfm"
+      "code": "None",
+      "value": "Western does not grant waivers for the graduate application fee; multiple departments across Science, Engineering and Medicine confirm no fee waivers are available.",
+      "quote": "Can the application fee be waived? | A non-refundable standard university-wide application fee is required for each application. Unfortunately, we cannot grant waivers for the application fee.",
+      "url": "https://www.uwo.ca/stats/graduate/application-faqs.html",
+      "also": [
+        {
+          "quote": "this fee is paid at the time of application and no fee waivers are granted",
+          "url": "https://www.eng.uwo.ca/civil/graduate/research-programs/future-students/application-process-required-documents.html"
+        },
+        {
+          "quote": "Please note: The department does not waive application fees.",
+          "url": "https://www.uwo.ca/chem/graduate/future_students/International%20Applicants.html"
+        },
+        {
+          "quote": "Fee waivers are not available.",
+          "url": "https://www.schulich.uwo.ca/neuroscience/graduate/future_students/frequently_asked_questions.html"
+        }
+      ]
     },
     "gre_general": {
       "code": "Not stated",

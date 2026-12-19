@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "School of Earth Sciences",
   "program_page": "https://www.uwa.edu.au/schools/earth-sciences",
-  "checked": "2026-10-29",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "Rolling",
@@ -38,10 +38,16 @@
       "url": "https://www.uwa.edu.au/study/courses/doctor-of-philosophy"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "UWA requires adequate research preparation; the pages fetched do not say whether a bachelor's degree alone is enough.",
-      "quote": "",
-      "url": "https://www.uwa.edu.au/study/How-to-apply/Higher-Degree-by-Research"
+      "code": "Either",
+      "value": "Admission requires adequate research preparation and academic merit (WAM 70+ / 80+ for scholarship) via either a Bachelor Honours degree (AQF Level 8, >=25% final-year research component) or a Postgraduate/Master's degree (AQF Level 9, >=25% year research component).",
+      "quote": "UWA bachelor honours degree (or equivalent as determined by GRS) with a research component of at least 25% of the final year’s total academic weighting; | a one-year UWA postgraduate degree (or equivalent as determined by GRS) with a research component of at least 25% of a year’s total academic weighting.",
+      "url": "https://www.uwa.edu.au/study/courses/doctor-of-philosophy",
+      "also": [
+        {
+          "quote": "(a) a UWA Bachelor Honours Degree (AQF Level 8), or equivalent, in a relevant field | (b) a UWA Postgraduate Degree (AQF Level 9), or equivalent, in a relevant field",
+          "url": "https://www.uwa.edu.au/policy/-/media/project/uwa/uwa/policy-library/policy/teaching-and-research-training/research-training/admission-to-hdr-courses-managed-by-grs/hdr-admissions-policy-and-procedure.pdf"
+        }
+      ]
     }
   },
   "notes": "School page lists 'Doctor of Philosophy (PhD)' among higher degrees by research."

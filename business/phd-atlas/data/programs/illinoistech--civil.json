@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Civil, Architectural, and Environmental Engineering",
   "program_page": "https://catalog.iit.edu/graduate/colleges/engineering/caee/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-31",
@@ -33,9 +33,9 @@
       "url": "https://catalog.iit.edu/graduate/colleges/engineering/caee/"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "No official page says a supervisor must be agreed before admission.",
-      "quote": "",
+      "code": "Not required",
+      "value": "Each admitted CAEE graduate student is assigned a faculty adviser at initial enrollment rather than needing to secure one prior to admission.",
+      "quote": "Each admitted graduate student is assigned a faculty adviser at the time of initial enrollment.",
       "url": "https://catalog.iit.edu/graduate/colleges/engineering/caee/"
     },
     "funding": {
@@ -45,10 +45,10 @@
       "url": "https://www.iit.edu/admissions-aid/graduate-admission/admission-dates-and-deadlines"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The catalog does not say whether a bachelor's or master's is needed for the PhD.",
-      "quote": "",
-      "url": "https://catalog.iit.edu/graduate/colleges/engineering/caee/"
+      "code": "Master's usually required",
+      "value": "The official Civil Engineering PhD page states the program is appropriate for students with master's degrees in civil engineering (the catalog curriculum includes 30 M.S. transfer credits).",
+      "quote": "This program is appropriate for students with master's degrees in civil engineering who are interested in pursuing an academic or industrial research career.",
+      "url": "https://www.iit.edu/academics/programs/civil-engineering-phd"
     }
   },
   "notes": "One record covers the Civil Engineering and Environmental Engineering PhDs in CAEE; the Architectural Engineering PhD is outside the field list and is not saved.",

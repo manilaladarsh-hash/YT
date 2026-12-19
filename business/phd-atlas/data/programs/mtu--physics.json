@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Physics",
   "program_page": "https://www.mtu.edu/gradschool/programs/degrees/physics/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-15",
@@ -21,16 +21,22 @@
       "url": "https://www.mtu.edu/gradschool/programs/degrees/physics/"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The physics page does not say whether a supervisor must agree before admission.",
-      "quote": "",
-      "url": "https://www.mtu.edu/gradschool/programs/degrees/physics/"
+      "code": "Not required",
+      "value": "First-year PhD students explore faculty research through PH5010 Journal Club presentations and individual interviews and finalize a thesis research advisor by the end of spring of their first year.",
+      "quote": "For most students, the process of selecting a permanent faculty research advisor should begin in the first year of residence when all new students are required to take PH5010 - Journal Club. | Finalize a faculty member as the thesis research advisor by the end of the semester.",
+      "url": "https://www.mtu.edu/physics/graduate/pdfs/physics-graduate-handbook.pdf"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The physics page states no funding rule.",
-      "quote": "",
-      "url": "https://www.mtu.edu/gradschool/programs/degrees/physics/"
+      "code": "Competitive",
+      "value": "All applicants are automatically considered for GTA/GRA assistantships (stipend and tuition coverage, with first-year PhD students typically funded via GTAs), though Graduate School policy notes funding is not guaranteed.",
+      "quote": "All applicants to the Graduate School are automatically considered for graduate assistantship opportunities. | Funding is typically reserved for PhD applicants, although not guaranteed.",
+      "url": "https://www.mtu.edu/gradschool/financial/assistantships/",
+      "also": [
+        {
+          "quote": "Graduate teaching assistants (GTAs) and graduate research assistants (GRAs) are paid a stipend set by the Graduate School and, in some cases, their research advisor. | Supported graduate students must be enrolled for nine (9) credits each semester during the academic year and one (1) credit in the summer, with tuition paid directly by the department or research grant.",
+          "url": "https://www.mtu.edu/physics/graduate/pdfs/physics-graduate-handbook.pdf"
+        }
+      ]
     },
     "entry_route": {
       "code": "Either",

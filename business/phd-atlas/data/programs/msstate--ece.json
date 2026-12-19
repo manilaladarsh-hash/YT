@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Electrical and Computer Engineering",
   "program_page": "https://www.ece.msstate.edu/graduate/faq/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "gre_general": {
       "code": "Recommended",
@@ -62,10 +62,11 @@
       ]
     },
     "deadline": {
-      "code": "Not stated",
-      "value": "Not stated on the official pages checked.",
-      "quote": "",
-      "url": "https://www.ece.msstate.edu/graduate/faq/"
+      "code": "2027-05-01",
+      "value": "ECE lists no earlier departmental deadline; the MSU Graduate School Fall deadline for on-campus international applicants is May 1 (August 1 for online international applicants).",
+      "quote": "International Applicants Applying for Degree Programs or Unclassified Admission on Starkville Campus | May 1",
+      "url": "https://www.grad.msstate.edu/prospective-students/apply-now/admissions-deadlines",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "No subject test",

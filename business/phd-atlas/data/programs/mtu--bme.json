@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Biomedical Engineering",
   "program_page": "https://www.mtu.edu/gradschool/programs/degrees/biomedical-engineering/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-15",
@@ -27,16 +27,22 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The page does not say whether a supervisor must agree before admission.",
-      "quote": "",
-      "url": "https://www.mtu.edu/gradschool/programs/degrees/biomedical-engineering/"
+      "code": "Not required",
+      "value": "Admitted PhD students are assigned a temporary advisor upon acceptance and select a permanent faculty advisor before the end of their first semester.",
+      "quote": "PhD students are assigned a temporary advisor upon their acceptance into the Biomedical Engineering Graduate Program. Students must choose an advisor prior to the end of the first semester and submit the Advisor and Committee Recommendation Form to the department and Graduate School.",
+      "url": "https://www.mtu.edu/biomedical/graduate/phd-handbook/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The page gives no funding rule.",
-      "quote": "",
-      "url": "https://www.mtu.edu/gradschool/programs/degrees/biomedical-engineering/"
+      "code": "Competitive",
+      "value": "GTAs are awarded to highly qualified applicants when openings exist and GRAs are awarded by individual faculty; admission does not guarantee funding, and applications must meet the priority deadline for support consideration.",
+      "quote": "Teaching assistantships will be awarded to the student when there is an opening and the student is highly qualified. Research assistantships are awarded through individual faculty members, so please contact the faculty member you wish to work for RA availability.",
+      "url": "https://www.mtu.edu/biomedical/graduate/advising/",
+      "also": [
+        {
+          "quote": "Applications must be received by the admissions deadline to receive support from the Department of Biomedical Engineering (BME) PhD program",
+          "url": "https://www.mtu.edu/biomedical/graduate/phd-handbook/"
+        }
+      ]
     },
     "entry_route": {
       "code": "Either",

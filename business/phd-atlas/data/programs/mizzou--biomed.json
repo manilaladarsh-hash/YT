@@ -5,14 +5,14 @@
   "also_fields": [],
   "department": "Biomedical Sciences",
   "program_page": "https://gradschool.missouri.edu/degreecategory/biomedical-sciences/",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "2026-12-15",
-      "value": "There is no hard Fall deadline; applicants are strongly encouraged to apply by December 15 to be considered for funding.",
-      "quote": "There is no hard deadline for Fall admission but applicants are strongly encouraged to submit applications by December 15 to be considered for funding",
+      "code": "Rolling",
+      "value": "No hard Fall deadline; applicants are strongly encouraged to submit by December 15 for funding consideration.",
+      "quote": "There is no hard deadline for Fall admission but applicants are strongly encouraged to submit applications by December 15 to be considered for funding.",
       "url": "https://gradschool.missouri.edu/degreecategory/biomedical-sciences/",
-      "inferred": "year"
+      "time_sensitive": "2026-12-15"
     },
     "toefl_min": {
       "code": "100",
@@ -39,10 +39,16 @@
       "url": "https://gradschool.missouri.edu/degreecategory/biomedical-sciences/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Not stated on the official pages reached for this field.",
-      "quote": "",
-      "url": "https://gradschool.missouri.edu/degreecategory/biomedical-sciences/"
+      "code": "Competitive",
+      "value": "Biomedical Sciences PhD applicants are encouraged to apply by December 15 for funding consideration; Mizzou Graduate School assistantships provide a stipend, tuition remission, and insurance subsidy.",
+      "quote": "There is no hard deadline for Fall admission but applicants are strongly encouraged to submit applications by December 15 to be considered for funding.",
+      "url": "https://gradschool.missouri.edu/degreecategory/biomedical-sciences/",
+      "also": [
+        {
+          "quote": "In addition, students who meet eligibility requirements also qualify for tuition remission and insurance subsidy.",
+          "url": "https://gradschool.missouri.edu/funding/assistantships/"
+        }
+      ]
     },
     "entry_route": {
       "code": "Not stated",

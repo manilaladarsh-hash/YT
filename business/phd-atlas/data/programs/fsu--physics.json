@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Department of Physics",
   "program_page": "https://physics.fsu.edu/graduate/how-apply",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The priority deadline is January 15, but the page gives no year, so no Fall 2027 date is recorded.",
-      "quote": "The priority deadline for applications is January 15 at 11:59 p.m. (EST)",
-      "url": "https://physics.fsu.edu/graduate/how-apply"
+      "code": "2027-01-15",
+      "value": "Priority Fall application deadline is January 15 at 11:59 p.m. EST (year inferred for Fall 2027); applications received after this date may not receive full priority.",
+      "quote": "The priority deadline for applications is January 15 at 11:59 p.m. (EST). Applications received after this date from qualified students will be considered but may not be given full priority.",
+      "url": "https://physics.fsu.edu/graduate/how-apply",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "Optional",

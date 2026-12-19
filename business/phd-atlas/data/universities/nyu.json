@@ -4,13 +4,13 @@
   "country": "USA",
   "region": "New York",
   "grad_page": "https://gsas.nyu.edu/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
-      "code": "Not stated",
-      "value": "The graduate school application fee is not on any page the fetcher could read; the Tandon $90 and Vilcek $125 fees apply only to those schools.",
-      "quote": "",
-      "url": "https://gsas.nyu.edu/"
+      "code": "115 USD",
+      "value": "GSAS charges a $115 application fee for most programs ($130 for Data Science, $150 for Mathematics in Finance). Tandon ($90), Steinhardt ($75), and Vilcek ($125) charge separate fees recorded on their program records.",
+      "quote": "The application fee for most programs is 115$.",
+      "url": "https://courant.nyu.edu/dynamic/academics/admissions/how-to-apply/"
     },
     "fee_waiver": {
       "code": "Not stated",
@@ -25,23 +25,23 @@
       "url": "https://gsas.nyu.edu/"
     },
     "toefl_min": {
-      "code": "Not stated",
-      "value": "The graduate school's English policy page is blocked; school-level minimums are on the program records.",
-      "quote": "",
-      "url": "https://gsas.nyu.edu/"
+      "code": "100",
+      "value": "GSAS recommends a minimum TOEFL iBT score of 100 (Tandon, Steinhardt, and Vilcek set separate school rules on their program records).",
+      "quote": "GSAS recommends that applicants achieve a minimum TOEFL score of 100 on the internet-based test",
+      "url": "https://journalism.nyu.edu/graduate/programs/american-journalism-online-masters/how-to-apply/"
     },
     "ielts_min": {
-      "code": "Not stated",
-      "value": "The graduate school's English policy page is blocked; school-level minimums are on the program records.",
-      "quote": "",
-      "url": "https://gsas.nyu.edu/"
+      "code": "7",
+      "value": "GSAS recommends a minimum IELTS Academic overall band score of 7 (Tandon, Steinhardt, and Vilcek set separate school rules on their program records).",
+      "quote": "For the IELTS, a minimum overall band score of at least 7 is recommended.",
+      "url": "https://journalism.nyu.edu/graduate/programs/american-journalism-online-masters/how-to-apply/"
     },
     "english_waiver": {
-      "code": "Not stated",
-      "value": "The graduate school's English exemption rules are blocked; see the program records for school rules.",
-      "quote": "",
-      "url": "https://gsas.nyu.edu/"
+      "code": "Yes",
+      "value": "GSAS waives TOEFL/IELTS for applicants who completed a degree at an institution where the language of instruction is English (separate school rules apply at Tandon, Steinhardt, and Vilcek).",
+      "quote": "The TOEFL or IELTS is required for non-Native English speakers, unless you have completed a degree at an institution where the language of instruction is English.",
+      "url": "https://journalism.nyu.edu/graduate/programs/american-journalism-online-masters/how-to-apply/"
     }
   },
-  "notes": "GSAS application-policy, international-applicant and PhD list pages return 403 to the fetcher (gsas.nyu.edu/admissions/arc/application-policies.html, gsas.nyu.edu/programs/phd-programs.html, gsas.nyu.edu/content/nyu-as/gsas/admissions/gsas-application-resource-center/international-applicants.html); the bulletins.nyu.edu pages return 502; the testing-requirements page returns 403 over https and http."
+  "notes": "Updated 2026-12-17: gsas.nyu.edu and as.nyu.edu return 405 WAF, so GSAS university defaults (app_fee $115, recommended TOEFL 100 / IELTS 7, English-medium degree waiver) are sourced from official NYU Courant and NYU Journalism GSAS pages; GSAS fee_waiver remains Not stated because the GSAS fee-waiver policy page is WAF-blocked. Separate schools (Tandon, Steinhardt, Vilcek) carry full school-level overrides on their program records."
 }

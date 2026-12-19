@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Mathematical Sciences",
   "program_page": "https://math.rpi.edu/programs/phd-mathematics",
-  "checked": "2026-12-10",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-15",
@@ -20,10 +20,16 @@
       "url": "https://math.rpi.edu/programs/phd-mathematics"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The department page does not state a supervisor rule for admission.",
-      "quote": "",
-      "url": "https://math.rpi.edu/programs/phd-mathematics"
+      "code": "Not required",
+      "value": "No thesis advisor agreement is required prior to admission; initial academic advisors are assigned based on application interests, and students get to know faculty after arriving to choose a thesis advisor.",
+      "quote": "Advisors are usually assigned to incoming students based on the interests they express in their applications.",
+      "url": "https://math.rpi.edu/student-resources/resources-current-graduate-students/discussion-topics-your-initial-academic",
+      "also": [
+        {
+          "quote": "When you first arrive at Rensselaer, some of you may know exactly the area in which you would like to do research. However, many new graduate students do not. Therefore, it is essential for all graduate students to get to know the faculty.",
+          "url": "https://math.rpi.edu/student-resources/resources-current-graduate-students/getting-thesis-advisor"
+        }
+      ]
     },
     "funding": {
       "code": "Competitive",
@@ -32,10 +38,10 @@
       "url": "https://math.rpi.edu/programs/phd-mathematics"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The department page does not state an entry route.",
-      "quote": "",
-      "url": "https://math.rpi.edu/programs/phd-mathematics"
+      "code": "Direct from bachelor's",
+      "value": "RPI's minimum requirement for graduate admission consideration is a completed four-year U.S. bachelor's degree or equivalent.",
+      "quote": "The minimum requirement for admission consideration is the completion and award of a four year U.S. bachelor's degree, or its equivalent, by the time of planned enrollment.",
+      "url": "https://gradadmissions.rpi.edu/deadlines-and-requirements"
     }
   },
   "notes": ""

@@ -4,7 +4,7 @@
   "country": "New Zealand",
   "region": "Auckland",
   "grad_page": "https://www.auckland.ac.nz/en/study/applications-and-admissions/how-to-apply/postgraduate-admission/doctoral-applications.html",
-  "checked": "2026-11-12",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
       "code": "100 NZD",
@@ -13,10 +13,16 @@
       "url": "https://www.auckland.ac.nz/en/study/applications-and-admissions/how-to-apply/application-fees.html"
     },
     "fee_waiver": {
-      "code": "Not stated",
-      "value": "No application fee waiver for PhD applicants is stated on the official pages checked.",
-      "quote": "",
-      "url": "https://www.auckland.ac.nz/en/study/applications-and-admissions/how-to-apply/postgraduate-admission/doctoral-applications.html"
+      "code": "Limited",
+      "value": "The NZD 100 international application fee does not apply to applicants applying through a registered agent, under an Articulation or Study Abroad agreement, or through the Manaaki New Zealand (NZ Aid) Scholarship; no general need-based waiver is stated.",
+      "quote": "*Fee does not apply to applicants applying through a registered Agent, under an Articulation Agreement with partner institutions, through Study Abroad Agreements or to Manaaki New Zealand Scholarship applicants.",
+      "url": "https://www.auckland.ac.nz/en/about-us/about-the-university/the-university/official-publications/university-calendar/current-calendar/academic-statutes-and-regulations/fees-statute-2001/fees-schedule-a-all-students.html",
+      "also": [
+        {
+          "quote": "Applying through a registered agent. No fee",
+          "url": "https://www.auckland.ac.nz/en/study/applications-and-admissions/how-to-apply/application-fees.html"
+        }
+      ]
     },
     "gre_general": {
       "code": "Not stated",
@@ -53,5 +59,5 @@
       "url": "https://www.auckland.ac.nz/assets/study/applications-and-admissions/entry-requirements/postgraduate-entry-requirements/University-of-Auckland-postgraduate-English-language-requirements.pdf"
     }
   },
-  "notes": "Fee table for international applicants is split in the fetched text, so app_fee is Not stated. Scholarship round dates are in a split table and are not recorded. The doctoral English waiver policy page is dated 2020 and was not used. Subject list from the official PhD page: astronomy, neuroscience and data science have no PhD subject; Software Engineering, Computer Systems Engineering, Mechatronics Engineering, Engineering Science, Marine Science, Food Science and Operations Research were not mapped to records."
+  "notes": "International applicants with an overseas tertiary qualification pay NZD 100 (Fees Schedule A & Application Fee page), waived only for registered agents, articulation/study abroad agreements, or Manaaki New Zealand Scholarship applicants. Doctoral admission applications are open year-round; UoA Doctoral Scholarship rounds close 1 Feb, 1 May, 1 Aug, and 1 Nov."
 }

@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Molecular and Cellular Biophysics",
   "program_page": "https://www.du.edu/academics/admission-steps/molecular-cellular-biophysics-phd-2027-2028",
-  "checked": "2026-10-28",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-15",
@@ -38,16 +38,32 @@
       "url": "https://www.du.edu/academics/admission-steps/molecular-cellular-biophysics-phd-2027-2028"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The fetched official pages do not describe PhD funding.",
-      "quote": "",
-      "url": "https://www.du.edu/academics/admission-steps/molecular-cellular-biophysics-phd-2027-2028"
+      "code": "Competitive",
+      "value": "Competitive merit scholarships, fellowships, and departmental graduate assistantships (tuition waiver + monthly stipend)",
+      "quote": "The majority of graduate assistant positions are awarded by particular graduate programs at the time of admission as part of recruitment packages and are reserved for students in those programs.",
+      "url": "https://bulletin.du.edu/graduate/tuition-fees-and-financial-aid-policies-and-procedures/financial-aid/graduate-assistantships/",
+      "also": [
+        {
+          "quote": "Assistantship offers must include both a tuition waiver and monthly stipend unless the student has completed all coursework and is registered for Continuous Enrollment.",
+          "url": "https://bulletin.du.edu/graduate/tuition-fees-and-financial-aid-policies-and-procedures/financial-aid/graduate-assistantships/"
+        },
+        {
+          "quote": "Most funding from scholarships, grants and fellowships is offered on the basis of academic merit and awarded by a college, department or program, while others are awarded by external agencies.",
+          "url": "https://www.du.edu/graduate-education/current-student-resources/funding-opportunities"
+        }
+      ]
     },
     "entry_route": {
       "code": "Direct from bachelor's",
       "value": "A bachelor's degree is the minimum for any graduate applicant.",
       "quote": "All graduate applicants must hold an earned baccalaureate from a regionally accredited college or university",
       "url": "https://www.du.edu/academics/admission-steps/molecular-cellular-biophysics-phd-2027-2028"
+    },
+    "gre_general": {
+      "code": "Optional",
+      "value": "GRE scores optional; applications without scores receive full consideration",
+      "quote": "GRE scores are optional for admission to this program. Applications submitted without scores will receive full consideration.",
+      "url": "https://www.du.edu/academics/admission-steps/molecular-cellular-biophysics-phd-2026-2027"
     }
   },
   "notes": "Interdisciplinary PhD. The admission page gives no GRE rule. $50 international degree evaluation fee also applies (not an application fee)."

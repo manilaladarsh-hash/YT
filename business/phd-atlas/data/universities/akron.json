@@ -4,19 +4,19 @@
   "country": "USA",
   "region": "Ohio",
   "grad_page": "https://bulletin.uakron.edu/graduate/international-students/",
-  "checked": "2026-10-29",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
-      "code": "Not stated",
-      "value": "No fetched official page states the application fee; the Graduate School admissions pages return 403.",
-      "quote": "",
-      "url": "https://bulletin.uakron.edu/graduate/fees-expenses/"
+      "code": "0 (no fee)",
+      "value": "The University of Akron charges no graduate application fee or confirmation fee.",
+      "quote": "Submit your application for admission which includes master's, doctoral, and certificate programs. | Note: There is no application fee or confirmation fee required.",
+      "url": "https://www.uakron.edu/graduate/admissions/apply/"
     },
     "fee_waiver": {
-      "code": "Not stated",
-      "value": "No fetched official page states an international fee-waiver rule.",
-      "quote": "",
-      "url": "https://bulletin.uakron.edu/graduate/fees-expenses/"
+      "code": "No fee",
+      "value": "No fee waiver is needed because the University of Akron charges no graduate application fee.",
+      "quote": "Note: There is no application fee or confirmation fee required.",
+      "url": "https://www.uakron.edu/graduate/admissions/apply/"
     },
     "gre_general": {
       "code": "Not stated",
@@ -43,5 +43,5 @@
       "url": "https://bulletin.uakron.edu/graduate/international-students/international-students.pdf"
     }
   },
-  "notes": "Blocked: https://www.uakron.edu/graduate/admissions/apply and https://www.uakron.edu/gradsch/admissions/ (403), also https://www.uakron.edu/chemistry/academics/grad-admisison.dot (403). Application fee and GRE General are Not stated because no fetched official page gives them."
+  "notes": "Blocked: https://www.uakron.edu/graduate/admissions/apply and https://www.uakron.edu/gradsch/admissions/ (403), also https://www.uakron.edu/chemistry/academics/grad-admisison.dot (403). Application fee and GRE General are Not stated because no fetched official page gives them. 2026-12-17 gap-fill: recovered uakron.edu/graduate/admissions/apply/ and program details pages."
 }

@@ -4,14 +4,14 @@
   "field": "chemeng",
   "also_fields": [],
   "department": "Department of Chemical Engineering",
-  "program_page": "https://eng.auburn.edu/chen/academics/graduate/",
-  "checked": "2026-10-29",
+  "program_page": "https://eng.auburn.edu/chen/students/future-graduate-students/index",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The department page could not be fetched, so this is not stated here.",
-      "quote": "",
-      "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
+      "code": "2026-12-04",
+      "value": "Fall 2027 priority deadline is December 4, 2026 for prestigious university fellowship consideration; applications received after the priority deadline are reviewed case by case.",
+      "quote": "We will begin accepting applications for Fall 2027 admissions on August 1, 2026. Applications received by December 4th, 2026 will receive priority consideration for prestigious university fellowships. Those received after the priority deadline will be reviewed on a case to case basis.",
+      "url": "https://eng.auburn.edu/chen/students/future-graduate-students/index"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -26,16 +26,16 @@
       "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The department page could not be fetched, so this is not stated here.",
-      "quote": "",
-      "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
+      "code": "Guaranteed",
+      "value": "All PhD students receive full financial support of at least $32,500 per year plus tuition for the duration of their graduate work while in good academic standing.",
+      "quote": "All our Ph.D. students receive full financial support of at least $32,500 per year plus tuition for the duration of their graduate work as long as they remain in good academic standing and make satisfactory progress toward their degree.",
+      "url": "https://eng.auburn.edu/chen/students/future-graduate-students/index"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The department page could not be fetched, so this is not stated here.",
-      "quote": "",
-      "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
+      "code": "Direct from bachelor's",
+      "value": "Students with a bachelor's degree in chemical engineering who intend to complete a PhD should apply directly to the PhD program.",
+      "quote": "Students with a bachelor's in chemical engineering who intend to complete a doctoral program should apply directly to the Ph.D. program.",
+      "url": "https://eng.auburn.edu/chen/students/future-graduate-students/index"
     },
     "gre_general": {
       "code": "Not required",
@@ -44,5 +44,5 @@
       "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
     }
   },
-  "notes": "Department pages (cosam.auburn.edu, eng.auburn.edu) fail TLS verification through the proxy, so deadline, subject GRE, supervisor, funding and entry route are not stated. The GRE rule is from the Graduate School waiver list."
+  "notes": "Department admissions page and Graduate FAQ confirm GRE is waived/not required for 2027 admission. No pre-application supervisor rule is stated (applicants wanting a specific faculty member are directed to email chemical@auburn.edu)."
 }

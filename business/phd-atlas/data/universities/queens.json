@@ -4,7 +4,7 @@
   "country": "Canada",
   "region": "Ontario",
   "grad_page": "https://www.queensu.ca/grad-postdoc/grad-studies/apply",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
       "code": "120 CAD",
@@ -19,10 +19,16 @@
       ]
     },
     "fee_waiver": {
-      "code": "Not stated",
-      "value": "The graduate school's pages describe the fee as non-refundable and mention no fee waiver.",
-      "quote": "",
-      "url": "https://www.queensu.ca/grad-postdoc/grad-studies/apply"
+      "code": "None",
+      "value": "The School of Graduate Studies and Postdoctoral Affairs (SGSPA) does not offer application-fee waivers.",
+      "quote": "Do you offer application fee waivers? | The application fee falls under the purview of the School of Graduate Studies and Postdoctoral Affairs (SGSPA). Unfortunately, SGSPA does not offer fee waivers.",
+      "url": "https://www.queensu.ca/physics/grad-studies/applicants/faqs",
+      "also": [
+        {
+          "quote": "The department does not waive or refund the application fee.",
+          "url": "https://www.chem.queensu.ca/graduate/future-students/application-information"
+        }
+      ]
     },
     "gre_general": {
       "code": "Not stated",

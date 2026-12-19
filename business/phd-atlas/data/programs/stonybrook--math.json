@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Mathematics",
   "program_page": "https://www.math.stonybrook.edu/applying-phd-program",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-15",
@@ -27,22 +27,28 @@
       "url": "https://www.math.stonybrook.edu/applying-phd-program"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated on the department pages checked",
-      "quote": "",
-      "url": "https://www.math.stonybrook.edu/applying-phd-program"
+      "code": "Not required",
+      "value": "No pre-admission advisor agreement is required; students select a dissertation advisor after enrolling and passing the comprehensive exams to prepare for the oral preliminary exam.",
+      "quote": "First a student should look for an advisor who is likely to become the student's dissertation advisor. This advisor will develop with the student a syllabus for the major topic.",
+      "url": "https://www.math.stonybrook.edu/phd-requirements"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Not stated on the department pages checked",
-      "quote": "",
+      "code": "Competitive",
+      "value": "Applicants are considered for Graduate Council Fellowships and other special fellowships (recommended submission by January 1 for full fellowship consideration).",
+      "quote": "For full consideration for Graduate Council and other special fellowships, the applicants are encouraged to apply by January 1, 2027.",
       "url": "https://www.math.stonybrook.edu/applying-phd-program"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "Not stated on the department pages checked",
-      "quote": "",
-      "url": "https://www.math.stonybrook.edu/applying-phd-program"
+      "code": "Either",
+      "value": "Minimum admission requirement is a bachelor's degree in mathematics or equivalent; students entering with a master's degree follow a shorter exam schedule.",
+      "quote": "A. A bachelor’s degree with a major in mathematics, or the equivalent.",
+      "url": "https://catalog.stonybrook.edu/preview_program.php?catoid=12&poid=1720&returnto=1358",
+      "also": [
+        {
+          "quote": "Students who begin their study with a master's degree will be expected to follow a shorter schedule.",
+          "url": "https://www.math.stonybrook.edu/phd-requirements"
+        }
+      ]
     }
   },
   "notes": "The department focuses on pure mathematics; applied-mathematics applicants are directed to the separate Applied Mathematics and Statistics department. The page says an English-language Undergraduate or Masters degree may waive the English requirement."

@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Biology",
   "program_page": "https://www.usu.edu/degrees-majors/biology_ms_phd",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-02-15",
@@ -27,16 +27,22 @@
       "url": "https://www.usu.edu/degrees-majors/biology_ms_phd"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The page lists fellowships and awards but does not say most or all admitted students are funded.",
-      "quote": "",
-      "url": "https://www.usu.edu/degrees-majors/biology_ms_phd"
+      "code": "Guaranteed",
+      "value": "All Biology PhD students receive a guaranteed five-year support package covering salary, tuition waiver, and partial fees/health insurance during the academic year.",
+      "quote": "All our students receive a guaranteed five years (PhD) and three years (MS) support package that includes salary, tuition waiver, and partial fees/insurance during the Academic Year",
+      "url": "https://artsci.usu.edu/biology/students/graduate/prospective-students"
     },
     "entry_route": {
       "code": "Direct from bachelor's",
       "value": "A bachelor's degree in biology (or an equivalent with prerequisites) is the stated requirement.",
       "quote": "To be accepted to the program, applicants must have the equivalent of a bachelor’s degree in biology",
       "url": "https://www.usu.edu/degrees-majors/biology_ms_phd"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "GRE scores are not required for the Biology PhD.",
+      "quote": "GRE scores not required",
+      "url": "https://artsci.usu.edu/biology/students/graduate/prospective-students"
     }
   },
   "notes": "Degree-finder page for Biology PhD. The $55 fee is reimbursed by the department if the applicant is accepted and enrols. The department page does not state a GRE rule, so the university value applies. Ecology PhD (usu.edu/degrees-majors/ecology_ms_phd) uses the Biology deadline list and a separate environmental track; it is not saved as its own record."

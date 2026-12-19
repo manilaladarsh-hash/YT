@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Materials Science and Engineering (Princeton Materials Institute)",
   "program_page": "https://materials.princeton.edu/phd",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -45,10 +45,16 @@
       "url": "https://engineering.princeton.edu/graduate-studies/funding"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The pages do not state whether applicants come straight from a bachelor's degree.",
-      "quote": "",
-      "url": "https://materials.princeton.edu/phd"
+      "code": "Direct from bachelor's",
+      "value": "Five-year MSE PhD program admits students directly with undergraduate training; Princeton Engineering confirms a prior master's is not necessary.",
+      "quote": "This five-year program offers a doctoral degree to students with undergraduate training in materials and/or wish to be principally identified as materials scientists and engineers.",
+      "url": "https://materials.princeton.edu/phd",
+      "also": [
+        {
+          "quote": "Students should apply directly to the doctoral program; it is not necessary to seek a master's degree first.",
+          "url": "https://engineering.princeton.edu/graduate-studies/degrees-and-research"
+        }
+      ]
     }
   },
   "notes": "The MSE program page is short and gives no admission rules; the funding statement comes from the School of Engineering page. The Graduate School MSE page lists the deadline; the M.S.E. master's (not the PhD) needs full external funding per the CBE page.",

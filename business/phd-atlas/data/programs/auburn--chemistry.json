@@ -4,14 +4,15 @@
   "field": "chemistry",
   "also_fields": [],
   "department": "Department of Chemistry and Biochemistry",
-  "program_page": "https://cosam.auburn.edu/chemistry/",
-  "checked": "2026-10-29",
+  "program_page": "https://cosam.auburn.edu/chemistry/students/grad/how-to-apply.php",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The department page could not be fetched, so this is not stated here.",
-      "quote": "",
-      "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
+      "code": "2026-12-01",
+      "value": "Application review for Fall begins December 1 and the priority deadline for completing the free departmental stage-1 application is December 20; rolling review continues until positions are filled.",
+      "quote": "Applications should be completed between Sept. 1 and Dec. 20. The review of applications for a given fall semester will begin on Dec. 20 of the previous year. | Review of applications will begin on December 1 of the previous year for the Fall semester starting time",
+      "url": "https://cosam.auburn.edu/chemistry/students/grad/how-to-apply.php",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -20,16 +21,22 @@
       "url": "https://www.ets.org/gre/test-takers/subject-tests/scores.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The department page could not be fetched, so this is not stated here.",
-      "quote": "",
-      "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
+      "code": "Not required",
+      "value": "Admission is reviewed by the Graduate Admissions Committee; admitted students meet with research advisors and identify a faculty advisor during the early stages of the program.",
+      "quote": "During the early stages of the program, students complete core and elective graduate coursework while identifying a faculty advisor and establishing a research direction.",
+      "url": "https://cosam.auburn.edu/chemistry/students/grad/phd-chemistry.php",
+      "also": [
+        {
+          "quote": "Once your complete application is received, it will be reviewed by the Graduate Admissions Committee. | If admitted, opportunities to meet with Research Advisors will be provided.",
+          "url": "https://cosam.auburn.edu/chemistry/students/grad/how-to-apply.php"
+        }
+      ]
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The department page could not be fetched, so this is not stated here.",
-      "quote": "",
-      "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
+      "code": "Guaranteed",
+      "value": "All graduate students in good standing are supported via teaching assistantships, research assistantships, or fellowships providing full tuition reimbursement, health benefits, and a competitive stipend.",
+      "quote": "Teaching assistantships, research assistantships, or fellowships support all graduate students in good standing. | Admitted students receive full tuition reimbursement, health benefits and a competitive stipend.",
+      "url": "https://cosam.auburn.edu/chemistry/students/grad/how-to-apply.php"
     },
     "entry_route": {
       "code": "Not stated",
@@ -44,5 +51,5 @@
       "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
     }
   },
-  "notes": "The Auburn University Graduate School's official waiver list explicitly waives the GRE General Test for Chemistry and Biochemistry PhD applicants. Application is submitted online through the Graduate School portal."
+  "notes": "Two-stage application: apply first via the department's free online form (no initial fee); only after receiving an offer do applicants apply to the Graduate School ($75 fee, which the department offsets once incoming students arrive on campus). Department FAQ also states applicants whose medium of instruction was English are exempt from IELTS/TOEFL during departmental review; check Graduate School rules for formal admission. Entry route is not explicitly restricted on the department page ('does not impose specific prerequisites')."
 }

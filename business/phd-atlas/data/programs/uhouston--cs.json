@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Computer Science",
   "program_page": "https://www.uh.edu/nsm/computer-science/graduate/admissions/",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "notes": "Computer Science Ph.D.",
   "fields": {
     "deadline": {
@@ -27,15 +27,21 @@
       "url": "https://www.uh.edu/nsm/computer-science/graduate/admissions/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Funding details not stated on admissions page.",
-      "quote": "",
-      "url": "https://www.uh.edu/nsm/computer-science/graduate/admissions/"
+      "code": "Typical",
+      "value": "Computer Science PhD students are typically admitted with funding, including a part-time assistantship, Graduate Tuition Fellowship, and non-resident tuition waiver.",
+      "quote": "PhD Computer Science students in our department are typically admitted with funding. | Part-time graduate assistantship (e.g. IA or RA) | Graduate Tuition Fellowship",
+      "url": "https://www.uh.edu/nsm/computer-science/graduate/admissions/funding/"
     },
     "entry_route": {
       "code": "Direct from bachelor's",
       "value": "BS degree in Computer Science or related field.",
       "quote": "BS degree in Computer Science or related field (e.g. Engineering, Mathematics, Statistics)",
+      "url": "https://www.uh.edu/nsm/computer-science/graduate/admissions/"
+    },
+    "gre_general": {
+      "code": "Optional",
+      "value": "GRE scores are optional for Computer Science PhD applicants.",
+      "quote": "PhD applicants - GRE is optional",
       "url": "https://www.uh.edu/nsm/computer-science/graduate/admissions/"
     }
   }

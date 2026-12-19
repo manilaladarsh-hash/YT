@@ -7,7 +7,7 @@
   ],
   "department": "Department of Marine, Earth and Atmospheric Sciences",
   "program_page": "https://catalog.ncsu.edu/graduate/sciences/marine-earth-atmospheric-sciences/",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-03-01",
@@ -41,10 +41,16 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Not stated on the pages checked",
-      "quote": "",
-      "url": "https://catalog.ncsu.edu/graduate/sciences/marine-earth-atmospheric-sciences/"
+      "code": "Typical",
+      "value": "Most graduate students receive research or teaching assistantships (covering stipend, tuition, and health insurance), though assistantships cannot be guaranteed for late applicants.",
+      "quote": "Most of our graduate students also receive financial support through research and teaching assistantships.",
+      "url": "https://meas.sciences.ncsu.edu/graduate/",
+      "also": [
+        {
+          "quote": "Some assistantships may still be available as late as mid April, but cannot be guaranteed.",
+          "url": "https://meas.sciences.ncsu.edu/graduate/apply-to-meas/"
+        }
+      ]
     }
   },
   "notes": "Atmospheric, ocean and earth science are in one PhD."

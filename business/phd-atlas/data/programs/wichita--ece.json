@@ -7,7 +7,7 @@
   ],
   "department": "Department of Electrical and Computer Engineering",
   "program_page": "https://catalog.wichita.edu/graduate/engineering/electrical-computer-engineering/phd-in-eecs/",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-03-01",
@@ -41,10 +41,16 @@
       ]
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The catalog gives no funding rule for this PhD; the Graduate School's assistantship range is not a per-student guarantee.",
-      "quote": "assistantships for 20 hours of work per week for a nine-month period range from $5,800 to $25,000",
-      "url": "https://catalog.wichita.edu/graduate/financial-information/financial-opportunities/"
+      "code": "Competitive",
+      "value": "Departmental assistantships and fellowships are competitive and not guaranteed; across WSU, more than 30% of full-time graduate students hold assistantships or departmental fellowships.",
+      "quote": "In addition to scholarships and financial aid, more than 30 percent of full-time graduate students hold assistantships or departmental fellowships amounting to more than $4 million each year.",
+      "url": "https://www.wichita.edu/academics/majors/electrical_engineering_and_computer_science_phd_129.php",
+      "also": [
+        {
+          "quote": "Assistantships are very competitive, so there is no guarantee you will be given an assistantship.",
+          "url": "https://www.wichita.edu/admissions/graduate/international.php"
+        }
+      ]
     },
     "entry_route": {
       "code": "Either",

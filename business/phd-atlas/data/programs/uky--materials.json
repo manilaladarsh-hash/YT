@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Materials Science and Engineering",
   "program_page": "https://chemat.engr.uky.edu/mse/graduate-studies/graduate-admissions",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "Rolling",
@@ -32,10 +32,16 @@
       "url": "https://chemat.engr.uky.edu/mse/graduate-studies"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The page does not say whether a master's degree is needed.",
-      "quote": "",
-      "url": "https://chemat.engr.uky.edu/mse/graduate-studies/graduate-admissions"
+      "code": "Either",
+      "value": "Accepts applicants with a bachelor's degree (36 credit hours of coursework) or a prior MS degree (up to 12 credit hours may be waived).",
+      "quote": "Students complete 36 credit hours of advanced coursework (up to 12 credit hours can be waived for students with prior M.S. degrees)",
+      "url": "https://chemat.engr.uky.edu/mse/graduate-studies",
+      "also": [
+        {
+          "quote": "Awarded Bachelor's degree from a fully accredited U.S. institution or recognized foreign institution.",
+          "url": "https://gradschool.uky.edu/admissions"
+        }
+      ]
     },
     "fee_waiver": {
       "code": "Limited",

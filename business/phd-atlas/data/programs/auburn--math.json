@@ -4,8 +4,8 @@
   "field": "math",
   "also_fields": [],
   "department": "Department of Mathematics and Statistics",
-  "program_page": "https://cosam.auburn.edu/math/",
-  "checked": "2026-12-10",
+  "program_page": "https://cosam.auburn.edu/math/students/grad/how-to-apply.php",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-31",
@@ -14,16 +14,16 @@
       "url": "https://cosam.auburn.edu/math/students/grad/how-to-apply.php"
     },
     "gre_subject": {
-      "code": "Not stated",
-      "value": "The department page could not be fetched, so this is not stated here.",
-      "quote": "",
-      "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
+      "code": "Not required",
+      "value": "The GRE Mathematics Subject Test is not required.",
+      "quote": "the subject test is NOT required.",
+      "url": "https://cosam.auburn.edu/math/students/grad/how-to-apply.php"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The department page could not be fetched, so this is not stated here.",
-      "quote": "",
-      "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
+      "code": "Not required",
+      "value": "Students select a research area and faculty advisor as they progress through the doctoral program rather than before admission.",
+      "quote": "As students progress through the program, they select a research area and work with a faculty advisor whose expertise aligns with their academic interests.",
+      "url": "https://cosam.auburn.edu/math/students/grad/programs/PhD-Mathematics.php"
     },
     "funding": {
       "code": "Competitive",
@@ -44,5 +44,5 @@
       "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
     }
   },
-  "notes": "Department pages (cosam.auburn.edu, eng.auburn.edu) fail TLS verification through the proxy, so deadline, subject GRE, supervisor, funding and entry route are not stated. The GRE rule is from the Graduate School waiver list."
+  "notes": "GRE General is Recommended per the Graduate School waiver list and the top of how-to-apply.php (an older FAQ entry lower on the page still mentions taking the GRE while explicitly stating the subject test is not required). Prospective GTAs must also submit a separate GTA Assistantship application. Entry route (bachelor's vs master's) is not explicitly stated on the department pages."
 }

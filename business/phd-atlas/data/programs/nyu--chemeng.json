@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Chemical and Biomolecular Engineering (NYU Tandon)",
   "program_page": "https://engineering.nyu.edu/academics/programs/chemical-engineering-phd",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
       "code": "90 USD",
@@ -15,9 +15,9 @@
     },
     "gre_general": {
       "code": "Optional",
-      "value": "The department says GRE scores are optional.",
-      "quote": "Submitting Graduate Record Examination (GRE) scores is optional.",
-      "url": "https://engineering.nyu.edu/academics/programs/chemical-engineering-phd"
+      "value": "All NYU Tandon graduate programs are GRE optional.",
+      "quote": "All of our programs are GRE optional. | The GRE is not required for admission to any graduate program at NYU Tandon.",
+      "url": "https://engineering.nyu.edu/admissions/graduate/admissions-requirements"
     },
     "toefl_min": {
       "code": "90",
@@ -38,10 +38,11 @@
       "url": "https://engineering.nyu.edu/admissions/graduate/apply/admissions-requirements"
     },
     "deadline": {
-      "code": "Not stated",
-      "value": "The Tandon deadline page gives December 1 with no year, so it is not used.",
-      "quote": "",
-      "url": "https://engineering.nyu.edu/academics/programs/chemical-engineering-phd"
+      "code": "2026-12-01",
+      "value": "Fall PhD application deadline is December 1 (year inferred for Fall 2027).",
+      "quote": "December 1: All Ph.D. applications and supporting materials, including test scores, must be submitted or postmarked by this date for Fall semester admission.",
+      "url": "https://engineering.nyu.edu/academics/programs/chemical-engineering-phd",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -56,16 +57,22 @@
       "url": "https://engineering.nyu.edu/academics/programs/chemical-engineering-phd"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The Tandon funding page says students may receive funding but states no code-level rule for this program.",
-      "quote": "",
+      "code": "Guaranteed",
+      "value": "Full-time admitted Chemical Engineering PhD students receive financial support packages including tuition remission, an annual stipend, and health insurance via fellowships, TAs, or RAs.",
+      "quote": "NYU Tandon funds full-time admitted doctoral students through departmental fellowships, teaching assistantships, or graduate research assistantships funded through external grants. Admitted students receive financial support packages that include tuition remission, a competitive annual stipend, and comprehensive health insurance coverage.",
       "url": "https://engineering.nyu.edu/academics/programs/chemical-engineering-phd"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The program page does not state a bachelor's or master's requirement for entry.",
-      "quote": "",
+      "code": "Either",
+      "value": "Applicants must hold a bachelor's or master's degree in chemical engineering or a related science or engineering field (75 credits beyond bachelor's; up to 30 credits may transfer from an MS).",
+      "quote": "Applicants must hold a bachelor's or master's degree in chemical engineering or a related branch of science or engineering from an accredited institution.",
       "url": "https://engineering.nyu.edu/academics/programs/chemical-engineering-phd"
+    },
+    "fee_waiver": {
+      "code": "Available",
+      "value": "NYU Tandon offers application fee waivers by email request for applicants for whom the $90 fee poses a financial hardship (no citizenship restriction stated).",
+      "quote": "If paying the application fee poses a financial hardship for you, we don't want that to stop you from applying. You may request an application fee waiver via email.",
+      "url": "https://engineering.nyu.edu/admissions/graduate/admissions-requirements"
     }
   },
   "notes": "The department says a BS in chemical engineering is 'generally required for admission to graduate study', which is not specific to the PhD, so entry route is Not stated. Foreign bachelor's holders must submit TOEFL scores (no minimum on the page)."

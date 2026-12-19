@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Physics and Astronomy",
   "program_page": "https://uwyo.catalog.acalog.com/preview_program.php?catoid=19&poid=20350",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-03-01",
@@ -15,10 +15,10 @@
       "inferred": "year"
     },
     "gre_subject": {
-      "code": "Not stated",
-      "value": "Not stated on the catalog program page.",
-      "quote": "",
-      "url": "https://uwyo.catalog.acalog.com/preview_program.php?catoid=19&poid=20350"
+      "code": "Recommended",
+      "value": "The Physics GRE subject test is optional, and reporting it is recommended.",
+      "quote": "both the general and the physics subject exams are optional. Reporting or not reporting the general exam will have no impact on your application, and reporting the physics subject exam is recommended.",
+      "url": "https://www.uwyo.edu/physics/graduate-program.html"
     },
     "supervisor": {
       "code": "Not required",
@@ -37,6 +37,12 @@
       "value": "Requirements for entry into a doctoral program are determined by departmental faculty; in some cases students enter directly following a bachelor's degree.",
       "quote": "Students wishing to pursue direct entry into a doctoral program following their bachelor’s degree | The requirements for entry into a doctoral program are determined by the departmental faculty. In some cases, students may enter",
       "url": "https://uwyo.catalog.acalog.com/content.php?catoid=19&navoid=2054"
+    },
+    "gre_general": {
+      "code": "Optional",
+      "value": "The GRE General exam is optional for Physics and Astronomy; reporting or not reporting it has no impact on the application.",
+      "quote": "GRE scores*: both the general and the physics subject exams are optional. Reporting or not reporting the general exam will have no impact on your application",
+      "url": "https://www.uwyo.edu/physics/graduate-program.html"
     }
   },
   "notes": ""

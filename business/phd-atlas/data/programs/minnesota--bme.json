@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Biomedical Engineering",
   "program_page": "https://cse.umn.edu/bme/how-apply",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -46,16 +46,22 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated on the pages checked",
-      "quote": "",
-      "url": "https://cse.umn.edu/bme/how-apply"
+      "code": "Required",
+      "value": "Uses a direct-match admissions process in which faculty members review applications, interview candidates, and make offers for students to join their labs upon admission (contacting faculty beforehand is optional).",
+      "quote": "Applications are first reviewed and scored by the BME Graduate Admissions Committee. Faculty members with capacity in their labs may then review application materials, contact applicants they are interested in interviewing, and make offers for students to join their labs.",
+      "url": "https://cse.umn.edu/bme/frequently-asked-questions-graduate-program",
+      "also": [
+        {
+          "quote": "Our direct-match admissions process allows students to begin working with their faculty advisor during their first semester.",
+          "url": "https://cse.umn.edu/bme/phd"
+        }
+      ]
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Not stated on the pages checked",
-      "quote": "",
-      "url": "https://cse.umn.edu/bme/how-apply"
+      "code": "Guaranteed",
+      "value": "Full-time BME PhD admits are awarded graduate assistantships providing a stipend, health insurance, and full tuition coverage (all full-time applicants are automatically considered).",
+      "quote": "All full-time PhD applicants (both domestic and international) are automatically considered for financial support, which includes a stipend, health insurance, and full tuition coverage. | Students admitted to our full-time PhD program are awarded graduate assistantships",
+      "url": "https://cse.umn.edu/bme/phd"
     }
   },
   "notes": "Top PhD applicants are invited to an online faculty interview."

@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Chemistry",
   "program_page": "https://www.odu.edu/academics/programs/doctoral/chemistry",
-  "checked": "2026-10-27",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-04-15",
@@ -33,10 +33,16 @@
       "url": "https://www.odu.edu/academics/programs/doctoral/chemistry"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The page does not describe PhD funding.",
-      "quote": "",
-      "url": "https://www.odu.edu/academics/programs/doctoral/chemistry"
+      "code": "Competitive",
+      "value": "Qualified PhD students are eligible for teaching or research assistantships providing a stipend ($26,500/12 months standard PhD TA stipend) and tuition waiver.",
+      "quote": "Qualified students are eligible for teaching assistantships or research assistantships, which pay a stipend and provide a tuition waiver.",
+      "url": "https://www.odu.edu/academics/programs/doctoral/chemistry",
+      "also": [
+        {
+          "quote": "The standard Ph.D. teaching assistant stipend is $26,500 for 12 months.",
+          "url": "https://www.odu.edu/chemistry/graduate-hub"
+        }
+      ]
     },
     "entry_route": {
       "code": "Either",

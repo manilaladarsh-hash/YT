@@ -7,7 +7,7 @@
   ],
   "department": "Department of Chemical and Environmental Engineering",
   "program_page": "https://cee.ucr.edu/",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "notes": "PhD in Chemical and Environmental Engineering offered by the Department of Chemical and Environmental Engineering at UC Riverside.",
   "fields": {
     "deadline": {
@@ -23,10 +23,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Pre-application supervisor agreement is not stated as required.",
-      "quote": "",
-      "url": "https://graduate.ucr.edu/programs"
+      "code": "Not required",
+      "value": "No firm advisor commitment is needed before admission; in December following admission all incoming students list three preferred faculty and are matched with an advisor.",
+      "quote": "In any case, in the December following admission, ALL incoming graduate students are asked to list the names of three faculty they would like to work with and the graduate advisor will check with the faculty to try to accommodate everyone’s choice.",
+      "url": "https://cee.ucr.edu/academics/graduate-faq"
     },
     "funding": {
       "code": "Competitive",
@@ -39,6 +39,12 @@
       "value": "Direct admission from a bachelor's degree or recognized international equivalent.",
       "quote": "A bachelor's degree from a regionally accredited institution, or a recognized international equivalent. The degree must represent the completion of a program equivalent in subject matter and scholarship to that offered by the University of California.",
       "url": "https://graduate.ucr.edu/admission-requirements"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "GRE is not required for admission.",
+      "quote": "GRE: Not Required",
+      "url": "https://cee.ucr.edu/academics/graduate-faq"
     }
   }
 }

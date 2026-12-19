@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Materials Science and Engineering Program",
   "program_page": "https://mse.ucr.edu/",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "notes": "PhD in Materials Science and Engineering offered by the intercollegiate Materials Science and Engineering Program at UC Riverside.",
   "fields": {
     "deadline": {
@@ -37,6 +37,12 @@
       "value": "Direct admission from a bachelor's degree or recognized international equivalent.",
       "quote": "A bachelor's degree from a regionally accredited institution, or a recognized international equivalent. The degree must represent the completion of a program equivalent in subject matter and scholarship to that offered by the University of California.",
       "url": "https://graduate.ucr.edu/admission-requirements"
+    },
+    "gre_general": {
+      "code": "Optional",
+      "value": "GRE is optional.",
+      "quote": "Due to COVID-19, the GRE is optional. Please contact the department graduate advisor to learn more.",
+      "url": "https://mse.ucr.edu/academics/graduate-faq"
     }
   }
 }

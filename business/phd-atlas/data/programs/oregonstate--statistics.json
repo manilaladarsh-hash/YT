@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Department of Statistics (College of Science)",
   "program_page": "https://stat.oregonstate.edu/content/applying-admission",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The page gives a June 1 deadline and a January 15 date for financial aid, but no year.",
-      "quote": "We accept applications by June 1 of each year for admission in the following fall term.",
-      "url": "https://stat.oregonstate.edu/content/applying-admission"
+      "code": "2027-01-15",
+      "value": "Fall priority deadline for financial aid and timely decision is January 15; final deadline is June 1.",
+      "quote": "Applicants desiring financial aid and a timely decision should complete the application by January 15. We are not able to accept any applications that are not complete by the June 1 deadline.",
+      "url": "https://stat.oregonstate.edu/content/applying-admission",
+      "inferred": "year"
     },
     "gre_general": {
       "code": "Recommended",
@@ -32,10 +33,10 @@
       "url": "https://stat.oregonstate.edu/content/applying-admission"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The page does not describe PhD funding.",
-      "quote": "",
-      "url": "https://stat.oregonstate.edu/content/applying-admission"
+      "code": "Competitive",
+      "value": "Financial assistantship offers are merit-based (not need-based) and awarded competitively to applicants completing their applications by the January 15 priority deadline, with initial offers sent in mid-February.",
+      "quote": "Our decisions about financial assistantships are based on our assessment of the applicant’s prospects for graduate studies and for fulfilling the duties associated with the assistantship, and not on need. | We make our first set of financial assistantship offers in mid-February. At that time, we will notify all applicants (whose applications were complete by the deadline) whether they have been accepted and whether we are offering them financial aid.",
+      "url": "https://stat.oregonstate.edu/prospectives/statistics-ms-and-phd/visit-and-apply/statistics-applying-faq"
     },
     "entry_route": {
       "code": "Direct from bachelor's",

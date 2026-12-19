@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Statistics",
   "program_page": "https://engineering.ucsc.edu/departments/statistics/",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "notes": "Statistical Science M.S./Ph.D.",
   "fields": {
     "deadline": {
@@ -21,10 +21,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Pre-application supervisor contact is not stated as required.",
-      "quote": "",
-      "url": "https://graduateadmissions.ucsc.edu/help-for-applicants/"
+      "code": "Not required",
+      "value": "Students are admitted to the Statistical Science program rather than a specific lab; securing a faculty sponsor before applying is not required.",
+      "quote": "Students are admitted into the statistical science program and not into a specific faculty lab or research group. Securing a faculty sponsor before your application is not required for admission.",
+      "url": "https://grad.engineering.ucsc.edu/stats/admission/"
     },
     "funding": {
       "code": "Guaranteed",
@@ -37,6 +37,12 @@
       "value": "Awarding of a bachelor's degree or equivalent prior to enrollment.",
       "quote": "Awarding of a bachelor’s degree or its equivalent from an accredited university prior to the quarter for which admission is sought",
       "url": "https://graduateadmissions.ucsc.edu/help-for-applicants/"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "GRE scores are no longer required for Statistical Science admissions.",
+      "quote": "GRE scores are no longer required",
+      "url": "https://grad.engineering.ucsc.edu/stats/admission/"
     }
   }
 }

@@ -5,13 +5,19 @@
   "also_fields": [],
   "department": "Thayer School of Engineering (Dartmouth Engineering)",
   "program_page": "https://engineering.dartmouth.edu/graduate-admissions/phd-admissions",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The page gives a December 15 priority deadline for fall term admission but no year, so it is not dated for Fall 2027.",
-      "quote": "",
-      "url": "https://engineering.dartmouth.edu/graduate-admissions/phd-admissions"
+      "code": "2026-12-15",
+      "value": "Fall 2027 PhD priority deadline is December 15, 2026 (applications are accepted on a rolling basis after December 15).",
+      "quote": "PhD Priority Deadline: December 15, 2026",
+      "url": "https://connect.engineering.dartmouth.edu/portal/apply_thayer",
+      "also": [
+        {
+          "quote": "Fall term admission priority deadline; applications are accepted on a rolling basis after December 15",
+          "url": "https://engineering.dartmouth.edu/graduate-admissions/phd-admissions"
+        }
+      ]
     },
     "app_fee": {
       "code": "75 USD",

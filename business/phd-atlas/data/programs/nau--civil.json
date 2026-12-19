@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Civil and Environmental Engineering (PhD)",
   "program_page": "https://degree-search.nau.edu/degree/civil-and-environmental-engineering-phd",
-  "checked": "2026-10-28",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "Not on the fetched program page; the Important dates section did not load.",
-      "quote": "",
-      "url": "https://degree-search.nau.edu/degree/civil-and-environmental-engineering-phd"
+      "code": "2027-04-01",
+      "value": "Fall application deadline is April 1.",
+      "quote": "Civil and Environmental Engineering (PhD) | April 1",
+      "url": "https://nau.edu/admissions/important-dates-deadlines/graduate-deadlines/",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -20,10 +21,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Not stated on the fetched page.",
-      "quote": "",
-      "url": "https://degree-search.nau.edu/degree/civil-and-environmental-engineering-phd"
+      "code": "Competitive",
+      "value": "Graduate assistantships (20 hrs/wk: 100% tuition remission, health insurance waiver, minimum $20,000 doctoral stipend effective Fall 2027) and tuition waivers are offered competitively through academic units and grant-funded programs.",
+      "quote": "Graduate teaching and research assistantship opportunities at NAU are offered through individual academic units and grant-funded programs. | Full-time (20 hours/week) graduate assistantships offer: | 100% tuition remission (excluding any university and program fees) | Effective Fall 2027, the minimum stipends for 20-hour, all-academic year GAs are as follow: | $20,000 for doctoral-level students | Graduate assistantships and tuition waivers are highly sought out awards with enrollment requirements",
+      "url": "https://in.nau.edu/office-graduate-professional-studies/graduate-assistantships-tuition-waivers/"
     },
     "gre_general": {
       "code": "Required",

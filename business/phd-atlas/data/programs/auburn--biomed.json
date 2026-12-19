@@ -3,9 +3,9 @@
   "university": "auburn",
   "field": "biomed",
   "also_fields": [],
-  "department": "Biomedical Sciences",
-  "program_page": "https://cosam.auburn.edu/biomedical/index.php",
-  "checked": "2026-10-29",
+  "department": "Biomedical Sciences (College of Veterinary Medicine)",
+  "program_page": "https://www.vetmed.auburn.edu/academics/graduate-students/",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "Not stated",
@@ -20,10 +20,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The department page could not be fetched, so this is not stated here.",
-      "quote": "",
-      "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
+      "code": "Not required",
+      "value": "Completed applications are reviewed by the Graduate Committee; admitted students consult the GPO or assigned advisor in the first semester and can identify a mentor after enrolling.",
+      "quote": "Once your application packet is complete, it will be forwarded to the Graduate Committee for review. | Meet with an advisor (or GPO), plan a schedule of study for the first semester. | The progress report should be filled out by the student's mentor (or graduate program officer if a mentor has not as yet been identified).",
+      "url": "https://www.vetmed.auburn.edu/wp-content/uploads/2025/11/Biomedical-Sciences-Handbook-2023.pdf"
     },
     "funding": {
       "code": "Not stated",
@@ -32,10 +32,10 @@
       "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The department page could not be fetched, so this is not stated here.",
-      "quote": "",
-      "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
+      "code": "Either",
+      "value": "The Biomedical Sciences MS and PhD programs are open to both BS and MS (as well as DVM/PhD) graduates.",
+      "quote": "Programs leading to both the Master of Science (MS) and Doctor of Philosophy (PhD) degrees in Biomedical Sciences are offered. ... Both graduate degree programs, as well as all concurrent degree programs, are open to veterinary students and BS/MS/PhD/DVM graduates",
+      "url": "https://www.vetmed.auburn.edu/academics/graduate-students/"
     },
     "gre_general": {
       "code": "Not required",
@@ -44,5 +44,5 @@
       "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
     }
   },
-  "notes": "Department pages (cosam.auburn.edu, eng.auburn.edu) fail TLS verification through the proxy, so deadline, subject GRE, supervisor, funding and entry route are not stated. The GRE rule is from the Graduate School waiver list."
+  "notes": "Administered by the College of Veterinary Medicine (AUCVM). The Graduate School test-score waiver list waives GRE for Biomedical Sciences MS/PhD (an older VetMed webpage still mentions GRE). No program-specific deadline or funding guarantee is stated; the handbook notes students apply for assistantships through the department involved."
 }

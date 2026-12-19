@@ -8,7 +8,7 @@
   ],
   "department": "Engineering PhD Program (College of Engineering)",
   "program_page": "https://www.boisestate.edu/engineeringphd/admissions/",
-  "checked": "2026-10-27",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-15",
@@ -24,16 +24,16 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The statement must name Boise State faculty, but the page does not say a faculty member must agree before admission.",
-      "quote": "Well articulated statement of research interests that clearly outlines potential lines of research and Boise State faculty members",
-      "url": "https://www.boisestate.edu/engineeringphd/admissions/"
+      "code": "Recommended",
+      "value": "Applicants should identify at least one PhD faculty member as a prospective advisor in their personal statement.",
+      "quote": "statement should clearly state the emphasis of interest and at least one PhD | faculty member as a prospective advisor.",
+      "url": "https://www.boisestate.edu/graduatecatalog/wp-content/uploads/sites/285/2026/05/2026-2027-Graduate-Catalog.pdf"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The page says meeting the requirements does not guarantee funding.",
-      "quote": "Meeting the minimum and/or recommended requirements does not guarantee admission to the program or imply funding will be provided by the University, College, Department, or faculty members.",
-      "url": "https://www.boisestate.edu/engineeringphd/admissions/"
+      "code": "Competitive",
+      "value": "Graduate assistantships at Boise State are highly competitive and awarded directly by individual departments.",
+      "quote": "Graduate Assistantships are highly competitive and are offered directly by individual departments or units on campus.",
+      "url": "https://www.boisestate.edu/graduatecollege/funding/graduate-assistantships/find-assistantships/"
     },
     "entry_route": {
       "code": "Either",
@@ -46,6 +46,12 @@
           "url": "https://www.boisestate.edu/engineeringphd/admissions/"
         }
       ]
+    },
+    "gre_general": {
+      "code": "Optional",
+      "value": "GRE General scores are optional for the Engineering PhD, though highly recommended for applicants with weaker GPAs or international transcripts.",
+      "quote": "Submit Graduate Record Examination (GRE) Scores (Optional) | Although the GRE is optional, it is highly recommended for students who",
+      "url": "https://www.boisestate.edu/graduatecatalog/wp-content/uploads/sites/285/2026/05/2026-2027-Graduate-Catalog.pdf"
     }
   },
   "notes": "Four tracks: Infrastructure Systems (civil), Water and Environment, Energy Systems (mechanical, ECE and materials courses) and Mechatronics and Control Systems (mechanical and ECE courses). Requires 62 credits. TOEFL follows the Graduate College rule, so no separate TOEFL value is recorded.",

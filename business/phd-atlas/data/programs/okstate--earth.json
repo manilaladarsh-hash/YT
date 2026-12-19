@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Boone Pickens School of Geology",
   "program_page": "https://catalog.okstate.edu/arts-sciences/geology/",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "No deadline on the catalog page.",
-      "quote": "",
-      "url": "https://catalog.okstate.edu/arts-sciences/geology/"
+      "code": "2027-02-01",
+      "value": "Fall PhD application deadline is February 1 (year inferred for Fall 2027; Spring is October 15).",
+      "quote": "Application Deadlines: | February 1 (fall admission) | October 15 (spring admission)",
+      "url": "https://go.okstate.edu/graduate-academics/programs/doctoral/geology-phd",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -26,10 +27,10 @@
       "url": "https://catalog.okstate.edu/arts-sciences/geology/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "No funding rule appears on the catalog page.",
-      "quote": "",
-      "url": "https://catalog.okstate.edu/arts-sciences/geology/"
+      "code": "Competitive",
+      "value": "The Boone Pickens School of Geology supports about 40 graduate students with 9-month salaries (~$20,000 for PhD) plus tuition waivers and annual donor fellowships.",
+      "quote": "The BPSoG supports about 40 graduate students with annual salaries (nine months—summer semester not covered) of about $20,000 each for Ph.D. students and $18,000 each for M.S. students. In addition, graduate students supported by the school receive tuition waivers.",
+      "url": "https://go.okstate.edu/graduate-academics/programs/doctoral/geology-phd"
     },
     "entry_route": {
       "code": "Master's usually required",

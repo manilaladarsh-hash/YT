@@ -5,14 +5,14 @@
   "also_fields": [],
   "department": "Physics Department",
   "program_page": "https://catalog.mines.edu/graduate/programs/physics/",
-  "checked": "2026-10-29",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "No hard program closing deadline is published; the graduate school lists March 1 as the priority deadline for financial support consideration for international applicants.",
-      "quote": "The deadlines listed are considered priority deadlines for all programs. Applicants requesting financial support are strongly encouraged to submit applications by this date. | March 1",
-      "url": "https://gradprograms.mines.edu/deadlines/",
-      "time_sensitive": "2027-03-01"
+      "code": "2026-12-15",
+      "inferred": "year",
+      "value": "Priority deadline for Fall PhD financial support consideration is December 15; international applications remain open through March 1, though funding may be limited after the priority date.",
+      "quote": "Applicants seeking financial support for PhD and thesis-based master’s programs are strongly encouraged to apply well in advance of April 15, the national graduate student acceptance deadline, to maximize their opportunities for funding. Priority deadline is December 15. | Thesis and PhD | International | March 1 (priority December 15)",
+      "url": "https://www.mines.edu/graduate-admissions/application/application-deadlines/"
     },
     "gre_subject": {
       "code": "Not required",
@@ -21,10 +21,10 @@
       "url": "https://www.mines.edu/academics/graduate-academics/physics-phd/"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "No official text on this PhD says whether a supervisor must agree before admission.",
-      "quote": "",
-      "url": "https://catalog.mines.edu/graduate/programs/physics/"
+      "code": "Not required",
+      "value": "Incoming PhD students receive an initial academic advisor and identify a thesis research advisor during their first year (typically in the second semester, and before the end of the second year).",
+      "quote": "Typically within the first year at CSM (and definitely before the end of the second year) the student will consult with the GSAC to identify a potential area of thesis research and a thesis advisor.",
+      "url": "https://physics.mines.edu/graduate-handbook/"
     },
     "funding": {
       "code": "Typical",

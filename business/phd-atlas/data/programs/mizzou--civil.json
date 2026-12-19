@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Civil and Environmental Engineering",
   "program_page": "https://gradschool.missouri.edu/degreecategory/civil-and-environmental-engineering/",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-15",
@@ -39,10 +39,16 @@
       "url": "https://gradschool.missouri.edu/degreecategory/civil-and-environmental-engineering/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Not stated on the official pages reached for this field.",
-      "quote": "",
-      "url": "https://gradschool.missouri.edu/degreecategory/civil-and-environmental-engineering/"
+      "code": "Competitive",
+      "value": "Mizzou Engineering offers competitive teaching and research assistantships (with stipend and full tuition coverage) and departmental fellowships; Graduate School assistantships also provide tuition remission and health insurance subsidy.",
+      "quote": "Teaching assistantships and research assistantships include a stipend and fully cover tuition, as well as providing professional experience and academic training. | The College of Engineering also offer competitive fellowships, including fellowships in specific departments.",
+      "url": "https://engineering.missouri.edu/admissions/graduate/graduate-school-faqs/",
+      "also": [
+        {
+          "quote": "In addition, students who meet eligibility requirements also qualify for tuition remission and insurance subsidy.",
+          "url": "https://gradschool.missouri.edu/funding/assistantships/"
+        }
+      ]
     }
   },
   "notes": "Supervisor and funding not stated on the page reached."

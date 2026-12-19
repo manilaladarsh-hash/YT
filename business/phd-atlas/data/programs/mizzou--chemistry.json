@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Department of Chemistry",
   "program_page": "https://chemistry.missouri.edu/grad/how-apply",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The department says it has no formal application deadline.",
-      "quote": "We do not have formal Application Deadlines",
-      "url": "https://chemistry.missouri.edu/grad/frequently-asked-questions"
+      "code": "Rolling",
+      "value": "No formal application deadline; applications are reviewed as completed, with February 15 recommended for best chance of Fall admission.",
+      "quote": "We do not have formal Application Deadlines. We consider applications as they are completed. However, for the best chance of admission for the Fall Semester (August start), it is best to have your application completed by Feb 15.",
+      "url": "https://chemistry.missouri.edu/grad/frequently-asked-questions",
+      "time_sensitive": "2027-02-15"
     },
     "gre_general": {
       "code": "Optional",

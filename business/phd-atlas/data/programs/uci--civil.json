@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Civil and Environmental Engineering",
   "program_page": "https://catalogue.uci.edu/thehenrysamuelischoolofengineering/departmentofcivilandenvironmentalengineering/civilandenvironmentalengineering_phd/",
-  "checked": "2026-10-24",
+  "checked": "2026-12-17",
   "fields": {
     "supervisor": {
       "code": "Not required",
@@ -20,10 +20,10 @@
       "url": "https://catalogue.uci.edu/thehenrysamuelischoolofengineering/departmentofcivilandenvironmentalengineering/civilandenvironmentalengineering_phd/"
     },
     "deadline": {
-      "code": "Not stated",
-      "value": "Not stated on the pages checked",
-      "quote": "",
-      "url": "https://catalogue.uci.edu/thehenrysamuelischoolofengineering/departmentofcivilandenvironmentalengineering/civilandenvironmentalengineering_phd/"
+      "code": "2026-12-15",
+      "value": "Fall 2027 priority deadline is December 15, 2026 and final deadline is January 15, 2027.",
+      "quote": "Civil and Environmental Engineering | Priority Deadline: December 15, 2026 | Final Deadline: January 15, 2027",
+      "url": "https://apply.grad.uci.edu/portal/degree_program?cmd=getresults&school=&degree="
     },
     "gre_subject": {
       "code": "No subject test",
@@ -32,10 +32,22 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "Not stated on the pages checked",
-      "quote": "",
-      "url": "https://catalogue.uci.edu/thehenrysamuelischoolofengineering/departmentofcivilandenvironmentalengineering/civilandenvironmentalengineering_phd/"
+      "code": "Direct from bachelor's",
+      "value": "Students may enter directly with a bachelor's degree (advancing to candidacy in year 3, or year 2 if entering with a master's degree).",
+      "quote": "advancement to candidacy by passing the qualifying examination in the third year (second year for students who entered with a master’s degree)",
+      "url": "https://catalogue.uci.edu/thehenrysamuelischoolofengineering/departmentofcivilandenvironmentalengineering/civilandenvironmentalengineering_phd/",
+      "also": [
+        {
+          "quote": "Hold a bachelor’s degree (or equivalent) from a recognized academic institution with degree standards equivalent to those of the University of California.",
+          "url": "https://grad.uci.edu/admissions/applying-to-uci/"
+        }
+      ]
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "GRE is not required for Civil and Environmental Engineering PhD admission.",
+      "quote": "Civil and Environmental Engineering | Priority Deadline: December 15, 2026 | GRE Requirement: Not Required",
+      "url": "https://apply.grad.uci.edu/portal/degree_program?cmd=getresults&school=&degree="
     }
   },
   "notes": "Only the catalogue page could be fetched; the department admissions pages (deadline, GRE) are Not stated."

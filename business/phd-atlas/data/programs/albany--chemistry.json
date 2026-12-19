@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Chemistry",
   "program_page": "https://www.albany.edu/chemistry/programs/phd-chemistry",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-15",
@@ -33,10 +33,16 @@
       "url": "https://www.albany.edu/chemistry/programs/phd-chemistry"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The chemistry page gives no funding guarantee or competition rule.",
-      "quote": "",
-      "url": "https://www.albany.edu/chemistry/programs/phd-chemistry"
+      "code": "Competitive",
+      "value": "Departmental graduate assistantships are offered competitively by the Department of Chemistry to applicants meeting the January 15 Departmental Assistantship Consideration deadline (early admission December 15).",
+      "quote": "PhD - Chemistry | Departmental Assistantship Consideration | Fall: January 15 | No Departmental Assistantship Consideration | Fall: August 1",
+      "url": "https://www.albany.edu/graduate/admissions/apply-degree-or-certificate-program",
+      "also": [
+        {
+          "quote": "Most tuition scholarships, assistantships and fellowships are offered and administered by academic departments. | Graduate Assistantships provide practical teaching, research or administrative experience, often related to your academic program, as well as a stipend to compensate you for your work.",
+          "url": "https://www.albany.edu/graduate/funding-graduate-studies"
+        }
+      ]
     },
     "entry_route": {
       "code": "Direct from bachelor's",

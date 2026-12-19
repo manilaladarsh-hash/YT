@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Biology & Biochemistry",
   "program_page": "https://www.uh.edu/nsm/biology-biochemistry/graduate/prospective-students/phd-programs/",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "notes": "Biochemistry Ph.D.",
   "fields": {
     "deadline": {
@@ -21,10 +21,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Supervisor contact requirements not stated on program page.",
-      "quote": "",
-      "url": "https://www.uh.edu/nsm/biology-biochemistry/graduate/prospective-students/phd-programs/"
+      "code": "Not required",
+      "value": "Biochemistry PhD students complete two first-year lab rotations (BCHS 6230 and 6231) before selecting a research advisor.",
+      "quote": "BCHS 6230 and 6231: Graduate Biochemistry Lab Rotation I and II, respectively; | The committee should be chosen within the 30 day period following selection of the advisor, but in no case after the end of the 2nd long semester of residence.",
+      "url": "https://www.uh.edu/nsm/biology-biochemistry/graduate/current-students/biochemistry-degree-requirements/"
     },
     "funding": {
       "code": "Guaranteed",
@@ -37,6 +37,12 @@
       "value": "Requires undergraduate degree conferral prior to enrollment.",
       "quote": "Please follow these instructions to properly scan and upload your transcript. If admitted, however, you will not be able to enroll without the official transcript(s) showing undergraduate degree conferral on file.",
       "url": "https://www.uh.edu/graduate-school/admissions/how-to-apply/"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "GRE scores are waived for all graduate applications in the Department of Biology and Biochemistry.",
+      "quote": "The Graduate Record Examination (GRE) is waived for all graduate applications within the Department of Biology & Biochemistry.",
+      "url": "https://www.uh.edu/nsm/biology-biochemistry/graduate/prospective-students/phd-programs/"
     }
   }
 }

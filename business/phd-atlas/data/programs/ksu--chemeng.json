@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Chemical Engineering",
   "program_page": "https://che.k-state.edu/academics/graduate/phd/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-02-01",
@@ -27,16 +27,34 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The pages fetched do not say whether a supervisor's agreement is needed.",
-      "quote": "",
-      "url": "https://che.k-state.edu/academics/graduate/phd/"
+      "code": "Not required",
+      "value": "Incoming PhD students meet with faculty with open positions during the first six weeks of the semester and submit their top three advisor/project choices to the graduate committee chair for matching.",
+      "quote": "Within the timeline set by the Department Head (typically the first six weeks of the semester), students should meet with all faculty with open positions to discuss prospective research projects available and the professor’s expectations of their students. | The student should submit the interview form with a list of her top three choices for advisor and research project to the chair of the graduate committee.",
+      "url": "https://che.k-state.edu/academics/graduate/additional-info/Revised%20K-State%20Grad%20Guide%202022_APPROVED_4-25-2025.pdf"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The pages fetched do not state a funding rule.",
-      "quote": "",
-      "url": "https://che.k-state.edu/academics/graduate/phd/"
+      "code": "Typical",
+      "value": "Financial aid (semimonthly stipends via research assistantships or fellowships, with required teaching duties) is typically offered to all full-time graduate students with regular admission, contingent on a 3.0 GPA and satisfactory research progress.",
+      "quote": "Financial aid is typically offered to all full-time graduate students with regular admission. Continued financial aid is contingent on the student’s maintaining a grade point average of 3.0 or better, satisfactory progress in their research, and following Department policies.",
+      "url": "https://che.k-state.edu/academics/graduate/additional-info/Revised%20K-State%20Grad%20Guide%202022_APPROVED_4-25-2025.pdf",
+      "also": [
+        {
+          "quote": "Financial assistance is typically provided for graduate students in the form of a stipend. Stipends are paid semimonthly and are awarded as research assistantships or research fellowships.",
+          "url": "https://che.k-state.edu/academics/graduate/admissions-financial-aid/"
+        }
+      ]
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "Chemical Engineering PhD admissions follow Graduate School requirements and the program is not on K-State's list of doctoral programs requiring the GRE.",
+      "quote": "A few academic programs require GRE/GMAT scores (see table below). | Graduate programs that require a GRE score for the application",
+      "url": "https://www.k-state.edu/grad/admissions/application-process/",
+      "also": [
+        {
+          "quote": "See Kansas State University Graduate School admission requirements: https://www.k-state.edu/grad/admissions/application-process/",
+          "url": "https://catalog.k-state.edu/programs/DCHE/program-requirements-TCjHU"
+        }
+      ]
     }
   },
   "notes": "The chemical engineering PhD page and grad guide give no application deadline, GRE or English rule; the Graduate School's international rules apply."

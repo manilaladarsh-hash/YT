@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Electrical and Computer Engineering (William States Lee College of Engineering)",
   "program_page": "https://academics.charlotte.edu/program/electrical-engineering-ph-d-on-campus/",
-  "checked": "2026-10-27",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-15",
@@ -21,22 +21,28 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The fetched pages do not say whether a faculty agreement is needed before admission.",
-      "quote": "",
-      "url": "https://academics.charlotte.edu/program/electrical-engineering-ph-d-on-campus/"
+      "code": "Not required",
+      "value": "Admitted Electrical Engineering PhD students choose a PhD advisor and form an advisory committee within their first semester.",
+      "quote": "Within the first semester of being admitted into a Ph.D. program, the student should choose a Ph.D. advisor and form an advisory committee.",
+      "url": "https://catalog.charlotte.edu/preview_program.php?catoid=41&poid=12523&returnto=5229"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The fetched pages do not state the entry degree rule; the catalog could not be read.",
-      "quote": "",
-      "url": "https://academics.charlotte.edu/program/electrical-engineering-ph-d-on-campus/"
+      "code": "Master's usually required",
+      "value": "Applicants normally hold a master's degree in electrical/computer engineering or a closely allied field, though exceptional bachelor's holders may be considered for direct admission.",
+      "quote": "A master's degree in electrical and/or computer engineering or a closely allied field, demonstrating strong academic background for performing research in a chosen area of interest (Exceptional students with only a baccalaureate degree who are motivated to pursue a Ph.D. may also be considered for direct admission to the Ph.D. program)",
+      "url": "https://catalog.charlotte.edu/preview_program.php?catoid=41&poid=12523&returnto=5229"
     },
     "funding": {
       "code": "Typical",
       "value": "The department says 97% of all PhD students receive financial support; no guarantee for every admitted student is stated.",
       "quote": "receive financial support (97% of all Ph.D. students)",
       "url": "https://engineering.charlotte.edu/academics/department/electrical-computer-engineering/graduate/"
+    },
+    "gre_general": {
+      "code": "Required",
+      "value": "Satisfactory GRE General quantitative and verbal scores are required for the Electrical Engineering PhD (waived for ABET-accredited U.S. graduates with 3+ years related experience).",
+      "quote": "Satisfactory scores on the quantitative and verbal sections of the Graduate Record Examinations (GRE) general test* | *The GRE requirement will be waived for: | Applicants who have an undergraduate degree from an ABET accredited U.S. institution and have at least three years post-graduation experience in the related field",
+      "url": "https://catalog.charlotte.edu/preview_program.php?catoid=41&poid=12523&returnto=5229"
     }
   },
   "notes": "Not stated because the ECE admissions page (ece.charlotte.edu) redirects to a college landing page and the Modern Campus catalog returned a 502 error, so the GRE, English and supervisor rules could not be checked."

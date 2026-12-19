@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Civil, Environmental and Construction Engineering",
   "program_page": "https://www.utep.edu/engineering/civil/academic-programs/doctoral-program-application.html",
-  "checked": "2026-10-27",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-03-01",
@@ -39,10 +39,10 @@
       ]
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The fetched pages do not state a bachelor's or master's entry rule.",
-      "quote": "",
-      "url": "https://www.utep.edu/engineering/civil/academic-programs/doctoral-program-application.html"
+      "code": "Either",
+      "value": "Applicants must hold either a bachelor's or master's degree in Civil Engineering or a closely related discipline.",
+      "quote": "Applicants must have completed a bachelor’s or master’s degree in Civil Engineering or a closely related discipline.",
+      "url": "https://catalog.utep.edu/grad/college-of-engineering/civil-engineering/civil-engineering-phd/"
     },
     "gre_general": {
       "code": "Required",
@@ -55,14 +55,8 @@
           "url": "https://www.utep.edu/engineering/civil/academic-programs/doctoral-program-application.html"
         }
       ]
-    },
-    "toefl_min": {
-      "code": "Not stated",
-      "value": "The assistantship page gives the old 550 paper-based score for TA eligibility, which is not recorded; the Graduate School's 4.5 (new scale) applies.",
-      "quote": "To be eligible for a TA appointment, an international student must have a TOEFL score of at least 550 or equivalent",
-      "url": "https://www.utep.edu/engineering/civil/academic-programs/doctoral-program-assistantship.html"
     }
   },
-  "notes": "The doctoral page says the monthly stipend is about $1900 for entering PhD students.",
+  "notes": "The doctoral page says the monthly stipend is about $1900 for entering PhD students. Assistantship page prints legacy TOEFL 550 PBT; UTEP Graduate School's 4.5 (new scale) applies.",
   "name": "Ph.D. in Civil Engineering"
 }

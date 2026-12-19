@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Mathematical Sciences",
   "program_page": "https://www.utep.edu/science/math/academic-programs/graduate/datascience.html",
-  "checked": "2026-10-27",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-02-01",
@@ -50,12 +50,6 @@
         }
       ]
     },
-    "toefl_min": {
-      "code": "Not stated",
-      "value": "The department states only the old 550 paper-based and 79 internet-based scores, which are not recorded; the Graduate School's 4.5 (new scale) applies.",
-      "quote": "minimum score of 79 on the IBT",
-      "url": "https://www.utep.edu/science/math/academic-programs/graduate/datascience.html"
-    },
     "ielts_min": {
       "code": "6.5",
       "value": "The department states an IELTS minimum of 6.5.",
@@ -69,6 +63,6 @@
       "url": "https://www.utep.edu/science/math/academic-programs/graduate/datascience.html"
     }
   },
-  "notes": "The department says there is no Spring admission.",
+  "notes": "The department says there is no Spring admission. Department page prints legacy TOEFL 79 iBT / 550 PBT; UTEP Graduate School's 4.5 (new scale) applies.",
   "name": "Ph.D. in Data Science"
 }

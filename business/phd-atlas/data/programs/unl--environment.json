@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Natural Resource Sciences",
   "program_page": "https://graduate.unl.edu/academics/programs/NRSC-PHD/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "Not stated",
@@ -14,10 +14,10 @@
       "url": "https://graduate.unl.edu/academics/programs/NRSC-PHD/"
     },
     "gre_general": {
-      "code": "Not stated",
-      "value": "The page does not mention the GRE.",
-      "quote": "",
-      "url": "https://graduate.unl.edu/academics/programs/NRSC-PHD/"
+      "code": "Required",
+      "value": "GRE scores (taken within the past 5 years; recommended minimums Verbal 153, Quantitative 149, Writing 4.0) are listed among SNR entrance requirements.",
+      "quote": "GRE scores with the minimum recommended scores listed below (note: the GRE must be taken within the past 5 years).",
+      "url": "https://snr.unl.edu/gradstudent/entrancerequirements.aspx"
     },
     "toefl_min": {
       "code": "79",
@@ -32,16 +32,16 @@
       "url": "https://graduate.unl.edu/academics/programs/NRSC-PHD/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Teaching assistantships are considered on request, but the page does not say most students are funded.",
-      "quote": "If you would like to be considered for a teaching assistantship, provide evidence of past teaching",
-      "url": "https://graduate.unl.edu/academics/programs/NRSC-PHD/"
+      "code": "Competitive",
+      "value": "SNR offers a limited number of internal Research/Teaching Assistantships (~4 per year, 3 years of PhD funding) and faculty grant-funded RAs awarded competitively.",
+      "quote": "The School of Natural Resources offers various types of assistantships to qualified students. | Doctorate program - three years of funding | Usually are 4 assistantships available per year",
+      "url": "https://snr.unl.edu/gradstudent/funding.aspx"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The page does not say whether a master's is needed before the PhD.",
-      "quote": "",
-      "url": "https://graduate.unl.edu/academics/programs/NRSC-PHD/"
+      "code": "Master's usually required",
+      "value": "School of Natural Resources entrance requirements specify a graduate degree for PhD admission in Natural Resource Sciences.",
+      "quote": "A bachelor’s degree (for the MS) or graduate degree (for the PhD) in Natural Resources or related field.",
+      "url": "https://snr.unl.edu/gradstudent/entrancerequirements.aspx"
     },
     "gre_subject": {
       "code": "No subject test",

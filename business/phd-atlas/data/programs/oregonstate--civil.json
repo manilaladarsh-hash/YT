@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "School of Civil and Construction Engineering (CCE)",
   "program_page": "https://engineering.oregonstate.edu/academics/programs/civil-engineering/graduate/phd-degree",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The PhD page does not give an application deadline; the CCE admissions page returned a 502 error.",
-      "quote": "",
-      "url": "https://engineering.oregonstate.edu/academics/programs/civil-engineering/graduate/phd-degree"
+      "code": "2026-12-31",
+      "value": "Priority deadline for Civil Engineering Ph.D. (for funding consideration and first-round review) is December 31.",
+      "quote": "Priority deadline for MEng, M.S. and Ph.D. applications: Dec. 31",
+      "url": "https://engineering.oregonstate.edu/academics/programs/civil-engineering/graduate",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -26,10 +27,10 @@
       "url": "https://engineering.oregonstate.edu/academics/programs/civil-engineering/graduate/phd-degree"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The PhD page does not describe funding.",
-      "quote": "",
-      "url": "https://engineering.oregonstate.edu/academics/programs/civil-engineering/graduate/phd-degree"
+      "code": "Competitive",
+      "value": "Applicants complete by Dec. 31 are automatically considered for competitive GTA/GRA positions (tuition remission and monthly stipend) and fellowships (including GAANN); students may be admitted without funding.",
+      "quote": "The School of Civil and Construction Engineering offers a number of assistantships. There is no separate application process for assistantships. Students whose applications are complete by the priority funding deadline are automatically considered for available GTA/GRA positions. | You may be admitted as a graduate student without an offer of funding.",
+      "url": "https://engineering.oregonstate.edu/academics/programs/civil-engineering/graduate"
     },
     "entry_route": {
       "code": "Either",

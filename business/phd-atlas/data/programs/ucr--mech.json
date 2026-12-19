@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Mechanical Engineering",
   "program_page": "https://me.ucr.edu/",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "notes": "PhD in Mechanical Engineering offered by the Department of Mechanical Engineering at UC Riverside.",
   "fields": {
     "deadline": {
@@ -21,10 +21,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Pre-application supervisor agreement is not stated as required.",
-      "quote": "",
-      "url": "https://graduate.ucr.edu/programs"
+      "code": "Not required",
+      "value": "No advisor is required before admission; PhD students typically begin on a first-year fellowship and must secure a research advisor to advance to candidacy by the end of their sixth quarter.",
+      "quote": "Graduate students are responsible for securing an advisor in a timeframe that allows them to advance to candidacy by the end of the sixth quarter | Without securing an advisor, a student is not guaranteed department funding after the (typically one-year) fellowship award expires.",
+      "url": "https://me.ucr.edu/sites/default/files/2023-03/megraduatestudenthandbook_22-23_v41.pdf"
     },
     "funding": {
       "code": "Competitive",
@@ -37,6 +37,12 @@
       "value": "Direct admission from a bachelor's degree or recognized international equivalent.",
       "quote": "A bachelor's degree from a regionally accredited institution, or a recognized international equivalent. The degree must represent the completion of a program equivalent in subject matter and scholarship to that offered by the University of California.",
       "url": "https://graduate.ucr.edu/admission-requirements"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "GRE is not required to apply to the Mechanical Engineering PhD program.",
+      "quote": "Ph.D. Application Requirement: GRE is not required to apply to the ME Ph.D. program.",
+      "url": "https://me.ucr.edu/academics/graduateprogram"
     }
   }
 }

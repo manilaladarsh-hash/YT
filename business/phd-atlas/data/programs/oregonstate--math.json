@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Mathematics (College of Science)",
   "program_page": "https://math.oregonstate.edu/graduate/visit-and-apply/instructions",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-15",
@@ -26,16 +26,22 @@
       "url": "https://math.oregonstate.edu/graduate/visit-and-apply/instructions"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The page does not say whether a faculty supervisor must agree before admission.",
-      "quote": "",
-      "url": "https://math.oregonstate.edu/graduate/visit-and-apply/faq"
+      "code": "Not required",
+      "value": "No prior advisor is required before applying; Mathematics graduate students choose a major professor by mutual agreement by the end of Spring term of their first year in residence.",
+      "quote": "By the end of Spring term of the first year in residence, a student must choose a major professor from the graduate mathematics faculty. This is done by mutual agreement.",
+      "url": "https://sites.science.oregonstate.edu/math/home/programs/grad/gpamp08.html"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Assistantships are offered, but the page does not say that most or all admitted students are funded.",
-      "quote": "GRAs are arranged depending on the availability of grant funds.",
-      "url": "https://math.oregonstate.edu/graduate/funding-graduate-school"
+      "code": "Typical",
+      "value": "Most Mathematics graduate students (~40 of 40–50) are supported via GTAs or GRAs providing complete tuition remission, a 9-month stipend ($2,177/month entering GTA in 2024–25), and 90% health insurance premium.",
+      "quote": "Mathematics Department is of moderate size with about 26 graduate faculty and 40-50 graduate students. About 40 graduate students are supported by teaching assistantships or research assistantships.",
+      "url": "https://sites.science.oregonstate.edu/math/home/programs/grad/gpamp08.html",
+      "also": [
+        {
+          "quote": "Compensation includes complete tuition remission and nine-month stipend and 90% of the student health insurance premium. | The 2024-2025 GTA stipend for an entering graduate student is $2177 a month.",
+          "url": "https://math.oregonstate.edu/graduate/funding-graduate-school"
+        }
+      ]
     },
     "entry_route": {
       "code": "Either",

@@ -4,7 +4,7 @@
   "country": "United Kingdom",
   "region": "England",
   "grad_page": "https://www.ox.ac.uk/admissions/graduate/application-guide",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
       "code": "20 GBP",
@@ -31,16 +31,32 @@
       "url": "https://www.ox.ac.uk/admissions/graduate/application-guide/supporting-documents/other-supporting-documents"
     },
     "toefl_min": {
-      "code": "Not stated",
-      "value": "English language proficiency is required at the University's standard or higher level; each course page states the required level for that course.",
-      "quote": "To take up a place on one of our courses, you must be able to demonstrate English language proficiency at the University's standard or higher level. Each course page states the required level for that course.",
-      "url": "https://www.ox.ac.uk/admissions/graduate/application-guide/qualifications-experience-languages-funding/english-language-proficiency"
+      "code": "100",
+      "value": "Oxford sets two tiers: Standard level is TOEFL iBT 100 overall (Listening 22, Reading 24, Speaking 25, Writing 24); Higher level is 110 overall (same component minimums), overridden on Biology, Engineering Science, and Neuroscience. Note: Oxford does not accept revised TOEFL iBT tests taken from 21 January 2026 until its review is completed.",
+      "quote": "Minimum scores required to meet the University's standard level requirement | TOEFL iBT* | (Institution code: 0490) 100 Listening: 22 | Reading: 24 | Speaking: 25 | Writing: 24 | *Changes to the TOEFL iBT test are being introduced on 21 January 2026. The University will not accept TOEFL tests taken from that date to meet the English language condition until a review of the revised test has been completed.",
+      "url": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-mathematics",
+      "also": [
+        {
+          "quote": "Minimum scores required to meet the University's higher level requirement | (Institution code: 0490) 110 Listening: 22",
+          "url": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-engineering-science"
+        },
+        {
+          "quote": "We are only able to accept the following types of English language test. | IELTS | TOEFL (pre-January 2026)",
+          "url": "https://www.ox.ac.uk/admissions/graduate/application-guide/qualifications-experience-languages-funding/english-language-proficiency"
+        }
+      ]
     },
     "ielts_min": {
-      "code": "Not stated",
-      "value": "English language proficiency is required at the University's standard or higher level; each course page states the required level for that course.",
-      "quote": "To take up a place on one of our courses, you must be able to demonstrate English language proficiency at the University's standard or higher level. Each course page states the required level for that course.",
-      "url": "https://www.ox.ac.uk/admissions/graduate/application-guide/qualifications-experience-languages-funding/english-language-proficiency"
+      "code": "7",
+      "value": "Oxford sets two tiers: Standard level is IELTS Academic 7.0 overall (minimum 6.5 per component), used by 9 of 16 STEM DPhils; Higher level is 7.5 overall (minimum 7.0 per component), overridden on Biology, Engineering Science (BME/ChemEng/Civil/ECE/Mech), and Neuroscience.",
+      "quote": "This course requires proficiency in English at the University's standard level. ... Minimum scores required to meet the University's standard level requirement | IELTS Academic (Institution code: 0713) 7.0 6.5",
+      "url": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-mathematics",
+      "also": [
+        {
+          "quote": "Minimum scores required to meet the University's higher level requirement | IELTS Academic (Institution code: 0713) 7.5 7.0",
+          "url": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-engineering-science"
+        }
+      ]
     },
     "english_waiver": {
       "code": "Conditional",

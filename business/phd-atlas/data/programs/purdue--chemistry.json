@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "James Tarpo Jr. and Margaret Tarpo Department of Chemistry",
   "program_page": "https://www.purdue.edu/academics/ogsps/admissions/gradrequirements/westlafayette/chemistry/",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -21,16 +21,16 @@
       "url": "https://www.ets.org/gre/test-takers/subject-tests/scores.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated on the official pages that could be fetched.",
-      "quote": "",
-      "url": "https://www.purdue.edu/academics/ogsps/admissions/gradrequirements/westlafayette/chemistry/"
+      "code": "Not required",
+      "value": "Applicants do not need advisor support before applying and are asked not to email faculty; admitted students match with a research professor in late fall of their first semester.",
+      "quote": "Do I need to have the support of a Purdue advisor in order to apply? | No. Researching professors is always a good idea, but we do not match prospective students with advisors or require them to have a professor recommend them for the program. Students who are admitted to the program do not get matched with a professor until late fall of their first semester.",
+      "url": "https://www.chem.purdue.edu/admissions/Grad%20Admissions%20FAQs.html"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Not stated on the official pages that could be fetched.",
-      "quote": "",
-      "url": "https://www.purdue.edu/academics/ogsps/admissions/gradrequirements/westlafayette/chemistry/"
+      "code": "Typical",
+      "value": "PhD students without external fellowships typically receive graduate assistantship support (stipend, full tuition waiver, and fee waivers) for at least five years in good standing.",
+      "quote": "Students in our Ph.D program with no external fellowship funding typically receive financial support through graduate assistantships for at least five years, so long as their academic progress and/or teaching or research assistant performance is satisfactory.",
+      "url": "https://www.chem.purdue.edu/admissions/Grad%20Admissions%20FAQs.html"
     },
     "entry_route": {
       "code": "Direct from bachelor's",
@@ -49,6 +49,12 @@
       "value": "Chemistry requires IELTS Academic 7.0 overall with Speaking 7 (6.5 considered for exceptional applicants).",
       "quote": "IELTS (Academic Module): Minimum Overall Required Score: 7",
       "url": "https://www.purdue.edu/academics/ogsps/admissions/gradrequirements/westlafayette/chemistry/"
+    },
+    "gre_general": {
+      "code": "Not considered",
+      "value": "GRE scores (General or Subject) are not required and are not considered during application evaluation even if submitted.",
+      "quote": "GRE scores are not required and no documents should be mailed unless you receive a request. GRE scores are not considered during the evaluation process even if they are included in an application.",
+      "url": "https://www.chem.purdue.edu/admissions/Grad%20Admissions%20FAQs.html"
     }
   },
   "notes": "The chemistry department website (chem.purdue.edu) could not be fetched (TLS failure), so GRE, funding and advisor rules come only from the graduate school's program page and are mostly Not stated."

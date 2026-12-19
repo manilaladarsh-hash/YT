@@ -1,48 +1,54 @@
 {
- "id": "virginiatech--cs",
- "university": "virginiatech",
- "field": "cs",
- "also_fields": [],
- "department": "Department of Computer Science",
- "program_page": "https://catalog.vt.edu/graduate/degree-programs/computer-science-applications/computer-science-applications-phd/",
- "checked": "2026-10-30",
- "notes": "Computer Science and Applications, PhD.",
- "fields": {
-  "deadline": {
-   "code": "2026-12-01",
-   "value": "December 1, 2026 application deadline for full funding consideration.",
-   "quote": "Dec. 1, 2026",
-   "url": "https://website.cs.vt.edu/academic/graduate/future-grads/ApplicationDeadlines.html"
-  },
-  "gre_general": {
-   "code": "Not required",
-   "value": "GRE not required for any degree programs in computer science.",
-   "quote": "Graduate Record Examination (GRE): Not required for any degree programs.",
-   "url": "https://website.cs.vt.edu/academic/graduate/future-grads/ApplicationDeadlines.html"
-  },
-  "gre_subject": {
-   "code": "No subject test",
-   "value": "ETS offers no GRE Subject Test in this field.",
-   "quote": "The GRE Subject Tests in Mathematics, Physics and Psychology measure undergraduate achievement in a particular field of study and help departments evaluate applicants' readiness for graduate school.",
-   "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
-  },
-  "supervisor": {
-   "code": "Not stated",
-   "value": "Not stated on program admission pages.",
-   "quote": "",
-   "url": "https://catalog.vt.edu/graduate/graduate-policies/"
-  },
-  "funding": {
-   "code": "Not stated",
-   "value": "Not stated on program admission pages.",
-   "quote": "",
-   "url": "https://catalog.vt.edu/graduate/graduate-policies/"
-  },
-  "entry_route": {
-   "code": "Direct from bachelor's",
-   "value": "Regular admission requires an earned bachelor's degree with a minimum 3.0 GPA.",
-   "quote": "Regular admission to a graduate degree is open to applicants whose grade point average (GPA) meets or exceeds the 3.00 required by the Graduate School for the last half of the credits earned for the undergraduate (bachelor\u2019s) degree, and whose academic background meets the requirements of the admitting academic unit.",
-   "url": "https://catalog.vt.edu/graduate/graduate-policies/"
+  "id": "virginiatech--cs",
+  "university": "virginiatech",
+  "field": "cs",
+  "also_fields": [],
+  "department": "Department of Computer Science",
+  "program_page": "https://catalog.vt.edu/graduate/degree-programs/computer-science-applications/computer-science-applications-phd/",
+  "checked": "2026-12-17",
+  "notes": "Computer Science and Applications, PhD.",
+  "fields": {
+    "deadline": {
+      "code": "2026-12-01",
+      "value": "December 1, 2026 application deadline for full funding consideration.",
+      "quote": "Dec. 1, 2026",
+      "url": "https://website.cs.vt.edu/academic/graduate/future-grads/ApplicationDeadlines.html"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "GRE not required for any degree programs in computer science.",
+      "quote": "Graduate Record Examination (GRE): Not required for any degree programs.",
+      "url": "https://website.cs.vt.edu/academic/graduate/future-grads/ApplicationDeadlines.html"
+    },
+    "gre_subject": {
+      "code": "No subject test",
+      "value": "ETS offers no GRE Subject Test in this field.",
+      "quote": "The GRE Subject Tests in Mathematics, Physics and Psychology measure undergraduate achievement in a particular field of study and help departments evaluate applicants' readiness for graduate school.",
+      "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
+    },
+    "supervisor": {
+      "code": "Recommended",
+      "value": "Strong research fit is an important part of the application; applicants should identify faculty they want to work with and explain how their research connects (official advisor/committee is formalized on the Plan of Study).",
+      "quote": "Admission is highly competitive, and a strong research fit with our faculty and active research areas is an important part of the application. Applicants should identify faculty they are interested in working with and explain how their research interests, experiences, and skills connect with the faculty member's current work and could contribute to their research.",
+      "url": "https://website.cs.vt.edu/academic/graduate.html"
+    },
+    "funding": {
+      "code": "Guaranteed",
+      "value": "Starting Fall 2026, 100% of admitted PhD students receive a multi-year offer guaranteeing five years of funding (tuition, most fees, and monthly stipend; summers excluded).",
+      "quote": "Beginning with the fall 2026 admission cycle, 100% of admitted Ph.D. students receive a multi-year offer (MYO) that guarantees five years of funding (not including summer semesters).",
+      "url": "https://students.cs.vt.edu/Graduate/Funding.html",
+      "also": [
+        {
+          "quote": "All admitted Ph.D. students receive five years of funding support, which covers tuition, most fees, and provides a monthly stipend to help with living expenses while completing their degree.",
+          "url": "https://website.cs.vt.edu/academic/graduate.html"
+        }
+      ]
+    },
+    "entry_route": {
+      "code": "Direct from bachelor's",
+      "value": "Regular admission requires an earned bachelor's degree with a minimum 3.0 GPA.",
+      "quote": "Regular admission to a graduate degree is open to applicants whose grade point average (GPA) meets or exceeds the 3.00 required by the Graduate School for the last half of the credits earned for the undergraduate (bachelor’s) degree, and whose academic background meets the requirements of the admitting academic unit.",
+      "url": "https://catalog.vt.edu/graduate/graduate-policies/"
+    }
   }
- }
 }

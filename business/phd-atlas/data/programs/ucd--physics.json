@@ -7,13 +7,19 @@
   ],
   "department": "UCD School of Physics",
   "program_page": "https://www.ucd.ie/physics/study/graduateresearch/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The School page gives no closing date; candidates are asked to contact staff about projects.",
-      "quote": "",
-      "url": "https://www.ucd.ie/physics/study/graduateresearch/"
+      "code": "Per position",
+      "value": "No fixed annual School deadline; funded PhD positions and projects are advertised individually on the School's Vacancies & Opportunities and PhD Projects pages with position-specific deadlines.",
+      "quote": "UCD invite applications for two fully funded PhD positions working on observations of supernova progenitors",
+      "url": "https://www.ucd.ie/physics/research/vacanciesopportunities/",
+      "also": [
+        {
+          "quote": "Prospective candidates can reach out to staff in the school to inquire about the availability of PhD projects under their supervision.",
+          "url": "https://www.ucd.ie/physics/study/graduateresearch/phdprojects/"
+        }
+      ]
     },
     "gre_subject": {
       "code": "Not stated",
@@ -34,27 +40,21 @@
       "url": "https://www.ucd.ie/physics/study/graduateresearch/phdprojects/"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The School pages checked do not state whether a master's is needed.",
-      "quote": "",
-      "url": "https://www.ucd.ie/physics/study/graduateresearch/"
+      "code": "Either",
+      "value": "UCD's university-wide graduate research entry requirement is at least an upper second-class (2:1) honours bachelor's degree or equivalent in a relevant field, though a master's degree may also be required for a significant number of PhD programmes.",
+      "quote": "To be eligible to enter a research master’s degree or PhD programme an applicant must have obtained a minimum of an upper second-class degree or equivalent in a relevant bachelor degree. For a significant number of PhD programmes a master’s degree may also be required.",
+      "url": "https://www.ucd.ie/graduateadmissions/admissions/entryrequirements/"
     },
     "ielts_min": {
-      "code": "Not stated",
-      "value": "The only score rule found is in a 2013 School document, so it is not used.",
-      "quote": "",
-      "url": "https://www.ucd.ie/physics/t4media/UCD%20Physics%20English%20Language%20Requirements%20October%202013.pdf",
-      "also": [
-        {
-          "quote": "However, the School of Physics has reduced English-language test requirements for the admission of students who do not have English as their first language to graduate research programmes",
-          "url": "https://www.ucd.ie/physics/t4media/UCD%20Physics%20English%20Language%20Requirements%20October%202013.pdf"
-        }
-      ]
+      "code": "6.0",
+      "value": "The School of Physics links an October 2013 English-language requirements policy on its current graduate research page setting a reduced minimum of IELTS Academic 6.0 overall (5.5 per band, valid <2 years); candidates meeting only this reduced floor (below UCD's general 6.5 / 6.0 floor) must take a 5-credit ALC English for Academic Purposes module before Stage 1 Transfer Assessment. Confirm current applicability with the School.",
+      "quote": "However, the School of Physics has reduced English-language test requirements for the admission of students who do not have English as their first language to graduate research programmes: | International English An average score of 6.0 over all components and a minimum of | Language Testing System 5.5 in each band on the Academic Version | (IELTS)",
+      "url": "https://www.ucd.ie/physics/t4media/UCD%20Physics%20English%20Language%20Requirements%20October%202013.pdf"
     },
     "toefl_min": {
-      "code": "Not stated",
-      "value": "The only score rule found is in a 2013 School document, so it is not used.",
-      "quote": "",
+      "code": "79",
+      "value": "The School of Physics links an October 2013 English-language requirements policy on its current graduate research page setting a reduced minimum of TOEFL iBT 79 (valid <2 years); candidates meeting only this reduced floor (below UCD's general TOEFL 90 floor) must take a 5-credit ALC English for Academic Purposes module before Stage 1 Transfer Assessment. Confirm current applicability with the School.",
+      "quote": "However, the School of Physics has reduced English-language test requirements for the admission of students who do not have English as their first language to graduate research programmes: | Foreign Language A minimum score of 79 in the internet-based test (iBT) | (TOEFL)",
       "url": "https://www.ucd.ie/physics/t4media/UCD%20Physics%20English%20Language%20Requirements%20October%202013.pdf"
     }
   },

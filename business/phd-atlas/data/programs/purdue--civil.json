@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Lyles School of Civil and Construction Engineering",
   "program_page": "https://www.purdue.edu/academics/ogsps/admissions/gradrequirements/westlafayette/civil-engineering/",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -27,16 +27,22 @@
       "url": "https://www.purdue.edu/academics/ogsps/admissions/gradrequirements/westlafayette/civil-engineering/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Not stated on the official pages that could be fetched.",
-      "quote": "",
-      "url": "https://www.purdue.edu/academics/ogsps/admissions/gradrequirements/westlafayette/civil-engineering/"
+      "code": "Competitive",
+      "value": "Funding is not guaranteed; assistantships are competitively awarded by faculty (about 25% of incoming students receive first-semester assistantships, and about 60% are funded at some point).",
+      "quote": "Please keep in mind that we do not guarantee funding, not all students are funded. At some point during their program, approximately 60% of our graduate students are supported on assistantships that remit tuition and pay a stipend of $2545 to $2750 per month (2025-26 rates). These assistantships are competitively awarded by faculty members with a position available",
+      "url": "https://engineering.purdue.edu/CCE/Academics/Graduate/Future/Funding"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "Not stated on the official pages that could be fetched.",
-      "quote": "",
-      "url": "https://www.purdue.edu/academics/ogsps/admissions/gradrequirements/westlafayette/civil-engineering/"
+      "code": "Direct from bachelor's",
+      "value": "General admission to graduate study requires completion of an earned 4-year bachelor's degree.",
+      "quote": "An earned 4-year bachelor's degree",
+      "url": "https://engineering.purdue.edu/CCE/Academics/Graduate/Application-Requirements",
+      "also": [
+        {
+          "quote": "The general requirement for admission to graduate study in the Lyles School of Civil and Construction Engineering is satisfactory completion of a four-year baccalaureate degree at a college or university of recognized standing.",
+          "url": "https://engineering.purdue.edu/CCE/Academics/Graduate/Current/Handbook/03-General-Academic-Requirements"
+        }
+      ]
     },
     "toefl_min": {
       "code": "90",

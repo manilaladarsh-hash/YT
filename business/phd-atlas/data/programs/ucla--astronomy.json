@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Physics and Astronomy",
   "program_page": "https://grad.ucla.edu/requirements/?app=admission&major=00EB",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-15",
@@ -26,16 +26,16 @@
       "url": "https://grad.ucla.edu/requirements/?app=admission&major=00EB"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated; the department site (astro.ucla.edu) could not be fetched.",
-      "quote": "",
-      "url": "https://grad.ucla.edu/requirements/?app=admission&major=00EB"
+      "code": "Recommended",
+      "value": "International applicants are urged to contact specific Astronomy & Astrophysics faculty before applying to check RA availability, though entering students explore research projects during year 1 before choosing a thesis advisor.",
+      "quote": "Applicants from overseas interested in applying to the Astronomy and Astrophysics PhD program are urged to contact specific faculty members whose research is of interest to see whether research assistant positions are available.",
+      "url": "https://pa.ucla.edu/graduate-students.html"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Not stated; the department site (astro.ucla.edu) could not be fetched.",
-      "quote": "",
-      "url": "https://grad.ucla.edu/requirements/?app=admission&major=00EB"
+      "code": "Guaranteed",
+      "value": "All entering Astronomy & Astrophysics PhD students (domestic and international) receive financial support covering tuition/fees and a living stipend via fellowships, TAships, or GSRs.",
+      "quote": "All of our entering graduate students receive financial support either through fellowships, teaching assistantships or research assistantships. This support includes tuition and a stipend. | the Astronomy Division provides the same level of financial support that we do for domestic students to cover both fees and living expenses.",
+      "url": "https://astro.ucla.edu/graduate-student-faq.html"
     },
     "entry_route": {
       "code": "Direct from bachelor's",
@@ -44,5 +44,5 @@
       "url": "https://grad.ucla.edu/requirements/?app=admission&major=00EB"
     }
   },
-  "notes": "Department site astro.ucla.edu returned 502; facts are from the UCLA Graduate Education program page."
+  "notes": ""
 }

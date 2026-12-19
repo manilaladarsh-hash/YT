@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "School of Science and Engineering: Civil Engineering",
   "program_page": "https://sse.umkc.edu/academics/programs/civil-engineering-phd.php",
-  "checked": "2026-10-28",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-15",
@@ -21,27 +21,39 @@
     },
     "supervisor": {
       "code": "Recommended",
-      "value": "Applicants are advised to contact possible research advisors before applying.",
+      "value": "Applicants are encouraged to identify and contact possible research advisors before applying to secure research supervision and potential assistantships.",
       "quote": "Consider identifying and contacting possible research advisors before applying to secure commitment from at least one doctoral faculty for supervision of research and possible assistantships.",
       "url": "https://sse.umkc.edu/academics/programs/civil-engineering-phd.php"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The page says assistantships may be available but does not say most students are funded.",
-      "quote": "",
-      "url": "https://sse.umkc.edu/academics/programs/civil-engineering-phd.php"
+      "code": "Competitive",
+      "value": "Graduate teaching and research assistantships are available through academic departments; minimum 0.50 FTE stipend is $20/hour ($14,400/9 months) and typically includes at least 6 credits of resident/non-resident tuition remission.",
+      "quote": "Graduate Assistantships are designed to provide academic and professional work experience for graduate students in exchange for compensation and tuition remission based on campus standards. | The minimum assistantship stipend is $20/hour ($14,400 for a .50 FTE nine-month assistantship). | A 0.5 FTE level graduate assistant typically receives a minimum of 6 credits tuition remission (resident and non-resident, if applicable).",
+      "url": "https://sgs.umkc.edu/current-students/assistantships/",
+      "also": [
+        {
+          "quote": "Graduate Research Assistants (GRAs) may receive a stipend and/or credit waiver for fulfillment of a certain number of hours assisting with research.",
+          "url": "https://catalog.umkc.edu/general-graduate-academic-regulations-information/graduate-teaching-research-assistantships/"
+        }
+      ]
     },
     "entry_route": {
       "code": "Either",
-      "value": "Applicants may hold a bachelor's or a master's degree in civil or a closely related engineering field.",
-      "quote": "This Ph.D. program is for students with a Bachelor of Science or Master of Science degree in civil engineering or in closely related engineering disciplines.",
-      "url": "https://sse.umkc.edu/academics/programs/civil-engineering-phd.php"
+      "value": "Open to applicants with either a bachelor's degree (earning an MS along the way) or a master's degree in civil/mechanical engineering or a related discipline.",
+      "quote": "The applicant must have a bachelor's degree or a master's degree in civil or mechanical engineering or related disciplines",
+      "url": "https://catalog.umkc.edu/colleges-schools/science-engineering/civil-engineering/doctor-of-philosophy-civil-engineering/"
     },
     "english_waiver": {
       "code": "Yes",
       "value": "Engineering applicants with a bachelor's or master's degree from India do not need an English test.",
       "quote": "Master's and PhD students who earned a bachelor's or master's degree from an institution in Bangladesh, Egypt, India, Pakistan, Sri Lanka and Turkey are not required to submit proof of English proficiency for admission to these programs.",
       "url": "https://www.umkc.edu/isao/future-students/english-proficiency.html"
+    },
+    "gre_general": {
+      "code": "Recommended",
+      "value": "The GRE is preferred and beneficial to submit, but not required for admission.",
+      "quote": "The GRE test is preferred but not required. It is beneficial to applicants to take the test and submit scores.",
+      "url": "https://catalog.umkc.edu/colleges-schools/science-engineering/civil-engineering/doctor-of-philosophy-civil-engineering/"
     }
   },
   "notes": "The page gives no GRE rule.",

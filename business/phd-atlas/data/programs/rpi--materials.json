@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Materials Science and Engineering",
   "program_page": "https://mse.rpi.edu/graduate/doctoral-programs",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-15",
@@ -20,22 +20,28 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The department page does not state a supervisor rule for admission.",
-      "quote": "",
-      "url": "https://mse.rpi.edu/graduate/doctoral-programs"
+      "code": "Not required",
+      "value": "No faculty advisor agreement is required before admission; the Graduate Program Director serves as interim advisor until a Graduate Faculty Advisor (GFA) is formally chosen.",
+      "quote": "graduate faculty advisor (GFA) | The GPD will serve as the GFA until a GFA is formally chosen.",
+      "url": "https://mse.rpi.edu/graduate/graduate-program-policy/graduate-program-policy-current"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The policy page says PhD candidates may receive departmental support for up to 60 months, but does not say most or all students are funded.",
-      "quote": "",
-      "url": "https://mse.rpi.edu/graduate/doctoral-programs"
+      "code": "Competitive",
+      "value": "Departmental financial support (fellowships, GRAs, GTAs providing tuition waiver and stipend) is available for PhD candidates up to a 60-month maximum, contingent on funding availability and performance.",
+      "quote": "Financial support (e.g., fellowship, graduate research/teaching assistantships) will be subject to the following requirements: PhD candidates will receive departmental financial support for no more than a total of 60 months",
+      "url": "https://mse.rpi.edu/graduate/graduate-program-policy/graduate-program-policy-current",
+      "also": [
+        {
+          "quote": "Appointment as a graduate assistant is supported by tuition remission and stipend.",
+          "url": "https://graduate.rpi.edu/funding-fellowships/internal-funding"
+        }
+      ]
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The department page does not state an entry route.",
-      "quote": "",
-      "url": "https://mse.rpi.edu/graduate/doctoral-programs"
+      "code": "Direct from bachelor's",
+      "value": "RPI's minimum requirement for graduate admission consideration is a completed four-year U.S. bachelor's degree or equivalent.",
+      "quote": "The minimum requirement for admission consideration is the completion and award of a four year U.S. bachelor's degree, or its equivalent, by the time of planned enrollment.",
+      "url": "https://gradadmissions.rpi.edu/deadlines-and-requirements"
     }
   },
   "notes": "The graduate-programme policy page limits departmental support to 60 months for PhD candidates."

@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Mathematics & Statistics",
   "program_page": "https://www.albany.edu/math/programs/phd-mathematics",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-02-01",
@@ -21,16 +21,22 @@
       "url": "https://www.albany.edu/math/programs/phd-mathematics"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The math page does not say whether a supervisor's agreement is needed.",
-      "quote": "",
-      "url": "https://www.albany.edu/math/programs/phd-mathematics"
+      "code": "Not required",
+      "value": "Incoming Mathematics PhD students plan breadth coursework with the Graduate Director and select a dissertation advisor within a month after completing breadth/preliminary exam requirements.",
+      "quote": "Within a month of completion of all the breadth requirements, the student shall select a faculty member as his/her dissertation advisor.",
+      "url": "https://www.albany.edu/graduate-bulletin/mathematics-doctor-of-philosophy.php"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The math page gives assistantship consideration dates but no funding rule.",
-      "quote": "",
-      "url": "https://www.albany.edu/math/programs/phd-mathematics"
+      "code": "Competitive",
+      "value": "Departmental assistantships in Mathematics are awarded competitively to applicants meeting the February 1 Departmental Assistantship Consideration deadline.",
+      "quote": "PhD - Mathematics | Departmental Assistantship Consideration | Fall: February 1 | No Departmental Assistantship Consideration | Fall: August 1",
+      "url": "https://www.albany.edu/graduate/admissions/apply-degree-or-certificate-program",
+      "also": [
+        {
+          "quote": "Most tuition scholarships, assistantships and fellowships are offered and administered by academic departments. | Graduate Assistantships provide practical teaching, research or administrative experience, often related to your academic program, as well as a stipend to compensate you for your work.",
+          "url": "https://www.albany.edu/graduate/funding-graduate-studies"
+        }
+      ]
     },
     "entry_route": {
       "code": "Direct from bachelor's",

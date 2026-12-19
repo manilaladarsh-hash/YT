@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Chemical and Biomolecular Engineering",
   "program_page": "https://catalog.utk.edu/preview_program.php?catoid=57&poid=36734",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "notes": "Chemical Engineering Major, PhD.",
   "fields": {
     "deadline": {
@@ -17,7 +17,7 @@
     "gre_general": {
       "code": "Required",
       "value": "Graduate Record Examination scores are required for admission.",
-      "quote": "Students may apply directly to the PhD program either with or without having completed a master\u2019s degree. Students proceeding directly to the PhD program from a baccalaureate degree should submit evidence of outstanding performance in a rigorous undergraduate program and the ability to perform independent research at the doctoral level. Graduate Record Examination scores and at least three letters of reference are required for admission.",
+      "quote": "Students may apply directly to the PhD program either with or without having completed a master’s degree. Students proceeding directly to the PhD program from a baccalaureate degree should submit evidence of outstanding performance in a rigorous undergraduate program and the ability to perform independent research at the doctoral level. Graduate Record Examination scores and at least three letters of reference are required for admission.",
       "url": "https://catalog.utk.edu/preview_program.php?catoid=57&poid=36734"
     },
     "gre_subject": {
@@ -27,21 +27,27 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Prior supervisor contact not specified.",
-      "quote": "",
-      "url": "https://catalog.utk.edu/preview_program.php?catoid=57&poid=36734"
+      "code": "Not required",
+      "value": "Applicants do not need an advisor before applying; most PhD students are admitted to the program and matched with an advisor at the beginning of the first semester.",
+      "quote": "Do I need to get an advisor before applying to the Chemical and Biomolecular Engineering Dept? | No. Most of our students are admitted to the program and matched at the beginning of the first semester.",
+      "url": "https://cbe.utk.edu/graduate/admissions/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Funding package details not stated on catalog page.",
-      "quote": "",
-      "url": "https://catalog.utk.edu/preview_program.php?catoid=57&poid=36734"
+      "code": "Guaranteed",
+      "value": "All admitted Chemical and Biomolecular Engineering PhD students are offered a Graduate Research Assistantship (stipend, tuition and fee waiver, and health insurance) starting day 1 (unless externally funded).",
+      "quote": "All students admitted to the PhD program are offered financial support in the form of a Graduate Research Assistantship (GRA), except in rare cases where students have already secured funding from other sources.",
+      "url": "https://cbe.utk.edu/graduate/fellowships/",
+      "also": [
+        {
+          "quote": "GRA support (salary, tuition and fee waiver, and basic health insurance) starts at day 1, irrespective of whether an advisor is assigned.",
+          "url": "https://cbe.utk.edu/graduate/admissions/"
+        }
+      ]
     },
     "entry_route": {
       "code": "Direct from bachelor's",
       "value": "Students may apply directly to the PhD program either with or without having completed a master's degree.",
-      "quote": "Students may apply directly to the PhD program either with or without having completed a master\u2019s degree. Students proceeding directly to the PhD program from a baccalaureate degree should submit evidence of outstanding performance in a rigorous undergraduate program and the ability to perform independent research at the doctoral level. Graduate Record Examination scores and at least three letters of reference are required for admission.",
+      "quote": "Students may apply directly to the PhD program either with or without having completed a master’s degree. Students proceeding directly to the PhD program from a baccalaureate degree should submit evidence of outstanding performance in a rigorous undergraduate program and the ability to perform independent research at the doctoral level. Graduate Record Examination scores and at least three letters of reference are required for admission.",
       "url": "https://catalog.utk.edu/preview_program.php?catoid=57&poid=36734"
     }
   }

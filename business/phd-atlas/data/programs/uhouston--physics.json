@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Physics",
   "program_page": "https://www.uh.edu/nsm/physics/graduate/faq/",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "notes": "Physics Ph.D.",
   "fields": {
     "deadline": {
@@ -15,10 +15,10 @@
       "url": "https://www.uh.edu/nsm/physics/graduate/faq/"
     },
     "gre_subject": {
-      "code": "Not stated",
-      "value": "GRE Subject score requirement not stated in application checklist.",
-      "quote": "",
-      "url": "https://www.uh.edu/nsm/physics/graduate/faq/"
+      "code": "Not required",
+      "value": "The Physics GRE Subject Test is not required for admission.",
+      "quote": "A Graduate Record Examination (GRE) score, whether general or subject, is not required for admission.",
+      "url": "https://www.uh.edu/nsm/physics/graduate/admission-requirements/"
     },
     "supervisor": {
       "code": "Not required",
@@ -37,6 +37,12 @@
       "value": "Requires undergraduate degree conferral prior to enrollment.",
       "quote": "Please follow these instructions to properly scan and upload your transcript. If admitted, however, you will not be able to enroll without the official transcript(s) showing undergraduate degree conferral on file.",
       "url": "https://www.uh.edu/graduate-school/admissions/how-to-apply/"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "Neither the General GRE nor the Physics Subject GRE is required for Physics PhD admission.",
+      "quote": "A Graduate Record Examination (GRE) score, whether general or subject, is not required for admission.",
+      "url": "https://www.uh.edu/nsm/physics/graduate/admission-requirements/"
     }
   }
 }

@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "School of Mathematics",
   "program_page": "https://www.cardiff.ac.uk/study/postgraduate/research/programmes/programme/mathematics",
-  "checked": "2026-10-31",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "Rolling",
@@ -14,10 +14,16 @@
       "url": "https://www.cardiff.ac.uk/study/postgraduate/applying/how-to-apply"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "Not stated on the page checked",
-      "quote": "",
-      "url": "https://www.cardiff.ac.uk/study/postgraduate/applying/admissions-criteria"
+      "code": "Either",
+      "value": "UK entry requires a 2:1 honours degree (or better) in a relevant subject; for Indian applicants, Cardiff requires evidence of prior research, usually via a relevant master's degree (alongside a 55%–60% bachelor's).",
+      "quote": "A copy of your degree certificate and transcripts which show you have achieved a 2:1 honours degree (or better) in a relevant subject area, or an acceptable alternative international degree.",
+      "url": "https://www.cardiff.ac.uk/study/postgraduate/research/programmes/programme/mathematics#section-entry-requirements",
+      "also": [
+        {
+          "quote": "If you are applying for research courses from India, you will be required to provide evidence that you have already carried out research, usually via the successful completion of a relevant master's degree. | You will need successful completion of a relevant bachelor's degree from a recognised institution, with a grade of approximately 55% - 60%. Some Schools will also require the successful completion of a relevant master's programme from a recognised institution.",
+          "url": "https://www.cardiff.ac.uk/study/international/your-country/asia/india/entry-requirements"
+        }
+      ]
     },
     "supervisor": {
       "code": "Required",

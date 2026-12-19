@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "School of Medicine PhD programs",
   "program_page": "https://medicine.louisville.edu/SOMAdmissions/phd-program-admissions",
-  "checked": "2026-10-27",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-15",
@@ -15,10 +15,10 @@
       "inferred": "year"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The School of Medicine page does not say whether a mentor must agree before admission; departments differ.",
-      "quote": "",
-      "url": "https://medicine.louisville.edu/SOMAdmissions/phd-program-admissions"
+      "code": "Not required",
+      "value": "Minimum two first-year lab rotations; research advisor chosen by end of Year 1",
+      "quote": "All IPIBS programs require a minimum of two lab rotations with selection of a Research Advisor for their dissertation research to be completed no later than the end of Year 1.",
+      "url": "https://medicine.louisville.edu/academicsprograms/phd-program-academics"
     },
     "funding": {
       "code": "Guaranteed",

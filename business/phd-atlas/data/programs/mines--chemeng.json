@@ -5,14 +5,20 @@
   "also_fields": [],
   "department": "Chemical and Biological Engineering",
   "program_page": "https://chemeng.mines.edu/graduate-program/",
-  "checked": "2026-10-29",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "No hard program closing deadline is published; the graduate school lists March 1 as the priority deadline for financial support consideration for international applicants.",
-      "quote": "The deadlines listed are considered priority deadlines for all programs. Applicants requesting financial support are strongly encouraged to submit applications by this date. | March 1",
-      "url": "https://gradprograms.mines.edu/deadlines/",
-      "time_sensitive": "2027-03-01"
+      "code": "2026-12-15",
+      "inferred": "year",
+      "value": "Apply by December 15 for guaranteed full consideration for the Fall PhD program; Mines Graduate Admissions lists March 1 as the final international Fall deadline (with limited late funding).",
+      "quote": "For guaranteed full consideration for the doctoral program, apply by December 15th for the Ph.D. program",
+      "url": "https://chemeng.mines.edu/graduate-program/",
+      "also": [
+        {
+          "quote": "Applicants seeking financial support for PhD and thesis-based master’s programs are strongly encouraged to apply well in advance of April 15, the national graduate student acceptance deadline, to maximize their opportunities for funding. Priority deadline is December 15. | Thesis and PhD | International | March 1 (priority December 15)",
+          "url": "https://www.mines.edu/graduate-admissions/application/application-deadlines/"
+        }
+      ]
     },
     "gre_general": {
       "code": "Not required",

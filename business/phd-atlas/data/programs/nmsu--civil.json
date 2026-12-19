@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Civil and Environmental Engineering",
   "program_page": "https://ce.nmsu.edu/students/graduate-program-information.html",
-  "checked": "2026-10-27",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-03-01",
@@ -33,16 +33,28 @@
       "url": "https://ce.nmsu.edu/students/graduate-program-information.html"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The fetched department pages do not state which degree is needed to enter the PhD.",
-      "quote": "",
-      "url": "https://ce.nmsu.edu/students/graduate-program-information.html"
+      "code": "Either",
+      "value": "Offers both a post-master's PhD track and a direct PhD track from a BSCE or equivalent (exceptionally qualified students may petition for direct entry from a bachelor's degree).",
+      "quote": "Option 2 - Direct Ph.D. with BSCE or Equivalent, but no Master's Degree | Exceptionally qualified students may petition for direct entry from a bachelor's degree.",
+      "url": "https://nmsu.edu/degree-programs/graduate/doctoral/civil-engineering.html"
     },
     "gre_subject": {
       "code": "No subject test",
       "value": "No GRE Subject Test exists for this field; ETS offers Subject Tests only in Mathematics, Physics and Psychology.",
       "quote": "The GRE Subject Tests in Mathematics, Physics and Psychology measure undergraduate achievement in a particular field of study",
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
+    },
+    "gre_general": {
+      "code": "Optional",
+      "value": "GRE is not required for Civil Engineering admission, though the department notes scores are favorable for assistantships.",
+      "quote": "GRE is not required, though favorable for assistantships",
+      "url": "https://ce.nmsu.edu/students/prospective-students.html",
+      "also": [
+        {
+          "quote": "We're removing barriers to graduate education, which is why we don't require the GRE.",
+          "url": "https://nmsu.edu/degree-programs/graduate/doctoral/civil-engineering.html"
+        }
+      ]
     }
   },
   "notes": "The page covers four graduate degrees and lists English ranges for all levels together, so IELTS (6.0-6.5) is not recorded for the PhD. No GRE, funding or supervisor rule found.",

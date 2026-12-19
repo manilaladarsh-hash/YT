@@ -5,12 +5,12 @@
   "also_fields": [],
   "department": "Department of Mathematics, Courant Institute (Ph.D. in Mathematics)",
   "program_page": "https://math.nyu.edu/dynamic/graduate/phd-mathematics/admission-policies/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "2027-01-04",
-      "value": "January 4 for Ph.D. program admission (year inferred for Fall 2027 entry).",
-      "quote": "Admission to the Ph.D. program - January 4",
+      "code": "2027-01-06",
+      "value": "Final Fall admission deadline is January 6, with December 18 strongly recommended (year inferred for Fall 2027).",
+      "quote": "December 18: Fall admission, strongly recommended deadline | January 6: Fall admission, final deadline",
       "url": "https://math.nyu.edu/dynamic/graduate/phd-mathematics/admission-policies/",
       "inferred": "year"
     },
@@ -21,10 +21,10 @@
       "url": "https://math.nyu.edu/dynamic/graduate/phd-mathematics/admission-policies/"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated on the page checked",
-      "quote": "",
-      "url": "https://math.nyu.edu/dynamic/graduate/phd-mathematics/admission-policies/"
+      "code": "Not required",
+      "value": "Not required before admission; incoming Math PhD students are assigned a faculty mentor on entry and identify a research area and advisor during Year 1.",
+      "quote": "Upon entering the program, you will additionally be assigned a faculty mentor. | They should also identify a research area and secure a potential advisor.",
+      "url": "https://math.nyu.edu/media/math/filer_public/af/46/af46ef66-6372-4316-bc1b-51a116e4752f/guidebook_for_phd_students_in_math_at_courant_1282026.pdf"
     },
     "funding": {
       "code": "Competitive",
@@ -48,18 +48,6 @@
       "code": "Yes",
       "value": "Applicants whose bachelor's or master's was taught in English need no test; others need TOEFL or IELTS.",
       "quote": "Either the TOEFL or the IELTS is required of all applicants who are not native English speakers or who do not have a bachelor's or master's degree from an institution where the language of instruction is English.",
-      "url": "https://math.nyu.edu/dynamic/graduate/phd-mathematics/admission-policies/"
-    },
-    "toefl_min": {
-      "code": "Not stated",
-      "value": "The page refers to 'test score requirements' for minimums, which the fetcher could not reach.",
-      "quote": "",
-      "url": "https://math.nyu.edu/dynamic/graduate/phd-mathematics/admission-policies/"
-    },
-    "ielts_min": {
-      "code": "Not stated",
-      "value": "The page refers to 'test score requirements' for minimums, which the fetcher could not reach.",
-      "quote": "",
       "url": "https://math.nyu.edu/dynamic/graduate/phd-mathematics/admission-policies/"
     }
   },

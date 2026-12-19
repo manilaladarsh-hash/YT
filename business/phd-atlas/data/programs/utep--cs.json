@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Computer Science",
   "program_page": "https://catalog.utep.edu/grad/college-of-engineering/computer-science/computer-science-phd/",
-  "checked": "2026-10-27",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The College of Engineering table lists the Computer Science PhD Fall intake as Closed; the Spring deadlines are August 15 (international) and November 15 (domestic).",
-      "quote": "Computer Science (PHD) Closed Aug 15 (I) Nov 15 (D)",
-      "url": "https://www.utep.edu/engineering/academic-programs/graduate-programs/"
+      "code": "2027-01-31",
+      "value": "Fall PhD application deadline is January 31 (year inferred for Fall 2027; Spring international deadline is August 15).",
+      "quote": "Computer Science/PHD | GRE Score (Optional) | Fall: Jan 31",
+      "url": "https://www.utep.edu/graduate/future-students/degrees-and-programs.html",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "No subject test",

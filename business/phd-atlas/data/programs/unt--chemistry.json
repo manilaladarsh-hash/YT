@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Department of Chemistry",
   "program_page": "https://catalog.unt.edu/preview_program.php?catoid=36&poid=17010",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The fetched catalog gives no chemistry application deadline; the chemistry admissions page returned 502.",
-      "quote": "",
-      "url": "https://catalog.unt.edu/preview_program.php?catoid=36&poid=17010"
+      "code": "2026-12-01",
+      "value": "Fall priority deadline is December 1 and final deadline is February 1 (applications open November 1).",
+      "quote": "Priority Deadline | Final Deadline | Fall | November 1 | December 1 | February 1",
+      "url": "https://cos.unt.edu/chemistry/graduate/prospective-students/prospective-students-application-process.html",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -20,16 +21,16 @@
       "url": "https://www.ets.org/gre/test-takers/subject-tests/scores.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The catalog describes the PhD advisor but not an admission requirement.",
-      "quote": "",
-      "url": "https://catalog.unt.edu/preview_program.php?catoid=36&poid=17010"
+      "code": "Not required",
+      "value": "Admission is by committee; applicants are explicitly instructed not to contact Chemistry faculty before completing the application process.",
+      "quote": "PLEASE DO NOT REACH OUT TO ANY UNT CHEMISTRY FACULTY MEMBERS PRIOR TO COMPLETING THE APPLICATION PROCESS. THEY CANNOT OFFER YOU ENTRANCE INTO THE PROGRAM OR ADVOCATE FOR YOUR ADMISSION",
+      "url": "https://cos.unt.edu/chemistry/graduate/prospective-students/prospective-students-application-process.html"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "No funding rule was on the fetched catalog page.",
-      "quote": "",
-      "url": "https://catalog.unt.edu/preview_program.php?catoid=36&poid=17010"
+      "code": "Typical",
+      "value": "Chemistry graduate students typically begin with a funded departmental position (such as a TA with stipend, out-of-state tuition waiver, and PhD Tuition Benefit Program) and often transition to an RA after joining a group.",
+      "quote": "Department position as Teaching Assistantships (TA), lab preppers, graders, etc. Our department position stipends are very competitive and come with a waiver of out-of-state tuition. Student typically begin their studies with a department position.",
+      "url": "https://cos.unt.edu/chemistry/graduate/prospective-students/graduate-application-faqs.html"
     },
     "entry_route": {
       "code": "Direct from bachelor's",

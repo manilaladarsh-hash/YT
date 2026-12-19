@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Psychology",
   "program_page": "https://catalog.utep.edu/grad/college-of-liberal-arts/psychology/psychology-phd/",
-  "checked": "2026-10-27",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The catalog says the program accepts students once a year and points to the Graduate School deadline page, which the fetched pages do not list.",
-      "quote": "We accept students once a year. Check the Graduate School Degrees, Programs, and Deadlines page for application deadlines",
-      "url": "https://catalog.utep.edu/grad/college-of-liberal-arts/psychology/psychology-phd/"
+      "code": "2026-12-01",
+      "value": "Fall PhD application deadline is December 1 (year inferred for Fall 2027; admits once per year).",
+      "quote": "Psychology/PHD | GRE Score - optional | Fall: Dec 1",
+      "url": "https://www.utep.edu/graduate/future-students/degrees-and-programs.html",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "Not stated",
@@ -26,10 +27,10 @@
       "url": "https://catalog.utep.edu/grad/college-of-liberal-arts/psychology/psychology-phd/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The catalog does not describe assistantships or stipends.",
-      "quote": "",
-      "url": "https://catalog.utep.edu/grad/college-of-liberal-arts/psychology/psychology-phd/"
+      "code": "Typical",
+      "value": "Psychology PhD students typically receive RA, TA, or AI appointments with stipends for up to five years, plus in-state tuition waiver and Graduate School Doctoral Tuition Remission.",
+      "quote": "PhD students typically receive job appointments as Research Assistants (RAs), Teaching Assistants (TAs), or Assistant Instructors (AIs) for up to five years, though students should check their offer letters for specific details. | The Psychology Department provides funding support through: | Graduate assistantships (RA, TA, AI positions with stipends)",
+      "url": "https://www.utep.edu/liberalarts/psychology/for-current-grads/Psychology_Graduate_Handbook_2026_final2.pdf"
     },
     "entry_route": {
       "code": "Direct from bachelor's",

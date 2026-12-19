@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Chemical and Biomolecular Engineering",
   "program_page": "https://www.chee.uh.edu/graduate/admissions",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "notes": "Chemical Engineering Ph.D.",
   "fields": {
     "deadline": {
@@ -21,10 +21,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Pre-application supervisor contact not stated as mandatory.",
-      "quote": "",
-      "url": "https://www.chee.uh.edu/graduate/admissions"
+      "code": "Not required",
+      "value": "Research advisors are assigned at the end of the first Fall or start of the Spring term after faculty present their research projects.",
+      "quote": "Research advisors are assigned at the end of Fall or start of the Spring Term. Several weeks before advisor-choices are to be submitted, each professor planning to take new students gives a 30-minute presentation",
+      "url": "https://www.chee.uh.edu/graduate/guide"
     },
     "funding": {
       "code": "Guaranteed",
@@ -37,6 +37,12 @@
       "value": "Requires undergraduate degree conferral prior to enrollment.",
       "quote": "Please follow these instructions to properly scan and upload your transcript. If admitted, however, you will not be able to enroll without the official transcript(s) showing undergraduate degree conferral on file.",
       "url": "https://www.uh.edu/graduate-school/admissions/how-to-apply/"
+    },
+    "gre_general": {
+      "code": "Optional",
+      "value": "General GRE scores are optional for Chemical Engineering PhD applicants.",
+      "quote": "Are GRE scores required? | No, the General GRE Exam scores are optional.",
+      "url": "https://www.chee.uh.edu/graduate/admissions"
     }
   }
 }

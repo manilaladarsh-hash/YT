@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Chemistry",
   "program_page": "https://chem.as.uky.edu/graduate-program/admission",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-15",
@@ -33,10 +33,16 @@
       "url": "https://chem.as.uky.edu/graduate-program/admission"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The page does not say whether a master's degree is needed.",
-      "quote": "",
-      "url": "https://chem.as.uky.edu/graduate-program/admission"
+      "code": "Either",
+      "value": "Open to applicants with a bachelor's degree (four years of undergraduate chemistry prerequisites); students entering with an awarded master's degree may petition to bypass up to 6 PhD course credits.",
+      "quote": "1.2.1. Four years of chemistry covering the areas of general, organic, physical, and analytical constitute the normal minimum requirement for pursuing graduate work within this Department. | 1.3.7. A student with an awarded master’s degree from UK or another accredited school, may petition his or her advisor and advisory committee to bypass up to 6 credit hours of course requirements for the PhD",
+      "url": "https://chem.as.uky.edu/sites/default/files/Graduate_Student_Handbook_AY2026-27.pdf",
+      "also": [
+        {
+          "quote": "Awarded Bachelor's degree from a fully accredited U.S. institution or recognized foreign institution.",
+          "url": "https://gradschool.uky.edu/admissions"
+        }
+      ]
     },
     "gre_general": {
       "code": "Not required",

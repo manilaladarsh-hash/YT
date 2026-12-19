@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Forestry and Natural Resources",
   "program_page": "https://forestry.mgcafe.uky.edu/PhD-admission-requirements",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-02-01",
@@ -27,16 +27,22 @@
       "url": "https://forestry.mgcafe.uky.edu/PhD-admission-requirements"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The page does not state whether all admitted PhD students are funded.",
-      "quote": "",
-      "url": "https://forestry.mgcafe.uky.edu/PhD-admission-requirements"
+      "code": "Typical",
+      "value": "Most Forest and Natural Resource Sciences graduate students are supported by research or teaching assistantships providing a stipend, health insurance, and tuition scholarship funds.",
+      "quote": "Most Forest and Natural Resource Sciences graduate students are supported by Research and Teaching Assistantships, which include a stipend, a health insurance policy, and scholarship funds for graduate courses.",
+      "url": "https://forestry.mgcafe.uky.edu/phd-program"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The page does not state whether a master's degree is needed.",
-      "quote": "",
-      "url": "https://forestry.mgcafe.uky.edu/PhD-admission-requirements"
+      "code": "Either",
+      "value": "Accepts applicants with an undergraduate (bachelor's) or MS degree (minimum 3.00 GPA); an undergraduate degree in forestry or a related natural resource field is recommended.",
+      "quote": "Undergraduate or MS GPA: 3.00 or above | Undergraduate degree in forestry or a related natural resource discipline recommended",
+      "url": "https://forestry.mgcafe.uky.edu/PhD-admission-requirements",
+      "also": [
+        {
+          "quote": "Awarded Bachelor's degree from a fully accredited U.S. institution or recognized foreign institution.",
+          "url": "https://gradschool.uky.edu/admissions"
+        }
+      ]
     },
     "gre_general": {
       "code": "Recommended",

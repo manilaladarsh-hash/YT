@@ -4,7 +4,7 @@
   "country": "USA",
   "region": "Pennsylvania",
   "grad_page": "https://grad.temple.edu/admissions/international-applicants/required-application-documents",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
       "code": "60 USD",
@@ -44,17 +44,11 @@
       "url": "https://bulletin.temple.edu/graduate/graduate-policies/"
     },
     "english_waiver": {
-      "code": "Not stated",
-      "value": "The quoted waiver covers US and English-speaking-country degrees; India is not confirmed on the quoted text, and the sources conflict.",
-      "quote": "",
-      "url": "https://grad.temple.edu/admissions/international-applicants/required-application-documents",
-      "also": [
-        {
-          "quote": "An applicant who does not hold a baccalaureate degree from an institution in which the sole language of instruction is English is required to present official scores",
-          "url": "https://bulletin.temple.edu/graduate/graduate-policies/"
-        }
-      ]
+      "code": "Yes",
+      "value": "Applicants who completed an undergraduate degree in India are exempt from English-language testing, as India is on Temple Graduate School's list of waived countries.",
+      "quote": "Applicants who completed an undergraduate degree in the United States or an other English-speaking country are waived of the English-language testing requirements. These countries are listed below. | Guyana India Ireland",
+      "url": "https://grad.temple.edu/admissions/international-applicants/required-application-documents"
     }
   },
-  "notes": "Blocked: https://grad.temple.edu/admissions/how-apply (403) - the search summary cited a $60 fee and waiver rules there, not verified. The Graduate School costs table (https://grad.temple.edu/admissions/costs-financial-aid-more) shows an online application fee of $60 in a table cell, not quoted. The Graduate School admissions table lists TOEFL iBT 4.5 from 21 January 2026 in a list cell, not quoted. Doctoral list: https://bulletin.temple.edu/graduate/scd/cst/ , /engineering/ , /medicine/ ."
+  "notes": "Blocked: https://grad.temple.edu/admissions/how-apply (403) - the search summary cited a $60 fee and waiver rules there, not verified. The Graduate School costs table (https://grad.temple.edu/admissions/costs-financial-aid-more) shows an online application fee of $60 in a table cell, not quoted. The Graduate School admissions table lists TOEFL iBT 4.5 from 21 January 2026 in a list cell, not quoted. Doctoral list: https://bulletin.temple.edu/graduate/scd/cst/ , /engineering/ , /medicine/ . Update 2026-12-17: India is explicitly listed in the Graduate School's English-testing waiver country list on required-application-documents. Graduate School how-apply moved to how-apply-temple-university-graduate-school (no central fee waiver policy stated)."
 }

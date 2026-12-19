@@ -3,9 +3,9 @@
   "university": "ucsd",
   "field": "datasci",
   "also_fields": [],
-  "department": "Hal\u0131c\u0131o\u011flu Data Science Institute",
+  "department": "Halıcıoğlu Data Science Institute",
   "program_page": "https://catalog.ucsd.edu/curric/DSC-gr.html",
-  "checked": "2026-10-29",
+  "checked": "2026-12-17",
   "notes": "",
   "fields": {
     "deadline": {
@@ -27,10 +27,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Pre-application supervisor requirement is not stated.",
-      "quote": "",
-      "url": "https://catalog.ucsd.edu/curric/DSC-gr.html"
+      "code": "Not required",
+      "value": "First-year Data Science PhD students complete at least two research rotations with different HDSI faculty members to identify a dissertation advisor (with a signed commitment due in year 1 or by end of year 2).",
+      "quote": "Research rotations provide the opportunity for first-year PhD students to obtain research experience in data analysis under the guidance of HDSI faculty members. Through the rotations, students can identify a faculty member under whose sponsorship their dissertation research will be completed.",
+      "url": "https://datascience.ucsd.edu/graduate/phd-program/research-rotation/"
     },
     "funding": {
       "code": "Typical",

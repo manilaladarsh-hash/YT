@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Biomolecular Engineering",
   "program_page": "https://engineering.ucsc.edu/departments/biomolecular-engineering/",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "notes": "Biomolecular Engineering & Bioinformatics Ph.D.",
   "fields": {
     "deadline": {
@@ -37,6 +37,12 @@
       "value": "Awarding of a bachelor's degree or equivalent prior to enrollment.",
       "quote": "Awarding of a bachelor’s degree or its equivalent from an accredited university prior to the quarter for which admission is sought",
       "url": "https://graduateadmissions.ucsc.edu/help-for-applicants/"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "GRE scores are no longer required for Biomolecular Engineering and Bioinformatics (BMEB) admissions.",
+      "quote": "GRE scores are no longer required",
+      "url": "https://grad.engineering.ucsc.edu/bmeb/admissions/"
     }
   }
 }

@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Civil and Environmental Engineering",
   "program_page": "https://www.mtu.edu/cege/graduate/civil/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-15",
@@ -27,16 +27,28 @@
       "url": "https://www.mtu.edu/cege/graduate/civil/"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The page does not say whether a supervisor must agree before admission.",
-      "quote": "",
-      "url": "https://www.mtu.edu/cege/graduate/civil/"
+      "code": "Not required",
+      "value": "Prior supervisor agreement is not required to apply; under Graduate School policy students may initially be advised by the graduate program director and must select an advisor before the end of their second semester in residence (admitted students may also contact faculty for GRAs).",
+      "quote": "Initially, students may be advised by the graduate program director for their degree program. | Students must have an advisor prior to the end of the second academic-year semester in residence or a registration hold will be placed on their account.",
+      "url": "https://www.mtu.edu/gradschool/policies-procedures/requirements/advisor/",
+      "also": [
+        {
+          "quote": "Admitted students can contact each faculty to seek graduate research assistantships.",
+          "url": "https://www.mtu.edu/cege/graduate/advising/"
+        }
+      ]
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The page gives no funding rule.",
-      "quote": "",
-      "url": "https://www.mtu.edu/cege/graduate/civil/"
+      "code": "Competitive",
+      "value": "The department endeavors to support students via GTAs (tuition, fees, and stipend) and faculty-funded GRAs; departmental support is selected competitively in spring and GRAs are awarded on a rolling basis by faculty.",
+      "quote": "The CEGE Program endeavors to support all students needing financial support, using a combination of external and internal funding. The Graduate Research Committee (GRC) makes support recommendations after decisions on admission have been made. | Teaching assistantships are offered to qualified applicants. | A typical GTA package includes tuition, fees, and a stipend.",
+      "url": "https://www.mtu.edu/cege/graduate/docs/grad-student-handbocki-2025-2026.pdf",
+      "also": [
+        {
+          "quote": "Departmental support for students is typically determined in February for the upcoming academic year. Students selected for this type of support should be notified no later than March 15. Faculty research assistantships are awarded on a rolling basis by faculty with current research projects.",
+          "url": "https://www.mtu.edu/cege/graduate/advising/"
+        }
+      ]
     },
     "entry_route": {
       "code": "Either",

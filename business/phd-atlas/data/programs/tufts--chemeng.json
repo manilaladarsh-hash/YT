@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Chemical Engineering doctorate (School of Engineering)",
   "program_page": "https://asegrad.tufts.edu/program/chemical-engineering-doctorate",
-  "checked": "2026-10-29",
+  "checked": "2026-12-17",
   "fields": {
     "gre_general": {
       "code": "Not required",
@@ -27,28 +27,22 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The official programme page states no rule on needing a supervisor's agreement before admission.",
-      "quote": "",
-      "url": "https://asegrad.tufts.edu/program/chemical-engineering-doctorate"
+      "code": "Not required",
+      "value": "Incoming ChBE PhD students are not assigned to research groups before arrival; advisor pairings are arranged after matriculation in early fall.",
+      "quote": "New students who matriculate in the Fall are not assigned to research groups or specific projects before their arrival at Tufts.",
+      "url": "https://engineering.tufts.edu/chbe/current-students/ms-and-fifth-year-masters-degree-program/frequently-asked-questions"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The School of Engineering says full-time PhD students often receive a tuition scholarship; the page does not say that most are funded.",
-      "quote": "",
-      "url": "https://asegrad.tufts.edu/tuition-aid/school-engineering-soe",
-      "also": [
-        {
-          "quote": "Full-time PhD students within the School of Engineering often receive a tuition scholarship.",
-          "url": "https://asegrad.tufts.edu/tuition-aid/school-engineering-soe"
-        }
-      ]
+      "code": "Typical",
+      "value": "Essentially all full-time ChBE PhD students are supported through research or teaching assistantships with tuition scholarships and stipends.",
+      "quote": "Full-time PhD students who are supported through RA or RA/TA positions (i.e. essentially all full-time PhD students)",
+      "url": "https://engineering.tufts.edu/chbe/current-students/ms-and-fifth-year-masters-degree-program/frequently-asked-questions"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The official programme page does not say whether a bachelor's or a master's is needed.",
-      "quote": "",
-      "url": "https://asegrad.tufts.edu/program/chemical-engineering-doctorate"
+      "code": "Either",
+      "value": "Students may enter the Chemical Engineering PhD directly with an engineering bachelor's degree (6 electives) or with an engineering master's degree (4 electives).",
+      "quote": "Six, if you entered the PhD program with an engineering Bachelor's degree; | Four, if you entered the PhD program with an engineering Master's degree.",
+      "url": "https://engineering.tufts.edu/chbe/current-students/ms-and-fifth-year-masters-degree-program/frequently-asked-questions"
     }
   },
   "notes": "The Biotechnology Engineering doctorate is a separate School of Engineering PhD (see its GSAS page); its values are not used here. Entry route is not stated: the page says applicants 'are generally expected to have a prior degree in chemical engineering', which does not settle bachelor's vs master's."

@@ -7,13 +7,14 @@
   ],
   "department": "Department of Civil & Environmental Engineering",
   "program_page": "https://engineering.rowan.edu/programs/civilenvironmental/graduate-studies/ph.d..html",
-  "checked": "2026-11-13",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The Civil & Environmental Engineering Ph.D. pages do not state an application deadline.",
-      "quote": "",
-      "url": "https://engineering.rowan.edu/programs/civilenvironmental/graduate-studies/ph.d..html"
+      "code": "2027-03-01",
+      "value": "Fall Entry Term application deadline is March 1.",
+      "quote": "Application Deadlines 3 /1 Fall Entry Term",
+      "url": "https://global.rowan.edu/programs/phd-in-civil-engineering.html",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -44,6 +45,12 @@
       "value": "Applicants may enter directly with a bachelor's degree (72 graduate credits required) or with a related master's degree (42 graduate credits required).",
       "quote": "Students require a minimum of 72 credits of graduate level work beyond a bachelor degree. | If you possess a Master's degree in a related field, a minimum of 42 semester hours of graduate level work beyond your Master's degree will be required.",
       "url": "https://engineering.rowan.edu/programs/civilenvironmental/graduate-studies/ph.d..html"
+    },
+    "gre_general": {
+      "code": "Recommended",
+      "value": "GRE exam scores are not required but strongly encouraged for Civil and Environmental Engineering graduate admission.",
+      "quote": "GRE exam scores (Not required but strongly encouraged)",
+      "url": "https://engineering.rowan.edu/research/graduate-engagement/gostars/graduate-studies.html"
     }
   },
   "notes": "Department houses Environmental Engineering research concentrations alongside Civil Engineering (Rowan has no standalone Environmental Science Ph.D.)."

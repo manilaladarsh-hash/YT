@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Chemistry and Biochemistry",
   "program_page": "https://www.chemistry.ucla.edu/how-apply/",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -50,10 +50,10 @@
       "url": "https://www.chemistry.ucla.edu/how-apply/"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated as a requirement; the statement of purpose may name potential faculty mentors.",
-      "quote": "",
-      "url": "https://www.chemistry.ucla.edu/how-apply/"
+      "code": "Not required",
+      "value": "Faculty area advisers provide initial advising while incoming Chemistry PhD students complete two 5-week lab rotations in Fall of year 1 (optional third in Winter) before joining a research group by the end of winter quarter.",
+      "quote": "Students must complete two 5-week laboratory rotations during Fall of year 1, with an optional third rotation during the first 5 weeks of Winter quarter of year 1. Following these rotations, students are required to join a research group by the end of winter quarter of the first year.",
+      "url": "https://grad.ucla.edu/graduate-program-requirements/program-requirements-for-chemistry-and-biochemistry-chemistry-7-2-2-2-2-2-2/"
     },
     "funding": {
       "code": "Guaranteed",
@@ -62,10 +62,16 @@
       "url": "https://www.chemistry.ucla.edu/awards-and-fellowships/"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "Not stated explicitly; the department has no traditional master's program and admits to the M.S. only in exceptional cases.",
-      "quote": "",
-      "url": "https://www.chemistry.ucla.edu/how-apply/"
+      "code": "Direct from bachelor's",
+      "value": "UCLA graduate admission requires a U.S. bachelor's degree or an equivalent four-year international degree; the department does not offer a traditional M.S. and admits directly to the PhD.",
+      "quote": "The general requirement for admission for a U.S. student is a bachelor’s degree from a regionally accredited institution, comparable in standard and content to a bachelor’s degree from the University of California. | An international student whose post-secondary education is completed outside of the U.S. is expected to hold a degree representing completion of at least four years of study",
+      "url": "https://grad.ucla.edu/admissions/research-requirements/",
+      "also": [
+        {
+          "quote": "While UCLA Chemistry and Biochemistry department does not offer a traditional Master’s degree program, we offer a Master’s degree focused on Applied Chemistry.",
+          "url": "https://www.chemistry.ucla.edu/graduate-faq/"
+        }
+      ]
     }
   },
   "notes": "Biochemistry, Molecular and Structural Biology is a separate Ph.D. in the same department; applicants may apply to only one."

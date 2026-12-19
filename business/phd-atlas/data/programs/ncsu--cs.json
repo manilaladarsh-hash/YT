@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Computer Science",
   "program_page": "https://catalog.ncsu.edu/graduate/engineering/computer-science/",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-15",
@@ -40,10 +40,16 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated on the pages checked",
-      "quote": "",
-      "url": "https://catalog.ncsu.edu/graduate/engineering/computer-science/"
+      "code": "Not required",
+      "value": "Admissions are handled by the departmental admissions committee rather than individual faculty; PhD students identify a research advisor by the end of their second semester (contacting faculty is optional).",
+      "quote": "Many Computer Science faculty prefer to leave admissions and financial aid decisions up to the department’s admissions committee.",
+      "url": "https://csc.ncsu.edu/academics/graduate/faqs/",
+      "also": [
+        {
+          "quote": "Find an advisor: Ph.D. students must identify a research advisor by the end of their second semester.",
+          "url": "https://csc.ncsu.edu/academics/graduate/phd/"
+        }
+      ]
     }
   },
   "notes": "csc.ncsu.edu returned 502; values are from the Graduate Catalog page only."

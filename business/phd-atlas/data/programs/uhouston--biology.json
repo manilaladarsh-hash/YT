@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Biology & Biochemistry",
   "program_page": "https://www.uh.edu/nsm/biology-biochemistry/graduate/prospective-students/phd-programs/",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "notes": "Biology Ph.D. (Cell & Molecular Biology / Ecology & Evolution)",
   "fields": {
     "deadline": {
@@ -21,10 +21,16 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Supervisor contact requirements not stated on program page.",
-      "quote": "",
-      "url": "https://www.uh.edu/nsm/biology-biochemistry/graduate/prospective-students/phd-programs/"
+      "code": "Not required",
+      "value": "No prior faculty commitment is needed; PhD students complete first-year lab rotations (CMB track) or select a major professor by mutual agreement during the first year (EE track).",
+      "quote": "The CMB faculty requires that all graduate students enrolled in Ph.D. and M.S. Plan 1 degree programs complete at least two rotations in research labs during the first year, and prior to selection of the Major professor.",
+      "url": "https://www.uh.edu/nsm/biology-biochemistry/graduate/current-students/cmb-degree-requirements/",
+      "also": [
+        {
+          "quote": "During the first year, each student is required to select, by mutual agreement, a tenured or tenure-track member of the faculty of the Division of Ecology and Evolution as a major professor",
+          "url": "https://www.uh.edu/nsm/biology-biochemistry/graduate/current-students/ee-degree-requirements/"
+        }
+      ]
     },
     "funding": {
       "code": "Guaranteed",
@@ -37,6 +43,12 @@
       "value": "Requires undergraduate degree conferral prior to enrollment.",
       "quote": "Please follow these instructions to properly scan and upload your transcript. If admitted, however, you will not be able to enroll without the official transcript(s) showing undergraduate degree conferral on file.",
       "url": "https://www.uh.edu/graduate-school/admissions/how-to-apply/"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "GRE scores are waived for all graduate applications in the Department of Biology and Biochemistry.",
+      "quote": "The Graduate Record Examination (GRE) is waived for all graduate applications within the Department of Biology & Biochemistry.",
+      "url": "https://www.uh.edu/nsm/biology-biochemistry/graduate/prospective-students/phd-programs/"
     }
   }
 }

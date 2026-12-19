@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "School of Civil and Environmental Engineering",
   "program_page": "https://catalog.okstate.edu/engineering-architecture-technology/civil-environmental-engineering/",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The catalog gives no application deadline.",
-      "quote": "",
-      "url": "https://catalog.okstate.edu/engineering-architecture-technology/civil-environmental-engineering/"
+      "code": "2027-05-01",
+      "value": "Fall application priority deadline is May 1 (year inferred for Fall 2027; Spring is August 1; late applications continue to be reviewed as completed).",
+      "quote": "Application Priority Deadline | May 1 for Fall admission | August 1 for Spring admission",
+      "url": "https://ceat.okstate.edu/cive/graduate-application-check-list",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -26,10 +27,10 @@
       "url": "https://catalog.okstate.edu/engineering-architecture-technology/civil-environmental-engineering/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "No funding rule appears on the catalog page.",
-      "quote": "",
-      "url": "https://catalog.okstate.edu/engineering-architecture-technology/civil-environmental-engineering/"
+      "code": "Competitive",
+      "value": "Graduate teaching and research assistantships and competitive fellowships are available across OSU colleges and academic departments (over 1,700 OSU graduate students are supported via GTAs/GRAs).",
+      "quote": "Over 1700 graduate students finance their graduate education at OSU through employment as Graduate Teaching and Research Assistants. | OSU offers competitive fellowships that recognize academic excellence and support your research.",
+      "url": "https://gradcollege.okstate.edu/admissions/funding-opportunities"
     },
     "entry_route": {
       "code": "Master's usually required",

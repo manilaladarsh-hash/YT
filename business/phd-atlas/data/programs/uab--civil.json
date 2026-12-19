@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Civil, Construction and Environmental Engineering",
   "program_page": "https://catalog.uab.edu/graduate/schoolofengineering/civilconstructionandenvironmental/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "Not stated",
@@ -32,16 +32,22 @@
       "url": "https://catalog.uab.edu/graduate/schoolofengineering/civilconstructionandenvironmental/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The catalog page does not state a funding rule.",
-      "quote": "",
-      "url": "https://catalog.uab.edu/graduate/schoolofengineering/civilconstructionandenvironmental/"
+      "code": "Competitive",
+      "value": "Financial support may be available via faculty research grants, departmental support, and competitive UAB Blazer Graduate Research Fellowships for highly qualified first-year doctoral candidates.",
+      "quote": "Financial support may be available to graduate students through research grants, departmental support, and the UAB BlazerBest Fellowship Program. | The UAB Graduate School awards Blazer Graduate Research Fellowships annually to highly qualified first-year doctoral candidates who are engaged in full-time research.",
+      "url": "https://www.uab.edu/engineering/civil/graduate/financial-support"
     },
     "entry_route": {
       "code": "Either",
       "value": "Admission requires an ABET undergraduate engineering degree or a master's degree in engineering.",
       "quote": "An undergraduate engineering degree from an ABET accredited program or a master's degree in engineering",
       "url": "https://catalog.uab.edu/graduate/schoolofengineering/civilconstructionandenvironmental/"
+    },
+    "fee_waiver": {
+      "code": "Domestic only",
+      "value": "UAB School of Engineering waives the fee for domestic applicants completing applications before the priority deadline and notes some domestic applicants may qualify for a fee waiver; international applicants pay the Graduate School fee.",
+      "quote": "Domestic Applicants*: Free before priority application deadline; $50 after | Some domestic applicants may qualify for a fee waiver.",
+      "url": "https://www.uab.edu/engineering/home/?view=article&id=617:application-checklist&catid=76"
     }
   },
   "notes": "Joint UAB and University of Alabama in Huntsville program. The catalog gives 24 hours of dissertation research and a comprehensive exam. Department page on uab.edu could not be fetched.",

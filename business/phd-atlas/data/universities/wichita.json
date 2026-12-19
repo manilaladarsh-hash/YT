@@ -4,7 +4,7 @@
   "country": "USA",
   "region": "Kansas",
   "grad_page": "https://catalog.wichita.edu/graduate/admission-graduate-study/admission-application/",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
       "code": "75 USD",
@@ -20,10 +20,10 @@
       ]
     },
     "fee_waiver": {
-      "code": "Not stated",
-      "value": "The fetched catalog pages give no application-fee waiver for international applicants; the Graduate School's international admissions page that would state the rule is blocked to the fetcher.",
-      "quote": "",
-      "url": "https://catalog.wichita.edu/graduate/admission-graduate-study/admission-application/"
+      "code": "None",
+      "value": "The Wichita State Graduate School does not provide application fee waivers.",
+      "quote": "The Graduate School does not provide application fee waivers.",
+      "url": "https://www.wichita.edu/admissions/graduate/international.php"
     },
     "gre_general": {
       "code": "Not stated",
@@ -44,11 +44,11 @@
       "url": "https://www.wichita.edu/admissions/graduate/english-proficiency.php"
     },
     "english_waiver": {
-      "code": "Not stated",
-      "value": "No fetched page names India or an English-medium degree; the Graduate School says no countries in Asia are excluded from the English test, which does not settle the India question.",
-      "quote": "There are no countries in Africa, South America, and Asia that are excluded from this requirement.",
-      "url": "https://www.wichita.edu/admissions/graduate/english-proficiency.php"
+      "code": "No",
+      "value": "An English-medium degree from India does not waive the requirement; waivers apply only to graduates within the last two years from a university in the US, UK, Canada, New Zealand, or Australia.",
+      "quote": "The only time the TOEFL/IELTS/PTE/Duolingo requirement is waived is when the applicant has graduated from a university located in the US/UK/Canadian/New Zealand, or Australia within the last 2 years.",
+      "url": "https://www.wichita.edu/admissions/graduate/international.php"
     }
   },
-  "notes": "Sources: the 2026-27 Wichita State graduate catalog (admission and application page, financial opportunities page) and the Graduate School English Proficiency page. Blocked to the fetcher (empty or bot-protection page, not quoted): https://www.wichita.edu/admissions/graduate/international.php, https://www.wichita.edu/admissions/graduate/checklist-international.php, https://www.wichita.edu/academics/graduate_school/forms_and_publications.php, https://www.wichita.edu/admissions/international/agencies/agentsfaq.php, https://www.wichita.edu/graduatedegrees, https://www.wichita.edu/academics/graduate_school/degree-coordinators.php. Department pages on www.wichita.edu are also blocked: https://www.wichita.edu/academics/fairmount_las/chemistry/grad_programs.php, https://www.wichita.edu/academics/engineering/ECE/graduate/index.php, https://www.wichita.edu/academics/engineering/aerospace/program/graduate.php, https://www.wichita.edu/academics/engineering/SoC/doctorate/index.php, https://www.wichita.edu/academics/engineering/isme/graduate-programs.php. A search snippet claimed a fee waiver for McNair Scholars and a 2026 deadline extension; neither appears on a fetched page, so neither is recorded. The catalog lists doctoral programs in aerospace engineering, biomedical engineering, electrical and computer engineering (EECS), industrial engineering, mechanical engineering, chemistry, applied mathematics, communication sciences and disorders, psychology, and education and behavioral studies. A search snippet mentioned a PhD in Mathematics that does not appear in the fetched catalog listing; it is not recorded."
+  "notes": "Sources: the 2026-27 Wichita State graduate catalog (admission and application page, financial opportunities page) and the Graduate School English Proficiency page. Blocked to the fetcher (empty or bot-protection page, not quoted): https://www.wichita.edu/admissions/graduate/international.php, https://www.wichita.edu/admissions/graduate/checklist-international.php, https://www.wichita.edu/academics/graduate_school/forms_and_publications.php, https://www.wichita.edu/admissions/international/agencies/agentsfaq.php, https://www.wichita.edu/graduatedegrees, https://www.wichita.edu/academics/graduate_school/degree-coordinators.php. Department pages on www.wichita.edu are also blocked: https://www.wichita.edu/academics/fairmount_las/chemistry/grad_programs.php, https://www.wichita.edu/academics/engineering/ECE/graduate/index.php, https://www.wichita.edu/academics/engineering/aerospace/program/graduate.php, https://www.wichita.edu/academics/engineering/SoC/doctorate/index.php, https://www.wichita.edu/academics/engineering/isme/graduate-programs.php. A search snippet claimed a fee waiver for McNair Scholars and a 2026 deadline extension; neither appears on a fetched page, so neither is recorded. The catalog lists doctoral programs in aerospace engineering, biomedical engineering, electrical and computer engineering (EECS), industrial engineering, mechanical engineering, chemistry, applied mathematics, communication sciences and disorders, psychology, and education and behavioral studies. A search snippet mentioned a PhD in Mathematics that does not appear in the fetched catalog listing; it is not recorded. 2026-12-17 gap-fill: recovered wichita.edu/admissions/graduate/international.php and department funding pages."
 }

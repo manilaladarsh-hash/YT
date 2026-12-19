@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Electrical & Computer Engineering",
   "program_page": "https://www.lsu.edu/eng/ece/academics/graduate/admissions/index.php",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The deadline appears only in a split table on the page, so it is not recorded.",
-      "quote": "",
-      "url": "https://www.lsu.edu/eng/ece/academics/graduate/admissions/index.php"
+      "code": "2027-04-15",
+      "value": "International Fall admission deadline is April 15 (domestic June 30); early submission is advised for awards.",
+      "quote": "International Students1 $70 April 15 October 1 None3 | Students should complete applications as early as possible for the best chance of receiving available awards.",
+      "url": "https://www.lsu.edu/eng/ece/academics/graduate/admissions/index.php",
+      "inferred": "year"
     },
     "gre_general": {
       "code": "Optional",
@@ -44,15 +45,15 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The department page does not address this.",
-      "quote": "",
-      "url": "https://www.lsu.edu/eng/ece/academics/graduate/admissions/index.php"
+      "code": "Recommended",
+      "value": "Admission is evaluated by the ECE Admissions Committee, while research assistantships are selected individually by faculty PIs, so contacting faculty in your research area is recommended.",
+      "quote": "Research assistantships are offered in both the Fall and Spring semesters. They are selected individually by the respective principal investigators (faculty members), and their stipend originates in research contracts. Interested students should contact the faculty in their area of interest.",
+      "url": "https://www.lsu.edu/eng/ece/academics/graduate/financial/index.php"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The department page does not address this.",
-      "quote": "",
+      "code": "Direct from bachelor's",
+      "value": "A bachelor's degree (or foreign equivalent) with a 3.0 GPA is required for unconditional graduate admission.",
+      "quote": "All applicants must have the following in order to be considered for unconditional admission: | A Bachelor’s degree from an accredited U.S. institution or the equivalent from a foreign institution.",
       "url": "https://www.lsu.edu/eng/ece/academics/graduate/admissions/index.php"
     }
   },

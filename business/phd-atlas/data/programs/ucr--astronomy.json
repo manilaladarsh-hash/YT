@@ -7,7 +7,7 @@
   ],
   "department": "Department of Physics and Astronomy",
   "program_page": "https://www.physics.ucr.edu/",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "notes": "PhD in Astronomy offered by the Department of Physics and Astronomy at UC Riverside.",
   "fields": {
     "deadline": {
@@ -17,16 +17,22 @@
       "url": "https://graduate.ucr.edu/deadlines"
     },
     "gre_subject": {
-      "code": "Not stated",
-      "value": "Subject GRE requirement is not stated on central Graduate Division admissions pages.",
-      "quote": "Many graduate programs no longer require the GRE. However, if the graduate program you are applying to requires the GRE, this will be confirmed in the online application.",
-      "url": "https://graduate.ucr.edu/admission-requirements"
+      "code": "Recommended",
+      "value": "Physics GRE Subject test is optional but strongly recommended when available.",
+      "quote": "GRE General and Physics scores are optional. Submitting GRE Physics score, when available, is STRONGLY RECOMMENDED.",
+      "url": "https://www.physics.ucr.edu/academics/application-process"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Pre-application supervisor agreement is not stated as required.",
-      "quote": "",
-      "url": "https://graduate.ucr.edu/programs"
+      "code": "Not required",
+      "value": "No supervisor is required before admission; Astronomy PhD students find an advisor after their first quarter and by the end of spring quarter of their first year.",
+      "quote": "Students in the Astronomy PhD program should find an advisor after the first quarter and will engage in research during the second and third quarters of their first year.",
+      "url": "https://www.physics.ucr.edu/academics/application-process",
+      "also": [
+        {
+          "quote": "It is expected that students in the PhD program will be associated with a thesis research advisor by the end of the spring quarter of their first year.",
+          "url": "https://www.physics.ucr.edu/academics/doctoral-degree-astronomy"
+        }
+      ]
     },
     "funding": {
       "code": "Competitive",
@@ -39,6 +45,12 @@
       "value": "Direct admission from a bachelor's degree or recognized international equivalent.",
       "quote": "A bachelor's degree from a regionally accredited institution, or a recognized international equivalent. The degree must represent the completion of a program equivalent in subject matter and scholarship to that offered by the University of California.",
       "url": "https://graduate.ucr.edu/admission-requirements"
+    },
+    "gre_general": {
+      "code": "Optional",
+      "value": "GRE General test is optional; if submitted, scores are considered only when they strengthen the application.",
+      "quote": "GRE General and Physics scores are optional. Submitting GRE Physics score, when available, is STRONGLY RECOMMENDED. If submitted, GRE scores will be considered only when they strengthen your application.",
+      "url": "https://www.physics.ucr.edu/academics/application-process"
     }
   }
 }

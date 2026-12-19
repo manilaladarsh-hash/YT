@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Biomedical and Chemical Engineering",
   "program_page": "https://ecs.syracuse.edu/academics/graduate-programs/doctor-of-philosophy-in-biomedical-engineering",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-15",
@@ -39,10 +39,16 @@
       "url": "https://ecs.syracuse.edu/admissions/graduate/application-requirements"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "",
-      "quote": "",
-      "url": "https://ecs.syracuse.edu/admissions/graduate/application-requirements"
+      "code": "Either",
+      "value": "ECS graduate admission requires a U.S. bachelor's degree (or international equivalent), and students entering the Biomedical Engineering PhD with an M.S. degree may apply up to 30 credits toward the 42-credit requirement.",
+      "quote": "all offers of admission from Syracuse University are conditional pending receipt of official academic credentials showing that a U.S. bachelor’s degree (or international equivalent) has been conferred upon you.",
+      "url": "https://ecs.syracuse.edu/admissions/graduate",
+      "also": [
+        {
+          "quote": "A student entering the Ph.D. program with a M.S. degree may apply up to 30 credits toward the required coursework, with the approval of the program director.",
+          "url": "https://ecs.syracuse.edu/academics/graduate-programs/doctor-of-philosophy-in-biomedical-engineering"
+        }
+      ]
     }
   },
   "notes": "Deadline, GRE, funding and committee admission come from the engineering school's pages (shared by all its PhDs); the department page itself gives no admissions rules. Entry route is not stated.",

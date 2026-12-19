@@ -4,7 +4,7 @@
   "country": "Canada",
   "region": "British Columbia",
   "grad_page": "https://www.sfu.ca/gradstudies/apply/applying.html",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
       "code": "160 CAD",
@@ -13,10 +13,20 @@
       "url": "https://www.sfu.ca/gradstudies/apply/applying.html"
     },
     "fee_waiver": {
-      "code": "Not stated",
-      "value": "The Graduate Studies application pages do not mention an application-fee waiver.",
-      "quote": "",
-      "url": "https://www.sfu.ca/gradstudies/apply/applying.html"
+      "code": "None",
+      "value": "Simon Fraser University does not grant graduate application-fee waivers.",
+      "quote": "This application fee is non-refundable and charged by the university; the university does not grant application fee waivers for any reason.",
+      "url": "https://www.sfu.ca/math/graduate/prospective/admissions.html",
+      "also": [
+        {
+          "quote": "Are application fee waivers available? | No, SFU does not offer waivers of the graduate application fee.",
+          "url": "https://www.sfu.ca/communication/students/future-students/phd/FAQ.html"
+        },
+        {
+          "quote": "Can I get an application fee waiver? | Unfortunately, we do not offer application fee waivers.",
+          "url": "https://www.sfu.ca/stat-actsci/graduate/prospective-students/admissions/frequently-asked-questions.html"
+        }
+      ]
     },
     "gre_general": {
       "code": "Not stated",

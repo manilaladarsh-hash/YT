@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Department of Biological Science",
   "program_page": "https://www.bio.fsu.edu/grad/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The final PhD deadline is listed as December 1st, but the page gives no year. PhD applications are accepted for fall only.",
-      "quote": "",
-      "url": "https://www.bio.fsu.edu/grad/"
+      "code": "2026-12-01",
+      "value": "Final Fall application deadline for PhD admission is December 1 (year inferred for Fall 2027 entry; PhD applications are accepted for Fall semesters only).",
+      "quote": "Final Application Deadlines: | MS/Thesis & PhD: | December 1st | PhD and MS/Thesis applications are only accepted for Fall semesters.",
+      "url": "https://www.bio.fsu.edu/grad/",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "No subject test",

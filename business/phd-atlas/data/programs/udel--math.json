@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Mathematical Sciences",
   "program_page": "https://www.udel.edu/academics/colleges/cas/units/departments/mathematical-sciences/graduate-programs/phd-degrees/",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-15",
@@ -51,10 +51,16 @@
       "url": "https://www.udel.edu/academics/colleges/cas/units/departments/mathematical-sciences/graduate-programs/phd-degrees/"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The math pages do not say whether a supervisor must agree before admission.",
-      "quote": "",
-      "url": "https://www.udel.edu/academics/colleges/cas/units/departments/mathematical-sciences/graduate-programs/phd-degrees/"
+      "code": "Not required",
+      "value": "Dissertation advisor selected after enrollment (prior to Candidacy Examination)",
+      "quote": "Students must select a dissertation advisor before completing the Candidacy Examination.",
+      "url": "https://www.udel.edu/content/dam/udelImages/cas/documents/mathematical-sciences/26-27BlueBook_F27_chk.pdf",
+      "also": [
+        {
+          "quote": "Prior to taking the Candidacy Examination, the student must choose a Ph. D. advisor and research area.",
+          "url": "https://www.udel.edu/content/dam/udelImages/cas/documents/mathematical-sciences/26-27BlueBook_F27_chk.pdf"
+        }
+      ]
     },
     "funding": {
       "code": "Typical",

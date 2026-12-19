@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Mechanical Engineering",
   "program_page": "https://www.binghamton.edu/mechanical-engineering/graduate/index.html",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "funding": {
       "code": "Competitive",
@@ -20,22 +20,35 @@
       "url": "https://www.binghamton.edu/mechanical-engineering/graduate/index.html"
     },
     "deadline": {
-      "code": "Not stated",
-      "value": "The department page gives no deadline; the catalog table is not quoted.",
-      "quote": "",
-      "url": "https://www.binghamton.edu/mechanical-engineering/graduate/index.html"
+      "code": "2027-02-01",
+      "value": "Fall admission is rolling with a February 1 deadline for funding consideration.",
+      "quote": "Deadlines Fall Rolling / February 1 (Funding)",
+      "url": "https://www.binghamton.edu/apps/catalog/application-requirement/view/R98",
+      "inferred": "year"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The department page does not state the entry degree.",
-      "quote": "",
-      "url": "https://www.binghamton.edu/mechanical-engineering/graduate/index.html"
+      "code": "Direct from bachelor's",
+      "value": "Open to applicants with a bachelor's degree; requires at least three academic years of full-time graduate study after the baccalaureate.",
+      "quote": "The PhD program in mechanical engineering requires a minimum of three academic years of full-time graduate level study after the baccalaureate degree",
+      "url": "https://www.binghamton.edu/mechanical-engineering/graduate/phd-mechanical-engineering.html",
+      "also": [
+        {
+          "quote": "You have a Bachelor’s degree (or equivalent) from an accredited institution",
+          "url": "https://www.binghamton.edu/apps/catalog/application-requirement/view/R98"
+        }
+      ]
     },
     "gre_subject": {
       "code": "No subject test",
       "value": "No GRE Subject Test exists for this field; ETS offers Subject Tests only in Mathematics, Physics and Psychology.",
       "quote": "The GRE Subject Tests in Mathematics, Physics and Psychology measure undergraduate achievement in a particular field of study",
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
+    },
+    "gre_general": {
+      "code": "Recommended",
+      "value": "GRE General scores are strongly recommended for PhD applications and for assistantship (TA/RA) consideration.",
+      "quote": "GRE Optional for master’s. Strongly recommended for PhD applications and master’s applicants who want to be considered for graduate assistantship (TA, RA)",
+      "url": "https://www.binghamton.edu/apps/catalog/application-requirement/view/R98"
     }
   },
   "notes": "The department pages give no GRE rule or deadline; the catalog table is not quoted."

@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Geological Sciences and Geological Engineering",
   "program_page": "https://www.queensu.ca/geol/prospective-students/graduate-studies",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-03-01",
@@ -39,10 +39,16 @@
       ]
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "PhD entry requirements are not given on the pages fetched.",
-      "quote": "",
-      "url": "https://www.queensu.ca/geol/prospective-students/graduate-studies"
+      "code": "Master's usually required",
+      "value": "Admitted under Queen's SGSPA doctoral regulations: normally requires completion of a master's degree, with direct entry possible for students with unquestionably superior honours bachelor's standing (or promotion from Queen's master's).",
+      "quote": "The minimum qualification for admission to a doctoral program is one of the following: | successful completion of a master's degree. | direct entry: students with unquestionably superior standing in their honours bachelor's degree, or equivalent, may be considered for direct admission to a doctoral program.",
+      "url": "https://www.queensu.ca/academic-calendar/graduate-studies/admission-registration/",
+      "also": [
+        {
+          "quote": "All applicants are accepted under the general regulations of the School of Graduate Studies.",
+          "url": "https://www.queensu.ca/academic-calendar/graduate-studies/programs-study/geological-sciences-engineering/"
+        }
+      ]
     }
   },
   "notes": "PhD can be taken under the Science or Engineering council (Geological Sciences or Geological Engineering)."

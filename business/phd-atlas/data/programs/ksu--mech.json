@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Mechanical and Nuclear Engineering",
   "program_page": "https://www.mne.k-state.edu/academics/graduate/phd/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-02-01",
@@ -33,16 +33,28 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The pages fetched do not say whether a supervisor's agreement is needed.",
-      "quote": "",
-      "url": "https://www.mne.k-state.edu/academics/graduate/phd/"
+      "code": "Not required",
+      "value": "Under K-State Graduate School doctoral policy, admitted students confer with the program head after admission to select a major professor, and MNE doctoral students file their Program of Study with their major professor and supervisory committee by the end of their second semester.",
+      "quote": "Upon admission to a doctoral program, the student confers with the head of the academic program and selects an advisor or major professor pro tem from among the graduate faculty who are certified to direct dissertations and who are willing to assume the responsibility.",
+      "url": "https://www.k-state.edu/grad/student-success/graduate-handbook/chapter3.html",
+      "also": [
+        {
+          "quote": "All doctoral students must formulate their Program of Study (POS) in consultation with their major professor and their supervisory committee. Full-time students must file their programs before the end of their second semester of graduate study",
+          "url": "https://www.mne.k-state.edu/docs/academics/graduate/grad-student-handbook.pdf"
+        }
+      ]
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The pages fetched do not state a funding rule.",
-      "quote": "",
-      "url": "https://www.mne.k-state.edu/academics/graduate/phd/"
+      "code": "Competitive",
+      "value": "Many students hold faculty-funded GRAs (stipend and resident tuition rates, dependent on external faculty grants), and the department offers a competitive limited number of GTAs with tuition waivers.",
+      "quote": "GRA positions are dependent upon external funding acquired by individual faculty members. | A GRA receives a stipend and resident tuition rates. | The MNE department offers a few graduate teaching assistantships (GTA). | There are fewer GTA positions available than qualified applicants and selection is competitive.",
+      "url": "https://www.mne.k-state.edu/academics/graduate/handbook/graduate-assistantships/"
+    },
+    "gre_general": {
+      "code": "Recommended",
+      "value": "The GRE is not required for admission, but it is recommended (minimum suggested scores: 146 Verbal, 151 Quantitative, 3.0 Analytical Writing).",
+      "quote": "While the GRE is not required for admission it is recommended with scores of no less than 146 verbal, 151 quantitative, and 3.0 on analytical writing.",
+      "url": "https://www.mne.k-state.edu/academics/graduate/"
     }
   },
   "notes": "Nuclear engineering PhD (same department) is not a field in the Atlas list and is not saved. Department pages fetched give no admissions deadline, GRE or funding rule."

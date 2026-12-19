@@ -5,13 +5,19 @@
   "also_fields": [],
   "department": "Biomedical Science (Faculty of Medical and Health Sciences)",
   "program_page": "https://www.auckland.ac.nz/en/fmhs/study-with-us/study-options/doctoral.html",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "FMHS refers to closing dates for applications, but the official pages checked do not state the dates.",
-      "quote": "Contact your proposed supervisor(s) well in advance of the closing date for applications.",
-      "url": "https://www.auckland.ac.nz/en/fmhs/study-with-us/study-options/doctoral.html"
+      "code": "Rolling",
+      "value": "PhD applications for admission can be submitted at any time (FMHS requires confirmed supervision before applying); University of Auckland Doctoral Scholarship consideration rounds close 1 February, 1 May, 1 August, and 1 November.",
+      "quote": "For other doctoral programmes, you can submit an Application for Admission at any time.",
+      "url": "https://www.auckland.ac.nz/en/study/applications-and-admissions/how-to-apply/postgraduate-admission/doctoral-applications.html",
+      "also": [
+        {
+          "quote": "Closing date: 1 February, 1 May, 1 August, 1 November",
+          "url": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/university-of-auckland-doctoral-scholarship-43-all.html"
+        }
+      ]
     },
     "gre_subject": {
       "code": "No subject test",

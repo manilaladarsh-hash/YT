@@ -4,7 +4,7 @@
   "country": "Australia",
   "region": "Victoria",
   "grad_page": "https://study.unimelb.edu.au/how-to-apply/graduate-research/international-applications/applications",
-  "checked": "2026-10-31",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
       "code": "0 (no fee)",
@@ -25,26 +25,34 @@
       "url": "https://handbook.unimelb.edu.au/2026/courses/dr-philsci/entry-participation-requirements"
     },
     "toefl_min": {
-      "code": "Not stated",
-      "value": "Each research course sets its own English score (shown on the course page's Entry requirements tab, which was blocked).",
-      "quote": "Each graduate research course has a specific English language standard you must meet. The required scores are published on each course page.",
-      "url": "https://study.unimelb.edu.au/how-to-apply/graduate-research/international-applications/entry-requirements",
+      "code": "81",
+      "value": "TOEFL iBT minimum 81 overall (Writing 19, Speaking 19, Reading 16, Listening 16) across Science, Engineering and IT, and Medicine, Dentistry and Health Sciences PhD courses.",
+      "quote": "TOEFL: Minimum score of 81 (writing 19; speaking 19; reading 16; listening 16)",
+      "url": "https://study.unimelb.edu.au/find/courses/graduate/doctor-of-philosophy-science/entry-requirements/",
       "also": [
         {
-          "quote": "English language test score requirements for graduate study vary by faculty and course.",
-          "url": "https://study.unimelb.edu.au/how-to-apply/english-language-requirements/graduate-english-language-requirements"
+          "quote": "TOEFL: Minimum score of 81 (writing 19; speaking 19; reading 16; listening 16)",
+          "url": "https://study.unimelb.edu.au/find/courses/graduate/doctor-of-philosophy-engineering-and-it/entry-requirements/"
+        },
+        {
+          "quote": "TOEFL: Minimum score of 81 (writing 19; speaking 19; reading 16; listening 16)",
+          "url": "https://study.unimelb.edu.au/find/courses/graduate/doctor-of-philosophy-medicine-dentistry-and-health-sciences/entry-requirements/"
         }
       ]
     },
     "ielts_min": {
-      "code": "Not stated",
-      "value": "Each research course sets its own English score (shown on the course page's Entry requirements tab, which was blocked).",
-      "quote": "Each graduate research course has a specific English language standard you must meet. The required scores are published on each course page.",
-      "url": "https://study.unimelb.edu.au/how-to-apply/graduate-research/international-applications/entry-requirements",
+      "code": "6.5",
+      "value": "IELTS Academic minimum 6.5 overall with at least 6.0 in each band (Writing, Speaking, Reading, Listening) across Science, Engineering and IT, and Medicine, Dentistry and Health Sciences PhD courses.",
+      "quote": "IELTS Academic English: Minimum score of 6.5 overall (writing 6.0; speaking 6.0; reading 6.0; listening 6.0)",
+      "url": "https://study.unimelb.edu.au/find/courses/graduate/doctor-of-philosophy-science/entry-requirements/",
       "also": [
         {
-          "quote": "English language test score requirements for graduate study vary by faculty and course.",
-          "url": "https://study.unimelb.edu.au/how-to-apply/english-language-requirements/graduate-english-language-requirements"
+          "quote": "IELTS Academic English: Minimum score of 6.5 overall (writing 6.0; speaking 6.0; reading 6.0; listening 6.0)",
+          "url": "https://study.unimelb.edu.au/find/courses/graduate/doctor-of-philosophy-engineering-and-it/entry-requirements/"
+        },
+        {
+          "quote": "IELTS Academic English: Minimum score of 6.5 overall (writing 6.0; speaking 6.0; reading 6.0; listening 6.0)",
+          "url": "https://study.unimelb.edu.au/find/courses/graduate/doctor-of-philosophy-medicine-dentistry-and-health-sciences/entry-requirements/"
         }
       ]
     },
@@ -55,5 +63,5 @@
       "url": "https://study.unimelb.edu.au/how-to-apply/english-language-requirements/graduate-english-language-requirements"
     }
   },
-  "notes": "All graduate research applications go through the University's central online portal; English scores are set per course. Course-page tabs (Entry requirements, How to apply, Fees) on study.unimelb.edu.au were blocked by Cloudflare for most courses."
+  "notes": "All graduate research applications go through the University's central online portal with no application fee for graduate research courses. English language test minimums (IELTS Academic 6.5 [6.0 each band] / TOEFL iBT 81 [W19 S19 R16 L16]) are verified identically across Science, Engineering and IT, and Medicine, Dentistry and Health Sciences PhD course entry-requirements pages."
 }

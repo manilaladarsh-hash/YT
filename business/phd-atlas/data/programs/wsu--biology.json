@@ -1,48 +1,54 @@
 {
- "id": "wsu--biology",
- "university": "wsu",
- "field": "biology",
- "also_fields": [],
- "department": "School of Biological Sciences",
- "program_page": "https://gradschool.wsu.edu/degrees/doctor-of-philosophy-biology/",
- "checked": "2026-10-30",
- "notes": "Doctor of Philosophy in Biology.",
- "fields": {
-  "deadline": {
-   "code": "2027-01-10",
-   "value": "January 10 priority deadline for Fall admission.",
-   "quote": "Fall January 10",
-   "url": "https://gradschool.wsu.edu/degrees/doctor-of-philosophy-biology/"
-  },
-  "gre_general": {
-   "code": "Not required",
-   "value": "GRE is not required for Biology PhD.",
-   "quote": "GRE is NOT required",
-   "url": "https://gradschool.wsu.edu/degrees/doctor-of-philosophy-biology/"
-  },
-  "gre_subject": {
-   "code": "No subject test",
-   "value": "ETS offers no GRE Subject Test in this field.",
-   "quote": "The GRE Subject Tests in Mathematics, Physics and Psychology measure undergraduate achievement in a particular field of study and help departments evaluate applicants' readiness for graduate school.",
-   "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
-  },
-  "supervisor": {
-   "code": "Not stated",
-   "value": "Not stated on program fact sheet.",
-   "quote": "",
-   "url": "https://gradschool.wsu.edu/degrees/doctor-of-philosophy-biology/"
-  },
-  "funding": {
-   "code": "Not stated",
-   "value": "Not stated on program fact sheet.",
-   "quote": "",
-   "url": "https://gradschool.wsu.edu/degrees/doctor-of-philosophy-biology/"
-  },
-  "entry_route": {
-   "code": "Direct from bachelor's",
-   "value": "Regular admission requires an earned equivalent of a 4-year U.S. bachelor's degree with a minimum 3.0 GPA.",
-   "quote": "Have earned the equivalent of a U.S. bachelor\u2019s degree from a regionally accredited institution. Typically, students should have completed a minimum of four years of study beyond grade 12.",
-   "url": "https://gradschool.wsu.edu/international-requirements/"
+  "id": "wsu--biology",
+  "university": "wsu",
+  "field": "biology",
+  "also_fields": [],
+  "department": "School of Biological Sciences",
+  "program_page": "https://gradschool.wsu.edu/degrees/doctor-of-philosophy-biology/",
+  "checked": "2026-12-17",
+  "notes": "Doctor of Philosophy in Biology.",
+  "fields": {
+    "deadline": {
+      "code": "2027-01-10",
+      "value": "January 10 priority deadline for Fall admission.",
+      "quote": "Fall January 10",
+      "url": "https://gradschool.wsu.edu/degrees/doctor-of-philosophy-biology/"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "GRE is not required for Biology PhD.",
+      "quote": "GRE is NOT required",
+      "url": "https://gradschool.wsu.edu/degrees/doctor-of-philosophy-biology/"
+    },
+    "gre_subject": {
+      "code": "No subject test",
+      "value": "ETS offers no GRE Subject Test in this field.",
+      "quote": "The GRE Subject Tests in Mathematics, Physics and Psychology measure undergraduate achievement in a particular field of study and help departments evaluate applicants' readiness for graduate school.",
+      "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
+    },
+    "supervisor": {
+      "code": "Required",
+      "value": "The School of Biological Sciences only admits students to work directly with a specific faculty thesis advisor and does not use lab rotations.",
+      "quote": "SBS only admits students to work with a specific faculty thesis advisor (i.e., no rotations). We encourage prospective students to email potential faculty advisors to learn about their labs.",
+      "url": "https://sbs.wsu.edu/graduate-studies/apply/"
+    },
+    "funding": {
+      "code": "Guaranteed",
+      "value": "Admitted PhD students receive guaranteed TA/RA assistantship funding (50% FTE, 9-month stipend, full tuition waiver, and health benefits) for 4–5 years entering with an MS or 6 years entering without an MS.",
+      "quote": "Occasionally, a student may not complete their degree within the time frame of their guaranteed assistantship funding from the School of Biological Sciences",
+      "url": "https://sbs.wsu.edu/graduate-studies/additional-resources/graduate-student-handbook/",
+      "also": [
+        {
+          "quote": "SBS graduate students are funded by teaching or research assistantships. | Ph.D. students entering with an M.S. degree, four years of support; and Ph.D. students entering without an M.S. degree, six years of support. Assistantships are 50% time appointments for nine months, and all students on assistantships are also granted a full tuition waiver and health benefits.",
+          "url": "https://sbs.wsu.edu/graduate-studies/funding/"
+        }
+      ]
+    },
+    "entry_route": {
+      "code": "Direct from bachelor's",
+      "value": "Regular admission requires an earned equivalent of a 4-year U.S. bachelor's degree with a minimum 3.0 GPA.",
+      "quote": "Have earned the equivalent of a U.S. bachelor’s degree from a regionally accredited institution. Typically, students should have completed a minimum of four years of study beyond grade 12.",
+      "url": "https://gradschool.wsu.edu/international-requirements/"
+    }
   }
- }
 }

@@ -1,48 +1,48 @@
 {
- "id": "wsu--materials",
- "university": "wsu",
- "field": "materials",
- "also_fields": [],
- "department": "Materials Science and Engineering Program",
- "program_page": "https://gradschool.wsu.edu/degrees/doctor-of-philosophy-materials-science/",
- "checked": "2026-10-30",
- "notes": "Doctor of Philosophy in Materials Science and Engineering.",
- "fields": {
-  "deadline": {
-   "code": "2027-01-10",
-   "value": "January 10 priority deadline for Fall admission.",
-   "quote": "Fall January 10",
-   "url": "https://gradschool.wsu.edu/degrees/doctor-of-philosophy-materials-science/"
-  },
-  "gre_general": {
-   "code": "Not stated",
-   "value": "Not stated on program fact sheet.",
-   "quote": "",
-   "url": "https://gradschool.wsu.edu/degrees/doctor-of-philosophy-materials-science/"
-  },
-  "gre_subject": {
-   "code": "No subject test",
-   "value": "ETS offers no GRE Subject Test in this field.",
-   "quote": "The GRE Subject Tests in Mathematics, Physics and Psychology measure undergraduate achievement in a particular field of study and help departments evaluate applicants' readiness for graduate school.",
-   "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
-  },
-  "supervisor": {
-   "code": "Not stated",
-   "value": "Not stated on program fact sheet.",
-   "quote": "",
-   "url": "https://gradschool.wsu.edu/degrees/doctor-of-philosophy-materials-science/"
-  },
-  "funding": {
-   "code": "Not stated",
-   "value": "Not stated on program fact sheet.",
-   "quote": "",
-   "url": "https://gradschool.wsu.edu/degrees/doctor-of-philosophy-materials-science/"
-  },
-  "entry_route": {
-   "code": "Direct from bachelor's",
-   "value": "Regular admission requires an earned equivalent of a 4-year U.S. bachelor's degree with a minimum 3.0 GPA.",
-   "quote": "Have earned the equivalent of a U.S. bachelor\u2019s degree from a regionally accredited institution. Typically, students should have completed a minimum of four years of study beyond grade 12.",
-   "url": "https://gradschool.wsu.edu/international-requirements/"
+  "id": "wsu--materials",
+  "university": "wsu",
+  "field": "materials",
+  "also_fields": [],
+  "department": "Materials Science and Engineering Program",
+  "program_page": "https://gradschool.wsu.edu/degrees/doctor-of-philosophy-materials-science/",
+  "checked": "2026-12-17",
+  "notes": "Doctor of Philosophy in Materials Science and Engineering.",
+  "fields": {
+    "deadline": {
+      "code": "2027-01-10",
+      "value": "January 10 priority deadline for Fall admission.",
+      "quote": "Fall January 10",
+      "url": "https://gradschool.wsu.edu/degrees/doctor-of-philosophy-materials-science/"
+    },
+    "gre_general": {
+      "code": "Optional",
+      "value": "GRE General Test scores are optional for all School of Mechanical and Materials Engineering (MME) degrees and programs, including Materials Science and Engineering.",
+      "quote": "GRE scores (general test) – GRE scores are optional for all MME degrees and programs.",
+      "url": "https://mme.wsu.edu/graduate-program/graduate-program-admission/"
+    },
+    "gre_subject": {
+      "code": "No subject test",
+      "value": "ETS offers no GRE Subject Test in this field.",
+      "quote": "The GRE Subject Tests in Mathematics, Physics and Psychology measure undergraduate achievement in a particular field of study and help departments evaluate applicants' readiness for graduate school.",
+      "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
+    },
+    "supervisor": {
+      "code": "Not required",
+      "value": "MME assigns the Graduate Studies Committee chair as temporary advisor upon entry, and students secure a permanent advisor by mutual agreement by the end of their first semester (though contacting faculty after applying is how students obtain RAs).",
+      "quote": "Our School expects new students to have an advisor determined by the end of their first semester. In the interim, the Chair of the MME GSC (or their assignee) will act as the student’s temporary advisor. | A permanent advisor for students in our research programs is identified by agreement between the student and an individual faculty member. As mentioned above, the student must determine their permanent advisor by the end of the student’s first semester of study.",
+      "url": "https://mme.wsu.edu/documents/2024/02/graduate-student-handbook-2.pdf/"
+    },
+    "funding": {
+      "code": "Competitive",
+      "value": "All applicants are automatically considered for RA and TA assistantships (monthly stipend and tuition waiver), with priority given to PhD applicants, but competition is very high and RAs depend on individual faculty grant funding.",
+      "quote": "An assistantship provides a monthly stipend and waives the tuition (except for a small amount called the residual fee) during the period of the appointment. While all graduate applicants are automatically considered, applicants to the Ph.D. program are given priority. | Most assistantships are of the RA type, awarded by individual faculty who have grant and/or contract funding. The number of openings varies from semester to semester and depends on the availability of funding. Competition for such support is very high.",
+      "url": "https://mme.wsu.edu/graduate-program/assistantships/"
+    },
+    "entry_route": {
+      "code": "Direct from bachelor's",
+      "value": "Regular admission requires an earned equivalent of a 4-year U.S. bachelor's degree with a minimum 3.0 GPA.",
+      "quote": "Have earned the equivalent of a U.S. bachelor’s degree from a regionally accredited institution. Typically, students should have completed a minimum of four years of study beyond grade 12.",
+      "url": "https://gradschool.wsu.edu/international-requirements/"
+    }
   }
- }
 }

@@ -4,7 +4,7 @@
   "country": "United Kingdom",
   "region": "Scotland",
   "grad_page": "https://www.strath.ac.uk/studywithus/postgraduateresearch/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
       "code": "Not stated",
@@ -37,10 +37,20 @@
       "url": "https://www.strath.ac.uk/studywithus/englishlanguagerequirements/"
     },
     "english_waiver": {
-      "code": "Not stated",
-      "value": "No English-medium exemption is stated on the official pages checked.",
-      "quote": "",
-      "url": "https://www.strath.ac.uk/media/ps/cs/gmap/academicaffairs/policies/Policy_and_Code_of_Practice_for_Postgraduate_Research_Study_25-26_(MASTER).pdf"
+      "code": "No",
+      "value": "English test exemptions apply only to nationals of UKVI-recognised majority English-speaking countries or graduates with a UK-equivalent bachelor's degree completed in one of those countries (or medium of instruction from a UK institution). India is not on the UKVI list, so Indian degrees do not waive the test.",
+      "quote": "If you’re a national of an English speaking country recognised by UK Visas and Immigration (please check most up-to-date list on the Home Office website) or you have successfully completed an academic qualification (at least equivalent to a UK bachelor's degree) in any of these countries, then you do not need to present any additional evidence. If you are from a country not recognised as an English speaking country by the United Kingdom Visas and Immigration (UKVI), please check our English requirements before making your application.",
+      "url": "https://www.strath.ac.uk/courses/postgraduatetaught/tesolinterculturalcommunication/",
+      "also": [
+        {
+          "quote": "Proof of English Proficiency (for students from a non-majority English speaking country) If you are from a non-majority English speaking country, please upload evidence of your English language proficiency (ie an IELTS test).",
+          "url": "https://www.strath.ac.uk/business/postgraduate/admissionsfaqs/"
+        },
+        {
+          "quote": "English Language Qualifications: IELTS, TOEFL, or medium of instruction from a UK institution",
+          "url": "https://www.strath.ac.uk/engineering/chemicalprocessengineering/researchphds/phdfaqs/"
+        }
+      ]
     }
   },
   "notes": "Application fee and fee waiver are not stated on the postgraduate research pages checked. The international entry page says research degrees normally need a Masters, while several department pages ask only for an honours degree, so check with the department. The Faculty of Engineering research page gives no English or fee rule."

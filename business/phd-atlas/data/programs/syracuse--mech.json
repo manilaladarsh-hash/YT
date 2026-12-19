@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Mechanical and Aerospace Engineering",
   "program_page": "https://ecs.syracuse.edu/academics/graduate-programs/doctor-of-philosophy-in-mechanical-and-aerospace-engineering",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-15",
@@ -39,10 +39,16 @@
       "url": "https://ecs.syracuse.edu/admissions/graduate/application-requirements"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "",
-      "quote": "",
-      "url": "https://ecs.syracuse.edu/admissions/graduate/application-requirements"
+      "code": "Either",
+      "value": "Students may enter with a B.S. or an M.S. degree (up to 30 credits transferred with an M.S.), though individual faculty advisers may require prior completion of an M.S. degree and/or thesis.",
+      "quote": "A student entering the Ph.D. program with a master’s degree or an equivalent degree may apply up to 30 credits toward the required coursework | Students who enter the MAE graduate program with a B.S. degree must take the written component",
+      "url": "https://coursecatalog.syracuse.edu/graduate/engineering-computer-science/mechanical-aerospace-engineering-phd/",
+      "also": [
+        {
+          "quote": "Prior completion of a M.S. degree and/or an M.S. thesis may be required by individual faculty advisers.",
+          "url": "https://coursecatalog.syracuse.edu/graduate/engineering-computer-science/mechanical-aerospace-engineering-phd/"
+        }
+      ]
     }
   },
   "notes": "Deadline, GRE, funding and committee admission come from the engineering school's pages (shared by all its PhDs); the department page itself gives no admissions rules. Entry route is not stated.",

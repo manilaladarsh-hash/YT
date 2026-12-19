@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Environmental Sciences and Society (ESS) PhD",
   "program_page": "https://envs.emory.edu/graduate/phd/application-information.html",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -21,16 +21,16 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "toefl_min": {
-      "code": "Not stated",
-      "value": "TOEFL or IELTS is required unless the language of instruction was English; no minimum score is given.",
-      "quote": "",
-      "url": "https://envs.emory.edu/graduate/phd/application-information.html"
+      "code": "100",
+      "value": "The program typically requires a TOEFL iBT score of 100, though scores are not used as strict cutoffs.",
+      "quote": "The program typically requires a score of 100 on the internet-based TOEFL (iBT or iBT Home Edition), a rating of C1 on the TOEFL ITP, and an overall band score of 7.5 on the IELTS is expected, though these scores are not used as cutoffs.",
+      "url": "https://envs.emory.edu/graduate/phd/FAQs.html"
     },
     "ielts_min": {
-      "code": "Not stated",
-      "value": "IELTS is accepted in the same way as TOEFL; no minimum score is given.",
-      "quote": "",
-      "url": "https://envs.emory.edu/graduate/phd/application-information.html"
+      "code": "7.5",
+      "value": "An overall IELTS band score of 7.5 is expected, though scores are not used as strict cutoffs.",
+      "quote": "The program typically requires a score of 100 on the internet-based TOEFL (iBT or iBT Home Edition), a rating of C1 on the TOEFL ITP, and an overall band score of 7.5 on the IELTS is expected, though these scores are not used as cutoffs.",
+      "url": "https://envs.emory.edu/graduate/phd/FAQs.html"
     },
     "english_waiver": {
       "code": "Yes",
@@ -39,10 +39,10 @@
       "url": "https://envs.emory.edu/graduate/phd/application-information.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Applicants must show alignment with at least three faculty, but the page does not say contact or agreement is needed before admission.",
-      "quote": "",
-      "url": "https://envs.emory.edu/graduate/phd/application-information.html"
+      "code": "Recommended",
+      "value": "Applicants are encouraged to contact faculty directly whose research matches their interests and may indicate up to three faculty on the application.",
+      "quote": "Applicants are encouraged to explore our faculty and contact faculty directly who may be a research match. When communicating with prospective faculty mentors, please include relevant research and a copy of your CV. Students may indicate interest in up to three faculty members on the application.",
+      "url": "https://envs.emory.edu/graduate/phd/FAQs.html"
     },
     "funding": {
       "code": "Typical",
@@ -51,10 +51,16 @@
       "url": "https://gs.emory.edu/admissions/faq.html"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The ESS pages do not say whether a bachelor's alone is enough; no MS-only programme is offered.",
-      "quote": "",
-      "url": "https://envs.emory.edu/graduate/phd/application-information.html"
+      "code": "Direct from bachelor's",
+      "value": "A master's degree is not required; all applicants must hold a bachelor's degree prior to matriculation.",
+      "quote": "No, but all applicants must have a bachelor's degree in hand prior to matriculation.",
+      "url": "https://envs.emory.edu/graduate/phd/FAQs.html"
+    },
+    "gre_general": {
+      "code": "Not considered",
+      "value": "GRE scores are not considered in the admissions process and will not be reviewed.",
+      "quote": "We do not consider GRE scores in the admissions process. Please do not submit, they will not be reviewed.",
+      "url": "https://envs.emory.edu/graduate/phd/FAQs.html"
     }
   },
   "notes": "Environmental Sciences and Society PhD (Laney). Funding comes from the Graduate School FAQ, since the ESS pages do not state funding. Rollins Environmental Health Sciences PhD is not saved (not fetched)."

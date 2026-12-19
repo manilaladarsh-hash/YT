@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Materials Science & Engineering, FAMU-FSU College of Engineering",
   "program_page": "https://eng.famu.fsu.edu/mse/graduate/admission-requirements",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "Assistantship applicants are asked to apply for Fall by 15 December, but the page gives no year.",
-      "quote": "Students seeking assistantships and other financial aid should apply for Fall semester admissions no later than 15th of December",
-      "url": "https://eng.famu.fsu.edu/mse/graduate/admission-requirements"
+      "code": "2026-12-15",
+      "value": "Priority Fall deadline for assistantships and financial aid is December 15 (year inferred for Fall 2027); final Fall deadline is May 1.",
+      "quote": "Note: Students seeking assistantships and other financial aid should apply for Fall semester admissions no later than 15th of December.",
+      "url": "https://eng.famu.fsu.edu/mse/graduate/admission-requirements",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -26,10 +27,16 @@
       "url": "https://eng.famu.fsu.edu/mse/graduate/admission-requirements"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The admissions page gives no funding terms.",
-      "quote": "",
-      "url": "https://eng.famu.fsu.edu/mse/graduate/admission-requirements"
+      "code": "Competitive",
+      "value": "FAMU-FSU College of Engineering PhD programs offer competitive funding packages that may include research/teaching assistantships, tuition waivers, health care coverage, and monthly living stipends.",
+      "quote": "The FAMU-FSU College of Engineering Ph.D. programs offer competitive funding packages for newly admitted students.",
+      "url": "https://eng.famu.fsu.edu/mse/graduate/admission-requirements",
+      "also": [
+        {
+          "quote": "These may include research assistantships and/or teaching assistantships, tuition waivers, student health care coverage and/or monthly living stipends.",
+          "url": "https://eng.famu.fsu.edu/prospective/graduate/funding"
+        }
+      ]
     },
     "entry_route": {
       "code": "Either",

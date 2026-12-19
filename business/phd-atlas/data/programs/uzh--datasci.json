@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Graduate School for Data Science (PhD Program in Data Science)",
   "program_page": "https://dm3l.uzh.ch/en/studies/phdds",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "Per position",
@@ -38,10 +38,20 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Not stated on the pages checked",
-      "quote": "",
-      "url": "https://dm3l.uzh.ch/en/studies/phdds"
+      "code": "Competitive",
+      "value": "PhD funding is tied to an employment position as a doctoral student or teaching/research assistant (at UZH/SNSF PhD salary scales, CHF 50,504–53,725/year) or competitive fellowships such as the UZH Forschungskredit Candoc program.",
+      "quote": "Additionally, depending on the doctoral studies: The prospective doctoral student is employed as a doctoral student, or teaching and research assistant.",
+      "url": "https://www.uzh.ch/en/studies/application/doctoralstudies.html",
+      "also": [
+        {
+          "quote": "If you are interested in scholarships, please have a look on the UZH websites, which lists numerous funding possibilities. A good start point could be the Candoc program of the UZH Forschungskredit.",
+          "url": "https://www.ifi.uzh.ch/en/studies/phd/phd-while-studying.html"
+        },
+        {
+          "quote": "The UZH salary for PhD students is CHF 50’504 in the first year, CHF 52’115 in the second year, and CHF 53’725 in the third | and fourth years.",
+          "url": "https://www.research.uzh.ch/dam/jcr:c7f1dfd6-67e4-4096-bb31-8aebfa95d70f/UZH_Factsheet_SNSF%20StG%202026.pdf"
+        }
+      ]
     }
   },
   "notes": ""

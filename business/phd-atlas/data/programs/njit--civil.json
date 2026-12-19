@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "John A. Reif, Jr. Department of Civil and Environmental Engineering, Newark College of Engineering",
   "program_page": "https://civil.njit.edu/phd-civil-engineering",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The department page gives no application deadline.",
-      "quote": "",
-      "url": "https://civil.njit.edu/phd-civil-engineering"
+      "code": "2026-12-15",
+      "value": "Fall PhD application deadline for priority department funding consideration is December 15 (year inferred for Fall 2027; Spring entry is October 15).",
+      "quote": "Complete your application by December 15 for Fall entry or October 15 for Spring entry. | To receive priority consideration for department funding, complete your application before the deadline.",
+      "url": "https://www.njit.edu/graduate-international-admissions",
+      "inferred": "year"
     },
     "gre_general": {
       "code": "Optional",
@@ -32,10 +33,10 @@
       "url": "https://civil.njit.edu/phd-civil-engineering"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The page does not state how many admitted students are funded.",
-      "quote": "",
-      "url": "https://civil.njit.edu/phd-civil-engineering"
+      "code": "Typical",
+      "value": "NJIT PhD students typically receive a departmental funding package covering tuition, fees, health insurance, and a stipend; all admitted PhD students are automatically considered for funding.",
+      "quote": "Ph.D. students typically receive a funding package from their academic department. NJIT funding awards cover tuition, fees and health insurance, plus a stipend. We consider every admitted Ph.D. student for funding automatically.",
+      "url": "https://www.njit.edu/graduate-international-admissions"
     },
     "entry_route": {
       "code": "Master's usually required",

@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Electrical and Computer Engineering",
   "program_page": "https://ece.engr.uky.edu/students-2/graduate/phd-ee",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The department deadlines are not on the pages checked.",
-      "quote": "",
-      "url": "https://ece.engr.uky.edu/students-2/graduate/phd-ee"
+      "code": "2027-02-01",
+      "value": "Fall deadline is February 1 for international applicants and for all applicants seeking fellowships or assistantships (July 1 for domestic admission).",
+      "quote": "Fall semester: • February 1 for international applicants • July 1 for domestic applicants • February 1 for all applicants interested in fellowships and assistantships",
+      "url": "https://ece.engr.uky.edu/sites/default/files/Graduate-Student-Handbook-8-18-2021-FinalDraft2.pdf",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -20,22 +21,22 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The page does not state a faculty agreement before admission.",
-      "quote": "",
-      "url": "https://ece.engr.uky.edu/students-2/graduate/phd-ee"
+      "code": "Not required",
+      "value": "No faculty supervisor agreement is required before admission; the Director of Graduate Studies serves as the initial advisor and doctoral students choose a major professor by the end of their first semester.",
+      "quote": "The ECE Director of Graduate Studies serves as a student's initial academic advisor upon admission into the ECE graduate program. All full-time graduate students must choose a regular academic advisor by the end of their first semester | Doctoral students should choose a major professor during the first semester of their doctoral studies.",
+      "url": "https://ece.engr.uky.edu/sites/default/files/Graduate-Student-Handbook-8-18-2021-FinalDraft2.pdf"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The page says research and teaching assistantships can be requested on the application; it does not say all admitted students are funded.",
-      "quote": "",
-      "url": "https://ece.engr.uky.edu/students-2/graduate/phd-ee"
+      "code": "Competitive",
+      "value": "Competitive funding is available through faculty-awarded research assistantships, department-awarded teaching assistantships (automatic consideration), and competitive fellowships.",
+      "quote": "Financial support for graduate students includes opportunities for Research Assistantships, Teaching Assistantships, and Fellowships: | RA positions are typically awarded by an individual professor to support funded research projects. | TA positions are evaluated and awarded by the department, and new applicants are considered automatically so no application is needed. | Fellowships are competitive awards made directly to top students.",
+      "url": "https://ece.engr.uky.edu/students-2/graduate/student-financial-aid"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The page does not state whether a master's degree is needed.",
-      "quote": "",
-      "url": "https://ece.engr.uky.edu/students-2/graduate/phd-ee"
+      "code": "Either",
+      "value": "Accepts applicants with a bachelor's degree or higher; students entering with a U.S. MS degree have required UK graduate coursework reduced from 36 to 18 credit hours.",
+      "quote": "The followings are required for admission to the Electrical and Computer Engineering Graduate Programs: 1. A bachelor’s degree or higher from an accredited institution. | Earn 36 graduate credit hours taken at the University of Kentucky while in graduate standing. For students with an MS degree earned at an accredited university in the U.S., the required graduate credit hours are reduced to 18 units.",
+      "url": "https://ece.engr.uky.edu/sites/default/files/Graduate-Student-Handbook-8-18-2021-FinalDraft2.pdf"
     },
     "gre_general": {
       "code": "Required",

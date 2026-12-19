@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Bioinformatics (interuniversity; School of Mathematics and Statistics, FME)",
   "program_page": "https://doctorat.upc.edu/en/programmes/bioinformatics",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "Rolling",
@@ -44,9 +44,21 @@
       "url": "https://www.ets.org/gre/test-takers/subject-tests/scores.html"
     },
     "english_waiver": {
-      "code": "Not stated",
-      "value": "English at B2 is required; without a certificate the local coordinator tests it in an interview. No rule for Indian or English-medium degrees is stated.",
-      "quote": "",
+      "code": "Yes",
+      "value": "No formal English language certificate (TOEFL/IELTS) is mandatory; applicants without certification are assessed by the local coordinator in an interview.",
+      "quote": "demonstrating an English proficiency level equivalent to B2. In the absence of formal English language certification, proficiency will be assessed by the local Coordinator (at the university where the student enrolls) during an interview.",
+      "url": "https://doctorat.upc.edu/en/programmes/bioinformatics"
+    },
+    "toefl_min": {
+      "code": "Not required",
+      "value": "B2 English proficiency is required, but a formal TOEFL certificate is not mandatory: without one, the local coordinator assesses English in an interview.",
+      "quote": "demonstrating an English proficiency level equivalent to B2. In the absence of formal English language certification, proficiency will be assessed by the local Coordinator (at the university where the student enrolls) during an interview.",
+      "url": "https://doctorat.upc.edu/en/programmes/bioinformatics"
+    },
+    "ielts_min": {
+      "code": "Not required",
+      "value": "B2 English proficiency is required, but a formal IELTS certificate is not mandatory: without one, the local coordinator assesses English in an interview.",
+      "quote": "demonstrating an English proficiency level equivalent to B2. In the absence of formal English language certification, proficiency will be assessed by the local Coordinator (at the university where the student enrolls) during an interview.",
       "url": "https://doctorat.upc.edu/en/programmes/bioinformatics"
     }
   },

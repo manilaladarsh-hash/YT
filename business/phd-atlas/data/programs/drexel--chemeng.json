@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Chemical Engineering (College of Engineering)",
   "program_page": "https://drexel.edu/engineering/academics/graduate-programs/doctoral/chemical-engineering/",
-  "checked": "2026-10-29",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The engineering PhD deadlines are in split table cells, so none is quoted.",
-      "quote": "",
-      "url": "https://drexel.edu/engineering/admissions/graduate/admission-guidelines/"
+      "code": "2027-01-07",
+      "value": "The deadline to apply for a funded PhD in Chemical Engineering is January 7; the final Fall international admission deadline is June 1.",
+      "quote": "PhD Application Deadlines (International) ... Chemical Engineering June 1 *January 7 ... *Deadline for applying for a funded doctoral degree.",
+      "url": "https://drexel.edu/engineering/admissions/graduate/admission-guidelines/",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -26,10 +27,10 @@
       "url": "https://drexel.edu/engineering/academics/graduate-programs/doctoral/chemical-engineering/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The chemical engineering page does not describe PhD funding.",
-      "quote": "",
-      "url": "https://drexel.edu/engineering/academics/graduate-programs/doctoral/chemical-engineering/"
+      "code": "Competitive",
+      "value": "Doctoral students in the College of Engineering are reviewed by research faculty after admission for competitive assistantships and fellowships (stipends and tuition support) matching faculty research needs.",
+      "quote": "Accepted graduate students at the doctoral level are reviewed by research faculty for full and partial funding opportunities. Decisions regarding assistantships and fellowships are made after admission is granted. Some offers of financial assistance, including stipends and tuition support, are made to those students whose background and achievements are compatible with the faculty's research needs.",
+      "url": "https://drexel.edu/engineering/admissions/graduate/doctoral/"
     },
     "entry_route": {
       "code": "Either",

@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Mike Wiegers Department of Electrical and Computer Engineering",
   "program_page": "https://ece.k-state.edu/academics/graduate/admission/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-02-01",
@@ -21,22 +21,34 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The pages fetched do not say whether a supervisor's agreement is needed.",
-      "quote": "",
-      "url": "https://ece.k-state.edu/academics/graduate/admission/"
+      "code": "Not required",
+      "value": "ECE PhD students choose a major advisor (or co-major advisors) and form a graduate committee before the end of their second semester of graduate study.",
+      "quote": "Before the end of the second semester of graduate study, ECE students should choose a major advisor (or two co-major advisors), and then in consultation with the the advisor(s), select a graduate committee and develop a tentative plan of study for a graduate program in the ECE department.",
+      "url": "https://ece.k-state.edu/academics/graduate/phd-program/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The pages fetched do not state a funding rule.",
-      "quote": "",
-      "url": "https://ece.k-state.edu/academics/graduate/admission/"
+      "code": "Competitive",
+      "value": "Research and teaching assistantships are awarded on a competitive basis; all applications are evaluated for eligibility, and 0.5 FTE assistants pay in-state fees.",
+      "quote": "Research and teaching assistantships are available on a competitive basis. All applications are evaluated to determine if they are eligible for these positions.",
+      "url": "https://ece.k-state.edu/academics/graduate/"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The pages fetched do not say whether a bachelor's or master's is required.",
-      "quote": "",
-      "url": "https://ece.k-state.edu/academics/graduate/admission/"
+      "code": "Either",
+      "value": "Applicants may enter directly with a bachelor's degree (90 credit hours required) or with a master's degree (60 credit hours beyond the master's).",
+      "quote": "(PhD Students with Master's Degree) | 60 graduate credit hours of work are required | (Direct PhD Students) | total of 90 graduate credit hours of work are required",
+      "url": "https://ece.k-state.edu/academics/graduate/phd-program/",
+      "also": [
+        {
+          "quote": "Graduation from an accredited institution with a baccalaureate degree in electrical engineering, computer engineering or closely related field.",
+          "url": "https://ece.k-state.edu/academics/graduate/"
+        }
+      ]
+    },
+    "gre_general": {
+      "code": "Optional",
+      "value": "The GRE is not required for ECE graduate admission, though applicants who have taken it are encouraged to submit scores.",
+      "quote": "The GRE is not required for admission to our graduate programs. Applicants who have completed the GRE are still encouraged to provide their scores during the application process.",
+      "url": "https://ece.k-state.edu/academics/graduate/admission/application-faq/"
     }
   },
   "notes": "ECE's admissions page gives only an application timing window (November to December for fall), not a deadline. Deadline is the Graduate School's international fall date. No ECE funding or supervisor rules on the pages fetched."

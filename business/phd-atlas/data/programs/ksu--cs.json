@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Computer Science",
   "program_page": "https://www.cs.ksu.edu/academics/graduate/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-08",
@@ -45,10 +45,16 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The pages fetched do not state a funding rule.",
-      "quote": "",
-      "url": "https://www.cs.ksu.edu/academics/graduate/"
+      "code": "Competitive",
+      "value": "Graduate teaching and research assistantships are available, with some GTA positions promised at admission while other admitted students apply separately each semester for competitive GTA assignments.",
+      "quote": "Students must be admitted before applying for a GTA position. All GTA promises made during the admission process will be honored, but these students must still apply. | Students without a guaranteed GTA position will be notified two weeks prior to the start of classes as to whether they will or will not receive a GTA assignment for the upcoming semester.",
+      "url": "https://www.cs.ksu.edu/about/employment/gra-gta/",
+      "also": [
+        {
+          "quote": "Departments in the college generally provide financial support through assistantships for graduate students. These include graduate research assistantships, graduate teaching assistantships and fellowships.",
+          "url": "https://engg.k-state.edu/academics/graduate/opportunities/"
+        }
+      ]
     }
   },
   "notes": "The CS handbook (July 2025) is the department's PhD rule. GRE applies to all PhD applicants per handbook 2.2."

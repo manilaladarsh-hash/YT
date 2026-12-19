@@ -4,19 +4,31 @@
   "country": "Sweden",
   "region": "Västra Götaland (Gothenburg)",
   "grad_page": "https://www.chalmers.se/en/research/doctoral-studies/graduate-schools/",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
-      "code": "Not stated",
-      "value": "The doctoral pages say programmes carry no fees but do not mention an application fee.",
-      "quote": "",
-      "url": "https://www.chalmers.se/en/research/doctoral-studies/about-doctoral-studies/"
+      "code": "0 (no fee)",
+      "value": "No application or tuition fee: Chalmers states that doctoral programmes incur no fees, and Swedish application and tuition fees apply only to studies below doctoral level.",
+      "quote": "Doctoral students are employed with a monthly salary, and doctoral programmes incur no fees.",
+      "url": "https://www.chalmers.se/en/research/doctoral-studies/about-doctoral-studies/",
+      "also": [
+        {
+          "quote": "(at a level below doctoral studies), you must pay an application fee and tuition fees.",
+          "url": "https://www.chalmers.se/en/current/news/new-migration-rules-important-for-you-with-a-residence-permit-for-studies/"
+        }
+      ]
     },
     "fee_waiver": {
-      "code": "Not stated",
-      "value": "Not stated on the pages checked.",
-      "quote": "",
-      "url": "https://www.chalmers.se/en/research/doctoral-studies/about-doctoral-studies/"
+      "code": "No fee",
+      "value": "No fee to waive: Chalmers doctoral programmes incur no application or tuition fees.",
+      "quote": "Doctoral students are employed with a monthly salary, and doctoral programmes incur no fees.",
+      "url": "https://www.chalmers.se/en/research/doctoral-studies/about-doctoral-studies/",
+      "also": [
+        {
+          "quote": "(at a level below doctoral studies), you must pay an application fee and tuition fees.",
+          "url": "https://www.chalmers.se/en/current/news/new-migration-rules-important-for-you-with-a-residence-permit-for-studies/"
+        }
+      ]
     },
     "gre_general": {
       "code": "Not stated",
@@ -61,5 +73,5 @@
       ]
     }
   },
-  "notes": "Application fee is not stated on the doctoral pages; the physics record's no-fee reading rests on a sentence about programme fees. Doctoral positions are advertised as jobs, each with its own deadline."
+  "notes": "Doctoral positions are openly advertised as salaried jobs, each with its own deadline, and the Vice Head of Department appoints supervisors upon admission. Doctoral programmes incur no application or tuition fees."
 }

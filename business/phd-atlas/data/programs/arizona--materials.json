@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Materials Science and Engineering",
   "program_page": "https://mse.engineering.arizona.edu/grad-programs/admissions",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "gre_general": {
       "code": "Required",
@@ -26,10 +26,11 @@
       "url": "https://mse.engineering.arizona.edu/grad-programs/degrees"
     },
     "deadline": {
-      "code": "Not stated",
-      "value": "Not stated on the pages checked.",
-      "quote": "",
-      "url": "https://mse.engineering.arizona.edu/grad-programs/admissions"
+      "code": "2027-01-15",
+      "value": "Fall application deadline January 15 (Spring June 1).",
+      "quote": "Application Deadlines | Fall: Jan. 15",
+      "url": "https://mse.engineering.arizona.edu/grad-programs/admissions",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -38,10 +39,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated on the pages checked.",
-      "quote": "",
-      "url": "https://mse.engineering.arizona.edu/grad-programs/admissions"
+      "code": "Not required",
+      "value": "No advisor is required before admission; new graduate students select a research project and faculty advisor within the first weeks after arriving at Arizona.",
+      "quote": "Selection of a research project and faculty advisor should be completed within the first weeks upon arriving to the University of Arizona.",
+      "url": "https://mse.engineering.arizona.edu/sites/default/files/2025-05/MSE-Graduate-Handbook-2025-Final.pdf"
     }
   },
   "notes": "Deadline not on the department page; it links to the Graduate College guide."

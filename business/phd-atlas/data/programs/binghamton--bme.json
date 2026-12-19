@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Biomedical Engineering",
   "program_page": "https://www.binghamton.edu/biomedical-engineering/graduate/index.html",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "gre_general": {
       "code": "Recommended",
@@ -20,16 +20,29 @@
       "url": "https://www.binghamton.edu/biomedical-engineering/graduate/index.html"
     },
     "deadline": {
-      "code": "Not stated",
-      "value": "The department page gives no deadline; the catalog table is not quoted.",
-      "quote": "",
-      "url": "https://www.binghamton.edu/biomedical-engineering/graduate/index.html"
+      "code": "2027-01-15",
+      "value": "Fall admission is rolling with a recommended priority deadline of January 15 for funding consideration (April 1 for regular admission).",
+      "quote": "Recommended submission dates for fall semester admission: Apply before January 15 for funding consideration or by April 1 for regular admission.",
+      "url": "https://catalog.binghamton.edu/preview_program.php?catoid=5&poid=1177&returnto=199",
+      "inferred": "year",
+      "also": [
+        {
+          "quote": "Deadlines Fall Rolling / January 15 (Recommended)",
+          "url": "https://www.binghamton.edu/apps/catalog/application-requirement/view/R91"
+        }
+      ]
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The department page does not state the entry degree.",
-      "quote": "",
-      "url": "https://www.binghamton.edu/biomedical-engineering/graduate/index.html"
+      "code": "Either",
+      "value": "Accepts applicants with either a bachelor's degree (60 graduate credits) or a master's degree (24 graduate credits).",
+      "quote": "PhD students beginning with a master’s degree must earn 24 credits of graduate study. PhD students beginning with a BS or BA degree must earn 60 credits of graduate study.",
+      "url": "https://www.binghamton.edu/biomedical-engineering/graduate/phd-biomedical-engineering.html",
+      "also": [
+        {
+          "quote": "The Biomedical Engineering PhD program accepts students at both the BS and MS levels.",
+          "url": "https://catalog.binghamton.edu/preview_program.php?catoid=5&poid=1177&returnto=199"
+        }
+      ]
     },
     "gre_subject": {
       "code": "No subject test",
@@ -38,10 +51,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The department page does not say whether a supervisor must agree before admission.",
-      "quote": "",
-      "url": "https://www.binghamton.edu/biomedical-engineering/graduate/index.html"
+      "code": "Not required",
+      "value": "No supervisor agreement is required before admission; doctoral students select a primary research advisor and guidance committee during their first year of study.",
+      "quote": "In their first year of study, doctoral students must select a primary research advisor and guidance committee and develop a learning contract.",
+      "url": "https://www.binghamton.edu/biomedical-engineering/graduate/phd-biomedical-engineering.html"
     }
   },
   "notes": "No deadline or entry-route statement on the department page; the catalog table is not quoted."

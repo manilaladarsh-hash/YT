@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Department of Biology (College of Arts & Sciences)",
   "program_page": "https://drexel.edu/academics/grad-professional-programs/coas/biological-sciences",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The PhD date (Dec. 1) appears only in a split table cell, so it is not quoted.",
-      "quote": "",
-      "url": "https://drexel.edu/academics/grad-professional-programs/coas/biological-sciences"
+      "code": "2026-12-01",
+      "value": "Fall admission deadline for both domestic and international PhD applicants is December 1.",
+      "quote": "Program Deadlines ... Fall (Domestic/International) - December 1",
+      "url": "https://drexel.edu/coas/academics/graduate-programs/biological-sciences/doctorate/",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -26,10 +27,10 @@
       "url": "https://drexel.edu/academics/grad-professional-programs/coas/biological-sciences"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The biology page does not describe PhD funding.",
-      "quote": "",
-      "url": "https://drexel.edu/academics/grad-professional-programs/coas/biological-sciences"
+      "code": "Typical",
+      "value": "PhD students are typically supported for their first two years on a teaching fellowship and then transition to a research fellowship depending on lab funding.",
+      "quote": "Typically, PhD students are supported for their first two years on a teaching fellowship",
+      "url": "https://drexel.edu/~/media/Files/coas2/academics/graduate-programs-factsheets/drexel-biological-sciences-grad-factsheet.ashx?la=en"
     },
     "entry_route": {
       "code": "Either",

@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Molecular Biology",
   "program_page": "https://molbio.princeton.edu/graduate/admission",
-  "checked": "2026-10-29",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -38,10 +38,10 @@
       "url": "https://molbio.princeton.edu/graduate/admission"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The pages do not state whether applicants come straight from a bachelor's degree.",
-      "quote": "",
-      "url": "https://molbio.princeton.edu/graduate/admission"
+      "code": "Direct from bachelor's",
+      "value": "Direct PhD entry; an incidental M.A. is awarded en route after completing formal courses and three laboratory rotations required for Ph.D. students.",
+      "quote": "A Master of Arts (M.A.) degree may be awarded to students who complete the formal courses and three laboratory rotations required for Ph.D. students",
+      "url": "https://molbio.princeton.edu/graduate/requirements"
     }
   },
   "notes": "Blocked: gradschool fields-of-study/molecular-biology (403). Other Princeton life-science PhDs (EEB, QCB, Biophysics) are not saved as separate records because one record is kept per field; see the final reply.",

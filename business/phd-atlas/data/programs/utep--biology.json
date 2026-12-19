@@ -5,13 +5,20 @@
   "also_fields": [],
   "department": "Department of Biological Sciences",
   "program_page": "https://www.utep.edu/science/biology/academic-programs/graduate/doctoral-program.html",
-  "checked": "2026-10-27",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The department pages list only the December 2024 and February 2025 deadlines, which are out of date.",
-      "quote": "Application Deadline: February 1, 2025",
-      "url": "https://www.utep.edu/science/biology/academic-programs/graduate/doctoral-program.html"
+      "code": "2026-12-01",
+      "value": "Fall priority deadline is December 1 and hard deadline is February 1 (year inferred for Fall 2027 on Biosciences/EEB table; the EEB page confirms February 1, 2027 for Fall 2027).",
+      "quote": "Biosciences/PhD | Priority: Dec 1 (H) Feb 1 | Ecology & Evolutionary Biology/PHD | Fall: Priority: Dec 1",
+      "url": "https://www.utep.edu/graduate/future-students/degrees-and-programs.html",
+      "inferred": "year",
+      "also": [
+        {
+          "quote": "Applications for Fall 2027 admittance are due February 1, 2027.",
+          "url": "https://www.utep.edu/science/eeb/Academic%20Programs/phd.html"
+        }
+      ]
     },
     "gre_subject": {
       "code": "No subject test",
@@ -20,21 +27,21 @@
       "url": "https://www.ets.org/gre/test-takers/subject-tests/scores.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The department page does not say a supervisor must agree before admission.",
-      "quote": "",
-      "url": "https://www.utep.edu/science/biology/academic-programs/graduate/doctoral-program.html"
+      "code": "Recommended",
+      "value": "The Ecology and Evolutionary Biology PhD track recommends contacting potential advisors via email before applying, noting applications often have better chances when a prospective advisor is specifically interested.",
+      "quote": "We recommend to inquire about graduate opportunities with potential advisors via email. | Applications often have better chances of success if a prospective advisor has corresponded with you and is specifically interested in your application.",
+      "url": "https://www.utep.edu/science/eeb/Academic%20Programs/phd.html"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The page says financial support is available, but gives no funding rule.",
-      "quote": "Financial support is available for qualified applicants through fellowships, research assistantships, and teaching assistantships",
+      "code": "Competitive",
+      "value": "Financial support is available to qualified applicants via fellowships, research assistantships, and teaching assistantships, plus UTEP Doctoral Tuition Remission for eligible 20 hr/wk assistants.",
+      "quote": "Financial support is available for qualified applicants through fellowships, research assistantships, and teaching assistantships.",
       "url": "https://www.utep.edu/science/biology/academic-programs/graduate/doctoral-program.html"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The department page does not state a bachelor's or master's entry rule.",
-      "quote": "",
+      "code": "Direct from bachelor's",
+      "value": "Admission requires a bachelor's degree from an accredited U.S. institution or proof of equivalent foreign education.",
+      "quote": "Bachelor’s degree from an accredited institution in the United States or proof of equivalent education in a foreign institution",
       "url": "https://www.utep.edu/science/biology/academic-programs/graduate/doctoral-program.html"
     },
     "gre_general": {

@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Materials Science and Engineering (tri-campus Materials Science PhD)",
   "program_page": "https://catalog.uab.edu/graduate/schoolofengineering/materialsscienceandengineering/phd/",
-  "checked": "2026-10-29",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "Not stated",
@@ -20,10 +20,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "gre_general": {
-      "code": "Not stated",
-      "value": "The page does not mention a GRE requirement.",
-      "quote": "",
-      "url": "https://catalog.uab.edu/graduate/schoolofengineering/materialsscienceandengineering/phd/"
+      "code": "Not required",
+      "value": "No GRE is required for admission to UAB School of Engineering graduate programs.",
+      "quote": "The School of Engineering graduate programs immerse students in a collaborative setting with diverse research topics ranging from medicine to manufacturing. | no GRE is required for admission.",
+      "url": "https://www.uab.edu/engineering/home/graduate"
     },
     "supervisor": {
       "code": "Not stated",
@@ -42,6 +42,12 @@
       "value": "Bachelor's holders in materials or a similar engineering field are admitted; students with a BS also earn a Plan II master's during the PhD, which is not required for admission.",
       "quote": "A baccalaureate degree in materials, metallurgical, or ceramics engineering or in a similarly named engineering program.",
       "url": "https://catalog.uab.edu/graduate/schoolofengineering/materialsscienceandengineering/phd/"
+    },
+    "fee_waiver": {
+      "code": "Domestic only",
+      "value": "UAB School of Engineering waives the fee for domestic applicants completing applications before the priority deadline and notes some domestic applicants may qualify for a fee waiver; international applicants pay the Graduate School fee.",
+      "quote": "Domestic Applicants*: Free before priority application deadline; $50 after | Some domestic applicants may qualify for a fee waiver.",
+      "url": "https://www.uab.edu/engineering/home/?view=article&id=617:application-checklist&catid=76"
     }
   },
   "notes": "This is the tri-campus Materials Science PhD (UAB, UA and UAH). The Materials Engineering PhD offered by the department is separate and its admission rules were not on the fetched pages.",

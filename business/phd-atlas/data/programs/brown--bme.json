@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Institute for Biology, Engineering, and Medicine",
   "program_page": "https://graduateprograms.brown.edu/graduate-program/biomedical-engineering-phd",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -26,10 +26,20 @@
       "url": "https://graduateprograms.brown.edu/graduate-program/biomedical-engineering-phd"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated on the pages checked",
-      "quote": "",
-      "url": "https://graduateprograms.brown.edu/graduate-program/biomedical-engineering-phd"
+      "code": "Recommended",
+      "value": "Direct-match program where contacting faculty prior to application is encouraged; students without a prior match may rotate and choose an advisor in semester 1",
+      "quote": "Students direct match to the research labs of our BME faculty through the admission process.",
+      "url": "https://ibeam.brown.edu/education-and-training/bme-graduate-program/doctoral-program",
+      "also": [
+        {
+          "quote": "Students interested in specific labs are encouraged to contact faculty members prior to application.",
+          "url": "https://biologydoctoral.biomed.brown.edu/prospective-students"
+        },
+        {
+          "quote": "The BME PhD Program is a “direct match” program, where applicants are made offers of admission with the understanding of joining a specific faculty’s research program.",
+          "url": "https://ibeam.brown.edu/sites/default/files/documents/Guidelines_BME%20Graduate%20Program_Sept%202021_FINAL.pdf"
+        }
+      ]
     },
     "funding": {
       "code": "Guaranteed",

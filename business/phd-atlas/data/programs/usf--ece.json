@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Electrical Engineering",
   "program_page": "https://www.usf.edu/engineering/ece/graduate-ee/phd.aspx",
-  "checked": "2026-10-27",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The EE PhD pages send applicants to the graduate school website for deadlines; no date is given.",
-      "quote": "See the graduate school website for application deadlines and required forms",
-      "url": "https://www.usf.edu/engineering/ece/graduate-ee/phd.aspx"
+      "code": "2027-02-15",
+      "value": "USF Graduate Catalog sets February 15 as the Final University Deadline for domestic and international doctoral applicants for Fall (individual programs may set earlier priority deadlines).",
+      "quote": "Doctorate Degrees | Final University Deadline Domestic and International Applicants | February 15",
+      "url": "https://catalog.usf.edu/content.php?catoid=28&navoid=5297",
+      "inferred": "year"
     },
     "gre_general": {
       "code": "Required",
@@ -44,10 +45,10 @@
       "url": "https://www.usf.edu/engineering/ece/graduate-ee/phd.aspx"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The EE pages do not state a funding rule.",
-      "quote": "",
-      "url": "https://www.usf.edu/engineering/ece/graduate-ee/phd.aspx"
+      "code": "Competitive",
+      "value": "Competitive USF doctoral fellowships (e.g., Presidential Doctoral Fellowship $37,000/yr up to 5 years + tuition/fees; Signature Research Doctoral Fellowship $22,000/yr + tuition/fees) and assistantships are available, with limited funding and substantial competition.",
+      "quote": "Presidential Doctoral Fellowship | Doctoral; $37,000 per year, for up to five (5) years, plus tuition & fees. | NOTE: Funding is limited and the competition for the awards is substantial.",
+      "url": "https://www.usf.edu/graduate-studies/funding/fellowships-scholarships/index.aspx"
     },
     "entry_route": {
       "code": "Either",

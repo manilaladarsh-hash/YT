@@ -5,13 +5,13 @@
   "also_fields": [],
   "department": "Department of Computer Science",
   "program_page": "https://www.grad-college.iastate.edu/programs/computer_science",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "Ph.D. deadlines are on a department page the proxy refused to load.",
-      "quote": "",
-      "url": "https://www.grad-college.iastate.edu/programs/computer_science"
+      "code": "2026-12-15",
+      "value": "Fall 2027 Ph.D. applications must be submitted by December 15, 2026 (supporting documents and LORs due January 10, 2027).",
+      "quote": "Fall 2027 Doctoral Application Deadlines | Ph.D. applications can be submitted starting 26 August 2026. Applications must be submitted by 15 December 2026.",
+      "url": "https://www.cs.iastate.edu/graduate-studies/phd-application-requirements"
     },
     "app_fee": {
       "code": "0 (waived)",
@@ -32,16 +32,16 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The programme page gives no supervisor rule.",
-      "quote": "",
-      "url": "https://www.grad-college.iastate.edu/programs/computer_science"
+      "code": "Not required",
+      "value": "Contacting faculty and securing a supervisor before applying is not required (applicants list at least three faculty of interest in the application).",
+      "quote": "Contacting faculty and securing a supervisor prior to submitting your application is not required.",
+      "url": "https://www.cs.iastate.edu/graduate-studies/faq-prospective-graduate-students"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The programme page gives no funding rule.",
-      "quote": "",
-      "url": "https://www.grad-college.iastate.edu/programs/computer_science"
+      "code": "Typical",
+      "value": "Ph.D. applicants are automatically considered for funding; admitted CS Ph.D. students typically receive two years of GTA funding followed by GRA funding from their major professor.",
+      "quote": "Ph.D. applicants are automatically considered for graduate assistantship funding | Admitted Ph.D. Computer Science students typically receive two years of funding as a graduate teaching assistant. For the remainder of their studies, they are typically funded as a graduate research assistant",
+      "url": "https://www.cs.iastate.edu/graduate-studies/faq-prospective-graduate-students"
     },
     "entry_route": {
       "code": "Direct from bachelor's",

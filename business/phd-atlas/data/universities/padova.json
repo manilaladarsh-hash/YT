@@ -4,7 +4,7 @@
   "country": "Italy",
   "region": "Veneto (Padua)",
   "grad_page": "https://www.unipd.it/en/dottorato/dottorati-42-ciclo",
-  "checked": "2026-10-29",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
       "code": "30 EUR",
@@ -13,16 +13,10 @@
       "url": "https://wwwassets.unipd.it/sites/default/files/2026-04/CALL%2042.pdf"
     },
     "fee_waiver": {
-      "code": "Not stated",
-      "value": "No application-fee waiver is mentioned. The only exemption found is an ISEE-based one for the annual regional tax after enrolment.",
-      "quote": "",
-      "url": "https://wwwassets.unipd.it/sites/default/files/2026-04/CALL%2042.pdf",
-      "also": [
-        {
-          "quote": "PhD students may request exemption from payment of the regional contribution, quantified as per the ISEE presented",
-          "url": "https://wwwassets.unipd.it/sites/default/files/2026-04/CALL%2042.pdf"
-        }
-      ]
+      "code": "None",
+      "value": "A non-refundable €30.00 application fee is mandatory for every application; non-payment by the deadline is grounds for exclusion from the selection process (ISEE waivers apply only to enrolment fees).",
+      "quote": "A non-refundable payment of € 30.00 must be made for each application. | The absence of a signature, of the payment of the participation fee by the deadline and/or missing an identity document are grounds for exclusion from the selection process.",
+      "url": "https://wwwassets.unipd.it/sites/default/files/2026-04/CALL%2042.pdf"
     },
     "gre_general": {
       "code": "Not stated",

@@ -1,48 +1,60 @@
 {
- "id": "wsu--civil",
- "university": "wsu",
- "field": "civil",
- "also_fields": [],
- "department": "Department of Civil and Environmental Engineering",
- "program_page": "https://gradschool.wsu.edu/degrees/doctor-of-philosophy-civil-engineering/",
- "checked": "2026-10-30",
- "notes": "Doctor of Philosophy in Civil Engineering.",
- "fields": {
-  "deadline": {
-   "code": "2027-01-10",
-   "value": "January 10 priority deadline for Fall admission.",
-   "quote": "Fall January 10",
-   "url": "https://gradschool.wsu.edu/degrees/doctor-of-philosophy-civil-engineering/"
-  },
-  "gre_general": {
-   "code": "Not required",
-   "value": "GRE not required for Civil Engineering PhD.",
-   "quote": "GRE No",
-   "url": "https://gradschool.wsu.edu/degrees/doctor-of-philosophy-civil-engineering/"
-  },
-  "gre_subject": {
-   "code": "No subject test",
-   "value": "ETS offers no GRE Subject Test in this field.",
-   "quote": "The GRE Subject Tests in Mathematics, Physics and Psychology measure undergraduate achievement in a particular field of study and help departments evaluate applicants' readiness for graduate school.",
-   "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
-  },
-  "supervisor": {
-   "code": "Not stated",
-   "value": "Not stated on program fact sheet.",
-   "quote": "",
-   "url": "https://gradschool.wsu.edu/degrees/doctor-of-philosophy-civil-engineering/"
-  },
-  "funding": {
-   "code": "Not stated",
-   "value": "Not stated on program fact sheet.",
-   "quote": "",
-   "url": "https://gradschool.wsu.edu/degrees/doctor-of-philosophy-civil-engineering/"
-  },
-  "entry_route": {
-   "code": "Direct from bachelor's",
-   "value": "Regular admission requires an earned equivalent of a 4-year U.S. bachelor's degree with a minimum 3.0 GPA.",
-   "quote": "Have earned the equivalent of a U.S. bachelor\u2019s degree from a regionally accredited institution. Typically, students should have completed a minimum of four years of study beyond grade 12.",
-   "url": "https://gradschool.wsu.edu/international-requirements/"
+  "id": "wsu--civil",
+  "university": "wsu",
+  "field": "civil",
+  "also_fields": [],
+  "department": "Department of Civil and Environmental Engineering",
+  "program_page": "https://gradschool.wsu.edu/degrees/doctor-of-philosophy-civil-engineering/",
+  "checked": "2026-12-17",
+  "notes": "Doctor of Philosophy in Civil Engineering.",
+  "fields": {
+    "deadline": {
+      "code": "2027-01-10",
+      "value": "January 10 priority deadline for Fall admission.",
+      "quote": "Fall January 10",
+      "url": "https://gradschool.wsu.edu/degrees/doctor-of-philosophy-civil-engineering/"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "GRE not required for Civil Engineering PhD.",
+      "quote": "GRE No",
+      "url": "https://gradschool.wsu.edu/degrees/doctor-of-philosophy-civil-engineering/"
+    },
+    "gre_subject": {
+      "code": "No subject test",
+      "value": "ETS offers no GRE Subject Test in this field.",
+      "quote": "The GRE Subject Tests in Mathematics, Physics and Psychology measure undergraduate achievement in a particular field of study and help departments evaluate applicants' readiness for graduate school.",
+      "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
+    },
+    "supervisor": {
+      "code": "Not required",
+      "value": "Applicants indicate preferred CEE faculty in their application rather than securing prior commitment; each admitted PhD student is assigned an advisor who recommends the graduate advisory committee.",
+      "quote": "Each student will be assigned an advisor who will recommend a graduate advisory committee.",
+      "url": "https://ce.wsu.edu/graduate/doctor-of-philosophy/",
+      "also": [
+        {
+          "quote": "Please indicate the CEE professors that you want to work with on your application.",
+          "url": "https://ce.wsu.edu/graduate/application/"
+        }
+      ]
+    },
+    "funding": {
+      "code": "Competitive",
+      "value": "Financial aid is available through TA/RA assistantships (providing a tuition waiver and stipend for WA-resident students) and scholarships, plus competitive $5,000/year fellowships for highly qualified PhD students.",
+      "quote": "Financial aid is available in the form of scholarships and assistantships. Also available are special $5000-per-year fellowships which are awarded in addition to the normal assistantships to highly qualified Ph.D. students.",
+      "url": "https://ce.wsu.edu/scholarships/",
+      "also": [
+        {
+          "quote": "Students will often be supported as a Teaching Assistant (TA) or as a Research Assistant (RA). | TAs and RAs receive support for tuition (resident and nonresident) and a stipend, if they reside in the State of Washington while attending school.",
+          "url": "https://ce.wsu.edu/graduate/master-of-science-programs/"
+        }
+      ]
+    },
+    "entry_route": {
+      "code": "Direct from bachelor's",
+      "value": "Regular admission requires an earned equivalent of a 4-year U.S. bachelor's degree with a minimum 3.0 GPA.",
+      "quote": "Have earned the equivalent of a U.S. bachelor’s degree from a regionally accredited institution. Typically, students should have completed a minimum of four years of study beyond grade 12.",
+      "url": "https://gradschool.wsu.edu/international-requirements/"
+    }
   }
- }
 }

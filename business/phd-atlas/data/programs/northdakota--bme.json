@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Biomedical Engineering",
   "program_page": "https://und.edu/programs/biomedical-engineering-phd/index.html",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-08-01",
@@ -33,10 +33,16 @@
       "url": "https://und.edu/programs/biomedical-engineering-phd/index.html"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The page does not state how many students are funded.",
-      "quote": "",
-      "url": "https://und.edu/programs/biomedical-engineering-phd/index.html"
+      "code": "Competitive",
+      "value": "Graduate assistantships (GTA/GRA/GSA) and doctoral funding awards are available competitively; students apply directly to their admitted department or monitor the campus job board.",
+      "quote": "Students interested in Graduate Assistantships may apply for a GA appointment directly to the graduate department to which they have been admitted or to service units which may be related to their major field.",
+      "url": "https://und.edu/academics/graduate-school/_files/docs/cem-grad-guidebook.pdf",
+      "also": [
+        {
+          "quote": "GTA (Graduate Teaching Assistantship) GRA (Graduate Research Assistantship) GSA (Graduate Service Assistantship)",
+          "url": "https://und.edu/academics/graduate-school/financial-aid/graduate-assistantship.html"
+        }
+      ]
     },
     "entry_route": {
       "code": "Direct from bachelor's",

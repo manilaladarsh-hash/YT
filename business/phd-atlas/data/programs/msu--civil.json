@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Civil and Environmental Engineering",
   "program_page": "https://engineering.msu.edu/academics/majors-degrees/civil-engineering-phd",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-31",
@@ -27,16 +27,22 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated on the page checked",
-      "quote": "",
-      "url": "https://engineering.msu.edu/academics/majors-degrees/civil-engineering-phd"
+      "code": "Recommended",
+      "value": "Individual faculty select RAs from the submitted applicant pool based on project needs, and applicants interested in working with a particular faculty member are encouraged to contact them directly.",
+      "quote": "Individual faculty members identify candidates for research assistant positions on their projects from the applications submitted based on their current needs and the background of the applicant. If you are interested in working with a particular faculty member, you are encouraged to contact them directly.",
+      "url": "https://engineering.msu.edu/departments/cee/graduate-resources"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Page says PhD admission depends on availability of funding",
-      "quote": "",
-      "url": "https://engineering.msu.edu/academics/majors-degrees/civil-engineering-phd"
+      "code": "Competitive",
+      "value": "All CEE applicants are considered for competitive TAs, faculty-funded RAs, and fellowships during admission review; PhD admission depends on academic preparation and funding availability.",
+      "quote": "All applicants are considered for financial support as a part of the admission review process. | The Department awards TA positions to incoming students based on prior academic performance and the needs of the Department.",
+      "url": "https://engineering.msu.edu/departments/cee/graduate-resources",
+      "also": [
+        {
+          "quote": "Admission to graduate programs in the Department of Civil and Environmental Engineering is open to all candidates on the basis of academic preparation and ability, and, in the case of the Ph.D. program, the availability of funding.",
+          "url": "https://engineering.msu.edu/academics/majors-degrees/civil-engineering-phd"
+        }
+      ]
     },
     "entry_route": {
       "code": "Master's usually required",

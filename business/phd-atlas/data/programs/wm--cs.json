@@ -5,13 +5,15 @@
   "also_fields": [],
   "department": "Department of Computer Science (School of Computing, Data Sciences & Physics)",
   "program_page": "https://catalog.wm.edu/graduate/school-computing-data-sciences-physics/departments/csci/",
-  "checked": "2026-10-27",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "No deadline could be verified: the CS admissions page on cdsp.wm.edu returned errors, and the catalog defers to each program's own deadline.",
-      "quote": "",
-      "url": "https://catalog.wm.edu/graduate/school-computing-data-sciences-physics/departments/csci/"
+      "code": "2027-02-15",
+      "value": "Fall financial-aid deadline for Computer Science PhD is February 15, 2027 (March 15 for international applicants needing a U.S. visa; June 1 final).",
+      "quote": "Deadlines | For Fall admission: February 15 (to be considered for financial aid), March 15 (for international applicants who need a visa to travel to the US)",
+      "url": "https://cdsp.wm.edu/admissions/graduate/computer-science/",
+      "inferred": "year",
+      "time_sensitive": "2027-02-15"
     },
     "gre_general": {
       "code": "Optional",
@@ -26,22 +28,46 @@
       "url": "https://catalog.wm.edu/graduate/school-computing-data-sciences-physics/departments/csci/"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The CS catalog page does not say whether a faculty supervisor must agree before admission.",
-      "quote": "",
-      "url": "https://catalog.wm.edu/graduate/school-computing-data-sciences-physics/departments/csci/"
+      "code": "Not required",
+      "value": "Applicants do not need to secure an advisor before applying; PhD students find a research advisor within their first four semesters.",
+      "quote": "Applicants are not required to find an advisor before submitting an application; students are expected to find a research advisor within the first four semesters in the graduate program.",
+      "url": "https://cdsp.wm.edu/admissions/graduate/computer-science/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The catalog page does not state how many PhD students are funded.",
-      "quote": "",
-      "url": "https://catalog.wm.edu/graduate/school-computing-data-sciences-physics/departments/csci/"
+      "code": "Guaranteed",
+      "value": "All admitted full-time Computer Science PhD and MS/PhD students receive a competitive stipend and a full tuition waiver.",
+      "quote": "All admitted full-time Ph.D. or M.S./Ph.D. students will receive a competitive stipend and a full tuition waiver.",
+      "url": "https://cdsp.wm.edu/admissions/graduate/computer-science/"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The catalog page does not say whether a bachelor's degree is enough for the PhD.",
-      "quote": "",
-      "url": "https://catalog.wm.edu/graduate/school-computing-data-sciences-physics/departments/csci/"
+      "code": "Direct from bachelor's",
+      "value": "PhD applicants need a bachelor's degree in a related field; a master's degree is not required.",
+      "quote": "The department requires Ph.D. applicants to have completed a B.S. degree in a related field; an M.S. degree is not required.",
+      "url": "https://cdsp.wm.edu/admissions/graduate/computer-science/"
+    },
+    "toefl_min": {
+      "code": "4.5 (new scale)",
+      "value": "School of Computing, Data Sciences & Physics requires TOEFL iBT 4.5 overall on the new scale (90 overall for tests taken before January 21, 2026).",
+      "quote": "TOEFL iBT Score Requirements | 4.5 overall",
+      "url": "https://cdsp.wm.edu/admissions/graduate/computer-science/",
+      "also": [
+        {
+          "quote": "TOEFL iBT Score Requirements | 4.5 overall",
+          "url": "https://cdsp.wm.edu/admissions/graduate/international-applicants/"
+        }
+      ]
+    },
+    "ielts_min": {
+      "code": "6.5",
+      "value": "School of Computing, Data Sciences & Physics requires IELTS Academic 6.5 overall.",
+      "quote": "IELTS Score Requirements | 6.5 overall",
+      "url": "https://cdsp.wm.edu/admissions/graduate/computer-science/",
+      "also": [
+        {
+          "quote": "IELTS Score Requirements | 6.5 overall",
+          "url": "https://cdsp.wm.edu/admissions/graduate/international-applicants/"
+        }
+      ]
     }
   },
   "notes": "PhD in Computer Science (and a Computational Science concentration) in the CDSP catalog. Deadline page cdsp.wm.edu/admissions/graduate/computer-science/ is blocked (502). Application fee is the CDSP $50.",

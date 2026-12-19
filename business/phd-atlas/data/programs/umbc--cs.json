@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Computer Science and Electrical Engineering",
   "program_page": "https://umbc.edu/programs/graduate/computer-science-and-electrical-engineering-programs/computer-science-phd/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-07",
@@ -51,10 +51,16 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Not stated on the department pages checked.",
-      "quote": "",
-      "url": "https://umbc.edu/programs/graduate/computer-science-and-electrical-engineering-programs/computer-science-phd/"
+      "code": "Typical",
+      "value": "PhD students in Computer Science are usually funded with stipends and tuition remission as TAs, graders, or RAs, awarded competitively across graduate applicants.",
+      "quote": "Ph.D. students in computer science are usually funded with stipends and tuition remission in exchange for service as teaching assistants (TAs), graders, and research assistants (RAs).",
+      "url": "https://www.csee.umbc.edu/undergraduate/computer-science-bs/combined-bsms/",
+      "also": [
+        {
+          "quote": "Financial aid is available on a competitive basis to a limited number of qualified graduate students in the form of graduate teaching assistantships (TAs), graduate research assistantships (RAs), work-study positions and hourly employment as graders.",
+          "url": "https://catalog.umbc.edu/preview_entity.php?catoid=43&ent_oid=2894&returnto=3183"
+        }
+      ]
     }
   },
   "notes": "Software Engineering and Human-Centered Computing PhDs are listed by the Information Systems department and were not researched separately. The department page does not state funding terms; the Information Systems PhD lists AI/ML and Data Science as research areas, not a separate program."

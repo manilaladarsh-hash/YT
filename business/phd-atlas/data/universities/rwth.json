@@ -4,25 +4,25 @@
   "country": "Germany",
   "region": "North Rhine-Westphalia",
   "grad_page": "https://www.rwth-aachen.de/go/id/cgex/lidx/1",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
-      "code": "Not stated",
-      "value": "No RWTH doctoral page fetched states an application fee; the only fee line is for study applications, which are free.",
-      "quote": "",
-      "url": "https://www.rwth-aachen.de/go/id/cgex/lidx/1",
+      "code": "0 (no fee)",
+      "value": "Applying to RWTH Aachen University via RWTHonline (including international doctoral applications reviewed by Division 2.1 – International Admissions) is free of charge, and RWTH does not charge tuition fees (only a semester student-body fee applies upon enrollment).",
+      "quote": "The application at RWTH Aachen University is free of charge and very easy to do. | RWTH does not charge international students tuition fees.",
+      "url": "https://www.rwth-aachen.de/cms/root/studium/vor-dem-studium/zugangsvoraussetzungen/~bxip/besonderheiten-internationale-studienint/?lidx=1",
       "also": [
         {
-          "quote": "The application at RWTH Aachen University is free of charge and very easy to do.",
-          "url": "https://www.rwth-aachen.de/cms/root/studium/vor-dem-studium/zugangsvoraussetzungen/~bxip/besonderheiten-internationale-studienint/?lidx=1"
+          "quote": "If you have obtained your degree at a university outside Germany, Division 2.1 – International Admissions, part of the University’s International Office, will check whether your degree fulfills the formal requirements for doctoral studies.",
+          "url": "https://www.rwth-aachen.de/go/id/efvbj/lidx/1"
         }
       ]
     },
     "fee_waiver": {
-      "code": "Not stated",
-      "value": "No fee waiver is mentioned for doctoral applications, and no application fee is stated.",
-      "quote": "",
-      "url": "https://www.rwth-aachen.de/go/id/cgex/lidx/1"
+      "code": "No fee",
+      "value": "Applying to RWTH Aachen University is free of charge, so no fee waiver is needed.",
+      "quote": "The application at RWTH Aachen University is free of charge and very easy to do. | RWTH does not charge international students tuition fees.",
+      "url": "https://www.rwth-aachen.de/cms/root/studium/vor-dem-studium/zugangsvoraussetzungen/~bxip/besonderheiten-internationale-studienint/?lidx=1"
     },
     "gre_general": {
       "code": "Not stated",
@@ -49,9 +49,9 @@
       "url": "https://www.rwth-aachen.de/cms/root/studium/Nach-dem-Studium/Promotion/Informationen-fuer-Promovierende/Internationale-Promovierende/Internationale-Promotionsinteressierte/~dsqh/Einschreibung-zur-Promotion-fuer-Interna/lidx/1/"
     },
     "english_waiver": {
-      "code": "Not stated",
-      "value": "The enrollment page lists IELTS, TOEFL or CAE for English-language programmes and mentions no exemption for an English-medium degree from India.",
-      "quote": "",
+      "code": "Conditional",
+      "value": "RWTH only requires official English test certificates (TOEFL iBT 80 / IELTS 6.0) when requested by your doctoral supervisor; no blanket exemption for Indian English-medium degrees is stated.",
+      "quote": "Originals of language certificates, if these are required by your supervisor",
       "url": "https://www.rwth-aachen.de/cms/root/studium/Nach-dem-Studium/Promotion/Informationen-fuer-Promovierende/Internationale-Promovierende/Internationale-Promotionsinteressierte/~dsqh/Einschreibung-zur-Promotion-fuer-Interna/lidx/1/"
     }
   },

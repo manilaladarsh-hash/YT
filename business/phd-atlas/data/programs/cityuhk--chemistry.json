@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Chemistry",
   "program_page": "https://www.cityu.edu.hk/en/chem/programmes/research-postgraduate-programme",
-  "checked": "2026-11-18",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -29,10 +29,10 @@
       ]
     },
     "gre_subject": {
-      "code": "Not stated",
-      "value": "No distinct GRE Subject Test policy was identified on the programme or central pages checked.",
-      "quote": "",
-      "url": "https://www.cityu.edu.hk/en/chem/programmes/research-postgraduate-programme"
+      "code": "No subject test",
+      "value": "No GRE Subject Test exists for this field: ETS discontinued the GRE Chemistry Test in May 2023.",
+      "quote": "The GRE Chemistry Test was discontinued in May 2023.",
+      "url": "https://www.ets.org/gre/test-takers/subject-tests/scores.html"
     },
     "supervisor": {
       "code": "Recommended",
@@ -73,14 +73,18 @@
       ]
     },
     "toefl_min": {
-      "code": "Not stated",
-      "value": "The College of Science general summary prints a legacy 79 as the sum of Reading, Listening and Writing. Its 2027/28 HKPFS instructions give 4.5 on the new scale or 79 legacy for the fellowship track. The department does not clarify the current normal-round calculation.",
+      "code": "4.5 (new scale)",
+      "value": "CityUHK's university-wide minimum for research degree programmes and the College of Science's 2027/28 HKPFS page both specify TOEFL iBT 4.5 for tests taken from 21 January 2026 onwards (or 79 legacy). The central College of Science summary still prints a legacy note describing 79 as the sum of Reading, Listening and Writing, so confirm legacy-score assessment with the department if submitting a pre-21 January 2026 test.",
       "url": "https://www.cityu.edu.hk/pg/research-degree-programmes/entrance-requirements",
-      "quote": "a minimum total score of 79 (internet-based test; sum of Reading, Listening and Writing section scores) in TOEFL",
+      "quote": "a score of 79 (for tests taken prior to 21 January 2026) or 4.5 (for tests taken from 21 January 2026 onwards) (Internet-based test) in the Test of English as a Foreign Language (TOEFL)",
       "also": [
         {
           "url": "https://www.cityu.edu.hk/csci/academic-programmes/research-degree-programmes/hong-kong-phd-fellowship-scheme",
           "quote": "A score of 79 (for tests taken prior to 21 January 2026) or 4.5 (for tests taken from 21 January 2026 onwards) (Internet-based Test) in the Test of English as a Foreign Language (TOEFL)"
+        },
+        {
+          "url": "https://www.cityu.edu.hk/pg/research-degree-programmes/entrance-requirements",
+          "quote": "a minimum total score of 79 (internet-based test; sum of Reading, Listening and Writing section scores) in TOEFL"
         }
       ]
     }

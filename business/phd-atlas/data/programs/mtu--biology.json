@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Biological Sciences",
   "program_page": "https://www.mtu.edu/biological/graduate/bio-sci/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-15",
@@ -27,10 +27,16 @@
       "url": "https://www.mtu.edu/biological/graduate/bio-sci/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The page gives no funding rule.",
-      "quote": "",
-      "url": "https://www.mtu.edu/biological/graduate/bio-sci/"
+      "code": "Competitive",
+      "value": "All applicants are automatically considered for graduate assistantships (GTA/GRA); funding is typically reserved for PhD applicants but is not guaranteed, with GRAs funded through advisor research grants.",
+      "quote": "All applicants to the Graduate School are automatically considered for graduate assistantship opportunities. | Funding is typically reserved for PhD applicants, although not guaranteed.",
+      "url": "https://www.mtu.edu/gradschool/financial/assistantships/",
+      "also": [
+        {
+          "quote": "Graduate support is provided by research funds obtained through grant writing by your advisor who is a PI or Co-PI on a project.",
+          "url": "https://www.mtu.edu/biological/graduate/funding/"
+        }
+      ]
     },
     "entry_route": {
       "code": "Either",

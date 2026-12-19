@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Ecology & Evolutionary Biology",
   "program_page": "https://eeb.ucsc.edu/",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "notes": "Ecology & Evolutionary Biology M.A./Ph.D.",
   "fields": {
     "deadline": {
@@ -21,10 +21,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Pre-application supervisor contact is not stated as required.",
-      "quote": "",
-      "url": "https://graduateadmissions.ucsc.edu/help-for-applicants/"
+      "code": "Recommended",
+      "value": "EEB strongly encourages all Ph.D. applicants to email faculty they want to work with before submitting their application.",
+      "quote": "Should I contact any professors before applying to the grad program in EEB? | Yes! We strongly encourage all applicants to our Ph.D. and M.A. programs to email EEB faculty with whom they are interested in working before submitting their applications.",
+      "url": "https://eeb.ucsc.edu/graduate/"
     },
     "funding": {
       "code": "Guaranteed",
@@ -37,6 +37,12 @@
       "value": "Awarding of a bachelor's degree or equivalent prior to enrollment.",
       "quote": "Awarding of a bachelor’s degree or its equivalent from an accredited university prior to the quarter for which admission is sought",
       "url": "https://graduateadmissions.ucsc.edu/help-for-applicants/"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "GRE scores are no longer required for Ecology & Evolutionary Biology admissions.",
+      "quote": "Please note, GRE scores are no longer required for admissions.",
+      "url": "https://eeb.ucsc.edu/graduate/"
     }
   }
 }

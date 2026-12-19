@@ -5,13 +5,15 @@
   "also_fields": [],
   "department": "Geology Program, School of Earth Systems and Sustainability",
   "program_page": "https://gradcatalog.siu.edu/programs/geol/index.php",
-  "checked": "2026-10-28",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The catalog gives no application deadline for the Geosciences PhD.",
-      "quote": "",
-      "url": "https://gradcatalog.siu.edu/programs/geol/index.php"
+      "code": "2027-02-05",
+      "value": "Fall admission and Graduate Assistantship deadline for Geology/Geosciences is the first Friday of February (Feb 5, 2027), with an earlier fellowship deadline on the first Monday of January (Jan 4, 2027).",
+      "quote": "The application deadline for graduate programs and Graduate Assistantships is the first Friday of February. | Fellowship deadlines are earlier, on the first Monday of January (or Jan. 2 if New Years Day is a Monday). | Geology students applying to the M.S. program, the Ph.D. in Geosciences program, and the Environmental Resources and Policy Ph.D. program are eligible",
+      "url": "https://academics.siu.edu/earth-systems-sustainability/geology/masters/funding.php",
+      "inferred": "year",
+      "time_sensitive": "2027-01-04"
     },
     "gre_general": {
       "code": "Optional",
@@ -26,16 +28,16 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The catalog does not say whether a faculty agreement is needed before admission.",
-      "quote": "",
-      "url": "https://gradcatalog.siu.edu/programs/geol/index.php"
+      "code": "Recommended",
+      "value": "Applicants are strongly recommended to contact faculty in their research area prior to applying, as having a faculty sponsor is an important admissions factor.",
+      "quote": "We strongly recommend that you contact faculty member(s) in your area of research interests. Having a faculty sponsor (who would ultimately become your thesis advisor) is an important factor in admissions decisions.",
+      "url": "https://academics.siu.edu/earth-systems-sustainability/geology/masters/funding.php"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Research assistantships usually come from individual faculty grants, so funding is not guaranteed.",
-      "quote": "Research assistantships are usually available only from research grants of individual faculty members",
-      "url": "https://gradcatalog.siu.edu/programs/geol/index.php"
+      "code": "Competitive",
+      "value": "Competitive teaching and research assistantships (stipend plus tuition waiver; capped at 4 academic years for PhD) and fellowships are available for Geosciences PhD students.",
+      "quote": "Graduate assistantships (teaching or research) are available on a competitive basis. These positions presently pay $14,742 per academic year (9 months) at a monthly stipend of $1,638 and include a tuition waiver | Geology students applying to the M.S. program, the Ph.D. in Geosciences program, and the Environmental Resources and Policy Ph.D. program are eligible to apply for teaching and research assistantships from the Geology program.",
+      "url": "https://academics.siu.edu/earth-systems-sustainability/geology/masters/funding.php"
     },
     "entry_route": {
       "code": "Master's usually required",

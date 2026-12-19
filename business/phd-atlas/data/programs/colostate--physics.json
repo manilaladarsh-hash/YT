@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Physics",
   "program_page": "https://www.physics.colostate.edu/future-students/future-grad-students/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-15",
@@ -21,22 +21,22 @@
       "url": "https://www.physics.colostate.edu/future-students/future-grad-students/"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The department page does not say whether a supervisor must agree before admission.",
-      "quote": "",
-      "url": "https://www.physics.colostate.edu/future-students/future-grad-students/"
+      "code": "Not required",
+      "value": "No supervisor agreement is required before admission; BS-entry students select an MS advisor by the start of semester 3 and a PhD advisor by year 3, while MS-entry students choose a PhD advisor by the end of year 1.",
+      "quote": "Students continuing for the PhD are required to have an official PhD research advisor at the start of their third year. Students entering with a MS degree are required to complete any needed core coursework during their first year and to have an official PhD research advisor by the end of that year.",
+      "url": "https://www.physics.colostate.edu/normal-progress/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The page mentions teaching and research roles but gives no share of admitted students who are funded.",
-      "quote": "",
-      "url": "https://www.physics.colostate.edu/future-students/future-grad-students/"
+      "code": "Competitive",
+      "value": "Departmental financial support and graduate assistantships are available to students maintaining a 3.0 GPA and normal academic progress.",
+      "quote": "Currently the Graduate School requires a 3.0 average in all graded courses, and separately in all regular classroom courses to maintain eligibility for graduate assistantships. | Students must also meet the requirements for normal progress to be eligible for departmental financial support.",
+      "url": "https://www.physics.colostate.edu/normal-progress/"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The department page does not state a degree-entry rule.",
-      "quote": "",
-      "url": "https://www.physics.colostate.edu/future-students/future-grad-students/"
+      "code": "Either",
+      "value": "Accepts applicants entering either with a bachelor's degree (earning an MS along the way before year 3) or with a prior MS degree.",
+      "quote": "Students entering with a bachelor’s degree are required to complete at least two PhD core courses in the first semester of the first year ... Students entering with a MS degree are required to complete any needed core coursework during their first year",
+      "url": "https://www.physics.colostate.edu/normal-progress/"
     }
   },
   "notes": "Astronomy is listed as a research area and on the department site, but there is no separate astronomy PhD and the Physics PhD page does not say it covers astronomy, so no also_fields. TOEFL scale changes to 1-6 from January 2026 (not a minimum). No IELTS rule stated.",

@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "School of Materials Engineering",
   "program_page": "https://www.purdue.edu/academics/ogsps/admissions/gradrequirements/westlafayette/materials-engineering/",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -37,6 +37,12 @@
       "value": "You can enter the PhD directly from a bachelor's or after a master's.",
       "quote": "Admission into the doctoral degree program may be either directly from an undergraduate degree or a Master’s degree.",
       "url": "https://www.purdue.edu/academics/ogsps/admissions/gradrequirements/westlafayette/materials-engineering/"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "GRE is not required for MSE graduate admission.",
+      "quote": "GRE: Not required for MSE admission.",
+      "url": "https://engineering.purdue.edu/MSE/academics/graduate"
     }
   },
   "notes": "Non-native speakers may need an interview with a Graduate Committee member before a final admission decision. The engineering.purdue.edu department site could not be fetched (TLS failure)."

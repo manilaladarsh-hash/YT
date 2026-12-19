@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Biomedical Engineering",
   "program_page": "https://graduate.unl.edu/academics/programs/BIOE-PHD/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-15",
@@ -27,10 +27,10 @@
       "url": "https://graduate.unl.edu/academics/programs/BIOE-PHD/"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The page asks you to identify faculty you would like to work with but does not say an agreement is needed first.",
-      "quote": "",
-      "url": "https://graduate.unl.edu/academics/programs/BIOE-PHD/"
+      "code": "Required",
+      "value": "Applicants must be accepted by a faculty advisor to be admitted to the Biological Engineering PhD.",
+      "quote": "Faculty: Applicants must be accepted by a faculty advisor to be admitted.",
+      "url": "https://graduate.unl.edu/academics/programs/BENG-PHD/"
     },
     "funding": {
       "code": "Not stated",
@@ -39,10 +39,10 @@
       "url": "https://graduate.unl.edu/academics/programs/BIOE-PHD/"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The page does not say whether a master's is needed before the PhD.",
-      "quote": "",
-      "url": "https://graduate.unl.edu/academics/programs/BIOE-PHD/"
+      "code": "Direct from bachelor's",
+      "value": "Applicants should have completed a Bachelor of Science (BS) degree in an engineering field (non-engineering BS holders take prerequisite courses).",
+      "quote": "Academic eligibility: Applicants should have completed a Bachelor of Science (BS) degree in an engineering field.",
+      "url": "https://graduate.unl.edu/academics/programs/BENG-PHD/"
     }
   },
   "notes": "Biological Engineering PhD (Biological Systems Engineering) is a separate page and is not mapped here."

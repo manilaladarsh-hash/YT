@@ -4,7 +4,7 @@
   "country": "USA",
   "region": "Texas",
   "grad_page": "https://catalog.unt.edu/mime/media/view/36/4024/2025-26_UNT_graduate_catalog.pdf",
-  "checked": "2026-11-12",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
       "code": "75 USD",
@@ -13,10 +13,16 @@
       "url": "https://catalog.unt.edu/mime/media/view/36/4024/2025-26_UNT_graduate_catalog.pdf"
     },
     "fee_waiver": {
-      "code": "Not stated",
-      "value": "No application-fee waiver appears in the fetched catalog, so none is recorded.",
-      "quote": "",
-      "url": "https://catalog.unt.edu/mime/media/view/36/4024/2025-26_UNT_graduate_catalog.pdf"
+      "code": "Limited",
+      "value": "UNT Graduate Admissions offers waivers only for Texas-certified hard-of-hearing or visually impaired students, plus on-site waiver codes at twice-yearly Grad Preview Events on the Denton campus.",
+      "quote": "We are only able to offer two types of fee waivers at this time - one for students who are hard of hearing and one for those who are visually impaired as certified by the State of Texas. | We also give out application fee waivers during our Grad Preview Events (Hosted once in the Fall and Spring semesters).",
+      "url": "https://www.unt.edu/admissions/graduate/faqs.html",
+      "also": [
+        {
+          "quote": "Apply on-site today for Summer 2027, Fall 2027 or Spring 2028 admission to receive a waiver of the application fee! Applicants to all graduate programs are welcome.",
+          "url": "https://www.unt.edu/admissions/events/grad-preview.html"
+        }
+      ]
     },
     "gre_general": {
       "code": "Not required",

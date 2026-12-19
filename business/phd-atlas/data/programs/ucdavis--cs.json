@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Computer Science (Graduate Group in Computer Science)",
   "program_page": "https://cs.ucdavis.edu/graduate/prospective-students/faqs-prospective-grads",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-15",
@@ -14,10 +14,10 @@
       "url": "https://grad.ucdavis.edu/programs/gcsi"
     },
     "gre_general": {
-      "code": "Not stated",
-      "value": "The GRE answer is collapsed in the cached FAQ page.",
-      "quote": "",
-      "url": "https://cs.ucdavis.edu/graduate/prospective-students/faqs-prospective-grads"
+      "code": "Not considered",
+      "value": "For 2027-28 admissions, GRE is not required or accepted for the Computer Science PhD.",
+      "quote": "Computer Science | Ph.D. Not Available December 15* June 1 GRE not required or accepted",
+      "url": "https://grad.ucdavis.edu/program-application-deadlines"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -38,10 +38,16 @@
       "url": "https://cs.ucdavis.edu/graduate/prospective-students/faqs-prospective-grads"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The bachelor's-degree eligibility answer is collapsed in the cached FAQ page.",
-      "quote": "",
-      "url": "https://cs.ucdavis.edu/graduate/prospective-students/faqs-prospective-grads"
+      "code": "Direct from bachelor's",
+      "value": "UC Davis Graduate Studies requires a 4-year bachelor's degree (or international equivalent) for admission; applicants may apply while completing their undergraduate degree.",
+      "quote": "Applicants must either 1) complete a bachelor’s degree from a regionally accredited US college or university, or 2) complete a bachelor's degree or equivalent from an accredited international higher education institution | Applicants may apply and be admitted while still enrolled in and completing their undergraduate degree program",
+      "url": "https://grad.ucdavis.edu/minimum-requirements",
+      "also": [
+        {
+          "quote": "UC Davis General Admission Requirements",
+          "url": "https://grad.ucdavis.edu/programs/gcsi"
+        }
+      ]
     }
   },
   "notes": "The CS FAQ gives December 15 without a year; the year comes from the Graduate Studies program page (gcsi). The FAQ answers on GRE, English tests, funding and prerequisites are collapsed in the cached render, so those fields are Not stated."

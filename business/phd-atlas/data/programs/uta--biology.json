@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Biology",
   "program_page": "https://catalog.uta.edu/science/biology/graduate/quantitative-bio-phd/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "entry_route": {
       "code": "Direct from bachelor's",
@@ -44,10 +44,17 @@
       "url": "https://www.ets.org/gre/test-takers/subject-tests/scores.html"
     },
     "deadline": {
-      "code": "Not stated",
-      "value": "The page gives no date. Rotation applications are considered only for the Fall semester.",
-      "quote": "",
-      "url": "https://catalog.uta.edu/science/biology/graduate/quantitative-bio-phd/"
+      "code": "2026-12-01",
+      "value": "Fall admission full-consideration application deadline is December 1 (late applicants may still be considered).",
+      "quote": "Fall (August) admission | Application deadline (for full consideration; late applicants may be considered). Most students apply and are admitted for this admissions cycle. | December 1",
+      "url": "https://www.uta.edu/academics/schools-colleges/science/departments/biology/graduate-programs/phd-program",
+      "inferred": "year"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "GRE is no longer required for admission to the Quantitative Biology Ph.D. program.",
+      "quote": "GRE: The Graduate Record Exam (GRE) is no longer required for admission.",
+      "url": "https://www.uta.edu/academics/schools-colleges/science/departments/biology/graduate-programs/phd-program"
     }
   },
   "notes": "Two routes: the rotation program (no faculty sponsor needed) and direct admit (faculty support needed before applying). A letter of intent and a department questionnaire are required (catalog).",

@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Mechanical Engineering (College of Engineering)",
   "program_page": "https://www.bu.edu/eng/academics/explore-degree-programs/phd-in-meche/",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-15",
@@ -56,10 +56,16 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated on the pages checked",
-      "quote": "",
-      "url": "https://www.bu.edu/eng/academics/explore-degree-programs/phd-in-meche/"
+      "code": "Not required",
+      "value": "Fully funded first year with lab rotations while identifying a research advisor",
+      "quote": "Entering PhD students are fully funded in their first year. During the first year, incoming PhD students must pursue research and funding discussions with the research faculty.",
+      "url": "https://www.bu.edu/eng/academics/explore-degree-programs/phd-in-meche/",
+      "also": [
+        {
+          "quote": "Students complete the required lab rotations in the first academic year before finalizing a lab home.",
+          "url": "https://www.bu.edu/eng/files/2022/05/MechE_PhDHandbookAY2021-2022.pdf"
+        }
+      ]
     }
   },
   "notes": "Admitted by the College of Engineering."

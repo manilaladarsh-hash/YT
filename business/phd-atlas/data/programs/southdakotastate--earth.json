@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Geospatial Science and Engineering (GSE) program",
   "program_page": "https://www.sdstate.edu/programs/graduate/geospatial-science-engineering-phd-remote-sensing-specialization",
-  "checked": "2026-10-29",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-15",
@@ -21,15 +21,15 @@
       ]
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Faculty advise only within their own specialization; the page does not say a faculty agreement is needed before admission.",
-      "quote": "individual faculty members will only advise students within their particular area of specialization",
+      "code": "Required",
+      "value": "Admission requires a Geospatial Science and Engineering faculty member to agree to serve as the student's advisor; applicants are strongly encouraged to contact faculty beforehand.",
+      "quote": "In particular, the critical criterion for admission into the PhD program is that a GSE faculty member must agree to serve as the student’s advisor. Before applying to the program, prospective students are strongly encouraged to contact individual faculty to identify prospective advisors, discuss their research interests and educational goals, and determine if graduate research assistantships are available.",
       "url": "https://catalog.sdstate.edu/preview_program.php?catoid=61&poid=15332"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Support comes from individual faculty grants or other sources; the page does not say most students are funded.",
-      "quote": "Financial support for students is provided by individual faculty members through their research grants or other funding sources",
+      "code": "Competitive",
+      "value": "Admission and funding are competitive and depend on individual faculty grants or external fellowships; students may also bring external/employer funding.",
+      "quote": "Admission to the GSE program is competitive and limited by the availability of personnel, facilities, and funding necessary to provide quality graduate education. | Financial support for students is provided by individual faculty members through their research grants or other funding sources. Students can also bring their own funding, which could be obtained through a fellowship program or through the support of their employer.",
       "url": "https://catalog.sdstate.edu/preview_program.php?catoid=61&poid=15332"
     },
     "entry_route": {
@@ -43,6 +43,12 @@
       "value": "No GRE Subject Test exists for this field; ETS offers Subject Tests only in Mathematics, Physics and Psychology.",
       "quote": "The GRE Subject Tests in Mathematics, Physics and Psychology measure undergraduate achievement in a particular field of study",
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
+    },
+    "gre_general": {
+      "code": "Required",
+      "value": "The 2026-2027 Graduate Catalog explicitly lists GRE as Required for the Geospatial Science and Engineering PhD.",
+      "quote": "GRE: Required",
+      "url": "https://catalog.sdstate.edu/preview_program.php?catoid=61&poid=15332"
     }
   },
   "notes": "Two specializations: Geography (catalog poid 15333) and Remote Sensing (poid 15332). Admission is described as competitive and limited by faculty funding and personnel."

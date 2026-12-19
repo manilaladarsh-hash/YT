@@ -4,19 +4,25 @@
   "country": "New Zealand",
   "region": "Wellington",
   "grad_page": "https://www.wgtn.ac.nz/fgr/apply/international",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
-      "code": "Not stated",
-      "value": "No application fee for PhD applicants is stated on the official doctoral pages checked; the only fee on the PhD how-to-apply page is a small fee for a Scholaro GPA report.",
-      "quote": "",
-      "url": "https://www.wgtn.ac.nz/fgr/apply/how"
+      "code": "0 (no fee)",
+      "value": "There is no university application fee to apply for postgraduate or PhD study (applicants whose most recent qualification is outside New Zealand pay a small third-party fee directly to Scholaro for a GPA report).",
+      "quote": "There is no application fee to pay and you can apply at any time. | For PhD study, you should apply directly to the Faculty of Graduate Research.",
+      "url": "https://www.wgtn.ac.nz/international/study-options/postgraduate/options",
+      "also": [
+        {
+          "quote": "You will need to pay a small fee directly to Scholaro.",
+          "url": "https://www.wgtn.ac.nz/fgr/apply/how"
+        }
+      ]
     },
     "fee_waiver": {
-      "code": "Not stated",
-      "value": "No application fee waiver or international fee waiver for PhD applicants is stated on the official pages checked.",
-      "quote": "",
-      "url": "https://www.wgtn.ac.nz/fgr/apply/international"
+      "code": "No fee",
+      "value": "No university application fee is charged, so no application fee waiver is needed.",
+      "quote": "There is no application fee to pay and you can apply at any time.",
+      "url": "https://www.wgtn.ac.nz/international/study-options/postgraduate/options"
     },
     "gre_general": {
       "code": "Not stated",
@@ -53,5 +59,5 @@
       ]
     }
   },
-  "notes": "Official PhD English table (standard postgraduate page) is used for IELTS and TOEFL; the domestic English page was not used. No application fee is stated for doctoral applicants. PhD application rounds are 1 March, 1 July and 1 November with no year on the official pages, so no deadline is recorded as 2027. International PhD tuition is NZ$11,150 per 120 points (estimated for 2027), which is tuition, not an application fee."
+  "notes": "Official PhD English table (standard postgraduate page) is used for IELTS (6.5, no band below 6.0) and TOEFL (90, Writing 21). No university application fee applies (only a small third-party Scholaro GPA report fee for overseas qualifications). PhD applications are considered three times a year closing 1 March, 1 July, and 1 November (March 2027 round open as of Dec 2026). International PhD tuition is NZ$11,150 per 120 points (domestic rate)."
 }

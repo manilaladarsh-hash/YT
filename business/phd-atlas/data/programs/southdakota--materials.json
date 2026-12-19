@@ -7,7 +7,7 @@
   ],
   "department": "Materials Chemistry PhD program",
   "program_page": "https://www.usd.edu/Academics/Graduate-Programs/Materials-Chemistry-PhD",
-  "checked": "2026-10-28",
+  "checked": "2026-12-17",
   "fields": {
     "entry_route": {
       "code": "Direct from bachelor's",
@@ -16,22 +16,18 @@
       "url": "https://www.usd.edu/Academics/Graduate-Programs/Materials-Chemistry-PhD"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The page lists assistantships of $24,000 or higher but does not say how many students receive one.",
-      "quote": "",
-      "url": "https://www.usd.edu/Academics/Graduate-Programs/Materials-Chemistry-PhD",
-      "also": [
-        {
-          "quote": "We provide various graduate assistantships ($24,000 or higher)",
-          "url": "https://www.usd.edu/Academics/Graduate-Programs/Materials-Chemistry-PhD"
-        }
-      ]
+      "code": "Typical",
+      "value": "Materials Chemistry PhD students are supported through teaching and research assistantships.",
+      "quote": "Graduate students are supported through teaching and research assistantships",
+      "url": "https://catalog.usd.edu/preview_entity.php?catoid=41&ent_oid=2337"
     },
     "deadline": {
-      "code": "Not stated",
-      "value": "The admission requirements are on a catalog page that could not be fetched.",
-      "quote": "",
-      "url": "https://www.usd.edu/Academics/Graduate-Programs/Materials-Chemistry-PhD"
+      "code": "2027-02-15",
+      "value": "Fall priority deadline for the Materials Chemistry PhD is February 15, 2027 (final deadline August 10, 2027).",
+      "quote": "Priority Deadline: February 15 | Final Deadline: August 10th",
+      "url": "https://catalog.usd.edu/preview_entity.php?catoid=41&ent_oid=2337",
+      "inferred": "year",
+      "time_sensitive": "2027-02-15"
     },
     "gre_subject": {
       "code": "No subject test",

@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Physics and Astronomy",
   "program_page": "https://physics.sciences.ncsu.edu/graduate/apply/",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-04",
@@ -26,10 +26,16 @@
       ]
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated on the page checked (candidate statement should list possible advisers)",
-      "quote": "",
-      "url": "https://physics.sciences.ncsu.edu/graduate/apply/"
+      "code": "Not required",
+      "value": "Admission is recommended by the Physics Department Admissions Committee; students choose a research adviser after entering.",
+      "quote": "Admission to the Graduate Physics Program at NC State is granted by the Graduate School upon the recommendation of the Physics Department Admissions Committee.",
+      "url": "https://physics.sciences.ncsu.edu/graduate/apply/",
+      "also": [
+        {
+          "quote": "Once a student has selected a research adviser, a thesis committee comprising four faculty is formed",
+          "url": "https://physics.sciences.ncsu.edu/graduate/ph-d-overview-and-milestones/"
+        }
+      ]
     },
     "funding": {
       "code": "Typical",

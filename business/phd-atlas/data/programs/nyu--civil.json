@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Civil and Environmental Engineering (NYU Tandon)",
   "program_page": "https://engineering.nyu.edu/academics/programs/civil-engineering-phd",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
       "code": "90 USD",
@@ -40,7 +40,7 @@
     "entry_route": {
       "code": "Master's usually required",
       "value": "A master's in civil engineering with a GPA of 3.5 or better is normally needed; a BS-only applicant is rarely admitted directly.",
-      "quote": "Admission to this program requires an MS in Civil Engineering or equivalent with a GPA of 3.5 or better (on a 0-4 scale). | applicants who have not yet achieved a master’s degree would normally be admitted as MS students",
+      "quote": "Note: Because doctoral admission requires a relevant master's degree, applicants who have not yet completed an M.S. are normally admitted as master's students | In rare circumstances, exceptional applicants holding only a bachelor's degree may be considered for direct Ph.D. entry with the written approval of the department head.",
       "url": "https://engineering.nyu.edu/academics/programs/civil-engineering-phd"
     },
     "supervisor": {
@@ -50,10 +50,11 @@
       "url": "https://engineering.nyu.edu/academics/programs/civil-engineering-phd"
     },
     "deadline": {
-      "code": "Not stated",
-      "value": "The Tandon deadline page gives December 1 with no year, so it is not used.",
-      "quote": "",
-      "url": "https://engineering.nyu.edu/academics/programs/civil-engineering-phd"
+      "code": "2026-12-01",
+      "value": "Fall PhD application deadline is December 1 (year inferred for Fall 2027).",
+      "quote": "December 1: All Ph.D. applications and supporting materials must be submitted by this date for Fall semester admission.",
+      "url": "https://engineering.nyu.edu/academics/programs/civil-engineering-phd",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -62,10 +63,16 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The Tandon funding page says students may receive funding but states no code-level rule for this program.",
-      "quote": "",
-      "url": "https://engineering.nyu.edu/academics/programs/civil-engineering-phd"
+      "code": "Typical",
+      "value": "Incoming NYU Tandon PhD students are funded through the SoE Fellowship (stipend, fall/spring tuition remission, health insurance, $5,000 welcome bonus) and research or teaching assistantships.",
+      "quote": "For the 2027-2028 academic year, the SoE Fellowship for new incoming PhD students includes: | Tuition remission plus other mandatory tuition costs | New and continuing students may be offered graduate student support in the form of a Research Assistantship (RA).",
+      "url": "https://engineering.nyu.edu/research/office-research/phd-student-funding"
+    },
+    "fee_waiver": {
+      "code": "Available",
+      "value": "NYU Tandon offers application fee waivers by email request for applicants for whom the $90 fee poses a financial hardship (no citizenship restriction stated).",
+      "quote": "If paying the application fee poses a financial hardship for you, we don't want that to stop you from applying. You may request an application fee waiver via email.",
+      "url": "https://engineering.nyu.edu/admissions/graduate/admissions-requirements"
     }
   },
   "notes": "Department page says foreign applicants must take the TOEFL, with no minimum; the Tandon minimum is used. Its FAQ lines are not quoted."

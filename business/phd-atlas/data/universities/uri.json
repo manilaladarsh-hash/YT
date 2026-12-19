@@ -4,13 +4,23 @@
   "country": "USA",
   "region": "Rhode Island",
   "grad_page": "https://web.uri.edu/graduate-school/admission/international/",
-  "checked": "2026-11-12",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
-      "code": "Not stated",
-      "value": "The Graduate School requires a fee but the fetched pages do not state its amount.",
-      "quote": "The Graduate School requires a non-refundable application fee paid online by credit card at the time of application submission",
-      "url": "https://web.uri.edu/graduate-school/admission/application-fee-policies/"
+      "code": "65 USD",
+      "value": "The URI Graduate School requires a non-refundable $65 application fee, plus Centralized Application System (CAS) fees.",
+      "quote": "The Graduate School requires a non-refundable $65 application fee, plus the Centralized Application System (CAS) fees.",
+      "url": "https://web.uri.edu/english/ph-d-overview/ph-d-admission/",
+      "also": [
+        {
+          "quote": "Application Fees– The Graduate School requires a nonrefundable $65 application fee, plus Centralized Application System (CAS) fees.",
+          "url": "https://web.uri.edu/cels/academics/mesm/admission/"
+        },
+        {
+          "quote": "$65 non-refundable application fee, plus Centralized Application System (CAS) fees",
+          "url": "https://web.uri.edu/cve/academics/graduate-programs/ph-d-in-civil-and-environmental-engineering/admission/"
+        }
+      ]
     },
     "fee_waiver": {
       "code": "Limited",
@@ -43,5 +53,5 @@
       "url": "https://web.uri.edu/graduate-school/admission/international/"
     }
   },
-  "notes": "Checked on the Graduate School admission, international, fee-policy and FAQ pages. The Graduate School does not consider 3-year bachelor's degrees from India to be equivalent to a US four-year degree unless an approved evaluation confirms it (see the international page). Engineering programs (mechanical, civil) use the CAS application with a $65 fee, saved as program overrides."
+  "notes": "Checked on the Graduate School admission, international, fee-policy and FAQ pages. The Graduate School does not consider 3-year bachelor's degrees from India to be equivalent to a US four-year degree unless an approved evaluation confirms it (see the international page). Engineering programs (mechanical, civil) use the CAS application with a $65 fee, saved as program overrides. 2026-12-17 gap-fill: confirmed URI Graduate School $65 (+ CAS) fee across official URI admission pages."
 }

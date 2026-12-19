@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Biomedical Engineering (NYU Tandon)",
   "program_page": "https://engineering.nyu.edu/academics/programs/biomedical-engineering-phd",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
       "code": "90 USD",
@@ -40,7 +40,7 @@
     "entry_route": {
       "code": "Either",
       "value": "A BS in biomedical engineering or a related field is generally required, and applicants entering with an MS are also accepted.",
-      "quote": "A BS degree in biomedical engineering or a related field of science or engineering is generally required for admission to the BME Ph.D. program. | Students entering at the BME Ph.D. program with an MS degree are expected to have",
+      "quote": "Applicants are generally required to hold a bachelor's or master's degree in biomedical engineering or a related field of science or engineering from an accredited institution. | Master's Applicants: Students entering the program with an M.S. are expected to hold a master's degree in biomedical engineering or a related field of science, medicine, or engineering.",
       "url": "https://engineering.nyu.edu/academics/programs/biomedical-engineering-phd"
     },
     "supervisor": {
@@ -50,10 +50,11 @@
       "url": "https://engineering.nyu.edu/academics/programs/biomedical-engineering-phd"
     },
     "deadline": {
-      "code": "Not stated",
-      "value": "The Tandon deadline page gives December 1 with no year, so it is not used.",
-      "quote": "",
-      "url": "https://engineering.nyu.edu/academics/programs/biomedical-engineering-phd"
+      "code": "2026-12-01",
+      "value": "Fall PhD application deadline is December 1 (year inferred for Fall 2027).",
+      "quote": "December 1: All Ph.D. applications and supporting materials, including test scores, must be submitted or postmarked by this date for Fall semester admission.",
+      "url": "https://engineering.nyu.edu/academics/programs/biomedical-engineering-phd",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -62,10 +63,16 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The Tandon funding page says students may receive funding but states no code-level rule for this program.",
-      "quote": "",
+      "code": "Typical",
+      "value": "Fully admitted Biomedical Engineering PhD students typically receive fellowships, teaching assistantships, or research assistantships with a stipend, tuition remission, and health insurance.",
+      "quote": "Fully admitted doctoral candidates typically receive financial support through fellowships, teaching assistantships, or research assistantships tied to funded research projects. Funding packages generally include a competitive stipend, tuition remission, and health insurance coverage.",
       "url": "https://engineering.nyu.edu/academics/programs/biomedical-engineering-phd"
+    },
+    "fee_waiver": {
+      "code": "Available",
+      "value": "NYU Tandon offers application fee waivers by email request for applicants for whom the $90 fee poses a financial hardship (no citizenship restriction stated).",
+      "quote": "If paying the application fee poses a financial hardship for you, we don't want that to stop you from applying. You may request an application fee waiver via email.",
+      "url": "https://engineering.nyu.edu/admissions/graduate/admissions-requirements"
     }
   },
   "notes": "The page's own GRE line was not in the fetched text; the Tandon 'GRE optional' line is used for the school rule."

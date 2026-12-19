@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Statistics",
   "program_page": "https://statistics.ucr.edu/",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "notes": "PhD in Applied Statistics offered by the Department of Statistics at UC Riverside.",
   "fields": {
     "deadline": {
@@ -37,6 +37,12 @@
       "value": "Direct admission from a bachelor's degree or recognized international equivalent.",
       "quote": "A bachelor's degree from a regionally accredited institution, or a recognized international equivalent. The degree must represent the completion of a program equivalent in subject matter and scholarship to that offered by the University of California.",
       "url": "https://graduate.ucr.edu/admission-requirements"
+    },
+    "gre_general": {
+      "code": "Optional",
+      "value": "GRE is no longer required and is optional for MS and PhD admissions.",
+      "quote": "The GRE for MS and Ph.D applicants will no longer be required, however, it is now optional for admissions.",
+      "url": "https://statistics.ucr.edu/graduate-program/prospective-students"
     }
   }
 }

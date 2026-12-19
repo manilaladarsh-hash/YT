@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Physics",
   "program_page": "https://www.albany.edu/physics/programs/phd-physics",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-15",
@@ -21,16 +21,22 @@
       "url": "https://www.albany.edu/physics/programs/phd-physics"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The physics page does not say whether a supervisor's agreement is needed.",
-      "quote": "",
-      "url": "https://www.albany.edu/physics/programs/phd-physics"
+      "code": "Not required",
+      "value": "No prior research advisor is required before applying; Physics PhD students explore research areas during their first year and begin preliminary research with an advisor by the end of year one.",
+      "quote": "By the end of their first year, students are expected to have investigated possible research areas through discussion with faculty, and to have begun at least preliminary research with a research advisor.",
+      "url": "https://www.albany.edu/graduate-bulletin/physics-phd.php"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The physics page gives assistantship consideration dates but no funding rule.",
-      "quote": "",
-      "url": "https://www.albany.edu/physics/programs/phd-physics"
+      "code": "Competitive",
+      "value": "Departmental assistantships in Physics are awarded competitively to applicants meeting the January 15 Departmental Assistantship Consideration deadline.",
+      "quote": "PhD - Physics | Departmental Assistantship Consideration | Fall: January 15 | No Departmental Assistantship Consideration | Fall: July 15",
+      "url": "https://www.albany.edu/graduate/admissions/apply-degree-or-certificate-program",
+      "also": [
+        {
+          "quote": "Most tuition scholarships, assistantships and fellowships are offered and administered by academic departments. | Graduate Assistantships provide practical teaching, research or administrative experience, often related to your academic program, as well as a stipend to compensate you for your work.",
+          "url": "https://www.albany.edu/graduate/funding-graduate-studies"
+        }
+      ]
     },
     "entry_route": {
       "code": "Direct from bachelor's",

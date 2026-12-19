@@ -9,7 +9,7 @@
   ],
   "department": "College of Engineering",
   "program_page": "https://www.utoledo.edu/engineering/graduate-studies/prospectivestudents/graduateprograms.html",
-  "checked": "2026-10-27",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
       "code": "75 USD",
@@ -18,10 +18,10 @@
       "url": "https://www.utoledo.edu/engineering/graduate-studies/prospectivestudents/FAQs.html"
     },
     "gre_general": {
-      "code": "Not stated",
-      "value": "Each engineering department decides whether to require the GRE. The FAQ does not name the PhD rule.",
-      "quote": "It is within the discretion of the various engineering departments to require the GRE for all",
-      "url": "https://www.utoledo.edu/engineering/graduate-studies/prospectivestudents/FAQs.html"
+      "code": "Required",
+      "value": "GRE General Test scores are required for applicants holding non-US degrees (and for US-degree applicants with GPA below 2.8/4.0).",
+      "quote": "Are GRE test scores required for admission to the EECS Department graduate programs? | Yes, at this time, GRE scores are required for applicants with non-US degrees and | for applicants with degrees from US institutions and GPA of less than 2.8/4.0.",
+      "url": "https://www.utoledo.edu/engineering/electrical-engineering-computer-science/graduate/FreqAskedQuestionsGrad.html"
     },
     "toefl_min": {
       "code": "80",
@@ -60,10 +60,11 @@
       "url": "https://www.utoledo.edu/engineering/graduate-studies/prospectivestudents/graduateprograms.html"
     },
     "deadline": {
-      "code": "Not stated",
-      "value": "The FAQ gives no application deadline.",
-      "quote": "",
-      "url": "https://www.utoledo.edu/engineering/graduate-studies/prospectivestudents/FAQs.html"
+      "code": "2027-01-15",
+      "value": "Applications should be complete by January 15 for fullest consideration for admission and financial support.",
+      "quote": "Please note that the decision process for admissions and | funding begins January 15. Your application should be complete by that date to receive | the fullest consideration, especially for the financial support.",
+      "url": "https://www.utoledo.edu/engineering/electrical-engineering-computer-science/graduate/admissions.html",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "No subject test",

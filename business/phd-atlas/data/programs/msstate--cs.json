@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Computer Science and Engineering",
   "program_page": "https://www.cse.msstate.edu/grad/admission/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-02-01",
@@ -45,10 +45,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated on the official pages checked.",
-      "quote": "",
-      "url": "https://www.cse.msstate.edu/grad/admission/"
+      "code": "Not required",
+      "value": "No pre-admission advisor is required; PhD students identify a major professor during their first semester (and must have one by the end of their second term).",
+      "quote": "In their first semester of study, a student should identify a major processor. | The major professor is responsible for releasing a student to enroll in classes after their first semester of enrollment. Students that do not have a major professor by the end of their second term may be put on probation.",
+      "url": "https://www.cse.msstate.edu/grad/phd-cs/"
     }
   },
   "notes": "The page says online PhD applicants must name a major professor in their statement; no rule for on-campus applicants is stated, so supervisor is Not stated.",

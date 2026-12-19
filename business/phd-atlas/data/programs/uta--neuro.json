@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Psychology",
   "program_page": "https://catalog.uta.edu/science/psychology/graduate/experimental-psych-health-neuro-phd/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -51,16 +51,22 @@
       "url": "https://catalog.uta.edu/science/psychology/graduate/experimental-psych-health-neuro-phd/"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The page does not say whether applicants enter from a bachelor's or a master's.",
-      "quote": "",
-      "url": "https://catalog.uta.edu/science/psychology/graduate/experimental-psych-health-neuro-phd/"
+      "code": "Master's usually required",
+      "value": "Direct Ph.D. entry requires a minimum of 30 graduate hours with a 3.0+ GPA; applicants with a bachelor's enter via the M.S./Ph.D. track.",
+      "quote": "In the case of the M.S. program, an undergraduate B.A. or B.S. degree is required. | For the Ph.D., a minimum of 30 graduate hours with a GPA of 3.0 or better as calculated by the Graduate School is required.",
+      "url": "https://www.uta.edu/academics/schools-colleges/science/departments/psychology/degree-programs/graduate/how-to-apply"
     },
     "gre_subject": {
       "code": "Not stated",
       "value": "No subject test is named.",
       "quote": "",
       "url": "https://catalog.uta.edu/science/psychology/graduate/experimental-psych-health-neuro-phd/"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "Effective Fall 2026, the GRE is not required for any UTA Psychology graduate programs.",
+      "quote": "Effective Fall 2026, the GRE will not be required for any of our Psychology graduate programs.",
+      "url": "https://www.uta.edu/academics/schools-colleges/science/departments/psychology/degree-programs/graduate/how-to-apply"
     }
   },
   "notes": "Filed under neuroscience because it is the Health/Neuroscience specialization of the psychology PhD. The page's English table and the university minimums agree.",

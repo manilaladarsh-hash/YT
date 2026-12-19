@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Mathematics",
   "program_page": "https://mathematics.miami.edu/grad/application/index.html",
-  "checked": "2026-12-10",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
       "code": "85 USD",
@@ -45,10 +45,16 @@
       ]
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The math pages do not say whether a master's is needed for the PhD.",
-      "quote": "",
-      "url": "https://mathematics.miami.edu/grad/application/index.html"
+      "code": "Either",
+      "value": "The Graduate School requires 60 credits beyond the bachelor's degree for the PhD (or at least 24 credits in residence beyond a master's in the same field), which governs the Mathematics PhD.",
+      "quote": "60 credit hours beyond the baccalaureate degree are the minimum requirement for the Ph.D. | Graduate students studying for the Ph.D. who have received their master’s degree in the same field must take at least 24 credit hours in residence at the University of Miami in doctoral status.",
+      "url": "https://bulletin.miami.edu/general-university-information/graduate-policies-and-procedures/doctoral-degree/",
+      "also": [
+        {
+          "quote": "The following requirements are in addition to the general requirements for the Doctor of Philosophy Degree as described by the Graduate School.",
+          "url": "https://bulletin.miami.edu/graduate-academic-programs/arts-sciences/mathematics/mathematics-phd/"
+        }
+      ]
     },
     "gre_subject": {
       "code": "Optional",

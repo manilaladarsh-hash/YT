@@ -5,13 +5,23 @@
   "also_fields": [],
   "department": "Department of Physics and Astronomy, Faculty of Sciences",
   "program_page": "https://www.ugent.be/we/physics-astronomy/en/research/astronomy",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "No closing date is published. You apply through an open PhD position or by approaching a professor directly.",
-      "quote": "",
-      "url": "https://www.ugent.be/en/research/doctoralresearch/research-topic.htm"
+      "code": "Rolling",
+      "value": "Ghent University sets no fixed deadline for first doctoral enrolment; initial PhD registration can be arranged at any time during the year once a supervisor agrees.",
+      "quote": "Late enrolment does not apply to an initial registration for a doctoral program (PhD), this enrolment can be taken at any time during the year.",
+      "url": "https://www.ugent.be/student/en/administration/enrolment/late.htm",
+      "also": [
+        {
+          "quote": "No deadline for first enrolment",
+          "url": "https://www.ugent.be/prospect/en/administration/enrolment-or-registration/deadlines-enrolment"
+        },
+        {
+          "quote": "A first enrolment for the doctorate and the doctoral training programme can be arranged at any time in the course of the academic year.",
+          "url": "https://www.ugent.be/student/en/class-exam-exchange-intern/class-exam/education-examination-code/oer-doctoreren-en-20262027.pdf"
+        }
+      ]
     },
     "gre_subject": {
       "code": "No subject test",

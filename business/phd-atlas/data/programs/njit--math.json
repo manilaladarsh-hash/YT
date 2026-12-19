@@ -7,13 +7,14 @@
   ],
   "department": "Department of Mathematical Sciences, Jordan Hu College of Science and Liberal Arts",
   "program_page": "https://catalog.njit.edu/graduate/science-liberal-arts/mathematical-sciences/phd/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The Mathematical Sciences catalog gives no application deadline; its 'Deadlines' bullets concern coursework.",
-      "quote": "",
-      "url": "https://catalog.njit.edu/graduate/science-liberal-arts/mathematical-sciences/phd/"
+      "code": "2026-12-15",
+      "value": "Fall PhD application deadline for priority department funding consideration is December 15 (year inferred for Fall 2027; Spring entry is October 15).",
+      "quote": "Complete your application by December 15 for Fall entry or October 15 for Spring entry. | To receive priority consideration for department funding, complete your application before the deadline.",
+      "url": "https://www.njit.edu/graduate-international-admissions",
+      "inferred": "year"
     },
     "gre_general": {
       "code": "Optional",
@@ -28,16 +29,16 @@
       "url": "https://catalog.njit.edu/graduate/science-liberal-arts/mathematical-sciences/phd/"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The catalog does not say whether a supervisor must agree before admission.",
-      "quote": "",
+      "code": "Not required",
+      "value": "No prior supervisor agreement is required at admission; students select a dissertation topic and advisor in the second year of the program.",
+      "quote": "Students select a dissertation topic and advisor in the second year of the program.",
       "url": "https://catalog.njit.edu/graduate/science-liberal-arts/mathematical-sciences/phd/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The catalog does not state how many admitted students are funded.",
-      "quote": "",
-      "url": "https://catalog.njit.edu/graduate/science-liberal-arts/mathematical-sciences/phd/"
+      "code": "Typical",
+      "value": "NJIT PhD students typically receive a departmental funding package covering tuition, fees, health insurance, and a stipend; all admitted PhD students are automatically considered for funding.",
+      "quote": "Ph.D. students typically receive a funding package from their academic department. NJIT funding awards cover tuition, fees and health insurance, plus a stipend. We consider every admitted Ph.D. student for funding automatically.",
+      "url": "https://www.njit.edu/graduate-international-admissions"
     },
     "entry_route": {
       "code": "Either",

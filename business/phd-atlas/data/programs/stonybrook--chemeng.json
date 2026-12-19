@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Materials Science and Chemical Engineering",
   "program_page": "https://www.stonybrook.edu/matsci-chemeng/academics/graduate-program/graduate-programs-in-chemical-and-molecular-engineering/index.html",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-01",
@@ -20,10 +20,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated on the department pages checked",
-      "quote": "",
-      "url": "https://www.stonybrook.edu/matsci-chemeng/academics/graduate-program/graduate-programs-in-chemical-and-molecular-engineering/index.html"
+      "code": "Not required",
+      "value": "No supervisor agreement is required before admission; students select a research advisor before completing their first year of full-time residency through the department's selection process.",
+      "quote": "Before completion of one year of full-time residency, with the help of the department’s process of selection, the student must have selected a research advisor who agrees to serve in that capacity.",
+      "url": "https://catalog.stonybrook.edu/preview_program.php?catoid=12&poid=1654"
     },
     "funding": {
       "code": "Guaranteed",
@@ -32,10 +32,16 @@
       "url": "https://www.stonybrook.edu/matsci-chemeng/academics/graduate-program/graduate-programs-in-chemical-and-molecular-engineering/index.html"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "Not stated on the department pages checked",
-      "quote": "",
-      "url": "https://www.stonybrook.edu/matsci-chemeng/academics/graduate-program/graduate-programs-in-chemical-and-molecular-engineering/index.html"
+      "code": "Direct from bachelor's",
+      "value": "Minimum admission requirement is a bachelor's degree in Chemical and Molecular Engineering or a closely related field.",
+      "quote": "Bachelor’s Degree: A bachelor’s degree in CME (or a closely related field).",
+      "url": "https://catalog.stonybrook.edu/preview_program.php?catoid=12&poid=1654"
+    },
+    "gre_general": {
+      "code": "Optional",
+      "value": "The GRE General Test is optional for the Chemical and Molecular Engineering PhD.",
+      "quote": "Graduate Record Examination (GRE) general test (Optional)",
+      "url": "https://catalog.stonybrook.edu/preview_program.php?catoid=12&poid=1654"
     }
   },
   "notes": "Program is called Chemical and Molecular Engineering.",

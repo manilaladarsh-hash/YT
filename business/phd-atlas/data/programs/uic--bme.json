@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Richard and Loan Hill Department of Biomedical Engineering",
   "program_page": "https://bme.uic.edu/graduate/admissions/",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "notes": "Biomedical Engineering Ph.D.",
   "fields": {
     "deadline": {
@@ -37,6 +37,12 @@
       "value": "Applicants may be directly admitted after a bachelor's degree (48 hours of coursework) or enter with a prior master's degree (24 hours of coursework).",
       "quote": "Students admitted with a prior master’s degree in biomedical engineering or a related field must complete at least 24 hours of coursework | Students who are directly admitted after a bachelor’s degree in biomedical engineering, bioinformatics, or a related field must complete at least 48 hours of coursework",
       "url": "https://bme.uic.edu/graduate/phd-programs/phd-bme/"
+    },
+    "gre_general": {
+      "code": "Optional",
+      "value": "GRE waived/not required; scores accepted and evaluated if provided",
+      "quote": "The GRE requirement is waived for applicants seeking admission to the BME graduate programs at UIC. However, strong GRE scores (Quantitative >80th percentile, Verbal > 70th percentile, Analytical writing >4) can enhance your application. Thus, GRE scores will be accepted and, if provided, evaluated as part of your application.",
+      "url": "https://bme.uic.edu/graduate/admissions/"
     }
   }
 }

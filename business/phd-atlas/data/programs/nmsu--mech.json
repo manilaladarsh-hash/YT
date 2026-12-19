@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Mechanical and Aerospace Engineering",
   "program_page": "https://mae.nmsu.edu/academic-programs/graduate.html",
-  "checked": "2026-10-27",
+  "checked": "2026-12-17",
   "fields": {
     "gre_general": {
       "code": "Required",
@@ -26,10 +26,10 @@
       "url": "https://mae.nmsu.edu/academic-programs/grad/admission.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The fetched department pages do not state whether a supervisor must agree before admission.",
-      "quote": "",
-      "url": "https://mae.nmsu.edu/academic-programs/graduate.html"
+      "code": "Not required",
+      "value": "Not required before admission; newly admitted students receive a temporary advisor for the first semester and select a permanent research advisor before the second semester.",
+      "quote": "Newly admitted graduate students will be assigned a temporary advisor for the first semester, however they must select a permanent advisor before registering for the second semester.",
+      "url": "https://mae.nmsu.edu/academic-programs/grad/phd-requirements.html"
     },
     "funding": {
       "code": "Not stated",
@@ -44,10 +44,11 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "deadline": {
-      "code": "Not stated",
-      "value": "No Fall 2027 deadline is stated on the fetched pages.",
-      "quote": "",
-      "url": "https://mae.nmsu.edu/academic-programs/graduate.html"
+      "code": "2027-03-01",
+      "value": "Fall admission deadline is March 1 (year inferred for Fall 2027).",
+      "quote": "Admission Deadlines | March 1 (fall), October 1 (spring)",
+      "url": "https://nmsu.edu/degree-programs/graduate/doctoral/mechanical-engineering.html",
+      "inferred": "year"
     }
   },
   "notes": "The MAE admission page looks like an older template (2025 footer, $30 domestic fee, old TOEFL scale). Its GRE line conflicts with its own note that the screening committee will not review GRE scores; the current graduate page is used for the GRE value. No deadline or funding rule found.",

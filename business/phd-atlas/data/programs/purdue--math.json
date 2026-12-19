@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Mathematics",
   "program_page": "https://www.purdue.edu/academics/ogsps/admissions/gradrequirements/westlafayette/mathematics/",
-  "checked": "2026-12-10",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -15,16 +15,16 @@
       "inferred": "year"
     },
     "gre_subject": {
-      "code": "Not stated",
-      "value": "Not stated on the official pages that could be fetched.",
-      "quote": "",
-      "url": "https://www.purdue.edu/academics/ogsps/admissions/gradrequirements/westlafayette/mathematics/"
+      "code": "Not required",
+      "value": "Applicants are not required to submit GRE scores.",
+      "quote": "Applicants are not required to submit GRE scores.",
+      "url": "https://www.math.purdue.edu/academic/grad/apply.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated on the official pages that could be fetched.",
-      "quote": "",
-      "url": "https://www.purdue.edu/academics/ogsps/admissions/gradrequirements/westlafayette/mathematics/"
+      "code": "Not required",
+      "value": "No advisor is required before admission; PhD students take qualifying exams (usually in year two) and then select a thesis advisor.",
+      "quote": "Most schools require that Ph.D. candidates pass \"qualifying exams.\" At Purdue, these are a series of four written exams based on courses that the student has taken. They are usually taken during the second year of graduate study. | The next step, after \"qualifiers\", would be to find a thesis advisor.",
+      "url": "https://www.math.purdue.edu/jobs/careers/faq"
     },
     "funding": {
       "code": "Typical",

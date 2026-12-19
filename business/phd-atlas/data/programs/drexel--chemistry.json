@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Department of Chemistry (College of Arts & Sciences)",
   "program_page": "https://drexel.edu/academics/grad-professional-programs/coas/chemistry",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The 2027-01-15 date is for a teaching-fellowship, not PhD admission, so it is not used.",
-      "quote": "",
-      "url": "https://drexel.edu/academics/grad-professional-programs/coas/chemistry"
+      "code": "2026-12-01",
+      "value": "Priority PhD deadline is December 1, with a regular deadline (and teaching-fellowship preference date) of January 15.",
+      "quote": "PhD Applicants Priority: Dec 1 Regular: Jan 15 | PhD candidates: Preference for teaching fellowships is given to applications received by January 15",
+      "url": "https://drexel.edu/academics/grad-professional-programs/coas/chemistry",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "Not required",

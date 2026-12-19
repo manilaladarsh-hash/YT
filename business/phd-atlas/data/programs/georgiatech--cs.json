@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "College of Computing (Schools of Computer Science, Interactive Computing, Cybersecurity & Privacy, Computational Science & Engineering)",
   "program_page": "https://www.cc.gatech.edu/phd-cs-admissions-requirements",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-15",
@@ -45,10 +45,10 @@
       "url": "https://www.cc.gatech.edu/phd-cs-admissions-requirements"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The CS admissions page does not say whether a supervisor's agreement is needed before applying.",
-      "quote": "",
-      "url": "https://www.cc.gatech.edu/phd-cs-admissions-requirements"
+      "code": "Not required",
+      "value": "No formal research advisor is required at admission; newly admitted CS PhD students explore research with faculty via CS 8903 Special Problems projects before establishing a formal advisor relationship.",
+      "quote": "Before students have a formal advisor, they are expected to register for CS 8903, Special Problems in Computer Science, under the supervision of a faculty member in the College. | may participate in 8903 research projects for several semesters until they have a formal research advisor.",
+      "url": "https://www.cc.gatech.edu/phd-cs-program-study"
     },
     "funding": {
       "code": "Typical",

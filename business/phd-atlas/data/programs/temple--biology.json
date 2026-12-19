@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Biology (College of Science and Technology)",
   "program_page": "https://bulletin.temple.edu/graduate/scd/cst/biology-phd/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -40,10 +40,16 @@
       "url": "https://bulletin.temple.edu/graduate/scd/cst/biology-phd/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The bulletin describes a limited number of fellowships and assistantships, but does not say most or all students are funded.",
-      "quote": "",
-      "url": "https://bulletin.temple.edu/graduate/scd/cst/biology-phd/"
+      "code": "Competitive",
+      "value": "Full-time CST PhD applicants are automatically considered for teaching and research assistantships (stipend, tuition remission, and health insurance), though funding is competitive rather than explicitly guaranteed.",
+      "quote": "All full-time applicants are automatically considered for assistantships. These awards offer a stipend, tuition remission, and health insurance in exchange for research or teaching duties.",
+      "url": "https://cst.temple.edu/admissions/graduate-admissions/graduate-requirements",
+      "also": [
+        {
+          "quote": "The Biology PhD program provides opportunities for you to receive funding for your degree with either a teaching or research assistantship, and a tuition waiver.",
+          "url": "https://www.temple.edu/academics/degree-programs/biology-phd-st-biol-phd"
+        }
+      ]
     },
     "supervisor": {
       "code": "Recommended",

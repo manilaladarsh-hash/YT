@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Chemical Engineering",
   "program_page": "https://che.engineering.ucdavis.edu/graduate/application-requirements",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-15",
@@ -45,10 +45,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "No supervisor rule on the fetched pages.",
-      "quote": "",
-      "url": "https://che.engineering.ucdavis.edu/graduate/application-requirements"
+      "code": "Not required",
+      "value": "Incoming graduate students are matched with a major professor during their first fall quarter through the ECH 200 course.",
+      "quote": "You can expect at least one main milestone in your first year—finding a major professor. During fall quarter, students participate in \"Preparing for Graduate Student Success\" (ECH 200), which matches you with a major professor.",
+      "url": "https://che.engineering.ucdavis.edu/sites/g/files/dgvnsk7291/files/inline-files/2019%20ECH%20Handbook%20%281%29.pdf"
     },
     "funding": {
       "code": "Not stated",
@@ -57,10 +57,16 @@
       "url": "https://che.engineering.ucdavis.edu/graduate/application-requirements"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "No entry-route statement on the fetched pages.",
-      "quote": "",
-      "url": "https://che.engineering.ucdavis.edu/graduate/application-requirements"
+      "code": "Direct from bachelor's",
+      "value": "UC Davis Graduate Studies requires a 4-year bachelor's degree (or international equivalent) for admission; applicants may apply while completing their undergraduate degree.",
+      "quote": "Applicants must either 1) complete a bachelor’s degree from a regionally accredited US college or university, or 2) complete a bachelor's degree or equivalent from an accredited international higher education institution | Applicants may apply and be admitted while still enrolled in and completing their undergraduate degree program",
+      "url": "https://grad.ucdavis.edu/minimum-requirements",
+      "also": [
+        {
+          "quote": "UC Davis General Admission Requirements",
+          "url": "https://grad.ucdavis.edu/programs/gech"
+        }
+      ]
     }
   },
   "notes": "Engineering school page sets the application fee at $140 for international applicants; the Graduate Studies pages say $155. Conflict flagged."

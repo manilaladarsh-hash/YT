@@ -5,13 +5,19 @@
   "also_fields": [],
   "department": "Department of Physics",
   "program_page": "https://physics.case.edu/graduate-studies/phd-gradstudies/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The department gives January 5 for fall admission, but the page gives no year, so no date is recorded.",
-      "quote": "For application to the Ph.D. program, the application deadline is January 5 for admission to the program in the fall.",
-      "url": "https://physics.case.edu/graduate-studies/apply-gradstudies/"
+      "code": "2027-01-05",
+      "value": "Fall 2027 PhD application deadline is January 5, 2027 (Fall admission only).",
+      "quote": "Fall 2027 | Physics (MS) (PhD) | PhD - January 5, 2027",
+      "url": "https://case.edu/gradstudies/prospective-students/admissions-information/application-deadlines",
+      "also": [
+        {
+          "quote": "For application to the Ph.D. program, the application deadline is January 5 for admission to the program in the fall.",
+          "url": "https://physics.case.edu/graduate-studies/apply-gradstudies/"
+        }
+      ]
     },
     "gre_subject": {
       "code": "Not required",

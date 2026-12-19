@@ -5,13 +5,15 @@
   "also_fields": [],
   "department": "Chemical & Biomedical Engineering, FAMU-FSU College of Engineering",
   "program_page": "https://eng.famu.fsu.edu/cbe/graduate-admissions",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The 15 January date for full departmental funding consideration appears without a year.",
-      "quote": "For full consideration for departmental funding, please complete the application by 15 January",
-      "url": "https://eng.famu.fsu.edu/cbe/graduate-admissions"
+      "code": "2027-01-15",
+      "value": "Full funding consideration deadline for Fall PhD admission is January 15 (year inferred for Fall 2027); early admission deadline is December 1.",
+      "quote": "New PhD applicants are typically considered for fall admissions. For full consideration for departmental funding, please complete the application by 15 January. | Early Admissions | 1 December | Full Funding Consideration/Admissions | 15 January",
+      "url": "https://eng.famu.fsu.edu/cbe/graduate-admissions",
+      "inferred": "year",
+      "time_sensitive": "2026-12-01"
     },
     "gre_general": {
       "code": "Recommended",

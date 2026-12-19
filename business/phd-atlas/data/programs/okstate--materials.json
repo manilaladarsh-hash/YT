@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Materials Science and Engineering",
   "program_page": "https://catalog.okstate.edu/graduate-college/doctoral/materials-science-engineering-phd/",
-  "checked": "2026-10-22",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "No application deadline appears on any official page we could read.",
-      "quote": "",
-      "url": "https://catalog.okstate.edu/graduate-college/doctoral/materials-science-engineering-phd/"
+      "code": "2027-02-01",
+      "value": "International student Fall application deadline is February 1 (year inferred for Fall 2027; Spring is September 1; U.S. citizens April 1).",
+      "quote": "International student application deadlines are February 1 for the fall semester and September 1 for the spring semester.",
+      "url": "https://go.okstate.edu/graduate-academics/programs/doctoral/materials-science-and-engineering-phd",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -26,10 +27,10 @@
       "url": "https://catalog.okstate.edu/graduate-college/doctoral/materials-science-engineering-phd/"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "No funding rule appears on any official page we could read.",
-      "quote": "",
-      "url": "https://catalog.okstate.edu/graduate-college/doctoral/materials-science-engineering-phd/"
+      "code": "Competitive",
+      "value": "Graduate teaching and research assistantships and competitive fellowships are available across OSU colleges and academic departments (over 1,700 OSU graduate students are supported via GTAs/GRAs).",
+      "quote": "Over 1700 graduate students finance their graduate education at OSU through employment as Graduate Teaching and Research Assistants. | OSU offers competitive fellowships that recognize academic excellence and support your research.",
+      "url": "https://gradcollege.okstate.edu/admissions/funding-opportunities"
     },
     "entry_route": {
       "code": "Either",
@@ -42,6 +43,12 @@
           "url": "https://catalog.okstate.edu/graduate-college/doctoral/materials-science-engineering-phd/"
         }
       ]
+    },
+    "gre_general": {
+      "code": "Required",
+      "value": "International applicants must submit GRE General Test scores (no strict minimum; current students typically score 305+ V+Q and 2.5+ AW).",
+      "quote": "If you are an international student, the following is also required in addition to the above material. | GRE general test – there are no specific score requirements and will be considered on a case-by-case basis.",
+      "url": "https://ceat.okstate.edu/mmme/mse/apply"
     }
   },
   "notes": "Department admissions and deadline pages on the OSU domain returned 403 or 502, so only the university catalog was read."

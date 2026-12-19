@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Physics",
   "program_page": "https://www.usf.edu/arts-sciences/departments/physics/graduate/index.aspx",
-  "checked": "2026-10-27",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2026-12-01",
@@ -28,10 +28,10 @@
       "url": "https://www.usf.edu/arts-sciences/departments/physics/graduate/index.aspx"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Assistantships with tuition waivers exist, but the page does not say most admitted students get one.",
-      "quote": "",
-      "url": "https://www.usf.edu/arts-sciences/departments/physics/graduate/financial-aid.aspx"
+      "code": "Competitive",
+      "value": "Departmental Teaching Assistantships ($28,832–$29,408/yr + tuition waiver & health insurance) and Research Assistantships are awarded competitively to Ph.D. students, alongside USF Presidential Doctoral Fellowships ($34,000/yr).",
+      "quote": "Department Funding is offered in the form of a Graduate Assistantship. | The current compensation for assistantships includes a tuition waiver (excluding fees) and an annual stipend of $28,832.",
+      "url": "https://www.usf.edu/arts-sciences/departments/physics/graduate/faqs.aspx"
     },
     "entry_route": {
       "code": "Direct from bachelor's",
@@ -50,6 +50,12 @@
       "value": "The physics page says the application fee cannot be waived.",
       "quote": "Application fee can NOT be waived.",
       "url": "https://www.usf.edu/arts-sciences/departments/physics/graduate/index.aspx"
+    },
+    "gre_general": {
+      "code": "Recommended",
+      "value": "The GRE is recommended but not required for Physics Ph.D. admission.",
+      "quote": "The GRE is recommended but is not required.",
+      "url": "https://www.usf.edu/arts-sciences/departments/physics/graduate/faqs.aspx"
     }
   },
   "notes": "Medical Physics emphasis is Fall-only. Priority/fellowship dates follow the department table. Financial aid page lists TA pay and tuition waiver but not a funding guarantee.",

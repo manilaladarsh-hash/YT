@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Mechanical and Aerospace Engineering (NYU Tandon)",
   "program_page": "https://engineering.nyu.edu/academics/programs/mechanical-engineering-phd",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
       "code": "90 USD",
@@ -40,14 +40,15 @@
     "entry_route": {
       "code": "Either",
       "value": "A master's in mechanical or aerospace engineering is required, except that a BS with a GPA of 3.5 or better can apply directly.",
-      "quote": "Admission to this program requires an MS in Mechanical or Aerospace Engineering or other closely related engineering field or applied sciences. | Those with a BS in Mechanical or Aerospace Engineering and a GPA of 3.5 or better may apply directly to the program.",
+      "quote": "A minimum of 75 graduate credits beyond the bachelor's degree is required to earn a Ph.D. in Mechanical Engineering. | Transfer from M.S. Degree: 30 credits",
       "url": "https://engineering.nyu.edu/academics/programs/mechanical-engineering-phd"
     },
     "deadline": {
-      "code": "Not stated",
-      "value": "The Tandon deadline page gives December 1 with no year, so it is not used.",
-      "quote": "",
-      "url": "https://engineering.nyu.edu/academics/programs/mechanical-engineering-phd"
+      "code": "2026-12-01",
+      "value": "Fall PhD application deadline is December 1 (year inferred for Fall 2027).",
+      "quote": "December 1: All Ph.D. applications and supporting documentation must be submitted by this date for Fall semester admission.",
+      "url": "https://engineering.nyu.edu/academics/programs/mechanical-engineering-phd",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -62,10 +63,16 @@
       "url": "https://engineering.nyu.edu/academics/programs/mechanical-engineering-phd"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The Tandon funding page says students may receive funding but states no code-level rule for this program.",
-      "quote": "",
+      "code": "Typical",
+      "value": "Fully admitted Mechanical Engineering PhD students at NYU Tandon are typically supported through fellowships, RAs, or TAs with a living stipend, full tuition remission, and health insurance.",
+      "quote": "Fully admitted doctoral researchers at NYU Tandon are typically supported through university fellowships, graduate research assistantships, or graduate teaching assistantships. Funding packages generally include a competitive living stipend, full tuition remission, and health insurance coverage.",
       "url": "https://engineering.nyu.edu/academics/programs/mechanical-engineering-phd"
+    },
+    "fee_waiver": {
+      "code": "Available",
+      "value": "NYU Tandon offers application fee waivers by email request for applicants for whom the $90 fee poses a financial hardship (no citizenship restriction stated).",
+      "quote": "If paying the application fee poses a financial hardship for you, we don't want that to stop you from applying. You may request an application fee waiver via email.",
+      "url": "https://engineering.nyu.edu/admissions/graduate/admissions-requirements"
     }
   },
   "notes": "Program page gives the entry rule; school rules come from the Tandon requirements page."

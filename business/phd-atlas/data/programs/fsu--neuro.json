@@ -5,12 +5,12 @@
   "also_fields": [],
   "department": "Program in Neuroscience, College of Arts and Sciences",
   "program_page": "https://neuro.fsu.edu/graduate/how-apply",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The Fall 2026 round closed on December 1, 2025. No Fall 2027 deadline is posted.",
-      "quote": "Application deadline for Fall 2026 admission is Dec. 1, 2025",
+      "code": "2026-12-01",
+      "value": "Fall 2027 PhD application deadline is December 1, 2026 (Fall admission only).",
+      "quote": "Application deadline for Fall 2027 admission is Dec. 1, 2026. Applications are considered only for fall admission.",
       "url": "https://neuro.fsu.edu/graduate/how-apply"
     },
     "gre_subject": {
@@ -26,16 +26,22 @@
       "url": "https://neuro.fsu.edu/graduate/how-apply"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "The fetched pages give no funding terms (the Financial Support section was not in the text).",
-      "quote": "",
-      "url": "https://neuro.fsu.edu/graduate/how-apply"
+      "code": "Competitive",
+      "value": "Accepted PhD students are automatically considered for merit-based Neuroscience Fellowships, competitive FSU University Fellowships, departmental teaching assistantships, and faculty research assistantships, with tuition waivers for supported students.",
+      "quote": "There are several potential sources of financial support for graduate students. Students are automatically considered for each source of support for which they are qualified. Students receiving support from these sources are eligible for tuition waivers. | FSU University Fellowships are available for outstanding students on a competitive basis.",
+      "url": "https://neuro.fsu.edu/graduate/sources-financial-support"
     },
     "entry_route": {
       "code": "Either",
       "value": "The University minimum accepts a bachelor's or a graduate degree; the department page adds no rule.",
       "quote": "A bachelor's degree from a regionally accredited U.S. institution, or a comparable degree from an international institution | A graduate degree from a regionally accredited U.S. institution, or a comparable degree from an international institution",
       "url": "https://gradschool.fsu.edu/prospective-students/graduate-admissions"
+    },
+    "english_waiver": {
+      "code": "Conditional",
+      "value": "Neuroscience FAQ states applicants with a bachelor's or master's degree from an American or English-speaking institution do not need TOEFL scores, though FSU's university-level exemption excludes India; confirm with the program before relying on a waiver.",
+      "quote": "No, applicants are not required to provide a TOEFL score if they have been awarded a bachelors or master’s degree by an American or English speaking institution.",
+      "url": "https://neuro.fsu.edu/graduate/neuroscience-admissions-frequently-asked-questions"
     }
   },
   "notes": "Interdisciplinary PhD only (no master's). Application: University application, $30 fee, faculty preference form, three recommendation letters. GRE may be waived for select applicants who meet research-experience criteria."

@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Division of Biomedical Sciences / School of Medicine",
   "program_page": "https://medschool.ucr.edu/",
-  "checked": "2026-10-30",
+  "checked": "2026-12-17",
   "notes": "PhD in Biomedical Sciences offered by the Division of Biomedical Sciences in the School of Medicine at UC Riverside.",
   "fields": {
     "deadline": {
@@ -21,10 +21,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Pre-application supervisor agreement is not stated as required.",
-      "quote": "",
-      "url": "https://graduate.ucr.edu/programs"
+      "code": "Not required",
+      "value": "No advisor is required before admission; first-year PhD students complete required lab rotations to identify potential thesis labs and major professors.",
+      "quote": "In addition, the students are required to participate in lab rotations that help them get training in Methods in Biomedical Research and identify potential thesis labs.",
+      "url": "https://biomed.ucr.edu/sites/g/files/rcwecm1476/files/2021-02/bmsc_grad_student_handbook.pdf"
     },
     "funding": {
       "code": "Competitive",
@@ -37,6 +37,12 @@
       "value": "Direct admission from a bachelor's degree or recognized international equivalent.",
       "quote": "A bachelor's degree from a regionally accredited institution, or a recognized international equivalent. The degree must represent the completion of a program equivalent in subject matter and scholarship to that offered by the University of California.",
       "url": "https://graduate.ucr.edu/admission-requirements"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "GRE scores are no longer required for admission.",
+      "quote": "GRE scores are not required | The GRE test is no longer required as an admissions requirement.",
+      "url": "https://biomed.ucr.edu/admissions"
     }
   }
 }

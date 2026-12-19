@@ -5,12 +5,12 @@
   "also_fields": [],
   "department": "Chemical & Process Engineering",
   "program_page": "https://www.strath.ac.uk/courses/research/chemicalprocessengineering/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "Per position",
-      "value": "Each advertised project sets its own deadline; one listed project closes 30 November 2026.",
-      "quote": "Deadline: 30 November 2026",
+      "value": "Deadlines vary by advertised project and funding competition; EPSRC DLA JARSS 2027/28 opens in November 2026 for October 2027 entry with faculty-specific internal deadlines.",
+      "quote": "The EPSRC DLA JARSS 2027/28 competition will open in November 2026 and students successful in this competition will commence studies in October 2027. Faculties will set their own internal deadlines for the competition. | Academics/Supervisors make the applications for this scheme and there are various deadlines across Departments and Faculties",
       "url": "https://www.strath.ac.uk/courses/research/chemicalprocessengineering/"
     },
     "gre_subject": {
@@ -20,19 +20,25 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The page gives no rule on supervisor agreement before admission.",
-      "quote": "",
-      "url": "https://www.strath.ac.uk/courses/research/chemicalprocessengineering/"
+      "code": "Not required",
+      "value": "Supervisors are assigned by the Department of Chemical & Process Engineering; you may name a preferred supervisor when applying, or the department matches you based on your research interests. For JARSS studentships, supervisors submit the funding application, so contact a supervisor first.",
+      "quote": "Research supervisors are assigned to you by the Department of Chemical & Process Engineering. You can let us know with whom you would like to work at the time when you apply for your PhD, but we can also match you with the best supervisor for your project based on your research interests.",
+      "url": "https://www.strath.ac.uk/engineering/chemicalprocessengineering/researchphds/yourpostgraduateresearchphd/",
+      "also": [
+        {
+          "quote": "Academics/Supervisors make the applications for this scheme and there are various deadlines across Departments and Faculties, therefore, in the first instance, all interested applicants should contact the Department in which they would like to carry out their research.",
+          "url": "https://www.strath.ac.uk/courses/research/chemicalprocessengineering/"
+        }
+      ]
     },
     "funding": {
       "code": "Competitive",
-      "value": "Most listed projects are unfunded, so funding depends on the project or a competitive award.",
-      "quote": "Funding: unfunded Modelling the formation & recycling of plastic composites | Funding: funded Fermentation Process Development - Facilitating Faster Development",
+      "value": "Most advertised projects are unfunded, with select funded projects and annual competitive EPSRC DLA JARSS doctoral studentships (2027/28 competition for October 2027 entry).",
+      "quote": "Funding: unfunded | Carbon quality assessment of valorising CO2 and waste plastics into sustainable fuels & chemicals | Funding: funded",
       "url": "https://www.strath.ac.uk/courses/research/chemicalprocessengineering/",
       "also": [
         {
-          "quote": "The JARSS 2026/27 competition will open in November 2025 and students successful in this competition will commence studies in October 2026.",
+          "quote": "The EPSRC DLA JARSS 2027/28 competition will open in November 2026 and students successful in this competition will commence studies in October 2027. Faculties will set their own internal deadlines for the competition.",
           "url": "https://www.strath.ac.uk/courses/research/chemicalprocessengineering/"
         }
       ]

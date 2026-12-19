@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Mathematics and Statistics",
   "program_page": "https://umbc.edu/programs/graduate/mathematics-and-statistics-programs/statistics-phd/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-02-15",
@@ -15,10 +15,16 @@
       "inferred": "year"
     },
     "gre_general": {
-      "code": "Not stated",
-      "value": "The page waives the GRE for Spring 2027 only; nothing is stated for Fall 2027.",
-      "quote": "GRE is waived for Spring 2027",
-      "url": "https://umbc.edu/programs/graduate/mathematics-and-statistics-programs/statistics-phd/"
+      "code": "Required",
+      "value": "The 2026-2027 Graduate Catalog requires GRE General Test scores (exemption requests considered with justification); the program page notes GRE was waived for Spring 2027 only.",
+      "quote": "The completed application packet must include: (a) completed application forms; (b) transcripts of college and university academic records; (c) three recommendation letters; (d) Graduate Record Examination (GRE) scores for the General Test; and (e) TOEFL score for international applicants whose native language is not English. | Requests for exemption from submitting some of the required documents may be considered if reasonable justification is given.",
+      "url": "https://catalog.umbc.edu/preview_entity.php?catoid=43&ent_oid=2931&returnto=3183",
+      "also": [
+        {
+          "quote": "GRE is waived for Spring 2027",
+          "url": "https://umbc.edu/programs/graduate/mathematics-and-statistics-programs/statistics-phd/"
+        }
+      ]
     },
     "toefl_min": {
       "code": "100",
@@ -33,22 +39,28 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated on the department pages checked.",
-      "quote": "",
-      "url": "https://umbc.edu/programs/graduate/mathematics-and-statistics-programs/statistics-phd/"
+      "code": "Not required",
+      "value": "The Graduate Program Director assigns each entering student an academic advisor; thesis advisors are selected later, typically after passing the Written Comprehensive Examination.",
+      "quote": "The Graduate Program Director assigns each entering student an academic advisor from among the department's full-time faculty. | Experience also shows that the potential advisor does not make a firm commitment until the student passes the Written Comprehensive Examination",
+      "url": "https://mathstat.umbc.edu/wp-content/uploads/sites/152/2019/08/grad-policy-and-procedures-2019.pdf"
     },
     "funding": {
-      "code": "Not stated",
-      "value": "Not stated on the department pages checked.",
-      "quote": "",
-      "url": "https://umbc.edu/programs/graduate/mathematics-and-statistics-programs/statistics-phd/"
+      "code": "Competitive",
+      "value": "Teaching and research assistantships (9-month stipend, tuition remission up to 10 credits/semester, and health insurance) are awarded on a competitive basis.",
+      "quote": "Teaching and research assistantships are available on a competitive basis.",
+      "url": "https://catalog.umbc.edu/preview_entity.php?catoid=43&ent_oid=2931&returnto=3183",
+      "also": [
+        {
+          "quote": "The department has funds for financial support of qualified students. A full financial support package includes an Academic Year (9 month) stipend, tuition remission for up to 10 credits per semester, and health insurance.",
+          "url": "https://mathstat.umbc.edu/wp-content/uploads/sites/152/2019/08/grad-policy-and-procedures-2019.pdf"
+        }
+      ]
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "Not stated on the department pages checked.",
-      "quote": "",
-      "url": "https://umbc.edu/programs/graduate/mathematics-and-statistics-programs/statistics-phd/"
+      "code": "Master's usually required",
+      "value": "A bachelor's applicant may apply, but PhD admission without a prior MS is rare; applicants without an MS are generally admitted to the MS program first.",
+      "quote": "An MS degree is not a requirement for admission to the PhD program—an applicant with a BS degree may apply for, and be admitted to, any of the MS or PhD programs. However, admission to the PhD program without a prior MS degree is rare. Generally, applicants without an MS degree are admitted to the MS program first.",
+      "url": "https://mathstat.umbc.edu/wp-content/uploads/sites/152/2019/08/grad-policy-and-procedures-2019.pdf"
     }
   },
   "notes": "Separate from the Applied Mathematics PhD in the same department. Spring deadlines: September 1 (international), December 1 (domestic)."

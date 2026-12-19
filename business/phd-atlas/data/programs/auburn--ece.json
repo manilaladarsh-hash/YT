@@ -5,13 +5,14 @@
   "also_fields": [],
   "department": "Department of Electrical and Computer Engineering",
   "program_page": "https://eng.auburn.edu/ece/academics/graduate/",
-  "checked": "2026-10-29",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
-      "code": "Not stated",
-      "value": "The department page could not be fetched, so this is not stated here.",
-      "quote": "",
-      "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
+      "code": "2026-12-15",
+      "value": "Priority deadline for Fall admission and financial support consideration is December 15; final date to apply for Fall is May 1.",
+      "quote": "Fall Admission | December 15* (Priority consideration of admission and financial support) | May 1 (Final date to apply for fall admission)",
+      "url": "https://eng.auburn.edu/ece/academics/graduate/",
+      "inferred": "year"
     },
     "gre_subject": {
       "code": "No subject test",
@@ -20,10 +21,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The department page could not be fetched, so this is not stated here.",
-      "quote": "",
-      "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
+      "code": "Not required",
+      "value": "PhD students identify a major advisor and form their candidacy committee after enrolling, preferably within the first year.",
+      "quote": "Identify a major advisor and form the candidacy committee. This should be done as soon as possible, preferably within the first year.",
+      "url": "https://eng.auburn.edu/ece/academics/graduate/phd-degree/making-progress.html"
     },
     "funding": {
       "code": "Not stated",
@@ -32,10 +33,10 @@
       "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The department page could not be fetched, so this is not stated here.",
-      "quote": "",
-      "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
+      "code": "Master's usually required",
+      "value": "Applicants should hold a master's degree or equivalent in electrical engineering or a related field, though candidates with exceptional credentials without a master's degree may apply.",
+      "quote": "The applicant should hold a master's degree or its equivalent in electrical engineering or related fields from an institution of recognized standing though one with an exceptional credential, who does not have a master's degree, may apply.",
+      "url": "https://eng.auburn.edu/program/phd-electrical-engineering.html"
     },
     "gre_general": {
       "code": "Recommended",
@@ -44,5 +45,5 @@
       "url": "https://graduate.auburn.edu/admissions/test-score-waivers.php"
     }
   },
-  "notes": "Department pages (cosam.auburn.edu, eng.auburn.edu) fail TLS verification through the proxy, so deadline, subject GRE, supervisor, funding and entry route are not stated. The GRE rule is from the Graduate School waiver list."
+  "notes": "GRE is Recommended per the Graduate School waiver list; ECE page states all applications are evaluated, but complete applications including GRE scores are preferred. Domestic on-campus applicants have no application fee, while international applicants pay the Graduate School fee. No overall PhD funding guarantee or proportion is stated on the department pages."
 }

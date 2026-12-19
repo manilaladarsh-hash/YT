@@ -4,7 +4,7 @@
   "country": "USA",
   "region": "Idaho",
   "grad_page": "https://www.uidaho.edu/graduate-studies/admissions/international-grad-admissions-requirements",
-  "checked": "2026-10-27",
+  "checked": "2026-12-17",
   "fields": {
     "app_fee": {
       "code": "50 USD",
@@ -43,9 +43,9 @@
       "url": "https://www.uidaho.edu/graduate-studies/admissions/international-grad-admissions-requirements"
     },
     "english_waiver": {
-      "code": "Not stated",
-      "value": "The waiver rule names English-official countries; India's status under that rule is not confirmed on the fetched page.",
-      "quote": "",
+      "code": "No",
+      "value": "Automatic English proficiency waivers apply only to applicants educated in countries on UIdaho's official English-speaking country list; India is not on that list.",
+      "quote": "A waiver for the English proficiency requirement is automatically granted to applicants whose education is from countries where English is an official/native language. | Countries where English is an official language",
       "url": "https://www.uidaho.edu/graduate-studies/admissions/international-grad-admissions-requirements"
     }
   },

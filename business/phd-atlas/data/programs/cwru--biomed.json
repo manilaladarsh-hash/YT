@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Biomedical Sciences Training Program (BSTP)",
   "program_page": "https://case.edu/medicine/bstp/",
-  "checked": "2026-10-26",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-01-01",
@@ -39,10 +39,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "The BSTP page does not say whether a supervisor must agree before admission.",
-      "quote": "",
-      "url": "https://case.edu/medicine/bstp/"
+      "code": "Not required",
+      "value": "Applicants are encouraged not to contact faculty before applying; admitted students complete at least three lab rotations during the first year to select a research mentor.",
+      "quote": "We encourage prospective students to NOT contact faculty before submitting an application, or before being issued an admissions decision. | As a new student in the Biomedical Sciences Training Program, you will complete lab rotations with research faculty to help you choose a research mentor",
+      "url": "https://case.edu/medicine/bstp/admissions/frequently-asked-questions"
     },
     "funding": {
       "code": "Guaranteed",
@@ -51,10 +51,16 @@
       "url": "https://case.edu/medicine/bstp/"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "The BSTP page does not state the degree needed for entry.",
-      "quote": "",
-      "url": "https://case.edu/medicine/bstp/"
+      "code": "Either",
+      "value": "A master's degree is not required for BSTP admission, though international applicants are noted as typically demonstrating substantial post-baccalaureate research experience and frequently holding an MS or equivalent advanced degree.",
+      "quote": "However, obtaining a master's is not required for a successful BSTP application. | successful applicants typically demonstrate substantial post-baccalaureate research experience and frequently hold a Master of Science or equivalent advanced degree.",
+      "url": "https://case.edu/medicine/bstp/admissions/frequently-asked-questions"
+    },
+    "gre_general": {
+      "code": "Optional",
+      "value": "BSTP does not require GRE scores, though applicants may submit them if taken.",
+      "quote": "The program does not require the GRE exam or any other similar test scores for their application. We are happy to accept your scores if you do take the GRE.",
+      "url": "https://case.edu/medicine/bstp/admissions/frequently-asked-questions"
     }
   },
   "notes": "Umbrella PhD for the biomedical tracks that say 'apply through BSTP': Biochemistry, Cell Biology, Genetics, Molecular Biology and Microbiology, Molecular Virology, Pharmacology, Physiology and Biophysics, Pathology, Systems Biology and Bioinformatics, Nutrition and Neurosciences (Neurosciences has its own record). The track pages were not fetched. The MSTP (MD/PhD) route uses AMCAS, not this application. Blocked: none.",

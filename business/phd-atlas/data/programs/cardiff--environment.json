@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "School of Geography and Planning",
   "program_page": "https://www.cardiff.ac.uk/study/postgraduate/research/programmes/programme/geography-and-planning",
-  "checked": "2026-10-31",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "Rolling",
@@ -14,10 +14,16 @@
       "url": "https://www.cardiff.ac.uk/study/postgraduate/applying/how-to-apply"
     },
     "entry_route": {
-      "code": "Not stated",
-      "value": "Not stated on the page checked",
-      "quote": "",
-      "url": "https://www.cardiff.ac.uk/study/postgraduate/applying/admissions-criteria"
+      "code": "Either",
+      "value": "Normally requires a 1st or 2:1 bachelor's degree or a master's degree (minimum 60% average in taught units and dissertation) in a relevant field; for Indian applicants, Cardiff requires evidence of prior research, usually via a relevant master's degree.",
+      "quote": "Applicants should normally hold a First or Upper Second Class Bachelor's degree (or international acceptable alternative) or a Master’s degree in human geography, planning or a related social science discipline, with a minimum average grade of 60% in both the taught course units and your dissertation (or international equivalent of 60%).",
+      "url": "https://www.cardiff.ac.uk/study/postgraduate/research/programmes/programme/geography-and-planning#section-entry-requirements",
+      "also": [
+        {
+          "quote": "If you are applying for research courses from India, you will be required to provide evidence that you have already carried out research, usually via the successful completion of a relevant master's degree. | You will need successful completion of a relevant bachelor's degree from a recognised institution, with a grade of approximately 55% - 60%. Some Schools will also require the successful completion of a relevant master's programme from a recognised institution.",
+          "url": "https://www.cardiff.ac.uk/study/international/your-country/asia/india/entry-requirements"
+        }
+      ]
     },
     "supervisor": {
       "code": "Required",
@@ -36,6 +42,18 @@
       "value": "No GRE Subject Test exists for this field; ETS offers Subject Tests only in Mathematics, Physics and Psychology.",
       "quote": "The GRE Subject Tests in Mathematics, Physics and Psychology measure undergraduate achievement in a particular field of study",
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
+    },
+    "ielts_min": {
+      "code": "7",
+      "value": "IELTS Academic 7.0 overall with at least 6.0 in each component (higher than Cardiff's central 6.5 baseline).",
+      "quote": "We look for the following standard: IELTS minimum score of 7.0 overall, with at least a score of 6.0 in other sections.",
+      "url": "https://www.cardiff.ac.uk/study/postgraduate/research/programmes/programme/geography-and-planning#section-entry-requirements"
+    },
+    "toefl_min": {
+      "code": "100",
+      "value": "TOEFL iBT 100 overall with at least 25 in writing and 20 in each other subskill (higher than Cardiff's central 88 baseline).",
+      "quote": "Equivalent scores are required in TOEFL test minimum scores - at least 100 overall, 25 in writing, and a minimum of 20 in each subskill.",
+      "url": "https://www.cardiff.ac.uk/study/postgraduate/research/programmes/programme/geography-and-planning#section-entry-requirements"
     }
   },
   "notes": "Postgraduate research programme (Geography and Planning PhD) in the School of Geography and Planning at Cardiff University."

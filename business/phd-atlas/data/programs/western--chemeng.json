@@ -5,7 +5,7 @@
   "also_fields": [],
   "department": "Department of Chemical and Biochemical Engineering",
   "program_page": "https://grad.uwo.ca/admissions/program.cfm?p=27",
-  "checked": "2026-10-24",
+  "checked": "2026-12-17",
   "fields": {
     "deadline": {
       "code": "2027-02-01",
@@ -21,10 +21,10 @@
       "url": "https://www.ets.org/gre/score-users/about/subject-tests.html"
     },
     "supervisor": {
-      "code": "Not stated",
-      "value": "Not stated on the official pages checked",
-      "quote": "",
-      "url": "https://www.eng.uwo.ca/chemical/graduate/future_students/how_to_apply.html"
+      "code": "Required",
+      "value": "A faculty supervisor must agree to supervise your research before a formal offer of admission can be issued.",
+      "quote": "As part of the admissions process for research-based applicants, a faculty supervisor must agree to supervise the student's research before a formal offer of admission can be issued.",
+      "url": "https://www.eng.uwo.ca/chemical/graduate/future_students/faq__helpful_links.html"
     },
     "funding": {
       "code": "Typical",
@@ -37,6 +37,12 @@
       "value": "The PhD requirement listed is a four-year honours degree with at least 78% (last two years); the department funds five years for a PhD as a first graduate degree.",
       "quote": "Minimum 78% average in a four-year honours degree or equivalent from a recognized university or college",
       "url": "https://grad.uwo.ca/admissions/program.cfm?p=27"
+    },
+    "gre_general": {
+      "code": "Not required",
+      "value": "Chemical and Biochemical Engineering does not require a GRE or GMAT score.",
+      "quote": "Do I require a GRE or GMAT score? | No, our department does not require a GRE or GMAT score.",
+      "url": "https://www.eng.uwo.ca/chemical/graduate/future_students/faq__helpful_links.html"
     }
   },
   "notes": ""
