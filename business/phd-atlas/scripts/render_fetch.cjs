@@ -57,7 +57,7 @@ const { chromium } = require("playwright");
     const html = await page.content();
     let status = resp ? resp.status() : 0;
     const title = await page.title();
-    if (text.length > 500 && !title.includes("Just a moment") && !text.includes("security verification")) {
+    if (status < 400 && status !== 200 && text.length > 500 && !title.includes("Just a moment") && !text.includes("security verification")) {
       status = 200;
     }
     process.stdout.write(JSON.stringify({ status, final_url: page.url(), text, html }));

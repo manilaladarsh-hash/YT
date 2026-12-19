@@ -71,6 +71,9 @@ def pdf_to_text(data):
     out = subprocess.run(
         ["pdftotext", "-layout", "-", "-"], input=data, capture_output=True, timeout=60
     )
+    if out.returncode != 0:
+        err = out.stderr.decode("utf-8", "replace").strip()[:200]
+        raise RuntimeError(f"pdftotext failed (exit {out.returncode}): {err}")
     return normalize(out.stdout.decode("utf-8", "replace"))
 
 
@@ -124,14 +127,17 @@ def fetch(url, refresh=False, force_render=False):
         r = requests.get(url, headers={"User-Agent": UA}, timeout=30)
         status, final_url = r.status_code, r.url
         if r.ok and is_pdf(r):
-            text, method = pdf_to_text(r.content), "pdf"
+            try:
+                text, method = pdf_to_text(r.content), "pdf"
+            except (RuntimeError, FileNotFoundError, subprocess.SubprocessError) as exc:
+                text, method = "", f"pdf (extract failed: {exc})"
         elif r.ok:
             raw_html = r.text
             text = html_to_text(r.text)
     except requests.RequestException as exc:
         text = ""
         status = f"error: {exc.__class__.__name__}"
-    if method != "pdf" and (force_render or status != 200 or len(text) < 800):
+    if not method.startswith("pdf") and (force_render or status != 200 or len(text) < 800):
         try:
             status, final_url, text, rendered_html = render(url)
             method = "chromium"

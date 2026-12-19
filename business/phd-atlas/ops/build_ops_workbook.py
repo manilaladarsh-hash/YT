@@ -38,7 +38,7 @@ def header(ws, cols, widths):
     ws.freeze_panes = "A2"
 
 
-def main():
+def build(out_path=None):
     wb = Workbook()
     rd = wb.active
     rd.title = "Read me"
@@ -97,6 +97,7 @@ def main():
     g["A9"].font = Font(bold=True)
     g.conditional_formatting.add("D2:D7", CellIsRule(operator="equal", formula=['"PASS"'], fill=GOOD))
     g.conditional_formatting.add("D2:D7", CellIsRule(operator="equal", formula=['"FAIL"'], fill=BAD))
+    g.conditional_formatting.add("D2:D7", CellIsRule(operator="equal", formula=['"FIX"'], fill=BAD))
 
     fc = wb.create_sheet("Forecast")
     header(fc, ["Scenario", "Period", "Orders", "Avg price", "Gross", "Fees", "Refunds", "Payout fee", "Net", "Owner hours", "Net per hour"],
@@ -113,7 +114,7 @@ def main():
     header(ex, ["Date", "Item", "Amount", "Currency", "Approved by owner?", "Notes"], [12, 40, 10, 10, 18, 40])
     ex.append([None, "Gumroad account", 0, "USD", "n/a", "No monthly fee; per-sale fees only"])
     ex.append([None, "GitHub Actions source watch", 0, "USD", "n/a", "Within free minutes"])
-    for r in range(4, 20):
+    for r in range(4, 21):
         for col in range(1, 7):
             ex.cell(row=r, column=col).fill = INPUT
     ex.cell(row=21, column=2, value="Total (cap this cycle: USD 30)").font = Font(bold=True)
@@ -137,8 +138,13 @@ def main():
         hr.cell(row=i, column=8, value=f"=SUMIF($D$2:$D$201,G{i},$C$2:$C$201)/60").number_format = "0.0"
     hr["J1"] = "Reminder: self-employment counts toward the 24 h/week off-campus limit during regular terms (IRCC). Add any other off-campus work (e.g., SpecReply) here too."
 
-    out = ROOT / "ops" / "Business-Dashboard.xlsx"
+    out = Path(out_path) if out_path is not None else ROOT / "ops" / "Business-Dashboard.xlsx"
     wb.save(out)
+    return out
+
+
+def main():
+    out = build()
     print("wrote", out.relative_to(ROOT))
 
 

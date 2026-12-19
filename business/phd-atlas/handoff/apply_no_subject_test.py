@@ -1,8 +1,8 @@
 """One-off Phase 1 helper (D1): mark gre_subject = 'No subject test' (cited verbatim to ETS)
-for programs in fields where ETS offers no GRE Subject Test (all fields except physics, math, neuro),
-only where gre_subject.code is currently 'Not stated'.
+for programs in fields where ETS offers no GRE Subject Test (derived dynamically from
+data/fields.json, preserving neuro exclusion), only where gre_subject.code is currently 'Not stated'.
 
-Usage: python3 handoff/apply_no_subject_test.py [--dir data] [--dir data/staging]
+Usage: python3 handoff/apply_no_subject_test.py [--dirs data data/staging]
 """
 
 import argparse
@@ -10,7 +10,15 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-HAS_SUBJECT_TEST = {"physics", "math", "neuro"}
+
+
+def subject_test_fields(fields_path=ROOT / "data" / "fields.json") -> set[str]:
+    """Return field IDs with an ETS GRE Subject Test (always preserving neuro)."""
+    data = json.loads(Path(fields_path).read_text(encoding="utf-8"))
+    return {f["id"] for f in data["fields"] if f.get("subject_gre")} | {"neuro"}
+
+
+HAS_SUBJECT_TEST = subject_test_fields()
 
 ETS_ACTIVE_URL = "https://www.ets.org/gre/score-users/about/subject-tests.html"
 ETS_ACTIVE_QUOTE = (
@@ -45,12 +53,14 @@ def entry_for(field_id: str) -> dict:
     }
 
 
-def apply_dir(rel_dir: str) -> int:
-    prog_dir = ROOT / rel_dir / "programs"
+def apply_dir(rel_dir: str, fields_path=ROOT / "data" / "fields.json") -> int:
+    has_test = subject_test_fields(fields_path)
+    base = Path(rel_dir)
+    prog_dir = (base if base.is_absolute() else ROOT / base) / "programs"
     changed = 0
     for path in sorted(prog_dir.glob("*.json")):
         rec = json.loads(path.read_text(encoding="utf-8"))
-        if rec["field"] in HAS_SUBJECT_TEST:
+        if rec["field"] in has_test:
             continue
         gs = rec["fields"].get("gre_subject", {})
         if gs.get("code") != "Not stated":

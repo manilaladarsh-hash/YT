@@ -57,11 +57,11 @@ def main():
     unis, progs, per_field, per_uni, ns, vals = report(base)
     listed = [u["id"] for u in UNIS]
     print(f"{len(unis)} of {len(listed)} listed universities have a record; {len(per_uni)} have programs; {len(progs)} programs")
-    print(f"Not stated overall: {ns}/{vals} = {ns / max(vals, 1):.0%}")
+    print(f"Not stated overall: {ns}/{vals} = {ns / max(vals, 1):.2%}")
     print(f"{'field':<14}{'programs':>9}{'not stated':>12}")
     for f in FIELDS:
         n, fns, fv = per_field.get(f["id"], [0, 0, 0])
-        print(f"{f['id']:<14}{n:>9}{(fns / fv if fv else 0):>11.0%}")
+        print(f"{f['id']:<14}{n:>9}{(fns / fv if fv else 0):>12.2%}")
     if a.detail:
         missing = [u for u in listed if u not in per_uni]
         print("no programs yet:", " ".join(missing))

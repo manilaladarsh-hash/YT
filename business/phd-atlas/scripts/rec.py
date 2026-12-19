@@ -15,6 +15,7 @@ the same time never picks up an unreviewed record.
 
 import json
 import os
+from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -41,7 +42,9 @@ def _write(folder, rid, record):
     return path
 
 
-def save_university(uid, institution, country, region, grad_page, fields, notes="", checked="2026-10-22"):
+def save_university(uid, institution, country, region, grad_page, fields, notes="", checked=None):
+    if checked is None:
+        checked = date.today().isoformat()
     record = {
         "id": uid,
         "institution": institution,
@@ -55,9 +58,11 @@ def save_university(uid, institution, country, region, grad_page, fields, notes=
     return _write(UNIVERSITIES, uid, record)
 
 
-def save_program(uid, field, department, page, fields, notes="", also_fields=(), checked="2026-10-22", name=""):
+def save_program(uid, field, department, page, fields, notes="", also_fields=(), checked=None, name=""):
     """field is an id from data/fields.json; also_fields lists more ids an umbrella program covers.
     name is an optional program name when it differs from the department (e.g. 'IMPRS Quantum Dynamics')."""
+    if checked is None:
+        checked = date.today().isoformat()
     record = {
         "id": f"{uid}--{field}",
         "university": uid,
