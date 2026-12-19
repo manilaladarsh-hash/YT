@@ -1,6 +1,6 @@
 name: Atlas source watch
 
-# Re-reads every official page cited by the Physics PhD Atlas and opens (or
+# Re-reads every official page cited by the STEM PhD Atlas and opens (or
 # comments on) an issue when a quoted sentence disappears, which usually means
 # a deadline, fee or rule changed. Scheduled runs need this file on the
 # repository's default branch.
@@ -13,30 +13,56 @@ permissions:
   contents: read
   issues: write
 
+concurrency:
+  group: atlas-source-watch
+  cancel-in-progress: true
+
 jobs:
   watch:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     defaults:
       run:
         working-directory: business/phd-atlas
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
-      - run: pip install requests==2.32.3 beautifulsoup4==4.12.3 lxml==5.3.0
-      - run: python scripts/check_sources.py --out report.md
+      - name: Install PDF text extractor
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends poppler-utils
+      - name: Install Python dependencies
+        run: pip install requests==2.32.3 beautifulsoup4==4.12.3 lxml==5.3.0
+      - name: Check cited source pages
+        run: |
+          python scripts/check_sources.py \
+            --out report.md \
+            --summary-out comment.md \
+            --max-chars 55000 \
+            --artifact-url "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+      - name: Upload full source-watch report
+        if: always() && hashFiles('business/phd-atlas/report.md') != ''
+        uses: actions/upload-artifact@v7
+        with:
+          name: source-watch-report
+          path: business/phd-atlas/report.md
+          retention-days: 30
       - name: Open or update the review issue when quotes changed
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if grep -q "no longer match" report.md; then
+          if grep -q "no longer match" comment.md; then
+            # Hard safety guard: GitHub issue/comment bodies are capped at 65,536 characters.
+            body_bytes=$(wc -c < comment.md)
+            if [ "$body_bytes" -ge 60000 ]; then
+              python3 -c 'from pathlib import Path; p = Path("comment.md"); note = "\n\n---\n_Truncated to stay under GitHub comment size limit. Download the full report from the workflow run artifact._\n"; data = p.read_bytes(); limit = 59500 - len(note.encode("utf-8")); p.write_text(data[:limit].decode("utf-8", errors="ignore") + note, encoding="utf-8")'
+            fi
             gh label create source-watch --color D93F0B --description "Atlas data needs review" --force
-            num=$(gh issue list --state open --label source-watch --json number --jq '.[0].number')
+            num=$(gh issue list --state open --label source-watch --json number --jq '.[0].number // empty')
             if [ -n "$num" ]; then
-              gh issue comment "$num" --body-file report.md
+              gh issue comment "$num" --body-file comment.md
             else
-              gh issue create --title "Source watch: Atlas data needs review" --label source-watch --body-file report.md
+              gh issue create --title "Source watch: Atlas data needs review" --label source-watch --body-file comment.md
             fi
           else
             echo "No quote changes detected."
